@@ -1,0 +1,2078 @@
+[
+{
+"var": "CONTROLBAR:AlleyCatScratch",
+"en": "Alley Cat Scratch",
+"factions": [
+"Angmar"
+],
+"src": "Command_AlleyCatScratch"
+},
+{
+"var": "CONTROLBAR:ToolTipAlleyCatScratch",
+"en": "Attacking an enemy unit causes the cat to leap at them and inflict area-effect damage. \nAttacking causes the cat to be removed from play \nPassive ability",
+"factions": [
+"Angmar"
+],
+"src": "Command_AlleyCatScratch"
+},
+{
+"var": "CONTROLBAR:AmrothSeasonedRiders",
+"en": "Seasoned Riders",
+"factions": [
+"Elves"
+],
+"src": "Command_AmrothKnightSeasonedRiders"
+},
+{
+"var": "CONTROLBAR:ToolTipAmrothSeasonedRiders",
+"en": "Modifier Type: Leadership\nNearby Riders of the Naith gain +33% armour\n Passive ability",
+"factions": [
+"Elves"
+],
+"src": "Command_AmrothKnightSeasonedRiders"
+},
+{
+"var": "CONTROLBAR:ArcherBarrage",
+"en": "Bombard (&W)",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_ArcherBombard"
+},
+{
+"var": "CONTROLBAR:ToolTipBarrage",
+"en": "Continuously bombard target area with a volley of projectiles\n Left click icon then left click on target area",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_ArcherBombard"
+},
+{
+"var": "CONTROLBAR:AttackMove",
+"en": "&Attack Move",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_AttackMove"
+},
+{
+"var": "CONTROLBAR:ToolTipAttackMove",
+"en": "Attack all the enemies encountered en route to the destination.",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_AttackMove"
+},
+{
+"var": "CONTROLBAR:SummonedWightDebuff",
+"en": "Black Dread",
+"factions": [
+"Angmar"
+],
+"src": "Command_BarrowWightDreadVisage"
+},
+{
+"var": "CONTROLBAR:ToolTipSummonedWightDebuff",
+"en": "Modifier Type: Passive Debuff \n Nearby enemy units suffer -25% damage and -20% armour\n Passive ability",
+"factions": [
+"Angmar"
+],
+"src": "Command_BarrowWightDreadVisage"
+},
+{
+"var": "CONTROLBAR:BloodthirstyMordor",
+"en": "Mark of the Red Eye",
+"factions": [
+"Mordor"
+],
+"src": "Command_BloodThirstyFerocity"
+},
+{
+"var": "CONTROLBAR:ToolTipBloodthirstyMordorFighter",
+"en": "Requires Level 2\n Bloodlust grants Orc Warriors\n+25% damage\nPassive ability",
+"factions": [
+"Mordor"
+],
+"src": "Command_BloodThirstyFerocity"
+},
+{
+"var": "CONTROLBAR:ToggleRhunWeapon",
+"en": "Bombard (&T)",
+"factions": [
+"Mordor"
+],
+"src": "Command_BombardRhun"
+},
+{
+"var": "CONTROLBAR:BuildMordorWorker",
+"en": "Orc Laborer (&W)",
+"factions": [
+"Isengard",
+"Mordor"
+],
+"src": "Command_BuildMordorWorker"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildMordorWorker",
+"en": "Gathers resources for the Lumber Mill \n Recruit time: 5s",
+"factions": [
+"Isengard",
+"Mordor"
+],
+"src": "Command_BuildMordorWorker"
+},
+{
+"var": "CONTROLBAR:CancelWallSpan",
+"en": "Cancel Wall Span",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "Command_CancelWallSpan"
+},
+{
+"var": "CONTROLBAR:ToolTipCancelWallSpan",
+"en": "Destroys the wall and refunds resources",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "Command_CancelWallSpan"
+},
+{
+"var": "CONTROLBAR:CaptureBuilding",
+"en": "Capture Building",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_CaptureBuilding"
+},
+{
+"var": "CONTROLBAR:ToolTipCaptureBuilding",
+"en": "Take control of targeted structure",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_CaptureBuilding"
+},
+{
+"var": "CONTROLBAR:ConstructAuxillaryArcherHorde_Serf",
+"en": "Heltân-yûnax (&S)",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructAuxillaryArcherHordeForInn_Serf"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildAuxillaryArcherHorde",
+"en": "Serf Bowmen\nStrong vs. Infantry and Monsters \n\nHorde Bonus \n Modifier Type: Spell \n All Serf Spearmen and Serf Bowmen gain +35% armour when gathered in numbers of 40 or more\n \nThe hunters of the plains and darkwoods of the distant East are not free: they belong to whichever warlord lays claim upon their hunting grounds, and must serve him when called upon in times of war.",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructAuxillaryArcherHordeForInn_Serf"
+},
+{
+"var": "CONTROLBAR:ConstructMordorCorsairsOfUmbarHorde",
+"en": "Corsairs of Umbar (&W)",
+"factions": [
+"Angmar"
+],
+"src": "Command_ConstructCorsairsOfUmbarHorde"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildGoblinFighterHorde",
+"en": "Strong vs. Pikemen \n\n Horde Bonus \n Modifier Type: Spell \n All Moria-orc Screechers, Moria-orc Archers and Moria-orc Spearmen gain +50% damage when gathered in numbers of 150 or more\n \n After the Dwarves abandoned Khazad-dûm, these Orcish usurpers plundered and desecrated its emptied halls.",
+"factions": [
+"Wild"
+],
+"src": "Command_ConstructGoblinFighterHorde_They"
+},
+{
+"var": "CONTROLBAR:ConstructGoblinTownFighterHorde",
+"en": "Goblin-town Warriors (&W)",
+"factions": [
+"Wild"
+],
+"src": "Command_ConstructGoblinTownFighterHorde"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildGoblinTownFighterHorde",
+"en": "Strong vs. Pikemen  \n\n Greater Swarm \n Modifier Type: Spell \n Goblin-town Warriors gain +20% damage and armour for every two Goblin-town battalions, up to a maximum of +100% damage and armour\n\n This wretched swarm of diseased, mutilated troglodytes is united by one thing alone: their fearful worship of The Great Fat One - an abominable orcish warlord who has managed to wield their collective villainy to construct the great settlement of Goblin-town.",
+"factions": [
+"Wild"
+],
+"src": "Command_ConstructGoblinTownFighterHorde"
+},
+{
+"var": "CONTROLBAR:ConstructGuldurBrokenRabbleHordeKrimpul",
+"en": "Broken Rabble (&W)",
+"factions": [
+"Guldur"
+],
+"src": "Command_ConstructGuldurBrokenRabbleHordeKrimpul"
+},
+{
+"var": "CONTROLBAR:ConstructGuldurRisenDeadHorde",
+"en": "Risen &Dead",
+"factions": [
+"Guldur"
+],
+"src": "Command_ConstructGuldurRisenDeadHorde"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildGuldurRisenDeadHorde",
+"en": "Strong vs. Pikemen\n\nThe Necromancer is in command of a great number of phantoms and fell spirits, which he sends forth in number to inhabit the corpses of the fallen, both his own soldiers and those of the enemy. Their lifeless husks are re-animated and fight with a renewed vigour that few armies can withstand.",
+"factions": [
+"Guldur"
+],
+"src": "Command_ConstructGuldurRisenDeadHorde"
+},
+{
+"var": "CONTROLBAR:ConstructMirkwoodEotheodHorde",
+"en": "Éotheod Warriors (&E)",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_ConstructMirkwoodEotheodHorde"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildMirkwoodEotheodHorde",
+"en": "Requires Level 3 Beorning Lodge \n Strong vs. Archers \n \n It was after the Battle of the Plains that the Éothéod, a remnant of the Northmen, became a distinct people, dwelling in the Vales of Anduin between the Carrock and the Gladden Fields.",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_ConstructMirkwoodEotheodHorde"
+},
+{
+"var": "CONTROLBAR:ConstructMordorBase",
+"en": "Build Base",
+"factions": [
+"Isengard",
+"Mordor",
+"Wild"
+],
+"src": "Command_ConstructMordorBase"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructMordorBase",
+"en": "Build a Mordor Base",
+"factions": [
+"Isengard",
+"Mordor",
+"Wild"
+],
+"src": "Command_ConstructMordorBase"
+},
+{
+"var": "CONTROLBAR:ConstructRhunCannon_Serf",
+"en": "Khârtan-gâsh (&E)",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructRhunCannon_Serf"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildRhunCannon_Serf",
+"en": "Dragonfire Cannon\nStrong vs. Structures \n\n Fueled by wyrmsfire, a substance concocted whose mysterious origins were taught by Sauron in ages past, the khârtan-gâshan are capable of inflicting heavy losses amongst the enemy ranks, leaving naught but blackened stone in their wake.",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructRhunCannon_Serf"
+},
+{
+"var": "CONTROLBAR:ConstructArnorRangerHorde",
+"en": "Rangers of the North (&W)",
+"factions": [
+"Arnor"
+],
+"src": "Command_ConstructRivendellDunedainRangerHorde"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorRangerHorde",
+"en": "Versatile unit able to be upgraded for different situations\nInitially start with bows \n Strong at Range\nCan stealth near trees\n\n These dour, silent men thanklessly guard the borders of the Shire and the Breeland against those that would see it burn.",
+"factions": [
+"Arnor"
+],
+"src": "Command_ConstructRivendellDunedainRangerHorde"
+},
+{
+"var": "CONTROLBAR:ConstructTribalAuxillaryHorde_Serf",
+"en": "Heltâin-hârainax (&T)",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructTribalAuxillaryHordeForInn_Serf"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildTribalAuxillaryHorde",
+"en": "Serf Spearmen\nStrong vs. Cavalry and Heroes \n\nHorde Bonus \n Modifier Type: Spell \n All Serf Spearmen and Serf Bowmen gain +35% armour when gathered in numbers of 40 or more\n \n When the Khâns gathered their Golden Hordes to march to Mordor, they passed many villages and farms, where they demanded able-bodied Men to abandon their families and bolster the horde.",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructTribalAuxillaryHordeForInn_Serf"
+},
+{
+"var": "CONTROLBAR:ConstructRhunVariagHorseArcherHorde",
+"en": "Variag Outriders (&E)",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructVariagHorseArcherHorde_Serf"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildRhunVariagHorseArcherHorde",
+"en": "Strong vs. Archers \n\n Practiced in the art of horse archery from an early age, Variag warriors are known for their swift raiding parties, riding forth on their plains-horses to release a volley of deadly arrows before retreating out from the enemy's range.",
+"factions": [
+"Mordor"
+],
+"src": "Command_ConstructVariagHorseArcherHorde_Serf"
+},
+{
+"var": "CONTROLBar:ToolTipDominateTroll_TrollDestroyer",
+"en": "Requires Level 3 \n Take control of target enemy troll \n Left click icon then left click on target troll",
+"factions": [
+"Wild"
+],
+"src": "Command_DominateTroll_TrollDestroyer"
+},
+{
+"var": "CONTROLBAR:ToolTipMirkwoodGimliAxeThrow",
+"en": "Powerful ranged attack with radius damage\nLeft click icon then left click on target",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_DwarvenGimliAxeThrowMirkwood"
+},
+{
+"var": "CONTROLBAR:DwarvenGuardianChargeAttack",
+"en": "Charge Attack (&W)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_DwarvenGuardianChargeAttack"
+},
+{
+"var": "CONTROLBAR:ToolTipSpecialAbilityDwarvenGuardianChargeAttack",
+"en": "Requires Level 4 \n Order Warriors to charge the enemy \n Modifier Type: Buff \n Guardians gain +50% damage and +50% armour \nCauses meta impact \n Left click icon then left click on target",
+"factions": [
+"Dwarves"
+],
+"src": "Command_DwarvenGuardianChargeAttack"
+},
+{
+"var": "CONTROLBAR:FoulRecovery",
+"en": "Foul Recovery",
+"factions": [
+"Angmar",
+"Guldur",
+"Isengard",
+"Wild"
+],
+"src": "Command_FoulRecovery"
+},
+{
+"var": "CONTROLBAR:ToolTipFoulRecovery",
+"en": "Requires Level 2\nHeroic units regain health while outside of combat\nPassive ability",
+"factions": [
+"Angmar",
+"Guldur",
+"Isengard",
+"Wild"
+],
+"src": "Command_FoulRecovery"
+},
+{
+"var": "CONTROLBAR:GondorArmaments",
+"en": "Armaments of the White City",
+"factions": [
+"Men"
+],
+"src": "Command_GondorFiefArmaments"
+},
+{
+"var": "CONTROLBAR:ToolTipGondorArmamentsNew",
+"en": "Requires Level 4\n Modifier Type: Level\n Units permanently gain 20% armour",
+"factions": [
+"Men"
+],
+"src": "Command_GondorFiefArmaments"
+},
+{
+"var": "CONTROLBAR:AngmarChargeAttack",
+"en": "Charge Attack (&R)",
+"factions": [
+"Men"
+],
+"src": "Command_GondorSoldierChargeAttack"
+},
+{
+"var": "CONTROLBAR:ToolTipSpecialAbilityGondorChargeAttack",
+"en": "Requires Level 2 \n Order Soldiers to charge the enemy \n Modifier Type: Buff \n Soldiers gain +50% damage and +50% armour for 20 seconds \nCauses meta impact \n Left click icon then left click on target",
+"factions": [
+"Men"
+],
+"src": "Command_GondorSoldierChargeAttack"
+},
+{
+"var": "CONTROLBAR:ToggleFountainGuardFormation",
+"en": "Spear Wall Formation (&W)",
+"factions": [
+"Men"
+],
+"src": "Command_GondorSpearmenPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleTowerGuardLineToSpearWallFormation",
+"en": "The units form a Spear Wall\n Units gain +40% armour, resistance to knockback and decelerates crush, but lose 33% speed",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Men",
+"Mirkwood",
+"Mordor"
+],
+"src": "Command_GondorSpearmenPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:GoHarvest",
+"en": "Harvest Resources (&W)",
+"factions": [
+"Isengard",
+"Mordor",
+"Wild"
+],
+"src": "Command_Harvest"
+},
+{
+"var": "CONTROLBAR:ToolTipGoHarvest",
+"en": "Click to allow this unit to auto-acquire resources",
+"factions": [
+"Isengard",
+"Mordor",
+"Wild"
+],
+"src": "Command_Harvest"
+},
+{
+"var": "CONTROLBAR:GenericMountTooltip",
+"en": "Left click to switch between mounted and on foot",
+"factions": [
+"Angmar",
+"Men",
+"Mordor",
+"Rohan"
+],
+"src": "Command_ImrahilToggleMounted"
+},
+{
+"var": "CONTROLBAR:TogglePorcupineFormation",
+"en": "Porcupine Formation (&W)",
+"factions": [
+"Arnor",
+"Dwarves",
+"Guldur",
+"Men",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_LinhirSentryPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleLorienSentryLineToPorcupineFormation",
+"en": "\"The units form a circle with pikes extended\nBattalion cannot move, gains +75% armour and decelerate crush\"",
+"factions": [
+"Arnor",
+"Guldur",
+"Men",
+"Mirkwood",
+"Mordor"
+],
+"src": "Command_LinhirSentryPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:Command_ElvenCastleWallHub_BeginWallSpan",
+"en": "Build Wall (&W)",
+"factions": [
+"Arnor",
+"Elves"
+],
+"src": "Command_LorienHedgeHub_BeginWallSpan"
+},
+{
+"var": "CONTROLBAR:TooltipCommand_ElvenCastleWallHub_BeginWallSpan",
+"en": "Left click and drag to construct a Wall",
+"factions": [
+"Arnor",
+"Elves"
+],
+"src": "Command_LorienHedgeHub_BeginWallSpan"
+},
+{
+"var": "CONTROLBAR:MonstrousRecovery",
+"en": "Monstrous Recovery",
+"factions": [
+"Angmar",
+"Guldur",
+"Mordor",
+"Wild"
+],
+"src": "Command_MonstrousRecovery"
+},
+{
+"var": "CONTROLBAR:ToolTipMonstrousRecovery",
+"en": "Requires Level 3\nMonster units regain health while outside of combat\nPassive ability",
+"factions": [
+"Angmar",
+"Guldur",
+"Mordor",
+"Wild"
+],
+"src": "Command_MonstrousRecovery"
+},
+{
+"var": "CONTROLBAR:ToggleSpearWallFormation",
+"en": "Spear Wall Formation (&W)",
+"factions": [
+"Mordor",
+"Wild"
+],
+"src": "Command_MordorEasterlingPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:ToggleMorgulPikeFormation",
+"en": "Pikes in Front! (&W)",
+"factions": [
+"Mordor"
+],
+"src": "Command_MorgulPikemanPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:NecromancerDeathMask",
+"en": "Death Mask",
+"factions": [
+"Angmar"
+],
+"src": "Command_NecromancerDeathMask"
+},
+{
+"var": "CONTROLBAR:ToolTipNecromancerDeathMask",
+"en": "Requires Level 4 \n Modifier Type: Passive Debuff \n Nearby enemy units suffer -25% damage and -20% armour\n Passive ability",
+"factions": [
+"Angmar"
+],
+"src": "Command_NecromancerDeathMask"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructWildGoblinFissure_Moria",
+"en": "Trains Trolls of Moria and Giant Bats",
+"factions": [
+"Wild"
+],
+"src": "Command_PorterConstructWildFissure_Moria"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeSentryTowerFireArrows",
+"en": "Upgrades this Tower with Fire Arrows \n Increases damage done by arrows \n Research time: 30s",
+"factions": [
+"Angmar",
+"Isengard",
+"Mordor",
+"Wild"
+],
+"src": "Command_PurchaseSentryTowerFireArrowsUpgrade"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorFireStones",
+"en": "Allows Trebuchets to purchase the Fire Stones upgrade \n When equipped, significantly increases the damage done by Trebuchets",
+"factions": [
+"Men"
+],
+"src": "Command_PurchaseTechnologyGondorFireStones"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeAngmarSpikedCollars",
+"en": "Purchase Shields (&T)",
+"factions": [
+"Elves"
+],
+"src": "Command_PurchaseUpgradeAngmarSpikedCollar"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarSpikedCollars",
+"en": "When equipped, reduces the amount of pike and archer damage taken by +25%",
+"factions": [
+"Elves"
+],
+"src": "Command_PurchaseUpgradeAngmarSpikedCollar"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeArnorBasicTraining",
+"en": "Purchase Banners of the Noldorin (&V)",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorBasicTrainingForElves"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorBasicTraining",
+"en": "Increases a unit to Level 2 \n Can only be equipped at Level 1",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorBasicTrainingHobbits"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorFireArrows",
+"en": "Increases base damage and adds magic damage to arrows \n Left click to upgrade this unit",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorFireArrows"
+},
+{
+"var": "CONTROLBAR:ArnorFireArrowUpgrade",
+"en": "Purchase Swan-Feathered Arrows (&C)",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorFireArrowsHobbits"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeArnorForgedBlades",
+"en": "Purchase Tengwar-Inscribed Blades (&C)",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorForgedBladesDunedain"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorForgedBlades",
+"en": "Increases damage done by melee weapons \n Left click to upgrade this unit",
+"factions": [
+"Arnor"
+],
+"src": "Command_PurchaseUpgradeArnorForgedBladesDunedain"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDwarvenBasicTraining",
+"en": "Purchase Thrór's Banners (&V)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenBasicTraining"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenTraining",
+"en": "Increases this battalion to Level 2 \n Can only be equipped at Level 1",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenBasicTraining"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDwarvenForgedBlades",
+"en": "Purchase Khûzdul Runes (&C)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenForgedBlades",
+"en": "Upgrades this battalion with Khûzdul Runes \n Increases the damage done by melee weapons",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenForgedBlades"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDwarvenMithrilMail",
+"en": "Purchase Dwarven Plate (&T)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenMithrilMail"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenMithrilMail",
+"en": "Upgrades this battalion with Dwarven Plate \n Significantly reduces the amount of damage taken",
+"factions": [
+"Dwarves"
+],
+"src": "Command_PurchaseUpgradeDwarvenMithrilMail"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElderRacesBasicTraining",
+"en": "Purchase Banners of the Golden Wood (&V)",
+"factions": [
+"Elves"
+],
+"src": "Command_PurchaseUpgradeElvenBasicTrainingForElves"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorBasicTrainingForElves",
+"en": "Increases a unit to Level 2\nAllows to regain health outside of combat\n Can only be equipped at Level 1",
+"factions": [
+"Arnor",
+"Elves",
+"Mirkwood"
+],
+"src": "Command_PurchaseUpgradeElvenBasicTrainingForElves"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenForgedBlades",
+"en": "Purchase Tempered Blades (&C)",
+"factions": [
+"Elves"
+],
+"src": "Command_PurchaseUpgradeElvenForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenForgedBlades",
+"en": "Upgrades this battalion with Tempered Blades \n When equipped, increases the damage done by melee weapons",
+"factions": [
+"Elves"
+],
+"src": "Command_PurchaseUpgradeElvenForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorBasicTraining",
+"en": "Increases this battalion to Level 2 \n Can only be equipped at Level 1",
+"factions": [
+"Arnor",
+"Men",
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeGondorBasicTraining"
+},
+{
+"var": "CONTROLBAR:FireArrowUpgrade",
+"en": "Fire Arrows (&C)",
+"factions": [
+"Isengard",
+"Men",
+"Mordor",
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeGondorFireArrows"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeGondorFireStones",
+"en": "Purchase Fire Stones (&T)",
+"factions": [
+"Men"
+],
+"src": "Command_PurchaseUpgradeGondorFireStones"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorFireStones",
+"en": "Upgrades this Trebuchet with Fire Stones \n Significantly increases the Trebuchet's damage",
+"factions": [
+"Men"
+],
+"src": "Command_PurchaseUpgradeGondorFireStones"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeIsengardBasicTraining",
+"en": "Increases this horde to Level 2 \n Can only be equipped at Level 1 \n Research time: 10s",
+"factions": [
+"Isengard"
+],
+"src": "Command_PurchaseUpgradeIsengardBasicTraining"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeIsengardForgedBlades",
+"en": "Purchase Cruel Blades (&C)",
+"factions": [
+"Isengard"
+],
+"src": "Command_PurchaseUpgradeIsengardForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeIsengardForgedBlades",
+"en": "Upgrades this horde with Cruel Blades \n Increases the damage done by melee weapons \n Research time: 10s",
+"factions": [
+"Isengard"
+],
+"src": "Command_PurchaseUpgradeIsengardForgedBlades"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeMordorBasicTraining",
+"en": "Purchase Banners of the Red Eye (&V)",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorBasicTraining"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorBasicTraining",
+"en": "Increases horde to Level 2 \n Can only be equipped at Level 1",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorBasicTraining"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorFireArrows",
+"en": "Upgrades this horde with Fire Arrows \n Significantly increases the damage done by arrows",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorFireArrows"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeMordorForgedBlades",
+"en": "Purchase Cruel Blades (&C)",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorForgedBlades",
+"en": "Upgrades this horde with Cruel Blades \n Increases the damage done by melee weapons",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorForgedBlades"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeMorderHeavyArmor",
+"en": "Purchase Jagged Steel Armour (&T)",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorHeavyArmorEasterling"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorHeavyArmor",
+"en": "Upgrades this horde with Jagged Steel Armour \n Significantly reduces the amount of damage taken",
+"factions": [
+"Mordor"
+],
+"src": "Command_PurchaseUpgradeMordorHeavyArmorEasterling"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRohanBasicTraining",
+"en": "Purchase Heraldry of the Riddermark (&V)",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanBasicTraining"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanFireArrows",
+"en": "Upgrades this battalion with Fire Arrows \n Significantly increases the damage done by arrows",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanFireArrows"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRohanForgedBlades",
+"en": "Purchase Mundburg Steel Blades (&C)",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanForgedBlades"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanForgedBlades",
+"en": "Upgrades this battalion with Mundburg Steel Blades \n Increases the damage done by melee weapons",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanForgedBlades"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRohanHeavyArmor",
+"en": "Mundburg Steel Armour (&T)",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanHeavyArmor"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanHeavyArmor",
+"en": "Upgrades this battalion with Mundburg Steel Armour \n Significantly reduces the amount of damage taken",
+"factions": [
+"Rohan"
+],
+"src": "Command_PurchaseUpgradeRohanHeavyArmor"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeWildBasicTraining",
+"en": "Purchase Banners of Bolg (&V)",
+"factions": [
+"Wild"
+],
+"src": "Command_PurchaseUpgradeWildBasicTraining"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeWildBasicTraining",
+"en": "Increases this horde to Level 2 \n Can only be equipped at Level 1",
+"factions": [
+"Wild"
+],
+"src": "Command_PurchaseUpgradeWildBasicTraining"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeWildBasicTrainingWarg",
+"en": "Purchase Pack Alpha (&V)",
+"factions": [
+"Wild"
+],
+"src": "Command_PurchaseUpgradeWildBasicTrainingWargPack"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeWildForgedBlade",
+"en": "Purchase Scavenged Blades (&C)",
+"factions": [
+"Wild"
+],
+"src": "Command_PurchaseUpgradeWildForgedBlade"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeWildForgedBlade",
+"en": "Upgrades this horde with Scavenged Blades \n When equipped, increases the damage done by melee weapons",
+"factions": [
+"Wild"
+],
+"src": "Command_PurchaseUpgradeWildForgedBlade"
+},
+{
+"var": "CONTROLBAR:Command_DwarvenCastleWallHub_BeginWallSpan",
+"en": "Build Wall (&W)",
+"factions": [
+"Dwarves",
+"Rohan"
+],
+"src": "Command_RohanCastleWallHub_BeginWallSpan"
+},
+{
+"var": "CONTROLBAR:ToggleSchiltronFormation",
+"en": "Schiltron Formation (&W)",
+"factions": [
+"Rohan"
+],
+"src": "Command_RohanDoorWardenPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleTowerGuardLineToPorcupineFormation",
+"en": "The units form a circle with pikes extended\nBattalion cannot move, gains +75% armour and decelerate crush",
+"factions": [
+"Dwarves",
+"Guldur",
+"Rohan",
+"Wild"
+],
+"src": "Command_RohanPorcupineFormation"
+},
+{
+"var": "CONTROLBAR:SellBuilding",
+"en": "Demolish Building",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_Sell"
+},
+{
+"var": "CONTROLBAR:ToolTipSellBuilding",
+"en": "Demolish",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_Sell"
+},
+{
+"var": "CONTROLBAR:SoundHornofKarna",
+"en": "Sound the Horn of Kârna (&W)",
+"factions": [
+"Angmar"
+],
+"src": "Command_SpawnKarnaDummy"
+},
+{
+"var": "CONTROLBAR:TooltipSoundHornofKarna",
+"en": "When sounded, the Horn invokes the Fury of the Deep, which causes nearby units to fight amongst themselves for 30 seconds\n Affects both enemy and allied units\n Left click, then left click on target area",
+"factions": [
+"Angmar"
+],
+"src": "Command_SpawnKarnaDummy"
+},
+{
+"var": "CONTROLBAR:AmrothPastGlories",
+"en": "Past Glories (&R)",
+"factions": [
+"Elves"
+],
+"src": "Command_SpecialAbilityAmrothPastGlories"
+},
+{
+"var": "CONTROLBAR:ToolTipAmrothPastGlories",
+"en": "Requires Level 3 \n All nearby allied troops gain +100% experience for 1 minute \n Left click to activate",
+"factions": [
+"Elves"
+],
+"src": "Command_SpecialAbilityAmrothPastGlories"
+},
+{
+"var": "CONTROLBAR:ToolTipCannonUnstableConcoction",
+"en": "The Dragonfire Cannon explodes if destroyed via fire, damaging all surrounding units and structures\nPassive ability",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityCannonUnstableConcoction"
+},
+{
+"var": "CONTROLBAR:UnstableConcoction",
+"en": "Unstable Concoction",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityCannonUnstableConcoction"
+},
+{
+"var": "CONTROLBAR:ElvenRangerCloak",
+"en": "Woodscraft (&V)",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilityElfRangerCloakOutriders"
+},
+{
+"var": "CONTROLBAR:ElvenHealRivendell",
+"en": "Miruvor",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilityElvenHeal_Rivendell"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenHealRivendell",
+"en": "Requires Level 2\nElven units regain health while outside of combat\nPassive ability",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilityElvenHeal_Rivendell"
+},
+{
+"var": "CONTROLBAR:ToolTipEotheodHorseMastery",
+"en": "Requires Level 2\n Éothéod Warriors gain +25% armour and +20% speed for 30 seconds\n Left click to activate",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_SpecialAbilityEotheodMastery"
+},
+{
+"var": "CONTROLBAR:ForcedService",
+"en": "Forced Service (&R)",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityForcedService"
+},
+{
+"var": "CONTROLBAR:TooltipForcedService",
+"en": "Requires Level 3\n Heltân-hârax quickly replenish their forces with 4 new recruits \nLeft click to activate",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityForcedService"
+},
+{
+"var": "CONTROLBAR:TooltipForcedServiceArchers",
+"en": "Requires Level 3\n Heltân-yûnax quickly replenish their forces with 4 new recruits \nLeft click to activate",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityForcedServiceArchers"
+},
+{
+"var": "CONTROLBAR:GuldurWargLunge",
+"en": "Lunge (&W)",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityGuldurWargLunge"
+},
+{
+"var": "CONTROLBAR:ToolTipGuldurWargLunge",
+"en": "Deals strong damage to selected enemy and causes bleeding for 10 seconds \n The warg is healed for a small amount \n Left click icon then left click on target",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityGuldurWargLunge"
+},
+{
+"var": "CONTROLBAR:ToolTipTrollFindTree",
+"en": "Find a tree to use as a weapon",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_SpecialAbilityHeroAutoRetreat"
+},
+{
+"var": "CONTROLBAR:TrollFindTree",
+"en": "Find a Tree (&C)",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_SpecialAbilityHeroAutoRetreat"
+},
+{
+"var": "CONTROLBAR:RelentlessCharge",
+"en": "Relentless Charge (&W)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_SpecialAbilityIHRelentlessCharge"
+},
+{
+"var": "CONTROLBAR:ToolTipRelentlessCharge",
+"en": "Iron Hills Riders lose -50% trample deceleration and gain +50% resistance to pikes for 20 seconds \n Left click to activate",
+"factions": [
+"Dwarves"
+],
+"src": "Command_SpecialAbilityIHRelentlessCharge"
+},
+{
+"var": "CONTROLBAR:MorgulPikemenLeadership",
+"en": "Form Ranks, Maggots!",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityMorgulPikeBuff"
+},
+{
+"var": "CONTROLBAR:ToolTipMorgulPikeBuff",
+"en": "Morgul Pikemen grant +15% damage to nearby orc archers\nPassive ability",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityMorgulPikeBuff"
+},
+{
+"var": "CONTROLBAR:NoldorWeaponSong",
+"en": "&Weapon Song",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilityNoldorWeaponSong"
+},
+{
+"var": "CONTROLBAR:ToolTipNoldorWeaponSong",
+"en": "Requires Level 5 \n Noldor Warriors gain\n50% damage, +100% armour \n Left click to activate",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilityNoldorWeaponSong"
+},
+{
+"var": "CONTROLBAR:StopRightThereMirkwood",
+"en": "Stop Right There! (&T)",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_SpecialAbilityPrisonGuardStopRightThere"
+},
+{
+"var": "CONTROLBAR:DarkSustenance",
+"en": "Dark Sustenance",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDDarkSustenance"
+},
+{
+"var": "CONTROLBAR:ToolTipDarkSustenance",
+"en": "Requires Level 2\nRisen Dead quickly regain health and restore their horde while outside of combat\nPassive ability",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDDarkSustenance"
+},
+{
+"var": "CONTROLBAR:IntrepidCorpse",
+"en": "Intrepid Corpse",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDIntrepidCorpse"
+},
+{
+"var": "CONTROLBAR:ToolTipIntrepidCorpse",
+"en": "Risen Dead are immune to all fear and terror effects\nPassive ability",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDIntrepidCorpse"
+},
+{
+"var": "CONTROLBAR:RDSickness",
+"en": "Dread Spirits",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDSickness"
+},
+{
+"var": "CONTROLBAR:ToolTipRDSickness",
+"en": "Requires Level 5\nEnemies slain by Risen Dead have a small chance to be temporarily reanimated on the player's side\nPassive ability",
+"factions": [
+"Guldur"
+],
+"src": "Command_SpecialAbilityRDSickness"
+},
+{
+"var": "CONTROLBAR:ReinforcementRhun",
+"en": "Reinforcements from Rhûn",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityReiforcementRhun"
+},
+{
+"var": "CONTROLBAR:TooltipReinforcementRhun",
+"en": "As long as there is a Rhûn Commander on the battlefield, structure is permanently able to recruit units from Rhûn",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilityReiforcementRhun"
+},
+{
+"var": "CONTROLBAR:ReinforcementWR",
+"en": "Silvan Alliance",
+"factions": [
+"Elves"
+],
+"src": "Command_SpecialAbilityReiforcementWR"
+},
+{
+"var": "CONTROLBAR:TooltipReinforcementWR",
+"en": "As long as there is a Woodland Realm Commander on the battlefield, structure is permanently able to recruit units from Woodland Realm",
+"factions": [
+"Elves"
+],
+"src": "Command_SpecialAbilityReiforcementWR"
+},
+{
+"var": "CONTROLBAR:SerratedArmor",
+"en": "Serrated Armour",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilitySerratedArmor"
+},
+{
+"var": "CONTROLBAR:ToolTipSerratedArmor",
+"en": "Requires Level 3\nA small amount of received melee damage\nis reflected back to the attacker\nPassive ability",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilitySerratedArmor"
+},
+{
+"var": "CONTROLBAR:ToolTipSmeagolLeadership",
+"en": "Sméagol is passively stealthed unless he attacks and can detect other stealthed units \n Nearby heroes gain +33% speed \n Passive ability",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "Command_SpecialAbilitySmeagolGuide"
+},
+{
+"var": "CONTROLBAR:SongToElbereth",
+"en": "Song to Elbereth (&W)",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilitySongToElbereth"
+},
+{
+"var": "CONTROLBAR:ToolTipSongToElbereth",
+"en": "Nearby friendly units become immune to fear and terror for 20 seconds\nLeft click to activate",
+"factions": [
+"Arnor"
+],
+"src": "Command_SpecialAbilitySongToElbereth"
+},
+{
+"var": "CONTROLBAR:ToolTipSorcerousSteelMorgulPikeSummoned",
+"en": "Melee attacks decrease enemy armour by 15% for 5 seconds\nDebuff does not stack with itself\nPassive ability",
+"factions": [
+"Mordor"
+],
+"src": "Command_SpecialAbilitySorcerousSteelMorgulPikeSummoned"
+},
+{
+"var": "CONTROLBAR:WargRiderHowl",
+"en": "Howl (&W)",
+"factions": [
+"Isengard",
+"Wild"
+],
+"src": "Command_SpecialAbilityWargHowl"
+},
+{
+"var": "CONTROLBAR:ToolTipWargRiderHowl",
+"en": "Modifier Type: Buff \n Wargs gain +33% damage and +33% armour for 45 seconds\nLeft click to activate",
+"factions": [
+"Wild"
+],
+"src": "Command_SpecialAbilityWildWargHowl"
+},
+{
+"var": "CONTROLBAR:ToggleHouseColours",
+"en": "House Colours",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_SpellBookGeneralView"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleHouseColours",
+"en": "Activate to toggle House Colours",
+"factions": [
+"Angmar",
+"Arnor",
+"Dwarves",
+"Elves",
+"Guldur",
+"Isengard",
+"Men",
+"Mirkwood",
+"Mordor",
+"Rohan",
+"Wild"
+],
+"src": "Command_SpellBookGeneralView"
+},
+{
+"var": "CONTROLBAR:SwiftRecovery",
+"en": "Swift Recovery",
+"factions": [
+"Angmar",
+"Isengard"
+],
+"src": "Command_SwiftRecovery"
+},
+{
+"var": "CONTROLBAR:ToolTipSwiftRecovery",
+"en": "Requires Level 2\n Regains health while outside of combat\nPassive ability",
+"factions": [
+"Angmar",
+"Isengard"
+],
+"src": "Command_SwiftRecovery"
+},
+{
+"var": "CONTROLBAR:ThrowFireBombs",
+"en": "Firebombs (&R)",
+"factions": [
+"Angmar"
+],
+"src": "Command_ToggleCorsairWeaponHarad"
+},
+{
+"var": "CONTROLBAR:ToolTipFireBombs",
+"en": "Short range thrown explosives",
+"factions": [
+"Angmar"
+],
+"src": "Command_ToggleCorsairWeaponHarad"
+},
+{
+"var": "CONTROLBAR:ToggleElvenWarriorWeapons",
+"en": "Alternate Weapon (&W)",
+"factions": [
+"Arnor"
+],
+"src": "Command_ToggleElvenWarriorWeapon"
+},
+{
+"var": "CONTROLBAR:ToggleBlockFormation",
+"en": "Shield Wall Formation (&W)",
+"factions": [
+"Arnor",
+"Dwarves",
+"Isengard",
+"Men",
+"Mirkwood",
+"Rohan"
+],
+"src": "Command_ToggleFormationGondorFighterElite"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleGFighterLineToBlockFormationElite",
+"en": "+40% armour\n-33% speed",
+"factions": [
+"Men"
+],
+"src": "Command_ToggleFormationGondorFighterElite"
+},
+{
+"var": "CONTROLBAR:ToggleLegolasEreborWeapons",
+"en": "Toggle Weapon (&W)",
+"factions": [
+"Dwarves"
+],
+"src": "Command_ToggleMirkwoodLegolasWeaponErebor"
+},
+{
+"var": "CONTROLBAR:TogglePrisonGuardWeapons",
+"en": "Alternate Weapon (&R)",
+"factions": [
+"Mirkwood"
+],
+"src": "Command_TogglePrisonGuardWeapon"
+},
+{
+"var": "CONTROLBAR:ToolTipValorousRecovery",
+"en": "Requires Level 2\nHeroic units regain health while outside of combat\nPassive ability",
+"factions": [
+"Arnor",
+"Elves",
+"Rohan"
+],
+"src": "Command_ValorousRecovery"
+},
+{
+"var": "CONTROLBAR:ValorousRecovery",
+"en": "Valorous Recovery",
+"factions": [
+"Arnor",
+"Elves",
+"Rohan"
+],
+"src": "Command_ValorousRecovery"
+},
+{
+"var": "OBJECT:AngmarThrallMaster",
+"en": "Thrall Master",
+"factions": [
+"Angmar"
+],
+"src": "angmarthrallmaster"
+},
+{
+"var": "OBJECT:ArnorMaggotsHound",
+"en": "Maggot's Hound",
+"factions": [
+"Arnor"
+],
+"src": "arnormaggotshoundskirmish"
+},
+{
+"var": "OBJECT:AuxillaryArcherHorde",
+"en": "Heltân-yûnax",
+"factions": [
+"Mordor"
+],
+"src": "auxillaryarcherhorde"
+},
+{
+"var": "OBJECT:BalinBanner",
+"en": "Banner of Durin",
+"factions": [
+"Dwarves"
+],
+"src": "balinflaglvl5"
+},
+{
+"var": "OBJECT:BannerofArwen",
+"en": "Banner of Arwen Undómiel",
+"factions": [
+"Arnor"
+],
+"src": "bannerofarwen"
+},
+{
+"var": "OBJECT:CassmirsBanner",
+"en": "Banner of the King's Men",
+"factions": [
+"Angmar"
+],
+"src": "cassimirflag"
+},
+{
+"var": "OBJECT:HordeBardingCavalry",
+"en": "Barding Outriders",
+"factions": [
+"Dwarves"
+],
+"src": "dalecavalryhorde_brand"
+},
+{
+"var": "OBJECT:Whirlwind",
+"en": "Tornado",
+"factions": [
+"Arnor"
+],
+"src": "elrondwhirlwind"
+},
+{
+"var": "OBJECT:ElvenGrove",
+"en": "Elven Grove",
+"factions": [
+"Isengard",
+"Rohan",
+"Wild"
+],
+"src": "eowynithiliengarden"
+},
+{
+"var": "CONTROLBAR:FireWorksObj",
+"en": "Dwarven Firework",
+"factions": [
+"Dwarves"
+],
+"src": "eredluinfireworks"
+},
+{
+"var": "OBJECT:FellowshipSmeagol",
+"en": "Sméagol",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "fellowshipsmeagol"
+},
+{
+"var": "OBJECT:FishBarrel",
+"en": "Fish Barrel",
+"factions": [
+"Dwarves"
+],
+"src": "fishbarrel"
+},
+{
+"var": "OBJECT:NaturesWrath",
+"en": "Tornado",
+"factions": [
+"Elves"
+],
+"src": "galadrieltornado"
+},
+{
+"var": "OBJECT:HordeGoblinTownFighters",
+"en": "Goblin-town Warriors",
+"factions": [
+"Wild"
+],
+"src": "goblintownfighterhorde"
+},
+{
+"var": "OBJECT:HordeGondorTowerGuard",
+"en": "Guards of the Citadel",
+"factions": [
+"Men"
+],
+"src": "gondortowershieldguardhorde_summoned"
+},
+{
+"var": "OBJECT:GuldurBlackWolf",
+"en": "Black Warg",
+"factions": [
+"Guldur"
+],
+"src": "guldurblackwolf"
+},
+{
+"var": "OBJECT:GuldurKrimpulGaol",
+"en": "Krimpûl's Gaol",
+"factions": [
+"Guldur"
+],
+"src": "guldurkrimpulgaol"
+},
+{
+"var": "OBJECT:GuldurKrimpulGaolDescription",
+"en": "Casts Dark Presence",
+"factions": [
+"Guldur"
+],
+"src": "guldurkrimpulgaol"
+},
+{
+"var": "OBJECT:GuldurRisenDead",
+"en": "Risen Dead",
+"factions": [
+"Guldur"
+],
+"src": "guldurrisendeadbarrowhorde"
+},
+{
+"var": "OBJECT:GuldurTumorousAcorn",
+"en": "Tumorous Acorn",
+"factions": [
+"Guldur"
+],
+"src": "guldurtumorousacorn"
+},
+{
+"var": "OBJECT:BeruthielsCat",
+"en": "Berúthiel's Cat",
+"factions": [
+"Angmar"
+],
+"src": "haradberuthielcat"
+},
+{
+"var": "OBJECT:HaradHoarmurath",
+"en": "Hoarmûrath, Third of the Nine",
+"factions": [
+"Angmar"
+],
+"src": "haradgoldenking"
+},
+{
+"var": "OBJECT:HornofKarna",
+"en": "Horn of Kârna",
+"factions": [
+"Angmar"
+],
+"src": "haradhornofkarna"
+},
+{
+"var": "OBJECT:HornofKarnaDescription",
+"en": "When sounded, the Horn invokes the Fury of the Deep, which causes nearby units to fight amongst themselves\nLimited to 1",
+"factions": [
+"Angmar"
+],
+"src": "haradhornofkarna"
+},
+{
+"var": "OBJECT:IsengardSarumanRingHero",
+"en": "Saruman of Many Colours",
+"factions": [
+"Isengard"
+],
+"src": "isengardsaruman"
+},
+{
+"var": "OBJECT:IsengardStormOfOrthanc",
+"en": "Storm of Orthanc",
+"factions": [
+"Isengard"
+],
+"src": "isengardspellbookstormobject"
+},
+{
+"var": "OBJECT:IsengardWulfgarHuginn",
+"en": "Huginn",
+"factions": [
+"Isengard"
+],
+"src": "isengardwulfgarcrebain_huginn"
+},
+{
+"var": "OBJECT:IsengardWulfgarMuginn",
+"en": "Muninn",
+"factions": [
+"Isengard"
+],
+"src": "isengardwulfgarcrebain_muginn"
+},
+{
+"var": "OBJECT:Tree",
+"en": "Tree",
+"factions": [
+"Rohan"
+],
+"src": "ithiliengardentree"
+},
+{
+"var": "OBJECT:KarnaMonster",
+"en": "Fury of the Deep",
+"factions": [
+"Angmar"
+],
+"src": "karnamonster"
+},
+{
+"var": "OBJECT:MinasTirithFemale",
+"en": "Civilian",
+"factions": [
+"Men"
+],
+"src": "minastirithfemale"
+},
+{
+"var": "OBJECT:MinasTirithNoble",
+"en": "Minas Tirith Nobleman",
+"factions": [
+"Men"
+],
+"src": "minastirithnoblemale"
+},
+{
+"var": "OBJECT:HordeEotheod",
+"en": "Éotheod Warriors",
+"factions": [
+"Mirkwood"
+],
+"src": "mirkwoodeotheodhorde"
+},
+{
+"var": "OBJECT:TaintedLand",
+"en": "Tainted Land",
+"factions": [
+"Guldur",
+"Mirkwood"
+],
+"src": "mirkwoodnonemayenter"
+},
+{
+"var": "OBJECT:MordorBarricade",
+"en": "Barricade",
+"factions": [
+"Wild"
+],
+"src": "mordorbarricade"
+},
+{
+"var": "OBJECT:MordorBarricadeDescription",
+"en": "Defensive tower garrisoned with archers \n \n All nearby allied units gain +25% armour",
+"factions": [
+"Wild"
+],
+"src": "mordorbarricade"
+},
+{
+"var": "CONTROLBAR:MordorGorbagRecruit",
+"en": "Recruit the orc captain of Cirith Ungol \n \n 'It's going to the Great Eye! Along with everything else.'",
+"factions": [
+"Mordor"
+],
+"src": "mordorgorbag"
+},
+{
+"var": "CONTROLBAR:MordorGorbagRevive",
+"en": "Revive the fallen Hero, Gorbag",
+"factions": [
+"Mordor"
+],
+"src": "mordorgorbag"
+},
+{
+"var": "CONTROLBAR:MordorShagratRecruit",
+"en": "Recruit the Uruk chieftain of Cirith Ungol \n \n 'I don't take orders from stinking Morgul rats!'",
+"factions": [
+"Mordor"
+],
+"src": "mordorshagrat"
+},
+{
+"var": "CONTROLBAR:MordorShagratRevive",
+"en": "Revive the fallen Hero, Shagrat",
+"factions": [
+"Mordor"
+],
+"src": "mordorshagrat"
+},
+{
+"var": "OBJECT:RhunCannon",
+"en": "Khârtan-gâsh",
+"factions": [
+"Mordor"
+],
+"src": "rhuncannon"
+},
+{
+"var": "OBJECT:HordeRhunVariagHorseArcher",
+"en": "Variag Outriders",
+"factions": [
+"Mordor"
+],
+"src": "rhunvariaghorsearcherhorde"
+},
+{
+"var": "CONTROLBAR:BilboRecruit",
+"en": "Recruit the noble hobbit from the Shire\n\n'Sorry! I don't want any adventures, thank you. Not today. Good morning! But please come to tea - any time you like! Why not tomorrow? Good bye!'",
+"factions": [
+"Dwarves",
+"Mirkwood"
+],
+"src": "ringherobilbo"
+},
+{
+"var": "CONTROLBAR:BilboRevive",
+"en": "Revive the fallen Hero, Bilbo \n \n The Road goes ever on and on...",
+"factions": [
+"Dwarves",
+"Mirkwood"
+],
+"src": "ringherobilbo"
+},
+{
+"var": "CONTROLBAR:FrodoRecruit",
+"en": "Recruit the noble Hobbit from the Shire",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "ringherofrodo"
+},
+{
+"var": "CONTROLBAR:FrodoRevive",
+"en": "Revive the fallen Hero, Frodo",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "ringherofrodo"
+},
+{
+"var": "OBJECT:Amroth",
+"en": "Amroth Amdírion",
+"factions": [
+"Guldur"
+],
+"src": "rivendellamroth"
+},
+{
+"var": "OBJECT:MaggotsFarm",
+"en": "Bamfurlong",
+"factions": [
+"Arnor"
+],
+"src": "rivendellmaggotsfarm"
+},
+{
+"var": "OBJECT:MaggotsFarmDescription",
+"en": "Generates a large amount of resources",
+"factions": [
+"Arnor"
+],
+"src": "rivendellmaggotsfarm"
+},
+{
+"var": "OBJECT:SacredOak",
+"en": "Sacred Oak",
+"factions": [
+"Mirkwood"
+],
+"src": "sacredoak"
+},
+{
+"var": "OBJECT:SacredOakDescription",
+"en": "Generates a small amount of resources",
+"factions": [
+"Mirkwood"
+],
+"src": "sacredoak"
+},
+{
+"var": "OBJECT:StewPot",
+"en": "Rabbit Stew",
+"factions": [
+"Arnor",
+"Dwarves",
+"Elves",
+"Men",
+"Rohan"
+],
+"src": "samrabbitstew"
+},
+{
+"var": "OBJECT:SuladanBanner",
+"en": "Banner of the Black Serpent",
+"factions": [
+"Angmar"
+],
+"src": "suldanflag"
+},
+{
+"var": "OBJECT:Oathbreaker",
+"en": "Oathbreaker",
+"factions": [
+"Mirkwood"
+],
+"src": "thranduilmemoryofmordor"
+},
+{
+"var": "OBJECT:TribalAuxillaryHorde",
+"en": "Heltâin-hârainax",
+"factions": [
+"Mordor"
+],
+"src": "tribalauxillaryhorde"
+},
+{
+"var": "OBJECT:WardingStones",
+"en": "Warding Stones",
+"factions": [
+"Mirkwood"
+],
+"src": "wardingstones"
+},
+{
+"var": "OBJECT:WardingStonesDescription",
+"en": "Friendly units within the circle receive +33% armour",
+"factions": [
+"Mirkwood"
+],
+"src": "wardingstones"
+},
+{
+"var": "OBJECT:GreatGoblinTotem",
+"en": "Totem of the Swarm",
+"factions": [
+"Wild"
+],
+"src": "wildgreatgoblintotem"
+},
+{
+"var": "OBJECT:BolgBodyGuard",
+"en": "Bolg's Bodyguard",
+"factions": [
+"Wild"
+],
+"src": "wildtribeleaderbodyguard_slave"
+},
+{
+"var": "OBJECT:WhiteWarg",
+"en": "White Wolf",
+"factions": [
+"Wild"
+],
+"src": "wildwhitewarg"
+},
+{
+"var": "OBJECT:CrowBanner",
+"en": "Crow Banner",
+"factions": [
+"Isengard"
+],
+"src": "wulfgarcrowbanner"
+}
+]

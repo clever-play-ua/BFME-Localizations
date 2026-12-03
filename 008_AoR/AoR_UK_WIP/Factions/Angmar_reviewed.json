@@ -1,0 +1,3553 @@
+{
+ "meta": {
+  "faction": "Angmar",
+  "page": "Haradwaith",
+  "note": "Community proofread lines (highest priority in the build and on the site)."
+ },
+ "strings": [
+  {
+   "var": "OBJECT:AngmarFortress",
+   "en": "Fortress",
+   "uk": "Фортеця",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilitySummonOliphaunt",
+   "en": "Summon Oliphaunt (&T)",
+   "uk": "Прикликати олифанта (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilitySummonOliphaunt",
+   "en": "Requires the Subjugation: Mahûd upgrade\nTemporarily summons an Oliphaunt\nLeft click on icon then left click on target area",
+   "uk": "Потребує покращення «Підкорення: Магуди»\nТимчасово прикликає олифанта\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSauronsReward",
+   "en": "Requires the Hegemony upgrade\nPermanently empowers targeted hero with +25% armour and +25% damage\nDoes not work on the Golden King or Zigûr\nDoes not stack\nLeft click on icon, then left click on target hero",
+   "uk": "Потребує покращення «Гегемонія»\nНазавжди дає вказаному героєві бонус +25% броні та пошкоджень\nНе діє на Золотого короля й Зіґура\nНе поєднується сама з собою\nКлікніть на іконку, потім оберіть героя",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SauronsReward",
+   "en": "Sauron's Reward (&S)",
+   "uk": "Нагорода Саурона (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHaradFortressBanners",
+   "en": "Threat of Mordor (&W)",
+   "uk": "Загроза Мордору (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressBanners",
+   "en": "Modifier Type: Passive Debuff\nNearby enemies suffer -25% damage and -20% armour\n\nReduces Hero cost by 10%\nReduces Hero recruit time by 10%\nReduces cost of builders by 20%",
+   "uk": "Тип ефекту: Пасивне ослаблення\nВороги поблизу отримують штраф -25% пошкоджень і -20% броні\n\nЗнижує вартість та скорочує час вербування героїв на 10%\nЗнижує вартість архітекторів на 20%",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHaradFortressNafarat",
+   "en": "Subjugation: Nâfarat (&E)",
+   "uk": "Підкорення: Нафарат (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressNafarat",
+   "en": "Provides healing to nearby troops and replenishes fallen units",
+   "uk": "Зцілює війська поблизу й поновлює полеглих у загонах",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressHarondor",
+   "en": "Permanently decreases build time of Harondor units by 20%\nRequired for recruitment of Guards of the Serpent\nAllows Tribal Camps to summon Harondor units\nAdds fire damage to all attached towers",
+   "uk": "Назавжди скорочує час тренування загонів Гарондору на 20%\nПотрібне для вербування Варти Змія\nДає Племінним таборам змогу прикликати загони Гарондору\nУсі прибудовані вежі завдають пошкоджень вогнем",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHaradFortressMahud",
+   "en": "Subjugation: Mahûd (&T)",
+   "uk": "Підкорення: Магуди (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructHaradFortress",
+   "en": "Recruits Builders and Heroes\nCan be upgraded with improvements and expansions\nIncreases command point limit by 100",
+   "uk": "Найм архітекторів та вербування героїв\nПридбання покращень та прибудова додаткових споруд\nЗбільшує ліміт очок командування на 100 од.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHaradFortressHegemony",
+   "en": "Hegemony (&S)",
+   "uk": "Гегемонія (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressHegemony",
+   "en": "Requires the Subjugation: Mahûd upgrade\nIncreases fortress armour by 65%\nReduces recruitment cost of Corsairs and Black Númenórean units by 15%\nUnlocks Sauron's Reward",
+   "uk": "Потребує покращення «Підкорення: Магуди»\nЗбільшує броню фортеці на 65%\nЗнижує вартість вербування піратів і загонів чорних нуменорців на 15%\nВідкриває «Нагороду Саурона»",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressMahud",
+   "en": "Prerequisite to the Hegemony upgrade\nPermanently decreases cost and build time of Mûmakil units by 20%\nAllows the Fortress to temporarily summon an Oliphaunt",
+   "uk": "Потрібне для покращення «Гегемонія»\nНазавжди знижує вартість і час тренування мумаків на 20%\nДає фортеці змогу тимчасово прикликати олифанта",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradSandstoneTowerExpansion",
+   "en": "Domed Spire Expansion (&W)",
+   "uk": "Вежа з куполом (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradSandstoneTowerExpansion",
+   "en": "Domed Spire Expansion",
+   "uk": "Вежа з куполом",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructHaradSandstoneTowerExpansion",
+   "en": "Short Range Defensive Tower",
+   "uk": "Оборонна вежа малої дальності",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradScorpionPitExpansion",
+   "en": "Den of Scorpions Expansion (&E)",
+   "uk": "Лігво скорпіонів (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradScorpionExpansion",
+   "en": "Den of Scorpions Expansion",
+   "uk": "Лігво скорпіонів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructHaradScorpionPitExpansion",
+   "en": "Guarded by scorpions that attack nearby enemies",
+   "uk": "Його стережуть скорпіони, що нападають на ворогів поблизу",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradCatapultExpansion",
+   "en": "Catapult Expansion (&R)",
+   "uk": "Катапульта (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradCatapultExpansion",
+   "en": "Catapult Expansion",
+   "uk": "Катапульта",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructHaradCatapultExpansion",
+   "en": "Long range defensive weapon",
+   "uk": "Оборонна зброя великої дальності",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradPorter",
+   "en": "Architect",
+   "uk": "Архітектор",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradWarChant",
+   "en": "Horn of the Serpent Lord",
+   "uk": "Ріг Зміїного Володаря",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:DRYSPELL",
+   "en": "Dry Spell",
+   "uk": "Посуха",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipDrySpell",
+   "en": "Reduces production of any resource structure within the area of effect for 150 seconds\nResource production is decreased by -75%\nLeft click icon then left click on target area",
+   "uk": "Знижує видобуток усіх ресурсних споруд на ділянці на 150 сек.\nВидобуток ресурсів зменшується на 75%\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipHaradSentry",
+   "en": "Summons a Sentry Tower that generates a small amount of resources, provides strong line of sight and detects stealth\nLimited to 4\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати вежу, що дає трохи ресурсів, має широкий радіус огляду й виявляє невидимих ворогів\nМаксимум 4 одночасно\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradSentry",
+   "en": "Southron Sentry",
+   "uk": "Південна вежа",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ThreatofMordor",
+   "en": "March to War",
+   "uk": "Похід на війну",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThreatofMordor",
+   "en": "For 60 seconds, allied units mapwide gain +20% damage, +15% armour and are immune to debuffs\nLeft click to activate",
+   "uk": "На 60 сек. союзні загони по всій мапі отримують бонус +20% до пошкоджень, +15% броні й імунітет до ослаблень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CurseWindDemon",
+   "en": "Curse of the Wind Demon",
+   "uk": "Прокляття демона вітру",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCurseWindDemon",
+   "en": "All units within the radius are scattered and suffer damage\n\nLeft click icon then left click on target area",
+   "uk": "Розкидає всі загони в радіусі дії, також вони отримують пошкодження\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ForthMenDarkness",
+   "en": "Forth, Men of Darkness",
+   "uk": "Уперед, люди пітьми",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipForthMenDarkness",
+   "en": "Summons two battalions of heavy-armoured Great Khân's Phalanx led by a Great Khân's Acolyte\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати 2 загони важкоброньованої фаланги Великого Хана на чолі з послушником Великого Хана\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipTribesofHarad",
+   "en": "Summons a Tribal Camp\nLimited to 2\nThe Tribal Camp may summon permanent Tribal Axemen, Bowmen, and Spearmen\nWhen Subjugation: Near Harad is researched, the Tribal Camp may summon permanent Harondor Spearmen, Archers and Raiders\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати табір племен\nМаксимум 2 одночасно\nУ таборі племен можна тренувати племінних сокирників, лучників і списоносців\nПісля дослідження «Підкорення: Ближній Харад» у таборі можна тренувати списоносців, лучників і вершників Гарондору\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TribesofHarad",
+   "en": "Tribes of Harad",
+   "uk": "Племена Хараду",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:KhandishCharioteers",
+   "en": "Khandish Charioteers",
+   "uk": "Колісниці Кханду",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipKhandishCharioteers",
+   "en": "Summons three Khandish Chariots\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати 3 колісниці Кханду\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:UnrelentingSun",
+   "en": "Unrelenting Sun",
+   "uk": "Нещадне сонце",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipUnrelentingSun",
+   "en": "Cancels Freezing Rain, Blessing of Ulmo, Lights Go Out, White Winter and Darkness\nEnemy units across the map are slowed by -33% and take damage over time for 15 seconds\nModifier Type: Buff\nHaradwaith units gain +20% movement speed for 15 seconds\n\nLeft click to activate",
+   "uk": "Скасовує ефекти погоди: «Крижаний дощ», «Благословення Улмо», «Згасання світла», «Білу зиму» й «Пітьму»\nВорожі загони по всій мапі сповільнюються на 33% і 15 сек. отримують періодичні пошкодження\nТип ефекту: Посилення\nЗагони Харадвайту отримують бонус +20% швидкості пересування на 15 сек.\n\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradOasis",
+   "en": "Oasis",
+   "uk": "Оазис",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipHaradOasis",
+   "en": "Summons a palm tree surrounded by a natural moat of clear water\nNearby units are passively healed and fallen units are replenished\nUnits can be fortified by the Oasis' cleansing waters\nLimited to 2\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати пальму, оточену природним ровом із чистою водою\nЗагони поблизу поступово зцілюються, а полеглі воїни поновлюються\nЦілюща вода з оазису може посилювати загони\nМаксимум 2 одночасно\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipBurningSands",
+   "en": "Calls a fiery beam of sunlight to scorch the\nbattlefield. Stuns light-sensitive creatures.\nLeft click icon then left click on target area",
+   "uk": "Прикликати вогненний промінь сонця, що випалює поле бою. Приголомшує істот, чутливих до світла.\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BurningSands",
+   "en": "Burning Sands",
+   "uk": "Палючі піски",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BlackMatriarch",
+   "en": "The Black Matriarch",
+   "uk": "Чорна Праматір",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipBlackMatriarch",
+   "en": "Summons the Black Matriarch, an ancient, towering Mûmak, black of skin with fiery red eyes. A heavily armoured, nigh unstoppable beast of destruction\n\nLeft click icon then left click on target area",
+   "uk": "Прикликати Чорну Праматір — прадавнього велетенського мумака з чорною шкірою й вогненно-червоними очима. Важкоброньований та майже нестримний звір для руйнування\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructAngmarMill",
+   "en": "May recruit Trade Caravans and Âmazhir Caravans to support friendly units and provide unit upgrades\nIncreases command point limit by 50\n\nBustling Bazaars are a common sight in all settlements in the vast South-lands of Middle-earth.",
+   "uk": "Дозволяє наймати торгові каравани й каравани амазірів,\nщо підтримують союзні загони й покращують їх\nЗбільшує ліміт очок командування на 50 од.\n\nГамірні базари — звичне видовище в усіх поселеннях безкраїх Південних земель Середзем'я.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarMill",
+   "en": "Build Bazaar (&W)",
+   "uk": "Базар (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradBazaar",
+   "en": "Bazaar",
+   "uk": "Базар",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructTradeCaravan",
+   "en": "Southron Trade Caravan (&W)",
+   "uk": "Південний торговий караван (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:TradeCaravan",
+   "en": "Southron Trade Caravan",
+   "uk": "Південний торговий караван",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildTradeCaravan",
+   "en": "Mobile economy structure\nCan deploy to produce resources and gain experience\nCan provide nearby units with upgrades\nReduces cost of unit upgrades when deployed\n\nMany well-worn trade routes connect the often distant and disparate places of habitation of Haradwaith. Merchants and traders are of great import, bringing with them the means of survival and news of the wide world beyond.",
+   "uk": "Рухома економічна споруда\nМоже розгортатися, щоб видобувати ресурси й набирати досвід\nМоже покращувати загони поблизу\nРозгорнутий, знижує вартість покращень загонів\n\nЧисленні проторені торговельні шляхи поєднують далекі й несхожі між собою поселення Харадвайту. Купці й торговці мають неабияке значення: вони везуть усе потрібне для виживання й новини з широкого світу.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:TradeCaravanDescription",
+   "en": "Capitalist Bonus - Reduces cost of upgrades when deployed\n2 Caravans: 5%\n3 Caravans: 10%\n4 Caravans: 15%\n5 Caravans: 20%\n6+ Caravans: 25%",
+   "uk": "Торговий бонус — розгорнуті каравани знижують вартість покращень\n2 каравани: 5%\n3 каравани: 10%\n4 каравани: 15%\n5 караванів: 20%\n6+ караванів: 25%",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityHaradCaravanDeploy",
+   "en": "Deploy Caravan (&W)",
+   "uk": "Розгорнути караван (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSpecialAbilityHaradCaravanDeploy",
+   "en": "Caravan becomes immobile and produces resources\nLeft click to activate",
+   "uk": "Караван зупиняється й видобуває ресурси\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CaravanDebuff",
+   "en": "Fierce Competition",
+   "uk": "Запекла конкуренція",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaravanDebuff",
+   "en": "Trade Caravans heal over time when near Bazaars\nPassive ability",
+   "uk": "Торгові каравани поступово зцілюються поблизу базарів\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CaravanBanners",
+   "en": "Trade: Silken Banners",
+   "uk": "Торгівля: Шовкові стяги",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaravanBanners",
+   "en": "Units nearby the Caravan can be upgraded with Silken Banners\nPassive ability",
+   "uk": "Загони поблизу каравану можна покращити шовковими стягами\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CaravanBlades",
+   "en": "Trade: Steel-forged Blades",
+   "uk": "Торгівля: Сталеві клинки",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaravanBlades",
+   "en": "Requires Level 2\nThe Caravan trades with Khand for Steel-forged Blades.\nUnits nearby the Caravan can be upgraded with Steel-forged Blades\nOnce unlocked, all other caravans may trade this upgrade.\nAlso upgrades building patrols\nPassive ability",
+   "uk": "Необхідно: Рівень 2\nКараван торгує з Кхандом, обмінюючи товари на сталеві клинки.\nСоюзні загони поблизу каравану можна покращити: «Сталеві клинки»\nПісля відкриття цим покращенням можуть торгувати всі інші каравани.\nТакож покращує патрулі навколо будівель\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CaravanArmor",
+   "en": "Trade: Bronze Cuirasses",
+   "uk": "Торгівля: Бронзові кіраси",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaravanArmor",
+   "en": "Requires Level 2\nThe Caravan trades with Rhûn for Bronze Cuirasses.\nUnits nearby the Caravan can be upgraded with Bronze Cuirasses\nOnce unlocked, all other caravans may trade this upgrade.\nAlso upgrades building patrols\nPassive ability",
+   "uk": "Необхідно: Рівень 2\nКараван торгує з Руном, обмінюючи товари на бронзові кіраси.\nСоюзні загони поблизу каравану можна покращити: «Бронзові кіраси»\nПісля відкриття цим покращенням можуть торгувати всі інші каравани.\nТакож покращує патрулі навколо будівель\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaravanArrows",
+   "en": "Requires Level 3\nThe Caravan trades with Umbar for Oil-tipped Arrows.\nUnits nearby the Caravan can be upgraded with Oil-tipped Arrows\nOnce unlocked, all other caravans may trade this upgrade.\nAlso upgrades building patrols\nPassive ability",
+   "uk": "Необхідно: Рівень 3\nКараван торгує з Умбаром, обмінюючи товари на стріли з олійними наконечниками.\nСоюзні загони поблизу каравану можна покращити: «Стріли з олійними наконечниками»\nПісля відкриття цим покращенням можуть торгувати всі інші каравани.\nТакож покращує патрулі навколо будівель\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CaravanArrows",
+   "en": "Trade: Oil-tipped Arrows",
+   "uk": "Торгівля: Стріли з олійними наконечниками",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradNomad",
+   "en": "Âmazhir Caravan (&E)",
+   "uk": "Караван амазірів (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradNomad",
+   "en": "Âmazhir Caravan",
+   "uk": "Караван амазірів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradNomad",
+   "en": "Mobile support structure\nCan deploy to grant nearby friendly units additional armour, damage and experience gain\n\nThe Âmazhir are an ancient tribe of nomads. None are more intimately familiar with the vast South-lands of Middle-earth, or more privy to its many secrets.",
+   "uk": "Рухома споруда для підтримки війська\nМоже розгортатися, щоб давати союзним загонам поблизу додаткову броню, пошкодження й досвід\n\nАмазіри — давнє плем'я кочовиків. Ніхто не знає безкраїх Південних земель Середзем'я краще за них і не посвячений у стільки їхніх таємниць.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityHaradNomadDeploy",
+   "en": "Make Camp (&W)",
+   "uk": "Розгорнути табір (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSpecialAbilityHaradNomadDeploy",
+   "en": "Âmazhir Caravan deploys to become Âmazhir Camp\nÂmazhir Camp passively grants various buffs and can replenish units with Blackest of Teas\nLeft click to activate",
+   "uk": "Караван амазірів розгортається в Табір амазірів\nТабір амазірів постійно дає різні посилення й може поповнювати загони «Найчорнішим чаєм»\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityNomadHeal",
+   "en": "Blackest of Teas (&R)",
+   "uk": "Найчорніший чай (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSpecialAbilityNomadHeal",
+   "en": "Caravan must be deployed\nReplenishes one fallen unit in nearby battalions\nLeft click to activate",
+   "uk": "Караван має бути у розгорнутому стані\nПоновлює одного полеглого в кожному загоні поблизу\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNomadArmor",
+   "en": "Caravan must be deployed\nModifier Type: Leadership\nAllies near the Camp gain +33% armour\nPassive ability",
+   "uk": "Караван має бути у розгорнутому стані\nТип ефекту: Лідерство\nСоюзники біля табору отримують бонус +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NomadArmor",
+   "en": "Blessing of Mâhan",
+   "uk": "Благословення Магана",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNomadDamage",
+   "en": "Caravan must be deployed\nModifier Type: Leadership\nAllies near the Camp gain +33% damage\nPassive ability",
+   "uk": "Караван має бути у розгорнутому стані\nТип ефекту: Лідерство\nСоюзники біля табору отримують бонус +33% до пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NomadDamage",
+   "en": "Blessing of Shâhad",
+   "uk": "Благословення Шагада",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNomadFear",
+   "en": "Caravan must be deployed\nModifier Type: Leadership\nAllies near the Camp earn experience 50% faster\nPassive ability",
+   "uk": "Караван має бути у розгорнутому стані\nТип ефекту: Лідерство\nСоюзники біля табору на 50% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NomadFear",
+   "en": "Wind Demon's Favour",
+   "uk": "Прихильність демона вітру",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradBeruthiel",
+   "en": "Berúthiel",
+   "uk": "Берутіель",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradBeruthielRecruit",
+   "en": "Recruit the Black Queen of Umbar\n\nConcubine to both Câssimir and Burôdapân, the Black Queen stole her name from an ancient Black Númenórean Queen. Berúthiel's spies are many, and her influence runs deep.",
+   "uk": "Завербувати Чорну королеву Умбару\n\nНаложниця і Кассіміра, і Буродапана, Чорна королева привласнила ім'я давньої королеви чорних нуменорців. У Берутіель багато шпигунів, а її вплив сягає глибоко.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradBeruthielRevive",
+   "en": "Revive the fallen Hero, Berúthiel",
+   "uk": "Відродити полеглу в бою Берутіель",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialPowerRiseToPower",
+   "en": "Rise To Power (&W)",
+   "uk": "Шлях до влади (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialPowerRiseToPowerFinal",
+   "en": "Rise to Power",
+   "uk": "Шлях до влади",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialPowerRiseToPower",
+   "en": "Berúthiel manipulates her way into the higher echelons of Black Númenórean society\nAllows Berúthiel to rank up.\nBecomes more expensive the higher Berúthiel ranks up\nLeft click to purchase upgrade",
+   "uk": "Берутіель інтригами пробивається у вищі кола чорних нуменорців\nДає Берутіель змогу підвищити рівень.\nЧим вище рівень Берутіель, тим це стає дорожчим\nКлікніть, щоб придбати покращення",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BeruthielCat",
+   "en": "Eyes and Ears (&R)",
+   "uk": "Очі й вуха (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeruthielCat",
+   "en": "The Black Queen summons one of her cats to spy upon the enemy\nLimited to 3\nLeft click to activate",
+   "uk": "Чорна королева прикликає одного зі своїх котів, щоб шпигувати за ворогом\nМаксимум 3 коти одночасно\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:Disdain",
+   "en": "Disdain (&T)",
+   "uk": "Зневага (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDisdain",
+   "en": "Requires Level 3\nModifier Type: Active Debuff\nTargeted enemy units suffer -25% damage and cannot gain experience for 30 seconds\nLeft click icon then left click on target units",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Активне ослаблення\nОбрані ворожі загони на 30 сек. отримують штраф -25% пошкоджень і не отримують досвіду\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:FeignedHysteria",
+   "en": "Feigned Hysteria (&C)",
+   "uk": "Награна істерика (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFeignedHysteria",
+   "en": "Requires Level 6\nModifier Type: Debuff\nNearby enemy units lose all leadership and -25% armour for 30 seconds\nBerúthiel becomes invisible for 30 seconds, allowing her to escape\nLeft click to activate",
+   "uk": "Необхідно: Рівень 6\nТип ефекту: Ослаблення\nВорожі загони поблизу на 30 сек. втрачають усе лідерство й 25% броні\nБерутіель на 30 сек. стає невидимою, що дає їй змогу втекти\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BeruthielEscort",
+   "en": "Queen's Escort (&V)",
+   "uk": "Супровід королеви (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeruthielEscort",
+   "en": "Requires Level 10\nThe Black Queen summons a fully armed battalion of Wardens of Umbar\nLeft click icon then left click on target area",
+   "uk": "Необхідно: Рівень 10\nЧорна королева прикликає 1 озброєний загін вартових Умбару\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialPowerRiseToPowerFinal",
+   "en": "Queen Berúthiel has manipulated her way to the upper echelons of Black Númenórean society\nBerúthiel can not be ranked up any further\nPassive ability",
+   "uk": "Королева Берутіель інтригами пробилася у вищі кола чорних нуменорців\nРівень Берутіель більше не можна підвищити\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradSyarRhulRecruit",
+   "en": "Recruit the Black Vizier\n\nThe chief advisor to the Golden King in all matters, but particularly those related to the subjugation of the Haradrim and their enslavement to Sauron's will.",
+   "uk": "Завербувати Чорного візира\n\nГоловний радник Золотого короля в усіх справах, особливо в тих, що стосуються підкорення харадримів і поневолення їх волі Саурона.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradSyarRhul",
+   "en": "Syâr-Rhul",
+   "uk": "Сіар-Рул",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradSyarRhulRevive",
+   "en": "Revive the fallen Hero, Syâr-Rhul",
+   "uk": "Відродити полеглого в бою Сіар-Рула",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGoldenKingVizierLeadership",
+   "en": "Modifier Type: Leadership\nTribal and Harondor units gain +15% experience, +15% armour and +15% damage\nRank 3: leadership expands to include Mahûd units\nRank 6: leadership expands to include units from the Sanctum of Zigûr\nRank 10: Leadership expands to include Black Númenórean units\n\nWhen near the Golden King, the Black Vizier gains +50% armour\nPassive ability",
+   "uk": "Тип ефекту: Лідерство\nЗагони племен і Гарондору отримують бонус +15% броні й +15% до пошкоджень і на 15% швидше набирають досвід\n3 рівень: Лідерство поширюється на загони магудів\n6 рівень: Лідерство поширюється на загони зі Святилища Зіґура\n10 рівень: Лідерство поширюється на загони чорних нуменорців\n\nПоряд із Золотим королем Чорний візир отримує бонус +50% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:GoldenKingVizierLeadership",
+   "en": "Golden King's Vizier",
+   "uk": "Візир Золотого короля",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:VizierEnforcer",
+   "en": "Enforcer (&R)",
+   "uk": "Наглядач (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipVizierEnforcer",
+   "en": "Requires Level 3\nCan be cast on a friendly or enemy resource structure to pause production for 60 seconds\nSpawns a Tribute Chest which can be decommissioned at the Fortress for 250 resources\nIf the Tribute Chest is killed before reaching the Fortress, it drops a treasure chest of 125 resources\nLeft click icon then left click on target",
+   "uk": "Необхідно: Рівень 3\nМожна застосувати до союзної чи ворожої ресурсної споруди, щоб призупинити її виробництво на 60 сек.\nЗ'являється скриня данини, яку можна здати у фортеці за 250 од. ресурсів\nЯкщо скриню данини знищать дорогою до фортеці, з неї випаде скарб на 125 од. ресурсів\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:DarkSacrifice",
+   "en": "Dark Sacrifice (&T)",
+   "uk": "Темна жертва (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipVizierDarkSacrifice",
+   "en": "Requires Level 6\nModifier Type: Spell\nTargeted allied units gain +50% damage for 30 seconds\nLeft click icon then left click on target units",
+   "uk": "Необхідно: Рівень 6\nТип ефекту: Заклинання\nОбрані союзні загони на 30 сек. отримують бонус +50% до пошкоджень\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ArbiterofFaith",
+   "en": "Arbiter of Faith (&C)",
+   "uk": "Вершитель віри (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipArbiterofFaith",
+   "en": "Requires Level 9\nModifier Type: Spell\nSyâr-Rhul spreads the faith to a target hero\n\nIf used on an allied hero, they gain double experience gain and their abilities will cool down 50% faster for 60 seconds\nSummons two Hasharin Blades to defend target allied hero\n\nIf used on an enemy hero, they will be unable to gain experience and their abilities will cool down 50% slower for 60 seconds\nSummons two Hasharin Blades to attack target enemy hero\n\nLeft click icon then left click on target hero",
+   "uk": "Необхідно: Рівень 9\nТип ефекту: Заклинання\nСіар-Рул навертає обраного героя до віри\n\nЯкщо застосувати до союзного героя, на 60 сек. він набирає вдвічі більше досвіду, а його здібності відновлюються на 50% швидше\nПрикликає 2 клинків-гашарінів захищати обраного союзного героя\n\nЯкщо застосувати до ворожого героя, на 60 сек. він НЕ може набирати досвід, а його здібності відновлюються на 50% повільніше\nПрикликає 2 клинків-гашарінів атакувати обраного ворожого героя\n\nКлікніть на іконку, потім оберіть героя",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SyarRhulKingsFavor",
+   "en": "False Promises (&V)",
+   "uk": "Фальшиві обіцянки (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSyarRhulKingsFavor",
+   "en": "Requires Level 10\nGive targeted units excellent experience\nLeft click icon then left click on target units",
+   "uk": "Необхідно: Рівень 10\nМиттєво наділяє обрані загони великим досвідом\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradBurodapan",
+   "en": "Burôdapân",
+   "uk": "Буродапан",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradBurodapanRecruit",
+   "en": "Recruit the Corsair-lord of Umbar\n\nOne of the two rivaling sons of Kathuphazgân, the last Black Lord of Umbar. Burôdapân is a fierce corsair-lord, demanding tribute and taxes from a vast majority of Umbar's raiding fleet.",
+   "uk": "Завербувати піратського володаря Умбару\n\nОдин із двох синів-суперників Катуфазґана, останнього Чорного володаря Умбару. Буродапан — лютий піратський володар, що вимагає данину й податки з більшої частини грабіжницького флоту Умбару.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradBurodapanRevive",
+   "en": "Revive the fallen Hero, Burôdapân",
+   "uk": "Відродити полеглого в бою Буродапана",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:LordofWaves",
+   "en": "Lord of Waves",
+   "uk": "Володар хвиль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLordofWaves",
+   "en": "Modifier Type: Leadership\nNearby Corsairs gain +33% armour and damage and +33% experience\nAt level 5, Burôdapân and nearby Corsairs earn resources per kill\nPassive ability",
+   "uk": "Тип ефекту: Лідерство\nПірати поблизу отримують бонус +33% броні й пошкоджень і на 33% швидше набирають досвід\nНа 5 рівні Буродапан і пірати поблизу отримують ресурси за кожне вбивство\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TakeAllYouCan",
+   "en": "Take All You Can (&R)",
+   "uk": "Бери все, що можеш (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDominateBurod",
+   "en": "Requires Level 3\nTakes control of single enemy battalion for 30 seconds\nCannot be used on heroic units\nLeft click icon then left click on target enemies",
+   "uk": "Необхідно: Рівень 3\nНа 30 сек. підкоряє собі один ворожий загін\nНе діє на героїв\nКлікніть на іконку, потім оберіть ворогів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityGiveNothingBack",
+   "en": "Give Nothing Back (&T)",
+   "uk": "Нічого не віддавай (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityGiveNothingBack",
+   "en": "Requires Level 6\nSet fire to selected area, dealing heavy damage to units\nLeft click icon then left click on target area",
+   "uk": "Необхідно: Рівень 6\nПідпалює обрану ділянку й завдає ворожим загонам на ній значних пошкоджень\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:WateryGraves",
+   "en": "Watery Graves (&C)",
+   "uk": "Водяні могили (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWateryGraves",
+   "en": "Requires Level 8\nDeals significant damage over time to structures for 15 seconds\nCan be cast from a large distance\nLeft click icon then left click on target",
+   "uk": "Необхідно: Рівень 8\nПротягом 15 сек. поступово завдає спорудам значних пошкоджень\nМожна застосувати з великої відстані\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HornofKarna",
+   "en": "Horn of Kârna (&V)",
+   "uk": "Ріг Карни (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHornofKarnaSummon",
+   "en": "Requires Level 10\nBurôdapân summons the Horn of Kârna\nWhen sounded, the Horn invokes the Fury of the Deep, which causes nearby units to fight amongst themselves for 30 seconds\nHorn of Kârna is limited to 1\nLeft click icon then left click on target area",
+   "uk": "Необхідно: Рівень 10\nБуродапан встановлює Ріг Карни\nКоли в ріг сурмлять, він пробуджує Лють безодні, і загони поблизу 30 сек. починають битися між собою\nМаксимум 1 Ріг Карни одночасно\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradSuladan",
+   "en": "Sûladan",
+   "uk": "Суладан",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradSuladanRecruit",
+   "en": "Recruit the Serpent Lord\n\nA powerful warlord from the wartorn lands of Harondor, Sûladan has won renown throughout his many skirmishes with the Gondorian oppressors, clearing them out of Harondor to claim it for his own people.",
+   "uk": "Завербувати Повелителя Змія\n\nМогутній воєвода зі сплюндрованих війною земель Гарондору, Суладан прославився в численних сутичках із ґондорськими гнобителями, вигнавши їх із Гарондору, щоб здобути його для свого народу.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradSuladanRevive",
+   "en": "Revive the fallen Hero, Sûladan",
+   "uk": "Відродити полеглого в бою Суладана",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SuladanMount",
+   "en": "The Black Serpent (&W)",
+   "uk": "Чорний Змій (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SuladanMountTooltip",
+   "en": "Left click to toggle between mounted and dismounted\n\nModifier Type: Leadership\nWhen mounted, Harondor Raiders near Sûladan gain +20% armour and -15% trample deceleration\n\nWhen dismounted, Harondor infantry gain +33% damage, +25% armour, and +25% experience\nPassive ability",
+   "uk": "Клікніть, щоб сісти верхи чи спішитися\n\nТип ефекту: Лідерство\nКоли Суладан верхи, налітники Гарондору поряд із ним отримують бонус +20% броні й на 15% менше сповільнюються під час топтання\n\nКоли Суладан пішки, піхота Гарондору отримує бонус +33% до пошкоджень, +25% броні й на 25% швидше набирає досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SuladanSpearThrow",
+   "en": "Severing Strike (&R)",
+   "uk": "Розсікаючий удар (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSeveringStrike",
+   "en": "A single sword strike that deals strong damage to unit or hero\nIf a targeted enemy dies from Severing Strike, nearby Harondor units gain +33% damage for 30 seconds\nAt rank 3, target enemy takes damage over time and is slowed by -33% for 30 seconds\nAt rank 6, damage of initial strike is increased\nLeft click then left click target",
+   "uk": "Удар мечем, що завдає значних пошкоджень загону чи героєві\nЯкщо ворог гине від «Розсікаючого удару», загони Гарондору поблизу на 30 сек. отримують бонус +33% до пошкоджень\nНа 3 рівні обраний ворог 30 сек. отримує періодичні пошкодження й сповільнюється на 33%\nНа 6 рівні перший удар завдає ще більше пошкоджень\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BladeoftheSerpentLord",
+   "en": "Serpent Lord's Gaze",
+   "uk": "Погляд Володаря змій",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBladeoftheSerpentLord",
+   "en": "Requires Level 3\nModifier Type: Debuff\nNearby enemy units suffer -15% speed\nPassive ability",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Ослаблення\nВорожі загони поблизу отримують штраф -15% швидкості\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SouthronConquest",
+   "en": "Lands Retaken (&C)",
+   "uk": "Відвойовані землі (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSouthronConquest",
+   "en": "Requires Level 5\nSummons the Banner of the Black Serpent, defended by various single Harondor infantry\nNearby enemy structures lose -25% armour\nNearby enemy fortresses lose -15% armour\nNearby enemy farms produce fewer resources\nBanner lasts for 90 seconds\nLeft click then left click target area",
+   "uk": "Необхідно: Рівень 5\nПрикликає стяг Чорного Змія, який захищають окремі піхотинці Гарондору\nВорожі споруди поблизу втрачають 25% броні\nВорожі фортеці поблизу втрачають 15% броні\nВорожі ферми поблизу дають менше ресурсів\nСтяг стоїть 90 сек.\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:Onslaught",
+   "en": "Onslaught (&V)",
+   "uk": "Стрімкий наступ (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipOnslaught",
+   "en": "Requires Level 8\nRequires Sûladan to be mounted\nModifier Type: Spell\nSûladan and nearby cavalry gain +50% armour and -100% trample deceleration for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 8\nСуладан має бути верхи\nТип ефекту: Заклинання\nСуладан і вершники поблизу на 20 сек. отримують бонус +50% броні й зовсім не сповільнюються під час топтання\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradCassimir",
+   "en": "Câssimir",
+   "uk": "Кассімір",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradCassimirRecruit",
+   "en": "Recruit the leader of the Black Númenóreans of Umbar\n\nOne of the two rivaling sons of Kathuphazgân, the last Black Lord of Umbar. Câssimir is a harsh, cruel man that commands the loyalty of the Black Númenórean nobility that still live in Umbar.",
+   "uk": "Завербувати ватажка чорних нуменорців Умбару\n\nОдин із двох синів-суперників Катуфазґана, останнього Чорного володаря Умбару. Кассімір — суворий, жорстокий чоловік, якому віддана знать чорних нуменорців, що досі живе в Умбарі.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradCassimirRevive",
+   "en": "Revive the fallen Hero, Câssimir",
+   "uk": "Відродити полеглого в бою Кассіміра",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:LordofStones",
+   "en": "Lord of Stones (&W)",
+   "uk": "Володар каменів (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLordofStones",
+   "en": "Modifier Type: Leadership\nNearby Black Númenórean units gain +25% armour, +33% damage, and +25% experience\nPassive ability\n\nRequires Level 8\nModifier Type: Spell\nAll nearby friendly units +50% armour for 30 seconds\nLeft click to activate",
+   "uk": "Тип ефекту: Лідерство\nЗагони чорних нуменорців поблизу отримують бонус +25% броні, +33% до пошкоджень і на 25% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nНеобхідно: Рівень 8\nТип ефекту: Заклинання\nУсі союзні загони поблизу на 30 сек. отримують бонус +50% броні\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CassimirMount",
+   "en": "Mount / Dismount (&R)",
+   "uk": "Сісти верхи / Спішитися (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:RuleoftheKingsMen",
+   "en": "Rule of the King's Men (&T)",
+   "uk": "Влада людей короля (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipRuleoftheKingsMen",
+   "en": "Requires Level 3\nCâssimir plants the Banner of the King's Men\nNearby units gain resistance to fear, terror and knockback\nNearby battalions will replenish fallen units\nBanner lasts for 60 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nКассімір встановлює стяг людей короля\nЗагони поблизу отримують стійкість до страху, жаху й відкидання\nЗагони поблизу поновлюють полеглих\nСтяг стоїть 60 сек.\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ColdJudgement",
+   "en": "Cold Judgement (&C)",
+   "uk": "Холодний вирок (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipColdJudgement",
+   "en": "Requires Level 6\nEnemy units within the radius are stunned for 5 seconds and have -33% armour for 10 seconds\nLeft click icon then left click on target",
+   "uk": "Необхідно: Рівень 6\nВорожі загони в радіусі дії на 5 сек. стають приголомшеними й на 10 сек. отримують штраф -33% броні\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HewerofRanks",
+   "en": "Hewer of Ranks (&V)",
+   "uk": "Трощитель лав (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHewerofRanks",
+   "en": "Required: Rank 9\nCâssimir knocks down and pins target hero for 15 seconds\nNormal units are knocked down and damaged\nSubsequently, Câssimir's damage and armour are increased by 50% for 30 seconds\nleft click then click on target",
+   "uk": "Необхідно: Рівень 9\nКассімір збиває з ніг і на 15 сек. знерухомлює обраного героя\nЗвичайні загони збиває з ніг і завдає їм пошкоджень\nБроня та пошкодження Кассіміра на 30 сек. зростають на 50%\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradCaranLambar",
+   "en": "Caran-Lambar",
+   "uk": "Каран-Ламбар",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradCaranLambarRecruit",
+   "en": "Recruit the Chieftain of the Nâfarati\n\nOnce a respected chief of a prominent Nâfarati tribe, Caran-Lambar was ensnared by the Golden King, and through dark magic has been transformed into a brutal champion to his cause.",
+   "uk": "Завербувати вождя Нафарату\n\nКолись шанований вождь знаного племені Нафарату, Каран-Ламбар потрапив у пастку Золотого короля й темною магією перетворився на жорстокого поборника його справи.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradCaranLambarRevive",
+   "en": "Revive the fallen Hero, Caran-Lambar",
+   "uk": "Відродити полеглого в бою Каран-Ламбара",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MadChieftain",
+   "en": "Mad Chieftain",
+   "uk": "Божевільний отаман",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMadcheiftain",
+   "en": "Modifier Type: Leadership\nFor every 15 allied Haradwaith units nearby, Caran-Lambar gains +5% damage and movement speed to a maximum of 25%\nAt level 5, nearby Nâfarati units gain +30% armour\nPassive ability",
+   "uk": "Тип ефекту: Лідерство\nЗа кожні 15 одиниць Харадвайту поблизу, Каран-Ламбар отримує бонус +5% до пошкоджень і швидкості руху, максимум 25%\nНа 5 рівні загони нафараті поблизу отримують бонус +30% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BreakerofStone",
+   "en": "Breaker of Stone (&R)",
+   "uk": "Трощитель каменю (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBreakerofStone",
+   "en": "Requires Level 3\nCaran-Lambar slams the ground, damaging and knocking back enemy units and dealing heavy damage to structures in a small radius\nLeft click icon then left click on target",
+   "uk": "Необхідно: Рівень 3\nКаран-Ламбар б'є по землі, відкидаючи ворожі загони й завдаючи значних пошкоджень спорудам у невеликому радіусі\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:Derangement",
+   "en": "Derangement (&T)",
+   "uk": "Божевілля (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDerangement",
+   "en": "Requires Level 5\nModifier Type: Leadership\nNearby friendly units gain resistance to fear and terror\nPassive ability\n\nModifier Type: Debuff\nWhen activated, Caran-Lambar deals damage to himself\nNearby enemy units lose -50% damage and attack speed for 30 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 5\nТип ефекту: Лідерство\nСоюзні загони поблизу отримують стійкість до страху та жаху\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nТип ефекту: Ослаблення\nПісля активації Каран-Ламбар завдає пошкоджень сам собі\nВорожі загони поблизу на 30 сек. отримують штраф -50% до пошкоджень і швидкості атаки\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:DireStraits",
+   "en": "Dire Straits",
+   "uk": "Скрутне становище",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDireStraits",
+   "en": "Requires Level 8\nOnce Caran-Lambar's health reaches less than 25% he goes into a terrifying rage, dealing 150% more damage and regaining health per hit for 15 seconds\nCannot be triggered again for 60 seconds\nPassive ability",
+   "uk": "Необхідно: Рівень 8\nКоли здоров'я Каран-Ламбара падає нижче 25%, він на 15 сек. впадає в стан люті й завдає на 150% більше пошкоджень та відновлює здоров'я з кожним ударом\nПовторно спрацьовує не раніше ніж через 60 сек.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityCaranLambarPull",
+   "en": "Ensorcelled Rage (&V)",
+   "uk": "Зачарована лють (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityCaranLambarPull",
+   "en": "Requires Level 10\nCaran-Lambar pulls all nearby enemies towards him\nFor 30 seconds, Caran-Lambar gains +50% armour and movement speed and can crush enemy units\nLeft click to activate",
+   "uk": "Необхідно: Рівень 10\nКаран-Ламбар притягує до себе всіх ворогів поблизу\nНа 30 сек. Каран-Ламбар отримує бонус +50% броні та швидкості руху і може, мов велетень, топтати ворожі загони\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradGoldenKing",
+   "en": "The Golden King",
+   "uk": "Золотий король",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TheGoldenKingLeadership",
+   "en": "The Golden King (&R)",
+   "uk": "Золотий король (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradGoldenKingRevive",
+   "en": "Revive the fallen Hero, the Golden King of Abrakhân",
+   "uk": "Відродити полеглого в бою Золотого короля Абрахану",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradGoldenKingRecruit",
+   "en": "Recruit the mysterious Sorcerer-king\n\nThe ancient, immensely cruel king of legendary Abrakhân. Recently returned, he has rebuilt his former might and seeks to subjugate all of Haradwaith beneath his black banner.",
+   "uk": "Завербувати таємничого короля-чаклуна\n\nДавній, безмірно жорстокий король легендарного Абрахану. Нещодавно повернувшись, він відродив колишню могутність і прагне підкорити весь Харадвайт під своїм чорним стягом.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PersonalGuard",
+   "en": "Guard of Abrakhân (&W)",
+   "uk": "Варта Абрахана (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPersonalGuard",
+   "en": "The Golden King is always accompanied by three fierce warriors\nPassive ability\n\nWhen activated, the guards are sacrificed to summon a horde of Wights for 60 seconds\nWights ignore enemy armour and regain health per hit\nEnemy units nearby the Wights lose -20% armour and -25% damage\nLeft click to activate",
+   "uk": "Золотого короля завжди супроводжуватимуть 3 люті воїни\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації вартових приносять у жертву, щоб на 60 сек. прикликати орду привидів\nПривиди ігнорують броню ворогів і відновлюють здоров'я з кожним ударом\nВорожі загони поряд із привидами втрачають 20% броні й 25% пошкоджень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipTheGoldenKingLeadership",
+   "en": "Modifier Type: Leadership\nNearby enemy leaderships are passively nullified\nWhen near the Black Vizier, the Golden King gains +25% armour\nPassive ability\n\nAt rank 5, summons two battalions of Abrakhân Warriors when activated\nLeft click to activate",
+   "uk": "Тип ефекту: Лідерство\nСкасовує все вороже лідерство поблизу\nПоряд із Чорним візиром Золотий король отримує бонус +25% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nНа 5 рівні після активації прикликає 2 загони воїнів Абрахана\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:GoldenKingIntimidation",
+   "en": "Lord of Wights (&T)",
+   "uk": "Володар привидів (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipGoldenKingIntimidation",
+   "en": "Requires Level 3\nTargeted enemy units flee in terror and take damage over time for 15 seconds\nLeft click then left click target area",
+   "uk": "Необхідно: Рівень 3\nВороги в області дії тікають у жаху й 15 сек. отримують періодичні пошкодження\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:DarkSubjugation",
+   "en": "Dark Subjugation (&C)",
+   "uk": "Темне підкорення (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDarkSubjugation",
+   "en": "Requires Level 7\nTargeted Haradwaith units gain +200% damage and resistance to fear and terror for 20 seconds\nAfter 20 seconds have expired, affected units take damage over time for 5 seconds\nDoes not affect monsters, heroic units or summoned units\nLeft click then left click target units",
+   "uk": "Необхідно: Рівень 7\nОбрані загони Харадвайту на 20 сек. отримують бонус +200% до пошкоджень і стійкість до страху та жаху\nПісля 20 сек. ці загони 5 сек. отримують періодичні пошкодження\nНе діє на істот, героїв і прикликані загони\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TheKingUnmasked",
+   "en": "The King Unmasked (&V)",
+   "uk": "Король без маски (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipTheKingUnmasked",
+   "en": "Requires Level 10\nThe Golden King of Harad reveals himself to be Hoarmûrath, Third of the Nine\nHoarmûrath gains +50% attack damage and +25% armour, plus additional poison damage\nEnemy units close to Hoarmûrath suffer damage over time\nPassive ability\n\nWhen activated, Hoarmûrath continually summons temporary,\nsingle Risen Husks from the earth for 60 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 10\nЗолотий король Хараду відкриває, що він — Хоармурат, Третій із Дев'яти\nХоармурат отримує бонус +50% до пошкоджень від атак і +25% броні, а також завдає додаткових пошкоджень отрутою\nВорожі загони поряд із Хоармуратом отримують періодичні пошкодження\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації Хоармурат 60 сек. безперервно по одному прикликає\nз-під землі повсталих мерців\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithSentryTower",
+   "en": "Build Desert Lookout (&Y)",
+   "uk": "Пустельна дозорна вежа (&Y)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructHaradSentryTower",
+   "en": "Defensive tower that fires arrows at nearby enemies\nCan be garrisoned with archers to increase damage output",
+   "uk": "Оборонна вежа, що атакує ворогів поблизу\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradTower",
+   "en": "Desert Lookout",
+   "uk": "Пустельна дозорна вежа",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHaradSentryTowerFireArrows",
+   "en": "Fire Arrows (&E)",
+   "uk": "Вогняні стріли (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HaradBattleTowerGarrison",
+   "en": "Sentry (&W)",
+   "uk": "Вартовий (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarForgeWorks",
+   "en": "Build Pavilion of the Golden King (&M)",
+   "uk": "Павільйон Золотого короля (&M)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructAngmarForgeWorks",
+   "en": "Trains various beasts and Nâfarati tribesmen\n\nThe Pavilion of the Golden King is a dark menagerie, filled with Men and fell beasts captured and corrupted to bolster the Golden King's war effort.",
+   "uk": "Тренує різних звірів і племінних воїнів Нафарату\n\nПавільйон Золотого короля — темний звіринець, повний полонених і споганених людей та лютих звірів, які посилюють воєнну міць Золотого короля.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:GoldenKingPavillion",
+   "en": "Pavilion of the Golden King",
+   "uk": "Павільйон Золотого короля",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:UpgradeAngmarForgeWorksLevel2",
+   "en": "Upgrade Pavilion of the Golden King to Level 2 (&A)",
+   "uk": "Покращити Павільйон Золотого короля до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipUpgradeAngmarForgeWorksLevel2",
+   "en": "Allows training of Nâfarati Beastmasters and Kâradd Patriarchs\n+10% faster build speed",
+   "uk": "Дозволяє тренувати нафаратських приборкувачів звірів і патріархів карадд\n+10% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradVulture",
+   "en": "Carrion Feeder (&W)",
+   "uk": "Падальник (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradVulture",
+   "en": "Carrion Feeder",
+   "uk": "Падальник",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradVulture",
+   "en": "Strong vs. Infantry and Cavalry\nLimited to 5\n\n\"Great and black they are, and black is the shadow cast by their wide wings, as they circle the cloudless sky like wraiths... both patient and eager to tear the flesh from your bones.\"",
+   "uk": "Ефективні проти піхоти та кавалерії\nМаксимум 5 одночасно\n\n«Великі й чорні вони, і чорна тінь від їхніх широких крил, коли вони кружляють у безхмарному небі, наче примари... і терплячі, і жадібні здерти м'ясо з твоїх кісток».",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HarbingersofDeath",
+   "en": "Harbingers of Death",
+   "uk": "Провісники смерті",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHarbingersofDeath",
+   "en": "Modifier Type: Debuff\nNearby enemy units lose -10% armour, -10% damage and -15% movement speed\nPassive Ability",
+   "uk": "Тип ефекту: Ослаблення\nВорожі загони поблизу втрачають 10% броні, 10% пошкоджень і 15% швидкості руху\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PutridTalons",
+   "en": "Putrid Talons (&R)",
+   "uk": "Гнилі пазурі (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPutridTalons",
+   "en": "When activated, Carrion Feeders' attacks poison target enemies, dealing damage over time for 15 seconds\nLeft click to activate",
+   "uk": "Після активації падальники отруюють ворогів своїми атаками, завдаючи їм періодичних пошкоджень протягом 15 сек.\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithGiantScorpion",
+   "en": "Strong vs. Structures and Heroes\n\nThe Southern Reaches of Middle-earth are a desolate place, full of mystery and danger. Great Scorpions slither through its treacherous sands, preying on all those foolish enough to find themselves there.",
+   "uk": "Ефективний проти споруд і героїв\n\nПівденні краї Середзем'я — пустельне місце, сповнене таємниць і небезпек. Велетенські скорпіони повзають його зрадливими пісками, полюючи на всіх, хто має дурість туди потрапити.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithGiantScorpion",
+   "en": "Great Scorpion (&E)",
+   "uk": "Велетенський скорпіон (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:GiantScorpion",
+   "en": "Great Scorpion",
+   "uk": "Велетенський скорпіон",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:GiantScorpionPoisonedStinger",
+   "en": "Engorged Stinger",
+   "uk": "Налите жало",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGiantScorpionPoisonedStinger",
+   "en": "The Great Scorpion will periodically attack heroes with its stinger, dealing heavy initial damage, then poisoning its target for 10 seconds\nPassive ability",
+   "uk": "Велетенський скорпіон час від часу жалить героїв, завдаючи великих пошкоджень, а тоді отруює ціль на 10 сек.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ScorpionCamouflage",
+   "en": "Camouflage (&R)",
+   "uk": "Маскування (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipScorpionCamouflage",
+   "en": "Requires Level 2\nBecomes stealthed when standing still for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nСтає невидимим, якщо 20 сек. стоїть на місці\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:VenomSpray",
+   "en": "Venom Spray (&T)",
+   "uk": "Бризки отрути (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipVenomSpray",
+   "en": "Requires Level 3\nTarget enemy structure is sprayed by the Great Scorpion's corrosive venom, causing it to take strong damage over time and lose -20% armour for 30 seconds\nLeft click icon then left click on target structure",
+   "uk": "Необхідно: Рівень 3\nВелетенський скорпіон бризкає їдкою отрутою на вказану ворожу споруду: протягом 30 сек. вона отримує сильні періодичні пошкодження й втрачає 20% броні\nКлікніть на іконку, потім оберіть споруду",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HardenedCarapace",
+   "en": "Hardened Carapace",
+   "uk": "Твердий панцир",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHardenedCarapace",
+   "en": "Requires Level 5\nArmour is permanently increased by 25%\nArmour against structural damage is permanently increased by 50%\nPassive ability",
+   "uk": "Необхідно: Рівень 5\nБроня назавжди зростає на 25%\nБроня проти пошкоджень від споруд назавжди зростає на 50%\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithKaradd",
+   "en": "Kâradd Patriarch (&R)",
+   "uk": "Патріарх карадд (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithKaradd",
+   "en": "Kâradd Patriarch",
+   "uk": "Патріарх карадд",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithKaradd",
+   "en": "Requires Level 2 Pavilion of the Golden King\nStrong vs. Infantry\n\nThe Kâradd live in small troops, hidden away deep within the vast unknown of Haradwaith's southern jungles. The Golden King has stolen away scores of their offspring, hoping to twist them into malicious beasts of war to smash through the ranks of Zigûr's enemies.",
+   "uk": "Необхідно: Павільйон Золотого короля 2 рівня\nЕфективні проти піхоти\n\nКарадди живуть невеликими зграями глибоко в неосяжних незвіданих джунглях на півдні Харадвайту. Золотий король викрав десятки їхніх дитинчат, щоб перетворити їх на лютих бойових звірів, які трощитимуть лави ворогів Зіґура.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:KaraddHowl",
+   "en": "Blood-crazed Howl (&W)",
+   "uk": "Шалений крик (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipKaraddHowl",
+   "en": "Requires Level 2\nThe Kâradd Patriarch howls, causing enemy units to flee in terror\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nПатріарх карадд кричить, і ворожі загони тікають у жаху\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:KaraddLeap",
+   "en": "Thundering Leap (&R)",
+   "uk": "Громовий стрибок (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipKaraddLeap",
+   "en": "Requires Level 3\nThe Kâradd jumps to a location causing area-effect damage\nLeft click icon then left click on target area",
+   "uk": "Необхідно: Рівень 3\nКарадд стрибає на вказане місце й завдає пошкоджень по площі\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradBeastmaster",
+   "en": "Requires Level 2 Pavilion of the Golden King\nSingle ranged unit guarded by Jungle Wargs\nStrong at range\nLimited to 5\n\nAmongst tribes of the Nâfarati there are those that have learned to command the creatures of the dark jungle. Wargs follow in their train, and no predator dares cross them.",
+   "uk": "Необхідно: Павільйон Золотого короля 2 рівня\nОдиночний стрілець під охороною варґів джунглів\nСильний на відстані\nМаксимум 5 одночасно\n\nСеред племен Нафарату є ті, хто навчився наказувати створінням темних джунглів. За ними ходять варґи, і жоден хижак не сміє ставати їм на дорозі.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradBeastmaster",
+   "en": "Nâfarati Beastmaster (&T)",
+   "uk": "Нафаратський приборкувач звірів (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradBeastmaster",
+   "en": "Nâfarati Beastmaster",
+   "uk": "Нафаратський приборкувач звірів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BeastmasterLeadership",
+   "en": "Beastmaster",
+   "uk": "Приборкувач звірів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeastmasterLeadership",
+   "en": "Modifier Type: Leadership\nNearby Pavilion Beasts gain +33% armour\nPassive Ability",
+   "uk": "Тип ефекту: Лідерство\nЗвірі Павільйону поблизу отримують бонус +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BeastmasterKillCommand",
+   "en": "Kill Command (&R)",
+   "uk": "Наказ убити (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeastmasterKillCommand",
+   "en": "The Beastmaster shoots a fell arrow at an enemy\nAffected enemy units are knocked back and\ntake +50% damage from all Pavilion Beasts for 30 seconds\nLeft click then left click on target",
+   "uk": "Приборкувач пускає у ворога смертельну стрілу\nУражені ворожі загони відкидає, і\nпротягом 30 сек. вони отримують на 50% більше пошкоджень від усіх звірів Павільйону\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BeastmasterWargTamer",
+   "en": "Warg Tamer (&T)",
+   "uk": "Приборкувач варґів (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeastmasterWargTamer",
+   "en": "Requires Level 3\nThe Beastmaster temporarily summons a pack of Jungle Wargs to protect him\nJungle Wargs partially ignore enemy armour and are resistant to fear and terror effects\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nПриборкувач тимчасово прикликає зграю варґів джунглів собі на захист\nВарґи джунглів частково ігнорують броню ворогів і стійкі до страху та жаху\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithNafaratiMarauderHorde",
+   "en": "Nâfarati Marauders (&S)",
+   "uk": "Нафаратські мародери (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithNafaratiMarauderHorde",
+   "en": "Nâfarati Marauders",
+   "uk": "Нафаратські мародери",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithNafaratiMarauderHorde",
+   "en": "Requires Level 3 Pavilion of the Golden King\nStrong vs. Infantry, Cavalry and Structures\nLimited to 3\n\nOnce the brave companions of Caran-Lambar, their noble chief, these Men were ensnared along with him. Tortured and mutilated and of broken mind, they now serve the Golden King without question.",
+   "uk": "Необхідно: Павільйон Золотого короля 3 рівня\nЕфективні проти піхоти, кавалерії та споруд\nМаксимум 3 одночасно\n\nКолись хоробрі соратники свого шляхетного вождя Каран-Ламбара, ці люди потрапили в пастку разом із ним. Закатовані, скалічені й зламані, тепер вони беззаперечно служать Золотому королю.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithNafaratiMarauder",
+   "en": "Nâfarati Marauder",
+   "uk": "Нафаратський мародер",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BlackenedBlood",
+   "en": "Blackened Blood",
+   "uk": "Почорніла кров",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBlackenedBlood",
+   "en": "Marauders heal quickly once out of combat, are immune to knockback and trample\nPassive ability",
+   "uk": "Мародери швидко зцілюються поза боєм і мають імунітет до відкидання й топтання\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAnaemicEmbrace",
+   "en": "Requires Level 3\nWhen activated, Marauders' attacks drain health from enemy units for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nПісля активації атаки мародерів 20 сек. витягують здоров'я з ворожих загонів\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:AnaemicEmbrace",
+   "en": "Anaemic Embrace (&R)",
+   "uk": "Знекровлювальні обійми (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAccursedBastion",
+   "en": "Requires Rank 5\nFor 15 seconds, Nâfarati Marauders gain +50% armour and +50% damage, but lose -33% speed\nWhen Accursed Bastion ends, all nearby enemies are moderately knocked back\nLeft click to activate",
+   "uk": "Необхідно: Рівень 5\nНа 15 сек. нафаратські мародери отримують бонус +50% броні та пошкоджень, але втрачають 33% швидкості\nКоли дія «Проклятого бастіону» закінчується, усіх ворогів поблизу трохи відкидає\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:AccursedBastion",
+   "en": "Accursed Bastion (&T)",
+   "uk": "Проклятий бастіон (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarHallofTwilight",
+   "en": "Build Umbarian Citadel (&N)",
+   "uk": "Умбарська цитадель (&N)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructAngmarHallofTwilight",
+   "en": "Trains Black Númenórean units and Watchers of Kârna\n\nThe great stone towers of Umbar stand as a solemn reminder of a shared ancestry, attainted by centuries of conflict.",
+   "uk": "Тренує загони чорних нуменорців і Вартових Карни\n\nВеликі кам'яні вежі Умбару — суворе нагадування про спільних предків, заплямоване століттями ворожнечі.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:UmbarianCitadel",
+   "en": "Umbarian Citadel",
+   "uk": "Умбарська цитадель",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructUmbarianCitadel2Upgrade",
+   "en": "Upgrade Umbarian Citadel to Level 2 (&A)",
+   "uk": "Покращити Умбарську цитадель до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildUmbarianCitadelLevel2Upgrade",
+   "en": "Allows training of Black Númenórean Warriors\n+10% faster build speed",
+   "uk": "Дозволяє тренувати воїнів чорних нуменорців\n+10% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructUmbarianCitadel3Upgrade",
+   "en": "Upgrade Umbarian Citadel to Level 3 (&A)",
+   "uk": "Покращити Умбарську цитадель до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipBuildUmbarianCitadelLevel3Upgrade",
+   "en": "Allows training of Watchers of Kârna and Black Númenórean Vanguard\n+25% faster build speed",
+   "uk": "Дозволяє тренувати Вартових Карни й авангард чорних нуменорців\n+25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildCorsairsOfUmbarHorde",
+   "en": "Strong vs. Pikemen and Structures\n\nPlunderer Bonus\nModifier Type: Spell\nCorsairs of Umbar gain +5% damage for every nearby Corsair horde, up to a maximum of +35% damage\n\n\"There is a great fleet drawing near to the mouths of Anduin, manned by the corsairs of Umbar in the South. They have long ceased to fear the might of Gondor, and they have allied them with the Enemy, and now make a heavy stroke in his cause...\"",
+   "uk": "Ефективні проти пікінерів і споруд\n\nБонус грабіжників\nТип ефекту: Заклинання\nПірати Умбару отримують бонус +5% до пошкоджень за кожен загін піратів поблизу, максимум +35%\n\n«До гирла Андуїну наближається великий флот, на якому пливуть пірати Умбару з Півдня. Вони давно вже не бояться могутності Ґондору, уклали союз із Ворогом і тепер завдають важкого удару на його користь...»",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HordeCorsairsOfUmbar",
+   "en": "Corsairs Of Umbar",
+   "uk": "Пірати Умбару",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:MordorCorsairsOfUmbar",
+   "en": "Corsairs of Umbar",
+   "uk": "Пірати Умбару",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CorsairChargeHarad",
+   "en": "Coastal Raiders",
+   "uk": "Прибережні грабіжники",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCorsairChargeHarad",
+   "en": "Modifier Type: Spell\nCorsairs of Umbar gain +5% damage for every nearby Corsair horde, up to a maximum of +35% damage\n\nCorsairs steal resources from enemy structures with knives equipped\nPassive ability",
+   "uk": "Тип ефекту: Заклинання\nПірати Умбару отримують бонус +5% до пошкоджень за кожен загін піратів поблизу, максимум +35%\n\nМародерять ресурси з ворожих споруд, але тільки коли мають ножі\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeAngmarBasicTrainingCorsairs",
+   "en": "Purchase Oathsworn (&V)",
+   "uk": "Присяжні (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarBasicTrainingCorsairs",
+   "en": "Increases this battalion to Level 2\nRequires Burôdapân to have been recruited\nCan only be equipped at Level 1",
+   "uk": "Підвищує рівень загону до 2\nПотрібно завербувати Буродапана\nМожна придбати лише на 1 рівні",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackAngmarBasicTrainingCorsairs",
+   "en": "Burôdapân must have been recruited to enable this equipment\nWhen equipped, increases the horde to Level 2",
+   "uk": "Щоб відкрити це спорядження, потрібно завербувати Буродапана\nПісля оснащення підвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarDarkDunedainHorde",
+   "en": "Black Númenórean Warriors (&E)",
+   "uk": "Воїни чорних нуменорців (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HordeHaradBlackNumenoreans",
+   "en": "Black Númenórean Warriors",
+   "uk": "Воїни чорних нуменорців",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildAngmarDarkDunedainHorde",
+   "en": "Requires Level 2 Umbarian Citadel\nStrong vs. Pikemen\n\nThose few Umbarians that still claim to be of noble Númenórean heritage come to battle armed with pride and the best arms and armour that gold can buy.",
+   "uk": "Необхідно: Умбарська цитадель 2 рівня\nЕфективні проти пікінерів\n\nНечисленні умбарці, що досі вважають себе нащадками шляхетних нуменорців, ідуть у бій, озброєні гордістю й найкращими зброєю та обладунками, які можна купити за золото.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HordeHaradBlackNumenorean",
+   "en": "Black Númenórean Warrior",
+   "uk": "Воїн чорних нуменорців",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:DreadMask",
+   "en": "Stern Gaze",
+   "uk": "Суворий погляд",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipDreadMask",
+   "en": "Modifier Type: Passive Debuff\nNearby enemy units suffer -10% armour\nPassive ability",
+   "uk": "Тип ефекту: Пасивне ослаблення\nВорожі загони поблизу отримують штраф -10% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityWarriorsReach",
+   "en": "Quaking Hearts (&R)",
+   "uk": "Тремтячі серця (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityWarriorsReach",
+   "en": "Requires Level 3\nModifier type: Debuff\nFor 20 seconds, struck enemies inflict -25% damage\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Ослаблення\nПротягом 20 сек. уражені вороги завдають на 25% менше пошкоджень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithNumenoreanVanguard",
+   "en": "Black Númenórean Vanguard (&R)",
+   "uk": "Авангард чорних нуменорців (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithNumenoreanVanguard",
+   "en": "Black Númenórean Vanguard",
+   "uk": "Авангард чорних нуменорців",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithNumenoreanVanguard",
+   "en": "Requires Level 3 Umbarian Citadel\nStrong vs. Infantry\n\nCharging forth on great armoured horses, the mounted nobility of Umbar are known to have smashed tribal insurrections even when greatly outnumbered.",
+   "uk": "Необхідно: Умбарська цитадель 3 рівня\nЕфективні проти піхоти\n\nМчачи в атаку на могутніх та закутих у броню конях, вершники-шляхтичі Умбару не раз придушували бунти племен, навіть коли ті мали значну перевагу.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ArmouredCharge",
+   "en": "Armoured Charge (&R)",
+   "uk": "Броньована атака (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipArmouredCharge",
+   "en": "Requires Level 2\nFor 15 seconds, the Vanguard deals -25% melee damage but gains +15% armour and has a -50% reduction in crush deceleration\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nНа 15 сек. авангард завдає на 25% менше пошкоджень у ближньому бою, але отримує бонус +15% броні й на 50% менше сповільнюється під час топтання\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithWatchersofKarnaHorde",
+   "en": "Watchers of Kârna (&T)",
+   "uk": "Вартові Карни (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithWatchersofKarnaHorde",
+   "en": "Watchers of Kârna",
+   "uk": "Вартові Карни",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithWatcherofKarna",
+   "en": "Watcher of Kârna",
+   "uk": "Вартовий Карни",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:Predictable",
+   "en": "Chant of the Deeps (&C)",
+   "uk": "Спів глибин (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPredictable",
+   "en": "Requires Level 7\nModifier Type: Buff and Active Debuff\nNearby friendly units gain knockback resistance and +15% movement speed for 20 seconds\nNearby enemy units lose -50% armour for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 7\nТип ефекту: Посилення й активне ослаблення\nСоюзні загони поблизу на 20 сек. отримують стійкість до відкидання й бонус +15% швидкості руху\nВорожі загони поблизу на 20 сек. втрачають 50% броні\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:AncientGuardians",
+   "en": "Ancient Guardians",
+   "uk": "Давні охоронці",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipAncientGuardians",
+   "en": "Requires Level 4\nWatchers of Kârna grant nearby friendly structures +50% armour\nPassive ability",
+   "uk": "Необхідно: Рівень 4\nВартові Карни дають союзним спорудам поблизу бонус +50% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:RitualofSacrifice",
+   "en": "Ritual of Sacrifice (&R)",
+   "uk": "Обряд жертвоприношення (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRitualofSacrifice",
+   "en": "Modifier Type: Spell\nWatchers of Kârna can select enemy battalion or hero for a sacrifice to appease the ancient evil that lies within the temples of Nâfarat\nFor 30 seconds Watchers of Kârna gain +100% experience and +33% damage when near chosen enemy\n\nLeft click then left click target enemy unit",
+   "uk": "Тип ефекту: Заклинання\nВартові Карни можуть обрати ворожий загін або героя в жертву, щоб задобрити давнє зло, що криється в храмах Нафарату\nНа 30 сек. Вартові Карни поряд з обраним ворогом отримують на 100% більше досвіду й бонус +33% до пошкоджень\n\nКлікніть на іконку, потім оберіть ворожий загін",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleCrescentFormation",
+   "en": "Crescent Formation (&W)",
+   "uk": "Стрій «Півмісяць» (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleKarnaLineToCrescentFormation",
+   "en": "The units form a Crescent\nLevel 1: Watchers of Kârna gain +25% armour but lose 25% speed\nLevel 3: +25% armour, +25% damage, -25% speed\nLevel 5: +25% armour, +25% damage, resistance to knockback and decelerate crush, -25% speed\nLevel 7: +25% armour, +50% damage, resistance to knockback and decelerate crush, -25% speed\nLevel 10: +50% armour, +50% damage, resistance to knockback and decelerate crush, -25% speed",
+   "uk": "Загони шикуються півмісяцем\nРівень 1: Вартові Карни отримують бонус +25% броні, але втрачають 25% швидкості\nРівень 3: +25% броні та пошкоджень, -25% швидкості\nРівень 5: +25% броні та пошкоджень, стійкість до відкидання й до сповільнення під час топтання, -25% швидкості\nРівень 7: +25% броні, +50% до пошкоджень, стійкість до відкидання й до сповільнення під час топтання, -25% швидкості\nРівень 10: +50% броні та пошкоджень, стійкість до відкидання й до сповільнення під час топтання, -25% швидкості",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithWatchersofKarnaHorde",
+   "en": "Requires Level 3 Umbarian Citadel and Bûrodapân\nStrong vs. Cavalry and Heroes\nHero Unit. Limited to 3\n\nDeep within the southern jungle there lies a ruined temple, beneath which slumbers an ancient evil. Tribes send forth great warriors to guard it while it sleeps, to appease it as its hollow dreams taint the land.\nThrough some dark ritual, the Corsair-lord Burôdapân inherited the loyalty of these watchers, who now deify him.",
+   "uk": "Необхідно: Умбарська цитадель 3 рівня й Буродапан\nЕфективні проти кавалерії та героїв\nГероїчний загін. Максимум 3 одночасно\n\nГлибоко в південних джунглях стоїть зруйнований храм, а під ним спить давнє зло. Племена посилають туди славетних воїнів стерегти його сон і задобрювати його, бо його порожні сни отруюють землю.\nЧерез якийсь темний ритуал вірність цих вартових успадкував піратський володар Буродапан, і тепер вони шанують його як бога.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithHasharinBlade",
+   "en": "Hasharin Blade (&S)",
+   "uk": "Клинок гашаріну (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithHasharinBlade",
+   "en": "Hasharin Blade",
+   "uk": "Клинок гашаріну",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithHasharinBlade",
+   "en": "Requires Level 2 Sanctum of Zigûr\nStrong vs. Heroes\nLimited to 5\n\nThe Hasharin are an order of assassins founded by the wicked Syâr-Rhul in order to silence and intimidate the Golden King's adversaries amongst the Haradrim tribes",
+   "uk": "Необхідно: Святилище Зіґура 2 рівня\nЕфективні проти героїв\nМаксимум 5 одночасно\n\nГашаріни — орден убивць, заснований підступним Сіар-Рулом, щоб змушувати до мовчання й залякувати супротивників Золотого Короля серед племен харадримів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleStanceHoldGroundHasharin",
+   "en": "Stance: Assassination",
+   "uk": "Стійка: Убивство",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleStanceHoldGroundHasharin",
+   "en": "Shortcut: G\nThe Hasharin no longer auto-acquires enemies.\nGains +25% damage, but loses -25% armour",
+   "uk": "Гаряча клавіша: G\nГашарин НЕ нападає на ворогів сам.\nОтримує бонус +25% до пошкоджень, але втрачає 25% броні",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:EyesofSyarRhul",
+   "en": "Eyes of Syâr-Rhul (&W)",
+   "uk": "Очі Сіар-Рула (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipEyesofSyarRhul",
+   "en": "When damaging enemy heroes, the enemy hero becomes Marked by Syâr-Rhul, allowing the player to track the hero's movements for 60 seconds\nPassive ability\n\nWhen activated, can be cast on enemy unit to take on its appearance\nWhile disguised, the Hasharin cannot attack or be attacked, but can use certain powers\n\nLeft click icon to activate\nHasharin autoheal at rank 2\nPassive ability",
+   "uk": "Ворожий герой, якому гашарин завдав пошкоджень, отримує мітку Сіар-Рула: гравець бачить його пересування протягом 60 сек.\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації гашарин може набути вигляду ворожого загону\nУ цій подобі гашарин НЕ може атакувати, його НЕ можуть атакувати, але він може застосовувати деякі сили\n\nКлікніть на іконку, щоб активувати\nНа 2 рівні гашарин самозцілюється\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HasharinSubtlety",
+   "en": "Blades of Syâr-Rhul (&R)",
+   "uk": "Клинки Сіар-Рула (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipHasharinSubtlety",
+   "en": "Hasharin Blades deal strong damage vs enemy heroes and heroic units\nPassive ability\n\nWhen activated, Hasharin Blades become stealthed for 35 seconds\nDuring this time, their attacks deal damage over time to enemy heroes and heroic units\n\nLeft click icon to activate",
+   "uk": "Клинки гашаріну завдають сильних пошкоджень ворожим героям і героїчним загонам\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації клинки гашаріну на 35 сек. стають невидимими\nУвесь цей час їхні атаки завдають ворожим героям і героїчним загонам періодичних пошкоджень\n\nКлікніть на іконку, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWickedMirage",
+   "en": "Summons two mirages identical to the Hasharin\nMirages deal no damage\nLeft click to activate",
+   "uk": "Прикликає 2 міражі, точнісінько схожі на гашаріна\nМіражі НЕ завдають пошкоджень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:WickedMirage",
+   "en": "Wicked Mirage (&T)",
+   "uk": "Лихий міраж (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CorrosiveVial",
+   "en": "Poisoned Well (&C)",
+   "uk": "Отруєна криниця (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCorrosiveVial",
+   "en": "Disables an enemy structure\nDeals damage over time to enemies nearby the structure in a wide radius\nEffect lasts 40 seconds\nLeft click icon then left click on target",
+   "uk": "Виводить із ладу ворожу споруду\nЗавдає періодичних пошкоджень ворогам у широкому радіусі навколо споруди\nЕфект триває 40 сек.\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SmokeBomb",
+   "en": "Smoke Bomb (&V)",
+   "uk": "Димова бомба (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSmokeBomb",
+   "en": "Requires Level 2\nDisables defensive structures within the radius\nEnemies caught within the smoke suffer -90% vision range\nLasts 30 seconds\nLeft click icon then left click on target",
+   "uk": "Необхідно: Рівень 2\nВиводить із ладу оборонні споруди в радіусі дії\nВороги в диму втрачають 90% дальності огляду\nТриває 30 сек.\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HasharinFanOfKnives",
+   "en": "Fan of Knives (&V)",
+   "uk": "Віяло ножів (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHasharinFanOfKnives",
+   "en": "Hasharin teleports to targeted enemy unit, dealing area of effect damage upon impact\nLeft click icon then left click on target area",
+   "uk": "Гашарин переноситься до вказаного ворожого загону й завдає пошкоджень по площі\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:HasharinMarkedForDeath",
+   "en": "Marked For Death (&V)",
+   "uk": "Позначений смертю (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHasharinMarkedForDeath",
+   "en": "Requires Level 2\nHasharin throws a poisoned knife at an enemy unit, dealing strong damage over time and slowing the target by 50%\nEffect lasts for 10 seconds\nLeft click icon then left click on target enemy unit",
+   "uk": "Необхідно: Рівень 2\nГашарин кидає у ворожий загін отруєний ніж, що завдає сильних періодичних пошкоджень і сповільнює ціль на 50%\nЕфект триває 10 сек.\nКлікніть на іконку, потім оберіть ворожий загін",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructZigurCultistsHorde",
+   "en": "Zigûr Cultists (&W)",
+   "uk": "Культисти Зіґура (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HordeZigurCultists",
+   "en": "Zigûr Cultists",
+   "uk": "Культисти Зіґура",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipBuildZigurCultistsHorde",
+   "en": "Battlefield Support Unit\n\nLearned in the ancient rites and customs of the Cult of Zigûr, these fanatical cultists seek to gain the Dark Lord's favor and wield some of his power through the sacrifice of living Men.",
+   "uk": "Загін підтримки на полі бою\n\nОбізнані в давніх обрядах і звичаях культу Зіґура, ці фанатичні культисти прагнуть здобути прихильність Темного Володаря й частку його сили, приносячи в жертву живих людей.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:ZigurCultistAcolyte",
+   "en": "Acolyte",
+   "uk": "Послушник",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CultistsDesolation",
+   "en": "Desolation (&W)",
+   "uk": "Спустошення (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCultistsDesolation",
+   "en": "Target area is covered in blistering heat for 30 seconds\nEnemy units that enter the area lose -33% movement speed\nLeft click icon then left click on target area",
+   "uk": "На 30 сек. вказану ділянку охоплює пекельна спека\nВорожі загони, що заходять на неї, втрачають 33% швидкості руху\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CultistsMorgothsPillar",
+   "en": "Fist of the Underworld (&R)",
+   "uk": "Кулак Підземного світу (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCultistsMorgothsPillar",
+   "en": "Morgoth, though locked in the Void, still influences the world through his seeping corruption\nSummons Morgoth's Wrath from the ground\nEnemies in targeted area are knocked back and suffer moderate damage\nLeft click icon then left click on target area",
+   "uk": "Морґот, хоч і замкнений у Порожнечі, досі впливає на світ своєю тлінною скверною\nВикликає з-під землі гнів Морґота\nВорогів на вказаній ділянці відкидає, і вони отримують помірні пошкодження\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CultistsZealotry",
+   "en": "Zealotry (&T)",
+   "uk": "Фанатизм (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCultistsZealotry",
+   "en": "Modifier Type: Spell\nTargeted enemy units are terrified for 3 seconds\nAllies near them are healed and gain 25% armour for 20 seconds\nLeft click icon then left click on target area",
+   "uk": "Тип ефекту: Заклинання\nВказані ворожі загони на 3 сек. охоплює жах\nСоюзники поряд із ними зцілюються й на 20 сек. отримують бонус +25% броні\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CultistsHeartsofFire",
+   "en": "Hearts of Fire (&T)",
+   "uk": "Вогняні серця (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCultistsHeartsofFire",
+   "en": "Targeted friendly units permanently deal added fire damage with their attacks and to enemies that attack them\nGrants 50% armour against fire as well\nCan only be used on Haradwaith melee units\nDoes not affect heroic units or monsters\nLeft click icon then left click on target units",
+   "uk": "Вказані союзні загони назавжди завдають додаткових пошкоджень вогнем своїми атаками й ворогам, що їх атакують\nТакож дає 50% броні проти вогню\nДіє лише на загони ближнього бою Харадвайту\nНе діє на героїв та чудовиськ\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:CultistsSpiritOfZigur",
+   "en": "Spirit of Zigûr (&T)",
+   "uk": "Дух Зіґура (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCultistsSpiritOfZigur",
+   "en": "Summons the flames of Zigûr which burn everything in their wake\nLeft click and then left click on target enemy",
+   "uk": "Прикликає полум'я Зіґура, що спалює все на своєму шляху\nКлікніть на іконку, потім оберіть ворога",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeCultistsZealotry",
+   "en": "Specialisation: Zealotry (&T)",
+   "uk": "Спеціалізація: Фанатизм (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPurchaseUpgradeCultistsZealotry",
+   "en": "Allows Specialisation in the Zealotry power\nModifier Type: Spell\nTargeted enemy units are terrified for 3 seconds\nAllies near them are healed and gain 25% armour for 20 seconds\nThe Cultists can specialize in one power only",
+   "uk": "Культисти стають фахівцями з сили «Фанатизм»\nТип ефекту: Заклинання\nВказані ворожі загони на 3 сек. охоплює жах\nСоюзники поряд із ними зцілюються й на 20 сек. отримують бонус +25% броні\nКультисти можуть обрати лише ОДНУ спеціалізацію",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackHaradHeartsofFire",
+   "en": "Research this upgrade at the Sanctum of Zigûr to enable this power",
+   "uk": "Придбайте це покращення в «Святилищі Зіґура», щоб відкрити цю здібність",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeHeartsofFire",
+   "en": "Allows Specialisation in the Hearts of Fire power\nTargeted friendly units permanently deal added fire damage\nwith their attacks and to enemies that attack them\nGrants 50% armour against fire as well\nCan only be used in non heroic, non monstrous melee infantry\nThe Cultists can specialize in one power only",
+   "uk": "Культисти стають фахівцями з сили «Вогняні серця»\nВказані союзні загони назавжди завдають додаткових пошкоджень вогнем\nсвоїми атаками й ворогам, що їх атакують\nТакож дає 50% броні проти вогню\nДіє лише на піхоту ближнього бою, крім героїв та чудовиськ\nКультисти можуть обрати лише ОДНУ спеціалізацію",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeHeartsofFire",
+   "en": "Specialisation: Hearts of Fire (&C)",
+   "uk": "Спеціалізація: Вогняні серця (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeSpiritOfZigur",
+   "en": "Specialisation: Spirit of Zigûr (&V)",
+   "uk": "Спеціалізація: Дух Зіґура (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeSpiritOfZigur",
+   "en": "Allows Specialisation in the Spirit of Zigûr power\nZigûr Cultists summon the flames of Zigûr which burn everything in their wake\nThe Cultists can specialize in one power only",
+   "uk": "Культисти стають фахівцями з сили «Дух Зіґура»\nКультисти Зіґура прикликають полум'я Зіґура, що спалює все на своєму шляху\nКультисти можуть обрати лише одну спеціалізацію",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NecroSoulFreeze",
+   "en": "Soul Freeze (&T)",
+   "uk": "Замороження душ (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNecroSoulFreeze",
+   "en": "Affected Units are frozen and cannot move, attack or receive upgrades\nLeft click icon then left click on target area",
+   "uk": "Уражені загони замерзають: не можуть рухатися, атакувати й отримувати покращення\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NecroWellOfSouls",
+   "en": "Well of Souls (&T)",
+   "uk": "Криниця душ (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNecroWellOfSouls",
+   "en": "Enemy units in target area suffer medium damage over time and become Wights upon death.\nHeals nearby friendly units.\nLeft click icon then left click on target area",
+   "uk": "Ворожі загони на вказаній ділянці отримують середні періодичні пошкодження, а загинувши, стають привидами.\nЗцілює союзні загони поблизу.\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:NecroCorpseRain",
+   "en": "Corpse Rain (&T)",
+   "uk": "Трупний дощ (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNecroCorpseRain",
+   "en": "Units in target area receive heavy damage and become badly poisoned\nLeft click icon then left click on target area",
+   "uk": "Загони на вказаній ділянці отримують великі пошкодження й тяжке отруєння\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSanctumofZigur",
+   "en": "Build Sanctum of Zigûr (&V)",
+   "uk": "Святилище Зіґура (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructSanctumofZigur",
+   "en": "Trains Zigûr Cultists and Hasharin Blades\nLimited to 1\n\nZigûr-worship is an ancient practice among those initiated few that remember it. Under the Golden King's terrible reign, it has once again risen to prominence.",
+   "uk": "Тренує культистів Зіґура й клинків гашаріну\nМаксимум 1 одночасно\n\nПоклоніння Зіґурові — давній обряд небагатьох посвячених, що його пам'ятають. За страшного правління Золотого короля воно знову набуло великої сили.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:SanctumofZigur",
+   "en": "Sanctum of Zigûr",
+   "uk": "Святилище Зіґура",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyCultistsZealotry",
+   "en": "Dark Worship: Zealotry (&E)",
+   "uk": "Темне поклоніння: Фанатизм (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsZealotry",
+   "en": "Allows Cultists to specialize in the Zealotry power\n\nModifier Type: Spell\nTargeted enemy units are terrified for 3 seconds\nAllies near them are healed and gain 25% armour for 20 seconds\nLeft click icon then left click on target units",
+   "uk": "Дає культистам змогу обирати спеціалізацію «Фанатизм»\n\nТип ефекту: Заклинання\nВказані ворожі загони на 3 сек. охоплює жах\nСоюзники поряд із ними зцілюються й на 20 сек. отримують бонус +25% броні\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsHeartsofFire",
+   "en": "Allows Cultists to specialize in the Hearts of Fire power\n\nTargeted friendly units permanently deal added fire damage\nwith their attacks and to enemies that attack them\nGrants 50% armour against fire as well\nCan only be used in non heroic, non monstrous melee infantry",
+   "uk": "Дає культистам змогу обирати спеціалізацію «Вогняні серця»\n\nВказані союзні загони назавжди завдають додаткових пошкоджень вогнем\nсвоїми атаками й ворогам, що їх атакують\nТакож дає 50% броні проти вогню\nДіє лише на піхоту ближнього бою, крім героїв та чудовиськ",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyCultistsHeartsofFire",
+   "en": "Dark Worship: Hearts of Fire (&R)",
+   "uk": "Темне поклоніння: Вогняні серця (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsSpiritOfZigur",
+   "en": "Requires Level 2 Sanctum of Zigûr\n\nAllows Cultists to specialize in the Spirit of Zigûr power\n\nZigûr Cultists summon the flames of Zigûr which burn everything in their wake",
+   "uk": "Необхідно: Святилище Зіґура 2 рівня\n\nДає культистам змогу обирати спеціалізацію «Дух Зіґура»\n\nКультисти Зіґура прикликають полум'я Зіґура, що спалює все на своєму шляху",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyCultistsSpiritOfZigur",
+   "en": "Dark Worship: Spirit of Zigûr (&T)",
+   "uk": "Темне поклоніння: Дух Зіґура (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackLevel3HallOfTwilight",
+   "en": "Requires Level 2 Sanctum of Zigûr\n\nAllows Cultists to specialize in the Spirit of Zigûr power\n\nZigûr Cultists are consumed by a sudden burst of expanding flame",
+   "uk": "Необхідно: Святилище Зіґура 2 рівня\n\nДає культистам змогу обирати спеціалізацію «Дух Зіґура»\n\nКультистів Зіґура поглинає раптовий спалах полум'я",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SanctumMelkorRuin",
+   "en": "Blessing of Belegûr (&D)",
+   "uk": "Благословення Белеґура (&D)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSanctumMelkorRuin",
+   "en": "Requires Level 3 Sanctum of Zigûr and three full battalions of Zigûr Cultists\nSacrifice all cultists on the battlefield to summon the wrath of Melkor\nLeft click icon and then left click on target location",
+   "uk": "Необхідно: Святилище Зіґура 3 рівня й 3 повні загони культистів Зіґура\nПринесіть у жертву всіх культистів на полі бою, щоб викликати гнів Мелькора\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSanctumofZigur2Upgrade",
+   "en": "Upgrade Sanctum of Zigûr to Level 2 (&A)",
+   "uk": "Покращити Святилище Зіґура до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildSanctumofZigurLevel2Upgrade",
+   "en": "Allows training of Hasharin Blades and researching Spirit of Zigûr\n+10% faster build speed",
+   "uk": "Дозволяє тренувати клинки гашаріну й досліджувати «Дух Зіґура»\n+10% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSanctumofZigurLevel3Upgrade",
+   "en": "Upgrade Sanctum of Zigûr to Level 3 (&A)",
+   "uk": "Покращити Святилище Зіґура до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipBuildAngmarHallofTwilightLevel3Upgrade",
+   "en": "Unlocks the Blessing of Belegûr ability\n+25% faster build speed",
+   "uk": "Відкриває здібність «Благословення Белеґура»\n+25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarDen",
+   "en": "Build Mahûd Outpost (&C)",
+   "uk": "Табір магудів (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAngmarDen",
+   "en": "Trains Mahûd units and Mûmakil\n\nMahûddin settlements are erected amongst the bones of their fallen animals, signifying the great bond shared between them.",
+   "uk": "Тренує загони магудів і мумаків\n\nПоселення магудів зводять серед кісток їхніх полеглих тварин на знак великого зв'язку між ними.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:MahudOutpost",
+   "en": "Mahûd Gathering",
+   "uk": "Табір магудів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarDen2Upgrade",
+   "en": "Upgrade Mahûd Gathering to Level 2 (&A)",
+   "uk": "Покращити Табір магудів до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipUpgradeAngmarDenLevel2",
+   "en": "Allows training of Mahûd Chieftains and War Mûmakil\n+10% faster build speed",
+   "uk": "Дозволяє тренувати вождів магудів і бойових мумаків\n+10% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarDen3Upgrade",
+   "en": "Upgrade Mahûd Gathering to Level 3 (&A)",
+   "uk": "Покращити Табір магудів до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipUpgradeAngmarDenLevel3",
+   "en": "Allows training of Siege Mûmakil\nAllows Mûmakil to be upgraded with Armoured Tusks and War Paint\n+25% faster build speed\nHeals nearby Mûmakil",
+   "uk": "Дозволяє тренувати облогових мумаків\nДає змогу покращувати мумаків бронебійними іклами й бойовою розмальовкою\n+25% до швидкості тренування\nЗцілює мумаків поблизу",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithMahudWarriorHorde",
+   "en": "Mahûd Warriors (&W)",
+   "uk": "Воїни магудів (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithMahudWarriorHorde",
+   "en": "Mahûd Warriors",
+   "uk": "Воїни магудів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithMahudWarriorHorde",
+   "en": "Strong vs. Pikemen\nCan stealth near trees\n\nThe warriors of the Mahûd are said to be fearless in battle, knowing that the moment of their glorious demise is pre-ordained by the many gods of death.",
+   "uk": "Ефективні проти пікінерів\nСтають невидимими поблизу дерев\n\nКажуть, воїни магудів не знають страху в бою, бо вірять, що мить їхньої славної загибелі наперед визначили численні боги смерті.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithMahudWarrior",
+   "en": "Mahûd Warrior",
+   "uk": "Воїн магудів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MahudWarchant",
+   "en": "Warchant (&W)",
+   "uk": "Бойовий спів (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipMahudWarchant",
+   "en": "Requires Level 3\nModifier Type: Weapon\nMahûd Warriors gain +25% damage for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Зброя\nВоїни магудів на 20 сек. отримують бонус +25% до пошкоджень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeAngmarBasicTrainingMahud",
+   "en": "Purchase Indunâ (&V)",
+   "uk": "Індуна (&V)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithMahudHeadhunterHorde",
+   "en": "Mahûd Headhunters (&E)",
+   "uk": "Мисливці за головами магудів (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithMahudHeadhunterHorde",
+   "en": "Mahûd Headhunters",
+   "uk": "Мисливці за головами магудів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithMahudHeadhunterHorde",
+   "en": "Strong vs. Infantry\nCan stealth near trees\n\nAmongst the Mahûddin tribes, manhood must be earned through various trials, one of which is to capture an enemy using darts tipped with a debilitating poison.",
+   "uk": "Ефективні проти піхоти\nСтають невидимими поблизу дерев\n\nУ племенах магудів мужність треба заслужити, пройшовши різні випробування. Одне з них — схопити ворога, влучивши в нього дротиком із паралізувальною отрутою.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MahudHeadhuntersTwilightsMistress",
+   "en": "Twilight's Mistress (&R)",
+   "uk": "Володарка сутінків (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMahudHeadhuntersTwilightsMistress",
+   "en": "Requires Level 2\nThe Headhunters dip their darts in the poison of the Twilight's Mistress, causing poison damage to enemy units for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nМисливці змащують дротики отрутою Володарки сутінків, тож протягом 20 сек. вони завдають ворожим загонам пошкоджень отрутою\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MahudHeadhuntersRedSerpentsVenom",
+   "en": "Red Serpent's Venom (&T)",
+   "uk": "Отрута червоного змія (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMahudHeadhuntersRedSerpentsVenom",
+   "en": "Requires Level 5\nThe Headhunters dip their darts in the Red Serpent's venom\nFor 20 seconds, their attacks stun targeted infantry units for 5 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 5\nМисливці змащують дротики отрутою червоного змія\nПротягом 20 сек. їхні атаки приголомшують вказані піхотні загони на 5 сек.\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithMahudChief",
+   "en": "Mahûd Chieftain (&R)",
+   "uk": "Вождь магудів (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:MahudChief",
+   "en": "Mahûd Chieftain",
+   "uk": "Вождь магудів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithMahudChief",
+   "en": "Requires Level 2 Mahûd Gathering\nSupports Mahûd units and Mûmak\n\nMahûd warchiefs form exceptional bonds of loyalty with their Mûmak, caring for them for many years until they can drive and command them as if they were an extension of their own body.",
+   "uk": "Необхідно: Табір магудів 2 рівня\nПідтримує загони магудів і мумаків\n\nВоєначальники магудів мають надзвичайно віддані стосунки зі своїми мумаками: роками доглядають за ними, доки не навчаться керувати ними, наче власним тілом.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MahudChiefLeadership",
+   "en": "Chieftain's Banner",
+   "uk": "Стяг вождя",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMahudChiefLeadership",
+   "en": "Each Mahûd Chieftain on the field decreases the cost of War and Siege Mûmakil by 5%, up to a maximum of 20%\n\nModifier Type: Spell\nWhenever the Chieftain attacks,\nMahûd troops gain +33% armour for 6 seconds\nAt rank 3, Mahûd troops also receive +33% damage\nPassive ability",
+   "uk": "Кожен вождь магудів на полі бою знижує вартість бойових і облогових мумаків на 5%, максимум на 20%\n\nТип ефекту: Заклинання\nЩоразу, коли вождь атакує,\nвійська магудів на 6 сек. отримують бонус +33% броні\nНа 3 рівні війська магудів отримують також +33% до пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseChiefTametheBeast",
+   "en": "Purchase Tame the Beast (&R)",
+   "uk": "Приборкати звіра (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseChiefTametheBeast",
+   "en": "Once purchased, can be cast on a creep lair to convert it to the player's side",
+   "uk": "Після придбання можна застосувати до лігва нейтральних істот, щоб перетягти його на бік гравця",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ChiefTametheBeast",
+   "en": "Tame the Beast (&R)",
+   "uk": "Приборкати звіра (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipChiefTametheBeast",
+   "en": "Can be cast on a creep lair to convert it to the player's side\nLeft click, then left click on target",
+   "uk": "Можна застосувати до лігва нейтральних істот, щоб перетягти його на бік гравця\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradMumakil",
+   "en": "War Mûmak (&T)",
+   "uk": "Бойовий мумак (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradMumakil",
+   "en": "Requires Level 2 Mahûd Gathering\nStrong vs. Structures and Cavalry\n\nThe Mûmakil of Harad were tamed and used as beasts of war by the Haradrim, who employed them to devastating effect during the Battle of the Pelennor.",
+   "uk": "Необхідно: Табір магудів 2 рівня\nЕфективні проти споруд і кавалерії\n\nХарадрими приручали мумаків Хараду й використовували їх як бойових звірів, із нищівним успіхом застосувавши їх у битві на Пеленнорі.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:MordorMumakil",
+   "en": "Mûmak",
+   "uk": "Мумак",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ChargeAttackHaradwaith",
+   "en": "Warbeast of the South (&W)",
+   "uk": "Бойовий звір Півдня (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityChargeAttackHarad",
+   "en": "When activated, the Mûmak gains +40% movement speed for 5 seconds\nLeft click to activate",
+   "uk": "Після активації мумак на 5 сек. отримує бонус +40% швидкості руху\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MumakUpgrades",
+   "en": "Mahûddin Warcraft (&R)",
+   "uk": "Бойове ремесло магудів (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMumakUpgrades",
+   "en": "Purchase upgrades for the War Mûmak",
+   "uk": "Покращення для бойового мумака",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MumakBigAsHouse",
+   "en": "Big as a House",
+   "uk": "Завбільшки зі споруду",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMumakBigAsHouse",
+   "en": "Modifier Type: Leadership\nNearby friendly units gain +15% armour against ranged attacks\nNearby structures gain +15% armour\nPassive ability",
+   "uk": "Тип ефекту: Лідерство\nСоюзні загони поблизу отримують бонус +15% броні проти атак здалеку\nСпоруди поблизу отримують бонус +15% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:MumakUpgradesBack",
+   "en": "Back (&W)",
+   "uk": "Назад (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMahudDriver",
+   "en": "Mahûd Mastery (&R)",
+   "uk": "Майстерність магудів (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMahudDriver",
+   "en": "Upgrades this Mûmak with Mahûd Mastery\nThe Mûmak and nearby Mûmakil permanently gain +35% damage",
+   "uk": "Покращує цього мумака майстерністю магудів\nЦей мумак і мумаки поблизу назавжди отримують бонус +35% до пошкоджень",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWarPaint",
+   "en": "Purchase War Paint (&T)",
+   "uk": "Бойова розмальовка (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWarPaintSiege",
+   "en": "Purchase War Paint (&T)",
+   "uk": "Бойова розмальовка (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeWarPaint",
+   "en": "Upgrades this Mûmak with War Paint\nSignificantly increases resistance to ranged damage",
+   "uk": "Покращує цього мумака бойовою розмальовкою\nЗначно підвищує стійкість до пошкоджень здалеку",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackMumakWarPaint",
+   "en": "Requires Level 3 Mahûd Gathering\nWhen equipped, significantly increases resistance to ranged damage",
+   "uk": "Необхідно: Табір магудів 3 рівня\nПісля оснащення значно підвищує стійкість до пошкоджень на відстані",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeArmoredTusks",
+   "en": "Purchase Armoured Tusks (&C)",
+   "uk": "Бронебійні ікла (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeArmoredTusksSiege",
+   "en": "Purchase Armoured Tusks (&C)",
+   "uk": "Бронебійні ікла (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArmoredTusks",
+   "en": "Upgrades this Mûmak with Armoured Tusks\nSignificantly increases resistance to damage from pikemen",
+   "uk": "Покращує цього мумака бронебійними іклами\nЗначно підвищує стійкість до пошкоджень від пікінерів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackMumakArmoredTusks",
+   "en": "Requires Level 3 Mahûd Gathering\nWhen equipped, significantly increases resistance to damage from pikemen",
+   "uk": "Необхідно: Табір магудів 3 рівня\nПісля оснащення значно підвищує стійкість до пошкоджень від пікінерів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradSiegeMumakil",
+   "en": "Siege Mûmak (&S)",
+   "uk": "Облоговий мумак (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:SiegeMumak",
+   "en": "Siege Mûmak",
+   "uk": "Облоговий мумак",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradSiegeMumakil",
+   "en": "Requires Level 3 Mahûd Gathering\nStrong vs. Structures and Cavalry\n\nWhen the Black Vizier came to power over the tribes of the Mahûd, he instructed them in the building of siege engines, to be placed out of the enemy's reach, upon the backs of the giant Mûmakil.",
+   "uk": "Необхідно: Табір магудів 3 рівня\nЕфективні проти споруд і кавалерії\n\nКоли Чорний візир здобув владу над племенами магудів, він навчив їх будувати облогові машини й ставити їх на спини велетенських мумаків, куди ворогові не дістати.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradWarlord",
+   "en": "Harondor Warlord (&W)",
+   "uk": "Воєвода Гарондору (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradWarlord",
+   "en": "Harondor Warlord",
+   "uk": "Воєвода Гарондору",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradWarlord",
+   "en": "Capable of summoning a variety of Tribesmen units to serve him\n\nMessengers from Mordor stirred up great unrest in the vast tribal lands of Haradwaith. Those chiefs that bowed the deepest were elevated to powerful warlords, subjugating tribes and driving them to their doom in the northern wars.",
+   "uk": "Може скликати на службу різні загони племен\n\nПосланці Мордору посіяли великий заколот у безкраїх племінних землях Харадвайту. Тих вождів, що вклонялися найнижче, піднесли до могутніх воєвод: вони підкорюють племена й женуть їх назустріч загибелі у війнах на півночі.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:LiesandThreatsFake",
+   "en": "Lies and Threats",
+   "uk": "Брехня й погрози",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLiesandThreatsFake",
+   "en": "Requires Lies and Threats upgrade\nHarondor Warlords have increased armour\nPassive ability",
+   "uk": "Потребує покращення «Брехня й погрози»\nВоєводи Гарондору отримують більше броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ThrallMasterUpgradeOrcWarriors",
+   "en": "Tribal Axemen (&R)",
+   "uk": "Племінні сокирники (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThrallMasterUpgradeHaradAxemen",
+   "en": "Cost: FREE\nSummon Tribal Axemen to serve you\nStrong vs. Pikemen",
+   "uk": "Вартість: БЕЗКОШТОВНО\nПрикликати на службу племінних сокирників\nЕфективні проти пікінерів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ThrallMasterUpgradeRhudaurSlingers",
+   "en": "Tribal Bowmen (&T)",
+   "uk": "Племінні лучники (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThrallMasterUpgradeRhudaurSlingers",
+   "en": "Summon Tribal Bowmen to serve you\nStrong vs. Archers and Swordsmen",
+   "uk": "Прикликати на службу племінних лучників\nЕфективні проти лучників і мечників",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThrallMasterUpgradeRhudaurSpearmen",
+   "en": "Summon Tribal Spearmen to serve you\nStrong vs. Cavalry",
+   "uk": "Прикликати на службу племінних списоносців\nЕфективні проти кавалерії",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ThrallMasterUpgradeRhudaurSpearmen",
+   "en": "Tribal Spearmen (&C)",
+   "uk": "Племінні списоносці (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThrallMasterUpgradeOrcWarriors",
+   "en": "Summon Gundabad Orcs to serve you\nStrong vs. Pikemen\n\nHorde Bonus\nModifier Type: Spell\nAll Gundabad Orcs gain +50% damage when gathered in numbers of 100 or more",
+   "uk": "Прикликати на службу орків Ґундабаду\nЕфективні проти пікінерів\n\nОтримують бонуси від кількості\nТип ефекту: Заклинання\nУсі орки Ґундабаду отримують бонус +50% до пошкоджень, якщо зібрані в кількості 100 і більше",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipThrallMasterUpgradeWolfRiders",
+   "en": "Summon Wolf Riders to serve you\nStrong vs. Swordsmen and Archers\nAdds 20 additional CP",
+   "uk": "Прикликати на службу вершників на вовках\nЕфективні проти мечників і лучників\nДодає 20 очок командування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ThrallMasterUpgradeWolfRiders",
+   "en": "&Wolf Riders",
+   "uk": "Вершники на вовках (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithHarondorRaidersHorde",
+   "en": "Harondor Raiders (&R)",
+   "uk": "Гарондорські вершники (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithHarondorRaiderHorde",
+   "en": "Harondor Raiders",
+   "uk": "Гарондорські вершники",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradwaithHarondorRaidersHorde",
+   "en": "Requires Level 2 Harondor Outpost\nStrong vs. Archers and Swordsmen\n\nThese raiders were known in Gondor for striking hard and fast, then retreating ere any retaliation could be organised.",
+   "uk": "Необхідно: Форпост Гарондору 2 рівня\nЕфективні проти лучників і мечників\n\nГарондор («Південний Ґондор») колись належав Ґондору, та його відвоювали харадрими.\nУ Ґондорі цих вершників боялися: вони били сильно й швидко, а тоді відступали, перш ніж їм встигали дати відсіч.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradwaithHarondorRaider",
+   "en": "Harondor Raider",
+   "uk": "Гарондорський вершник",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleHarondorWedgeFormation",
+   "en": "Serpent's Lunge Formation (&W)",
+   "uk": "Стрій «Кидок змія» (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleHaradrimLineToWedgeFormation",
+   "en": "+15% damage, -25% armour, and -25% crush decelerate",
+   "uk": "+15% до пошкоджень, -25% до броні та -25% до сповільнення від топтання піхоти",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackAngmarDarkIronMail",
+   "en": "A nearby Caravan is needed to enable this equipment\nWhen equipped, significantly reduces the amount of damage taken",
+   "uk": "Щоб відкрити це спорядження, поруч має бути караван\nПісля оснащення значно зменшує отримувані пошкодження",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackAngmarDarkIronBlades",
+   "en": "A nearby Caravan is needed to enable this equipment\nWhen equipped, increases the damage done by melee weapons",
+   "uk": "Щоб відкрити це спорядження, поруч має бути караван\nПісля оснащення збільшує пошкодження в ближньому бою",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleHaradrimRiderWeapons",
+   "en": "Requires Level 3\nLeft click to switch weapons",
+   "uk": "Необхідно: Рівень 3\nКлікніть, щоб змінити зброю",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeAngmarIceArrows",
+   "en": "Purchase Oil-tipped Arrows (&C)",
+   "uk": "Стріли з олійними наконечниками (&C)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarIceArrows",
+   "en": "Upgrades this horde with Oil-tipped Arrows\nSignificantly increases the damage done by arrows",
+   "uk": "Оснащує цей загін стрілами з олійними наконечниками\nЗначно збільшує пошкодження стріл",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackAngmarIceArrows",
+   "en": "A nearby Caravan is needed to enable this equipment\nWhen equipped, significantly increases the damage done by arrows",
+   "uk": "Щоб відкрити це спорядження, поруч має бути караван\nПісля оснащення значно збільшує пошкодження стріл",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackAngmarBasicTraining",
+   "en": "A nearby Caravan is needed to enable this equipment\nWhen equipped, increases the horde to Level 2",
+   "uk": "Щоб відкрити це спорядження, поруч має бути караван\nПісля оснащення підвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradHarondorSpearmenHorde",
+   "en": "Harondor Spearmen (&T)",
+   "uk": "Гарондорські списоносці (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradHarondorSpearmenHorde",
+   "en": "Harondor Spearmen",
+   "uk": "Гарондорські списоносці",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildaradHaradrimSpearmenHorde",
+   "en": "Requires Level 2 Harondor Outpost\nStrong vs. Cavalry and Heroes\n\nThe brunt of Sûladan's forces was made up of spear-warriors capable of marching across vast distances at great speed.",
+   "uk": "Необхідно: Форпост Гарондору 2 рівня\nЕфективні проти кавалерії та героїв\n\nОснову війська Суладана складали списоносці, здатні дуже швидко долати величезні відстані.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HaradHarondorSpearmen",
+   "en": "Harondor Spearman",
+   "uk": "Гарондорський списоносець",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleSerpentBiteFormation",
+   "en": "Serpent's Coil Formation (&W)",
+   "uk": "Стрій «Кільце змія» (&W)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructHarondorArcherHorde",
+   "en": "Harondor Archers (&S)",
+   "uk": "Гарондорські лучники (&S)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HarondorArcherHorde",
+   "en": "Harondor Archers",
+   "uk": "Гарондорські лучники",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHarondorArcherHorde",
+   "en": "Requires Level 3 Harondor Outpost\nStrong vs. Infantry\n\nThe archers in Sûladan's ranks were well-trained and plentifully equipped, raining down great barrages of arrows upon their unsuspecting foes",
+   "uk": "Необхідно: Форпост Гарондору 3 рівня\nЕфективні проти піхоти\n\nЛучники Суладана були добре вишколені й щедро споряджені: вони засипали необачних ворогів зливами стріл",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:HarondorArcher",
+   "en": "Harondor Archer",
+   "uk": "Гарондорський лучник",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleVolleyFormation",
+   "en": "Serpent's Bite Formation (&R)",
+   "uk": "Стрій «Укус змія» (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleHarondorArcherVolley",
+   "en": "+15% damage, +20% range, -15% armour, -33% speed",
+   "uk": "+15% до пошкоджень, +20% дальності, -15% броні, -33% швидкості",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGuardoftheSerpentHorde",
+   "en": "Guards of the Serpent (&D)",
+   "uk": "Варта Змія (&D)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:GuardsoftheSerpentHorde",
+   "en": "Guards of the Serpent",
+   "uk": "Варта Змія",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGuardoftheSerpentHorde",
+   "en": "Requires Level 3 Harondor Outpost, Subjugation: Near Harad and Sûladan has been recruited\nHero Unit. Limited to 1\nStrong vs. Infantry and Cavalry\nAble to switch between mounted and on foot\n\nSûladan surrounds himself with a cadre of veteran warriors. Fiercely loyal and with martial prowess matched by few, the Guards of the Serpent are righteously feared by the northern oppressor.",
+   "uk": "Необхідно: Форпост Гарондору 3 рівня, «Підкорення: Ближній Харад» і завербуваний Суладан\nГероїчний загін. Максимум 1 одночасно\nЕфективні проти піхоти та кавалерії\nМожуть битися верхи й пішки\n\nСуладан оточує себе загоном досвідчених воїнів. Шалено віддану й майстерну в бою, як мало хто, Варту Змія недарма боїться північний гнобитель.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:GuardoftheSerpent",
+   "en": "Guard of the Serpent",
+   "uk": "Вартовий Змія",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:SerpentsSting",
+   "en": "Serpent's Sting (&R)",
+   "uk": "Жало змія (&R)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSerpentsSting",
+   "en": "Requires Level 3\nPoisons targeted enemies causing damage over time for 15 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nОтруює вказаних ворогів: протягом 15 сек. вони отримують періодичні пошкодження\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:BlackSerpentBanner",
+   "en": "Unbending Charge (&T)",
+   "uk": "Невідступна атака (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBlackSerpentBanner",
+   "en": "Requires Level 5\nNearby Harondor Raiders, Black Númenórean Vanguard, and Sûladan all gain +100% armour against specialist damage for 20 seconds\nCan only be cast when mounted\nLeft click to activate",
+   "uk": "Необхідно: Рівень 5\nГарондорські вершники, авангард чорних нуменорців і Суладан поблизу на 20 сек. отримують бонус +100% броні проти особливих пошкоджень\nДоступно лише верхи\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarBarracks",
+   "en": "Build Harondor Outpost (&T)",
+   "uk": "Форпост Гарондору (&T)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructAngmarBarracks",
+   "en": "Trains units from Harondor and Near Harad\n\nStoney desert outposts dot the dry, war-torn lands of Harondor, built by Sûladan's warriors and used to ward off Gondorian invaders.",
+   "uk": "Тренує загони Гарондору й Ближнього Хараду\n\nКам'яні пустельні форпости, які звели воїни Суладана для захисту від ґондорських загарбників, розкидані посушливими, сплюндрованими війною землями Гарондору.",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:AngmarBarracks",
+   "en": "Harondor Outpost",
+   "uk": "Форпост Гарондору",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:AngmarBarracksDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:MahudOutpostDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:SanctumofZigurDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:UmbarianCitadelDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "OBJECT:GoldenKingPavillionDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseHaradLiesandThreats",
+   "en": "Research Lies and Threats (&E)",
+   "uk": "Брехня й погрози (&E)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseHaradLiesandThreats",
+   "en": "Increases Harondor Warlords' armour\nUnlocks the \"Submit!\" ability for tribal hordes",
+   "uk": "Збільшує броню воєвод Гарондору\nВідкриває здібність «Скоріться!» для племінних загонів",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "TOOLTIP:LackLevel3HaradLiesandThreats",
+   "en": "Requires Level 1 Harondor Outpost",
+   "uk": "Необхідно: Форпост Гарондору 1 рівня",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarBarracks2Upgrade",
+   "en": "Upgrade Harondor Outpost to Level 2 (&A)",
+   "uk": "Покращити Форпост Гарондору до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildAngmarBarracksLevel2Upgrade",
+   "en": "Allows training of Harondor Raiders and Harondor Spearmen\n+10% faster build speed",
+   "uk": "Дозволяє тренувати гарондорських вершників і гарондорських списоносців\n+10% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyAngmarBasicTraining",
+   "en": "Allows hordes to purchase the Banner Carrier upgrade\nIncreases a horde to Level 2",
+   "uk": "Дає змогу купувати для кожного загону покращення «Прапороносець»\nПідвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAngmarBarracksLevel3Upgrade",
+   "en": "Upgrade Harondor Outpost to Level 3 (&A)",
+   "uk": "Покращити Форпост Гарондору до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildAngmarBarracksLevel3Upgrade",
+   "en": "Allows training of Harondor Archers and Guards of the Serpent\n+25% faster build speed\nAdds defensive arrow tower",
+   "uk": "Дозволяє тренувати гарондорських лучників і Варту Змія\n+25% до швидкості тренування\nДодає захисну вежу",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
+  }
+ ]
+}

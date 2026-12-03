@@ -1,0 +1,1552 @@
+{
+ "meta": {
+  "faction": "Men",
+  "note": "Community proofread lines (highest priority in the build and on the site)."
+ },
+ "strings": [
+  {
+   "var": "CONTROLBAR:DenethorFavor",
+   "en": "Stalwart Defense (&T)",
+   "uk": "Стійка оборона (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDenethorFavor",
+   "en": "Requires Bulwark of the West upgrade\nSummons two battalions of Guards of the Citadel\n\nLeft click icon then left click on target area",
+   "uk": "Потребує покращення «Оплот Заходу»\nТимчасово прикликає 2 загони Варти Цитаделі\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:IvoryTowerVision",
+   "en": "Palantír of the White Tower (&D)",
+   "uk": "Палантир Білої Вежі (&D)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipIvoryTowerVision",
+   "en": "Requires the Tower of Ecthelion upgrade\nReveals the entire shroud for 30 seconds\nDetects stealthed units",
+   "uk": "Потребує покращення «Вежа Ектеліона»\nТуман війни розсіюється на 30 сек.\nВиявляє невидимі загони",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressBanners",
+   "en": "Modifier Type: Leadership\nAllies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\n\nReduces Hero cost by 10%\nReduces Hero recruit time by 10%\nReduces the cost of builders by 20%",
+   "uk": "Тип ефекту: Лідерство\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\n\nЗнижує вартість та скорочує час вербування героїв на 10%\nЗнижує вартість будівельників на 20%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMenFortressBanners",
+   "en": "Banners of the White Tree (&W)",
+   "uk": "Прапори Білого Дерева (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressHouseOfHealing",
+   "en": "Reduces Hero revival cost by 20%\nReduces Hero revival time by 20%\nHeals nearby allies and replenishes fallen units",
+   "uk": "Зниження вартості та часу відродження героїв на 20%\nВідновлює здоров'я та полеглих у загонах поблизу",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMenFortressHouseOfHealing",
+   "en": "House of Healing (&E)",
+   "uk": "Оселя зцілення (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMenFortressBoilingOil",
+   "en": "Bulwark of the West (&R)",
+   "uk": "Оплот Заходу (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressBoilingOil",
+   "en": "Unlocks the Stalwart Defense ability\nCan be used to summon two battalions of Guards of the Citadel to defend the fortress",
+   "uk": "Розблоковує здібність «Стійка оборона»\nТимчасово прикликає 2 загони Варти Цитаделі для захисту фортеці",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMenFortressFlamingMunitions",
+   "en": "Flaming Munitions (&T)",
+   "uk": "Вогняні боєприпаси (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressFlamingMunitions",
+   "en": "Adds fire damage to all attached towers and machines",
+   "uk": "Усі вежі фортеці та требушети отримують можливість завдавати додаткових пошкоджень вогнем",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMenFortressNumenorStonework",
+   "en": "Númenórean Stonework (&S)",
+   "uk": "Нуменорська кам'яна кладка (&S)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressNumenorStonework",
+   "en": "Increases Fortress and Wall armour by 65%\nPrerequisite for Tower of Ecthelion",
+   "uk": "Збільшення міцності фортеці та стін на 65%\nПотрібне для покращення «Вежа Ектеліона»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressIvoryTower",
+   "en": "Provides Palantir Vision Power and allows recruitment of Fountain Guard\nIncreases Fortress vision range",
+   "uk": "Дає силу «Видіння палантира» й дозволяє вербувати Вартових Джерела\nЗбільшує дальність огляду фортеці",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackIvoryTower",
+   "en": "Requires the Númenórean Stonework upgrade\nProvides Palantir Vision Power and Allows the recruitment of Fountain Guards\nIncreases Fortress vision range",
+   "uk": "Потребує покращення «Нуменорська кладка»\nДає здібність «Видіння палантира» й дозволяє наймати вартових фонтану\nЗбільшує радіус видимості фортеці",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenTrebuchetExpansion",
+   "en": "Trebuchet Expansion (&R)",
+   "uk": "Прибудувати требушет (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "Object:TrebuchetExpansion",
+   "en": "Trebuchet Expansion",
+   "uk": "Прибудувати требушет",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenTrebuchetExpansion",
+   "en": "Long range defensive weapon\nBenefits from the Flaming Munitions upgrade",
+   "uk": "Далекобійна захисна зброя\nУдосконалюється з проведенням досліджень вогняних боєприпасів",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenSolemnStatueExpansion",
+   "en": "Fountain Guards will defend the statue and attack nearby enemies",
+   "uk": "Вартові фонтану захищатимуть статую та атакуватимуть ворогів",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenSolemnStatueExpansion",
+   "en": "Solemn Statue Expansion (&T)",
+   "uk": "Прибудувати величну статую (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorSolemnStatue",
+   "en": "Solemn Statue Expansion",
+   "uk": "Прибудувати величну статую",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorFountainGuard",
+   "en": "Fountain Guard",
+   "uk": "Вартові Джерела",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorFountainGuard",
+   "en": "Fountain Guard",
+   "uk": "Вартові Джерела",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleFountainGuardLineToSpearWallFormation",
+   "en": "Fountain Guards form a Spear Wall\nThey gain +40% armour, immunity to knockback, fear, terror and all debuffs at the cost of -33% speed",
+   "uk": "Вартові Джерела вишиковуються в стіну списів\nОтримують +40% броні, імунітет до відкидання, страху, жаху й усіх ослаблень, але втрачають 33% швидкості",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:UndyingHopeLeadership",
+   "en": "Undying Hope",
+   "uk": "Надія, що живе",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipUndyingHopeLeadership",
+   "en": "Modifier Type: Spell\nFountain Guards gain +10% armour for every nearby battalion of Minas Tirith, up to +50% armour\n\nWhen a Fountain Guard dies, nearby allies are healed by small amount\nPassive ability",
+   "uk": "Тип ефекту: Заклинання\nВартові Джерела отримують бонус +10% броні за кожен загін Мінас-Тіріта поблизу, до +50% броні\n\nКоли гине Вартовий Джерела, союзники поблизу трохи зцілюються\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:FaithfulGuardianSlayer",
+   "en": "Expel (&T)",
+   "uk": "Вигнання (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipFaithfulGuardianSlayer",
+   "en": "Requires Level 3\nFountain Guards deal +33% damage and knockback enemy units for 30 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\nНа 30 сек. Вартові Джерела отримують бонус +33% до пошкоджень і відкидають ворожі загони\nКлікніть, щоб активувати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:FountainGuardTwo",
+   "en": "Ardent Defenders (&C)",
+   "uk": "Палкі захисники (&C)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipFountainGuardTwo",
+   "en": "Requires Level 7\nThe Fountain Guards are surrounded by an aura that weakens enemies and enforces allies for 30 seconds\nEnemy units suffer -25% damage and armour\nAllied structures gain +100% armour\nAllied heroes gain +50% faster power recharge times\nNearby friendly battalions are replenished over time\nLeft click to activate",
+   "uk": "Необхідно: Рівень 7\nНа 30 сек. Вартових Джерела оточує аура, що послаблює ворогів і посилює союзників\nВорожі загони отримують штраф -25% пошкоджень і броні\nСоюзні споруди отримують бонус +100% броні\nСоюзні герої на 50% швидше відновлюють здібності\nДружні загони поблизу поступово поновлюють полеглих\nКлікніть, щоб активувати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenFarmGranary",
+   "en": "Build Granary (&W)",
+   "uk": "Зерносховище (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenFarmGranary",
+   "en": "Provides stores as a resource based on available terrain\nReduced cost of cavalry\nIncreases command point limit by 50",
+   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nЗнижує вартість кавалерії\nЗбільшує ліміт очок командування на 50 од.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorGranary",
+   "en": "Granary",
+   "uk": "Зерносховище",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDescriptionMenFarm",
+   "en": "Generates resources based on available terrain\nPasture Bonus - Reduced cost of cavalry\n2 Farms: 5%\n3 Farms: 10%\n4 Farms: 15%\n5 Farms: 20%",
+   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nЗменшує вартість кавалерії\n2 Ферми: 5%\n3 Ферми: 10%\n4 Ферми: 15%\n5 Ферми: 20%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenBlacksmith",
+   "en": "Build Blacksmith (&R)",
+   "uk": "Ковальня (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenBlacksmith",
+   "en": "Provides worked metals as a resource based on available terrain\nResearches weapons and armour upgrades\nReduces cost of upgrades\nIncreases command point limit by 50",
+   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nПокращення зброї та обладунків\nЗнижує вартість покращень\nЗбільшує ліміт очок командування на 50 од.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorBlackSmith",
+   "en": "Blacksmith",
+   "uk": "Ковальня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorBlacksmithDescription",
+   "en": "Researches weapons and armour upgrades\nProvides worked metals as a resource based on available terrain\nSteel Bonus - Reduced cost of upgrades\n2 Blacksmiths: 5%\n3 Blacksmiths: 10%\n4 Blacksmiths: 15%\n5 Blacksmiths: 20%\n6+ Blacksmiths: 25%",
+   "uk": "Дослідження покращень зброї та броні\nВидобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nЗнижує вартість покращень\n2 Ковальні: 5%\n3 Ковальні: 10%\n4 Ковальні: 15%\n5 Ковалень: 20%\n6 і більше: 25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyGondorBasicTraining",
+   "en": "Research Banners of the White Tree (&W)",
+   "uk": "Прапори Білого Дерева (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorBasicTraining",
+   "en": "Allows battalions to purchase the Banners of the White Tree upgrade\nIncreases a battalion to Level 2",
+   "uk": "Дає змогу кожному загону придбати прапори Білого Дерева\nПідвищує рівень загону до 2",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyGondorForgedBlades",
+   "en": "Research Tempered Blades (&E)",
+   "uk": "Загартовані клинки (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorForgedBlades",
+   "en": "Allows battalions to purchase the Tempered Blades upgrade\nWhen equipped, increases the damage done by melee weapons\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу кожному загону придбати це покращення\nПісля оснащення збільшує пошкодження в ближньому бою\nПісля дослідження миттєво покращує зброю всіх вартових навколо будівель",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackLevel2BlacksmithForgedBlades",
+   "en": "Requires Level 2 Blacksmith",
+   "uk": "Необхідно: Ковальня 2 рівня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyGondorHeavyArmor",
+   "en": "Research Steel Cuirasses (&R)",
+   "uk": "Сталеві обладунки (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorHeavyArmor",
+   "en": "Allows battalions to purchase the Steel Cuirasses upgrade\nWhen equipped, significantly reduces the amount of damage taken\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу придбати це покращення для окремих загонів\nПісля оснащення значно зменшує отримувані пошкодження\nПісля дослідження миттєво покращує обладунки всіх патрулів навколо будівель",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenBarracks",
+   "en": "Trains the melee infantry of Gondor",
+   "uk": "Тренування піхоти Ґондору",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorBarracksDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: Швидкість тренування +10%\nРівень 3: Швидкість тренування +25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorArcheryRangeDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: Швидкість тренування +10%\nРівень 3: Швидкість тренування +25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorStablesDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: Швидкість тренування +10%\nРівень 3: Швидкість тренування +25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorWorkshopDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: Швидкість тренування +10%\nРівень 3: Швидкість тренування +25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorBarracksLevel2Upgrade",
+   "en": "Allows training of Soldiers and Spearmen of Minas Tirith\n+10% faster build speed",
+   "uk": "Дозволяє тренувати воїнів і списоносців Мінас-Тіріта\n+10% до швидкості тренування",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorBarracksLevel3Upgrade",
+   "en": "Adds defensive arrow tower\n+25% faster build speed",
+   "uk": "Додає захисну вежу\n+25% до швидкості тренування",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorLamedonFighterHorde",
+   "en": "Lamedon Clansmen (&W)",
+   "uk": "Мечники Ламедона (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorLamedonFighter",
+   "en": "Lamedon Clansmen",
+   "uk": "Мечники Ламедона",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorLamedonFighterHorde",
+   "en": "Strong vs. Pikemen\n\nHailing from the forested highlands of Lamedon, these men have long defended their lands from Southron incursions.",
+   "uk": "Ефективні проти пікінерів\n\nВихідці з лісистого високогір'я Ламедона, ці люди тривалий час захищали свої землі від набігів людей з півдня.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorForgedBlades",
+   "en": "Research upgrade at Blacksmith to enable this equipment\nWhen equipped, increases the damage done by melee weapons",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення збільшує пошкодження в ближньому бою",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorBasicTraining",
+   "en": "Research upgrade at Blacksmith to enable this equipment\nWhen equipped, increases this battalion to Level 2",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorLinhirPikeHorde",
+   "en": "Linhir Spearmen (&E)",
+   "uk": "Списоносці Лінхіра (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorLinhirPike",
+   "en": "Linhir Spearmen",
+   "uk": "Списоносці Лінхіра",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorLinhirPikeHorde",
+   "en": "Strong vs. Cavalry and Heroes\nAble to switch formation for improved defensive capabilities\n\nDuring the last days of the War of the Ring, the Men of Linhir stood valiantly against a combined assault of Corsairs and Haradrim.",
+   "uk": "Ефективні проти кавалерії та героїв\nЗдатні змінювати стрій для підвищення оборони\n\nУ останні дні Війни Персня люди Лінхіра хоробро билися проти спільного нападу піратів та харадримів.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorLinhirPike",
+   "en": "Linhir Spearman",
+   "uk": "Списоносці Лінхіра",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructLossarnachAxeMenHorde",
+   "en": "Lossarnach Axemen (&R)",
+   "uk": "Сокироносці Лоссарнаха (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeLossarnachAxeMen",
+   "en": "Lossarnach Axemen",
+   "uk": "Сокироносці Лоссарнаха",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildLossarnachAxeMenHorde",
+   "en": "Requires Forlong\nStrong vs. Pikemen and Buildings\n\nThe lands of Lossarnach were renowned for their natural beauty, and its soldiers for their ferocity and loyalty to their Steward.",
+   "uk": "Необхідно: Форлонґ\nЕфективні проти пікінерів та будівель\n\nЗемлі Лоссарнаха славилися своєю природною красою, а його воїни — лютістю та вірністю своєму наміснику.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:LossarnachAxeMan",
+   "en": "Lossarnach Axeman",
+   "uk": "Сокироносець Лоссарнаха",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorFighterHorde",
+   "en": "Soldiers of Minas Tirith (&T)",
+   "uk": "Солдати Мінас-Тіріта (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorSoldier",
+   "en": "Soldiers of Minas Tirith",
+   "uk": "Солдати Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorFighterHorde",
+   "en": "Requires Level 2 Barracks\nStrong vs. Pikemen\nAble to switch formation for improved defensive capabilities\n\nEven during its decline at the end of the Third Age, Minas Tirith maintained a sizeable garrison of men-at-arms.",
+   "uk": "Необхідно: Казарми 2 рівня\nЕфективні проти пікінерів\nЗдатні змінювати стрій для підвищення оборони\n\nНавіть під час занепаду наприкінці Третьої Епохи Мінас-Тіріт утримував чисельний гарнізон воїнів.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorFighter",
+   "en": "Soldier of Minas Tirith",
+   "uk": "Солдат Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorHeavyArmor",
+   "en": "Research upgrade at Blacksmith to enable this equipment\nWhen equipped, significantly reduces the amount of damage taken",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення значно зменшує отримувані пошкодження",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorSpearmenHorde",
+   "en": "Spearmen of Minas Tirith (&S)",
+   "uk": "Списоносці Мінас-Тіріта (&S)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorSpearmen",
+   "en": "Spearmen of Minas Tirith",
+   "uk": "Списоносці Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorSpearmenHorde",
+   "en": "Requires Level 2 Barracks\nStrong vs. Cavalry and Heroes\nAble to switch formation for improved defensive capabilities\n\nMaintaining a large regiment of spearmen has proved invaluable during Anórien's wars against the equestrian Haradrim.",
+   "uk": "Необхідно: Казарми 2 рівня\nЕфективні проти кавалерії та героїв\nЗдатні змінювати стрій для підвищення оборони\n\nМогутній полк пікінерів став вирішальною силою у війні Анорієна проти вершників харадримів.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorSpearmen",
+   "en": "Spearman of Minas Tirith",
+   "uk": "Списоносець Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMenArcheryRange",
+   "en": "Trains and upgrades Gondor's Archers",
+   "uk": "Дозволяє тренувати та покращувати лучників Ґондору",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorArcherRange",
+   "en": "Archery Range",
+   "uk": "Стрільбище",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyGondorFireArrows",
+   "en": "Research Fire Arrows (&T)",
+   "uk": "Вогняні стріли (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorFireArrows",
+   "en": "Allows battalions to purchase the Fire Arrows upgrade\nWhen equipped, significantly increases the damage\n\nAllows Ithilien Rangers to purchase the Bodkin Arrows upgrade\nWhen equipped, reduces enemy armour against pierce by 25% when hit\n\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу кожному загону придбати покращення «Вогняні стріли»\nПісля оснащення значно збільшує пошкодження стріл\n\nДозволяє слідопитам Ітілієну купувати покращення Загострені стріли\nЗменшує броню ворогів проти колючих пошкоджень на 25% при влучанні\n\nПісля дослідження миттєво покращує стріли всіх патрулів навколо будівель",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorFireArrowsTechnology",
+   "en": "Requires Level 3 Archery Range",
+   "uk": "Необхідно: Стрільбище 3 рівня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorArcheryRangeLevel2Upgrade",
+   "en": "Allows training of Archers of Minas Tirith\n+10% faster build speed",
+   "uk": "Дозволяє тренувати лучників Мінас-Тіріта\n+10% до швидкості тренування",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorArcheryRangeLevel3Upgrade",
+   "en": "Allows training of Ithilien Rangers\nAllows purchase of the Fire Arrow Upgrade\n+25% faster build speed\nAdds defensive arrow tower",
+   "uk": "Дозволяє тренувати слідопитів Ітілієну\nРозблоковує доступ до дослідження Вогняних стріл\n+25% до швидкості тренування\nДодає захисну вежу",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorBlackrootArcherHorde",
+   "en": "Blackroot Vale Archers (&W)",
+   "uk": "Лучники Долини Чорнокореня (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorBlackrootArcher",
+   "en": "Blackroot Vale Archers",
+   "uk": "Лучники Долини Чорнокореня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorBlackrootArcherHorde",
+   "en": "Strong vs. Infantry and Monsters\n\nThe inhabitants of the Blackroot Vale were known in Gondor for their archery skills, and their lord Duinhir took five-hundred bowmen to the Battle of the Pelennor Fields.",
+   "uk": "Ефективні проти піхоти та істот\n\nЖителі Долини Чорнокореня славилися в усьому Ґондорі як неперевершені стрільці. Їхній лорд Дуїнхір привів 500 вірних лучників на Битву на Пеленнорських полях, аби виконати свій обов'язок перед троном.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorBlackrootArcher",
+   "en": "Blackroot Vale Archer",
+   "uk": "Лучник Долини Чорнокореня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorFireArrows",
+   "en": "Upgrades this battalion with Fire Arrows\nSignificantly increases the damage done by arrows",
+   "uk": "Оснащує цей загін вогняними стрілами\nСуттєво збільшує пошкодження від стріл",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorFireArrows",
+   "en": "Research upgrade at Archery Range to enable this equipment\nWhen equipped, significantly increases the damage done by arrows",
+   "uk": "Придбайте покращення в «Стрільбищі», щоб відкрити це спорядження\nПісля оснащення значно збільшує пошкодження стріл",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorArcherHorde",
+   "en": "Archers of Minas Tirith (&E)",
+   "uk": "Лучники Мінас-Тіріта (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorArcher",
+   "en": "Archers of Minas Tirith",
+   "uk": "Лучники Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorArcherHorde",
+   "en": "Requires Level 2 Archery Range\nStrong vs. Infantry and Monsters\nAble to switch formation for improved offensive capabilities\n\nWielding great bows of heartwood, Anórien archers played a vital role in the defense of the White City.",
+   "uk": "Необхідно: Стрільбище 2 рівня\nЕфективні проти піхоти та істот\nЗдатні змінювати стрій для підвищення ефективності атаки\n\nВолодіючи величними луками з серцевини дерев, лучники Анорієну відіграли вирішальну роль у обороні Білого Міста.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorArcher",
+   "en": "Archer of Minas Tirith",
+   "uk": "Лучник Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorRangerHorde",
+   "en": "Requires Level 3 Archery Range and Faramir\nStrong vs. Infantry and Monsters\nStealth near trees\nCan fire Longshot arrow volleys\n\nThe Rangers are the descendants of the people who once dwelt in Ithilien, before it fell from Gondor's control.",
+   "uk": "Необхідно: Стрільбище 3 рівня й завербований Фарамір\nЕфективні проти піхоти та істот\nНевидимі поблизу дерев\nМожуть обстрілювати ворогів залпами стріл\n\nСлідопити є нащадками людей, що колись мешкали в Ітілієні, перш ніж той відійшов з-під контролю Ґондору.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorRanger",
+   "en": "Ithilien Ranger",
+   "uk": "Слідопит Ітілієну",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorRanger",
+   "en": "Ithilien Rangers",
+   "uk": "Слідопити Ітілієну",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleIthilienWeapons",
+   "en": "Allows Rangers to switch between bow and sword\nGrants +50% armour when using swords\nLeft click to toggle",
+   "uk": "Слідопити перемикаються між луком і мечем\nЗ мечами отримують бонус +50% броні\nКлікніть, щоб змінити зброю",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:MenLongShotAbility",
+   "en": "Longshot (&T)",
+   "uk": "Далекий постріл (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMenLongShotAbility",
+   "en": "Requires Level 3\nThe rangers bombard anywhere within a great radius with a volley of arrows\nLeft click icon then left click on target area",
+   "uk": "Необхідно: Рівень 3\nСлідопити накривають залпом стріл будь-яку ділянку у великому радіусі\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:BodkinArrowUpgrade",
+   "en": "Bodkin Arrows (&C)",
+   "uk": "Бронебійні стріли (&C)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorBodkinArrows",
+   "en": "Upgrades this battalion with Bodkin Arrows\nReduces enemy armour against pierce by 25% when hit\nDoes not stack",
+   "uk": "Оснащує цей загін бронебійними стрілами\nВлучання зменшує броню ворога проти колючих атак на 25%\nНе накопичується",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenStoneMaker",
+   "en": "Build Stoneworker (&F)",
+   "uk": "Каменярня (&F)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenStoneMaker",
+   "en": "Strengthens nearby structures\nReduces cost of buildings\nGenerates a small amount of resources\nIncreases command point limit by 10\nLimited to 5",
+   "uk": "Зміцнює найближчі споруди\nЗнижує вартість будівель\nПеріодично виробляє трохи ресурсів\nЗбільшує ліміт очок командування на 10 од.\nМаксимум 5 одночасно",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorStoneMaker",
+   "en": "Stoneworker",
+   "uk": "Каменярня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorStoneworkerDescription",
+   "en": "Generates a small amount of resources\nReduces cost of buildings\n1 Stoneworker: 5%\n2 Stoneworkers: 10\n3 Stoneworkers: 15\n4 Stoneworkers: 20\n5 Stoneworkers: 25%",
+   "uk": "Періодично виробляє трохи ресурсів\nЗнижує вартість будівель\n1 Каменярня: 5%\n2 Каменярні: 10%\n3 Каменярні: 15%\n4 Каменярні: 20%\n5 Каменярень: 25%",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:StoneWorkerLeadership",
+   "en": "Building Inspections",
+   "uk": "Огляд будівель",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipStoneWorkerLeadership",
+   "en": "Modifier Type: Leadership\nNearby Structures gain +30% armour\nPassive ability\nMust maintain Stoneworker for upgrade",
+   "uk": "Тип ефекту: Лідерство\nСпоруди поблизу отримують бонус +30% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\nЩоб покращення діяло, каменярня має стояти",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenMarketPlace",
+   "en": "Build Marketplace (&M)",
+   "uk": "Ринок (&M)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenMarketPlace",
+   "en": "Marketplace creates economy upgrades\nLimited to 1",
+   "uk": "Ринок дозволяє робити економічні покращення\nМаксимум 1 одночасно",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorMarket",
+   "en": "Marketplace",
+   "uk": "Ринок",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorMarketPlaceDescription",
+   "en": "Must keep in play to maintain Grand Harvest and Siege Materials upgrades",
+   "uk": "Якщо ринок буде зруйновано покращення «Великий врожай» та «Матеріали для облоги» НЕ будуть працювати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGrandHarvestUpgrade",
+   "en": "Grand Harvest (&W)",
+   "uk": "Великий врожай (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGrandHarvestUpgrade",
+   "en": "+12% resources from farms\nPlayer must maintain a Marketplace to benefit from this upgrade",
+   "uk": "+12% до видобутку ресурсів у зерносховищах\nЩоб отримувати бонус, ринок має стояти",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSiegeMaterialsUpgrade",
+   "en": "Siege Materials (&E)",
+   "uk": "Матеріали для облоги (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildSiegeMaterialsUpgrade",
+   "en": "Destroyed structures refund 50% of cost\nPlayer must maintain a Marketplace to benefit from this upgrade",
+   "uk": "За зруйновані споруди відшкодовується 50% вартості\nЩоб скористатися перевагами цього покращення, гравець мусить мати Ринок",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMonumenttoElendil",
+   "en": "Build Monument to Elendil (&U)",
+   "uk": "Статуя Еленділа (&U)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:MonumenttoElendilBuildTooltip",
+   "en": "Provides a leadership bonus to nearby units\nHeals nearby allies and replenishes fallen units\nDetects stealth\n\nThe High King of Gondor and Arnor was ever remembered in the South-kingdom, even in its days of waning.",
+   "uk": "Надає бонус лідерства найближчим союзникам\nВідновлює здоров'я та чисельність одиниць в загонах, що перебувають поблизу\nВиявляє невидимі загони\n\nВеликого короля Ґондору та Арнору завжди пам'ятали у Південному королівстві, навіть у часи його занепаду.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:MonumenttoElendilDescription",
+   "en": "Modifier Type: Leadership\nAllies near the Statue gain +25% damage, +25% armour, earn experience 33% faster, and become immune to fear and terror\nReplenishes health and units in nearby battalions",
+   "uk": "Тип ефекту: Лідерство\nСоюзники поблизу статуї отримують бонус +25% до пошкоджень та броні, на 33% швидше набирають досвід, та отримують імунітет до страху й жаху\nВідновлює здоров'я та чисельність найближчих загонів",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:MonumenttoElendil",
+   "en": "Monument to Elendil",
+   "uk": "Статуя Еленділа",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorBattleTowerDescription",
+   "en": "Defensive tower that fires arrows at nearby enemies",
+   "uk": "Захисна споруда, що атакує ворогів стрілами",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorBattleTowerGarrison",
+   "en": "Anórien Sentry (&W)",
+   "uk": "Анорієнські вартові (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMenWorkshop",
+   "en": "Build Siege Works (&N)",
+   "uk": "Майстерня (&N)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenWorkshop",
+   "en": "Constructs and upgrades Trebuchets\nAt rank 2, repairs nearby siege engines",
+   "uk": "Будівництво та покращення облогової зброї\nНа 2 рівні лагодить облогові машини поблизу",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorWorkshop",
+   "en": "Siege Works",
+   "uk": "Майстерня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackLevel2Workshop",
+   "en": "Requires Level 2 Siege Works",
+   "uk": "Необхідно: Облогова майстерня 2 рівня",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorWorkshop2Upgrade",
+   "en": "Upgrade Siege Works to Level 2 (&A)",
+   "uk": "Покращити майстерню до 2-го рівня (&A)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorWorkshopLevel2Upgrade",
+   "en": "Allows research of the Fire Stones upgrade\nHeals nearby damaged siege machines\n+10% faster build speed",
+   "uk": "Дозволяє досліджувати Вогняне каміння\nЛагодить пошкоджені облогові машини поблизу\n+10% до швидкості тренування",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorTrebuchet",
+   "en": "Trebuchet",
+   "uk": "Требушет",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "TOOLTIP:LackGondorFireStones",
+   "en": "Research Upgrade at Siege Works to enable this equipment\nWhen equipped, significantly increases the Trebuchet's damage",
+   "uk": "Придбайте покращення в «Облоговій майстерні», щоб відкрити це спорядження\nПісля оснащення значно збільшує пошкодження требушета",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorWorkshopLevel3Upgrade",
+   "en": "Upgrade Siege Works to Level 3 (&A)",
+   "uk": "Покращити майстерню до 3-го рівня (&A)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorWorkshopLevel3Upgrade",
+   "en": "+25% faster build speed\nIncreased healing to nearby damaged siege machines\nAdds defensive arrow tower",
+   "uk": "+25% до швидкості тренування\nШвидше лагодить облогові машини поблизу\nДодає захисну вежу",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMenStable",
+   "en": "Trains Gondor's cavalry",
+   "uk": "Дозволяє тренувати кавалерію Ґондору",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorStable",
+   "en": "Stables",
+   "uk": "Конюшні",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorStableLevel2Upgrade",
+   "en": "Allows training of Knights of Minas Tirith\n+10% faster build speed",
+   "uk": "Дозволяє тренувати лицарів Мінас-Тіріта\n+10% до швидкості тренування",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorStableLevel3Upgrade",
+   "en": "+25% faster build speed\nAdds defensive arrow tower",
+   "uk": "Рівень 3: +25% до швидкості тренування\nДодає захисну вежу",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorPinnathGelinHorde",
+   "en": "Pinnath Gelin Riders (&W)",
+   "uk": "Вершники Піннат-Ґеліна (&W)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorPinnathGelin",
+   "en": "Pinnath Gelin Riders",
+   "uk": "Вершники Піннат-Ґеліна",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorPinnathGelinHorde",
+   "en": "Strong vs. Swordsmen and Archers\n\nAs Pinnath Gelin was a loyal province of Gondor, Hirluin marched some three-hundred well-armed soldiers to the aid of Minas Tirith during the Battle of the Pelennor Fields.",
+   "uk": "Ефективні проти мечників і лучників\n\nЯк вірна провінція Ґондору, лорд Гірлуїн із Піннат-Ґеліна привів 300 відбірних воїнів на допомогу Мінас-Тіріту в час Битви на Пеленнорських полях.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorPinnathGelin",
+   "en": "Pinnath Gelin Rider",
+   "uk": "Вершник Піннат-Ґеліна",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGondorLancerHorde",
+   "en": "Knights of Minas Tirith (&E)",
+   "uk": "Лицарі Мінас-Тіріта (&E)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:HordeGondorKnight",
+   "en": "Knights of Minas Tirith",
+   "uk": "Лицарі Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGondorLancerHorde",
+   "en": "Requires Level 2 Stables\nStrong vs. Swordsmen and Archers\nAble to switch formation for improved offensive capabilities\n\nMinas Tirith maintained a small, elite cavalry division for the purpose of sorties and harassing the Enemy.",
+   "uk": "Необхідно: Конюшні 2 рівня\nЕфективні проти мечників і лучників\nЗдатні змінювати стрій для підвищення ефективності атаки\n\nМінас-Тіріт утримував невеликий елітний підрозділ кінноти для здійснення вилазок та виснаження ворога.",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorKnights",
+   "en": "Knight of Minas Tirith",
+   "uk": "Лицар Мінас-Тіріта",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorHeal",
+   "en": "Skilled Healers",
+   "uk": "Зцілення",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHeal",
+   "en": "Partially heals units and replaces one dead man per battalion\nLeft click icon then left click on target units",
+   "uk": "Зцілює загони й повертає по одному полеглому в кожен загін\nКлікніть на іконку, потім оберіть загони",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorRebuild",
+   "en": "Restoration",
+   "uk": "Ремонт",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipRallyingCallGondor",
+   "en": "Modifier Type: Buff\nTargeted allies gain +25% damage and +25% armour for 60 seconds\nLeft click icon then left click on target units",
+   "uk": "Тип ефекту: Посилення\nОбрані союзники отримують бонус +25% до пошкоджень та броні на 60 сек.\nКлікніть на іконку, потім оберіть загони",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:RallyingCallGondor",
+   "en": "Captain's Horn",
+   "uk": "Ріг капітана",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:LoneTowerGondor",
+   "en": "Lands Kept Safe",
+   "uk": "Землі під захистом",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipLoneTowerGondor",
+   "en": "Summons a defensive tower garrisoned with archers\nArchers receive fire arrows once the upgrade is bought at the archery range\n\nAll nearby allied units gain +25% armour\nLeft click icon then left click on pathable location",
+   "uk": "Прикликати оборонну вежу з лучниками всередині\nЛучники отримують вогняні стріли, щойно на стрільбищі придбано це покращення\n\nУсі союзні загони поблизу отримують бонус +25% броні\nКлікніть на іконку, потім оберіть ділянку для вежі",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:IthilienGarden",
+   "en": "Garden of Ithilien",
+   "uk": "Сад Ітілієну",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipIthilienGarden",
+   "en": "Summons a lush garden onto the battlefield for 5 minutes\nModifier Type: Buff\nAll allied units gain +50% damage and become immune to fear and terror\nThe Garden is inhabited by a number of Ithilien Rangers\nLeft click icon then left click on target area",
+   "uk": "Прикликати на поле бою пишний сад на 5 хв.\nТип ефекту: Посилення\nУсі союзні загони отримують бонус +50% до пошкоджень і імунітет до страху та жаху\nУ саду знаходяться кілька ітілієнських розвідників\nКлікніть на іконку, потім оберіть ділянку для саду",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SummonSpawnTrebuchet",
+   "en": "Númenórean Engineering",
+   "uk": "Нуменорська інженерія",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSummonSpawnTrebuchet",
+   "en": "Summons a stationary trebuchet onto the battlefield\nLeft click on icon then left click on target area",
+   "uk": "Прикликати на поле бою требушет\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SwornAllegiance",
+   "en": "Sworn Allegiance",
+   "uk": "Присяга на вірність",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSwornAllegiance",
+   "en": "All Gondor Barracks, Archery Range, Stables and Dol Amroth Citadels have decreased recruitment time of Fiefdom troops by 33%\nThe troops come equipped with Armaments of the White City\nEffect lasts for 60 seconds\nDoes not affect Swan Knights\nLeft click to activate",
+   "uk": "У всіх казармах, на стрільбищах, у конюшнях Ґондору й цитаделях Дол-Амрота війська тренуються на 33% швидше\nВійська отримують Озброєння Білого Міста\nЕфект триває 60 сек.\nНе діє на Лицарів Лебедя\nКлікніть, щоб активувати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SummonRohanAllies",
+   "en": "The Oath of Eorl",
+   "uk": "Клятва Еорла",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSummonRohanAllies",
+   "en": "Summons three Battalions of Rohirrim to Gondor's aid\nLeft click icon then left click on pathable location",
+   "uk": "Прикликати 3 загони Рогіримів на допомогу Ґондору\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:CloudBreak",
+   "en": "Western Winds",
+   "uk": "Західні вітри",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCloudBreakGondor",
+   "en": "Cancels Freezing Rain, Blessing of Ulmo, Lights Go Out, White Winter and Darkness\nStuns enemy units for 15 seconds\nGrants +33% speed bonus to allied units across the map for 15 seconds\nLeft click to activate",
+   "uk": "Скасовує ефекти погоди: «Крижаний дощ», «Благословення Улмо», «Згасання світла», «Білу зиму» й «Пітьму»\nПриголомшує ворожі загони на 15 сек.\nСоюзні загони по всій мапі отримують бонус +33% швидкості на 15 сек.\nКлікніть, щоб активувати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SummonDolAmrothAllies",
+   "en": "Dol Amroth Citadel",
+   "uk": "Цитадель Дол-Амрота",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSummonDolAmrothAllies",
+   "en": "Summons a Dol Amroth Citadel\nLimited to 2\nRecruits Prince Imrahil, Men-at-Arms, and Swan Knights\nLeft click on icon then left click on target area",
+   "uk": "Прикликати цитадель Дол-Амрота\nМаксимум 2 одночасно\nДає змогу наймати принца Імрагіла, латників і Лицарів Лебедя\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SummonEagleAlliesGondor",
+   "en": "The Messengers of Manwë",
+   "uk": "Посланці Манве",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSummonEagleAlliesGondor",
+   "en": "Summons Gwaihir the Windlord and 3 eagles.\nLeft click on icon then left click on target area",
+   "uk": "Прикликати Ґвайгіра, Володаря Вітрів, і 3 орлів.\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:SummonElessar",
+   "en": "The Return of the King",
+   "uk": "Повернення короля",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSummonElessar",
+   "en": "Summons King Elessar accompanied by his Royal Guards\nHis guards are temporary, but the King lasts until killed\nModifier Type: Buff\nNearby units gain immunity to fear and terror\nLeft click on icon then left click on target area",
+   "uk": "Прикликати короля Елессара разом з його королівською вартою\nВарта зникає з часом, але король лишається, доки його не вб'ють\nТип ефекту: Посилення\nЗагони поблизу отримують імунітет до страху та жаху\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:RohanPippinRecruit",
+   "en": "Recruit a foolhardy Hobbit\nScout, supports heroes\n\nRecruit time: 15s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'You need people of intelligence on this sort of mission... quest... thing!'",
+   "uk": "Завербувати хороброго гобіта\nЕфективний у розвідці, підтримує війська та героїв\n\nЧас вербування: 15 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% здоров'я та пошкоджень\nРівні 6-9: +4% здоров'я та пошкоджень\nРівень 10: +3% здоров'я та пошкоджень\n\n«Для такого завдання… чи пригоди… чи як там її назвати, потрібні розумні голови!»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:RohanPippinRevive",
+   "en": "Revive the fallen Hero, Pippin",
+   "uk": "Відродити полеглого в бою Піпіна",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorForlongRecruit",
+   "en": "Recruit the Lord of Lossarnach\nBrawler, supports Fiefdom troops\n\nRecruit time: 40s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'True heart, true friend! Forlong!'",
+   "uk": "Завербувати воєначальника Лоссарнаха\nБоєць ближнього бою, посилення ленів\n\nЧас вербування: 40 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% до здоров'я та пошкоджень\nРівні 6-9: +4% до здоров'я та пошкоджень\nРівень 10: +3% до здоров'я та пошкоджень\n\n«Вірне серце, вірний друг! Форлонґ!»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorForlongRevive",
+   "en": "Revive the fallen Hero, Forlong",
+   "uk": "Відродити полеглого в бою Форлонґа",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorBeregondRecruit",
+   "en": "Recruit the Guard of the Citadel Beregond\nBase defence, supports heroes, versatile\n\nRecruit time: 50s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'I am no captain. Neither office nor rank nor lordship have I, being but a plain man of arms of the Third Company of the Citadel.'",
+   "uk": "Завербувати вартового Цитаделі, Береґонда\nОборона фортеці, підтримка героїв, універсальний\n\nЧас вербування: 50 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% до здоров'я та пошкоджень\nРівні 6-9: +4% до здоров'я та пошкоджень\nРівень 10: +3% до здоров'я та пошкоджень\n\n«Я не капітан. Я не маю ні посади, ні звання, ні титулу, бо я лише звичайний воїн Третьої роти Цитаделі».",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorBeregondRevive",
+   "en": "Revive the fallen Hero, Beregond",
+   "uk": "Відродити полеглого в бою Береґонда",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleIthilienWeapons",
+   "en": "Toggle Weapon (&R)",
+   "uk": "Змінити зброю (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorImrahilRecruit",
+   "en": "Recruit the Prince of Dol Amroth, Imrahil.\nSupports Fiefdom troops, supports cavalry\n\nRecruit time: 50s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'For a while I stand in the place of the Steward of Gondor, and it is mine to think first of its people.'",
+   "uk": "Завербувати принца Дол-Амрота Імраїля.\nПосилює війська ленів, підтримує кавалерію\n\nЧас вербування: 50 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% до здоров'я та пошкоджень\nРівні 6-9: +4% до здоров'я та пошкоджень\nРівень 10: +3% до здоров'я та пошкоджень\n\n«Поки що я заступаю місце намісника Ґондору, і мій обов'язок — насамперед дбати про його народ.»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorImrahilRevive",
+   "en": "Revive the fallen Hero, Imrahil",
+   "uk": "Відродити полеглого в бою Імраїля",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorDenethorRecruit",
+   "en": "Recruit the Steward of Gondor\nTroop support, crowd control, summons reinforcements\n\nRecruit time: 50s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'And I shall not forget it. Nor fail to reward that which is given. Fealty with love, valor with honor, disloyalty with vengeance.'",
+   "uk": "Завербувати намісника Ґондору\nПосилення військ, контроль натовпу, виклик підкріплення\n\nЧас вербування: 50 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% до здоров'я та пошкоджень\nРівні 6-9: +4% до здоров'я та пошкоджень\nРівень 10: +3% до здоров'я та пошкоджень\n\n«І я не забуду цього. І не зраджу тому, що дано. Вірність — із любов'ю, хоробрість — з пошаною, зраду — з помстою!»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorDenethorRevive",
+   "en": "Revive the fallen Steward of Gondor",
+   "uk": "Відродити полеглого в бою намісника Ґондору",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "OBJECT:GondorDenethor",
+   "en": "Denethor",
+   "uk": "Денетор",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:DenethorSteward",
+   "en": "Steward of Gondor",
+   "uk": "Намісник Ґондору",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipStewardLvl10",
+   "en": "Denethor is protected by his guards\n\nModifier Type: Leadership\nRank 1: Allied units near Denethor gain +25% armour\nFaramir loses -15% armour and -15% experience gain\nRank 3: Allied units near Denethor gain +25% damage\nGandalf loses -15% armour and -15% experience gain\nRank 6: Allied units near Denethor gain +25% experience gain\nElessar loses -15% armour\nPassive ability",
+   "uk": "Денетор під захистом своїх вартових\n\nТип ефекту: Лідерство\n1 рівень: Союзні загони поряд із Денетором отримують бонус +25% броні\nФарамір втрачає 15% броні й на 15% повільніше набирає досвід\n3 рівень: Союзні загони поряд із Денетором отримують бонус +25% до пошкоджень\nҐендальф втрачає 15% броні й на 15% повільніше набирає досвід\n6 рівень: Союзні загони поряд із Денетором на 25% швидше набирають досвід\nЕлессар (Араґорн) втрачає 15% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:DenethorPalantir",
+   "en": "Stone of Anárion (&R)",
+   "uk": "Камінь Анаріона (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipDenethorPalantir",
+   "en": "Can be cast to reveal shroud for 2 minutes\n\nModifier Type: Active Debuff\nTargeted units, both friend and foe, lose all leadership for 30 seconds\n\nLeft click on icon then left click on target area",
+   "uk": "Можна застосувати, щоб розсіяти туман війни на 2 хв.\n\nТип ефекту: Активне ослаблення\nОбрані загони, і союзні, і ворожі, на 30 сек. втрачають усе лідерство\n\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:DenethorHighAuthority",
+   "en": "High Authority (&T)",
+   "uk": "Високий авторитет (&T)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDenethorHighAuthority",
+   "en": "Requires Level 3\nCommands targeted enemy units to flee in terror\nLeft click on icon then left click on target units",
+   "uk": "Необхідно: Рівень 3\nЗмушує обрані ворожі загони тікати в жаху\nКлікніть на іконку, потім оберіть потрібні загони",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:DenethorSummon",
+   "en": "In Service of the Steward (&C)",
+   "uk": "На службі в намісника (&C)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDenethorSummon",
+   "en": "Requires Level 6\nSummons a temporary battalion of Guards of the Citadel\nAt level 10, also temporarily summons Berethor\nLeft click on icon to activate",
+   "uk": "Необхідно: Рівень 6\nТимчасово прикликає 1 загін Варти Цитаделі\nНа 10 рівні також тимчасово прикликає Беретора\nКлікніть на іконку, щоб активувати",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:DenethorContest",
+   "en": "Contest of Wills (&V)",
+   "uk": "Змагання волі (&V)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDenethorContest",
+   "en": "Requires Level 9\nWhen cast on a friendly hero, increases damage output by +100% at the cost of -50% armour for 15 seconds\nWhen cast on an enemy hero, causes the hero to lose -33% armour and speed for 15 seconds\nLeft click on icon then left click on target hero",
+   "uk": "Необхідно: Рівень 9\nЯкщо застосувати до союзного героя, це на 15 сек. збільшує його пошкодження на 100% ціною штрафу -50% броні\nЯкщо застосувати до ворожого героя, на 15 сек. той втрачає 33% броні й швидкості\nКлікніть на іконку, потім оберіть героя",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GandalfTheWhiteRecruit",
+   "en": "Mithrandir, the White Rider\nSupports friendly troops, grants immunity to debuffs, casts deadly spells on enemy troops\n\nRecruit time: 80s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'I am Gandalf the White. And I come back to you now, at the turn of the tide.'",
+   "uk": "Мітрандір, Білий Вершник\nПосилює дружні війська, дає імунітет до проклять, накладає смертельні закляття на ворожі війська\n\nЧас вербування: 80 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% здоров'я, +5% до пошкоджень\nРівні 6-9: +4% здоров'я, +4% до пошкоджень\nРівень 10: +3% здоров'я, +3% до пошкоджень\n\n«Я Ґендальф Білий. І ось я знову з вами — саме на зламі долі.»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GandalfTheWhiteRevive",
+   "en": "Revive the fallen Hero, Gandalf",
+   "uk": "Відродити полеглого в бою Ґендальфа",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorBoromirRecruit",
+   "en": "Recruit the Captain of the White Tower\nBrawler, frontline support, supports Minas Tirith troops\n\nRecruit time: 60s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'Let the armies of Mordor know this: Never again will the land of my people fall into enemy hands!'",
+   "uk": "Завербувати капітана Білої Вежі\nБоєць ближнього бою, підтримка на передовій, посилює війська Мінас-Тіріта\n\nЧас вербування: 60 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% здоров'я, +5% до пошкоджень\nРівні 6-9: +4% здоров'я, +4% до пошкоджень\nРівень 10: +3% здоров'я, +3% до пошкоджень\n\n«Нехай армії Мордору закарбують собі це: земля мого народу більше ніколи не впаде до рук ворога!»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorBoromirRevive",
+   "en": "Revive the fallen Hero, Boromir",
+   "uk": "Відродити полеглого в бою Боромира",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorFaramirRecruit",
+   "en": "Recruit the Captain of the Ithilien Rangers\nStrong versus monsters, supports Ithilien Rangers and Knights of Minas Tirith, versatile\n\nRecruit time: 60s\nLevels 2-5: +5% Health, +5% Damage\nLevels 6-9: +4% Health, +4% Damage\nLevel 10: +3% Health, +3% Damage\n\n'I do not love the bright sword for its sharpness, nor the arrow for its swiftness, nor the warrior for his glory. I love only that which they defend.'",
+   "uk": "Завербувати капітана слідопитів Ітілієну\nЕфективний проти істот, посилює слідопитів Ітілієну та лицарів Мінас-Тіріта, універсальний\n\nЧас вербування: 60 сек.\n\nКожен рівень підвищує показники\nРівні 2-5: +5% здоров'я, +5% до пошкоджень\nРівні 6-9: +4% здоров'я, +4% до пошкоджень\nРівень 10: +3% здоров'я, +3% до пошкоджень\n\n«Я не люблю гострого меча за його гостроту, ні стріли за її прудкість, ні воїна за його славу. Я люблю лише те, що вони боронять...»",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorFaramirRevive",
+   "en": "Revive the fallen Hero, Faramir",
+   "uk": "Відродити полеглого в бою Фараміра",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
+  }
+ ]
+}

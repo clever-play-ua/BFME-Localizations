@@ -824,7 +824,7 @@
      "type": "Підказка",
      "en": "Provides worked metals as a resource based on available terrain \\n Reduces the cost of Uruks \\n Increases command point limit by 50 \\n Build time: 15s",
      "ru": "Производит ресурсы на доступной местности\\nСнижает стоимость уруков\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nЗнижує вартість уруків\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек.",
+     "uk_ai": "• Видобуває ресурси •\\nЗнижує вартість уруків\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек.",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": "",
@@ -851,7 +851,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\n Steel Bonus - Reduced cost of Uruk-hai \\n 2 Furnaces: 5% \\n 3 Furnaces: 10% \\n 4 Furnaces: 15% \\n 5+ Furnaces: 20%",
      "ru": "Производит ресурсы на доступной местности\\nСнижает стоимость урук-хай\\n2 плавильни: 5%\\n3 плавильни: 10%\\n4 плавильни: 15%\\n5 и более: 20%",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус сталі — знижує вартість урук-хаїв\\n2 Горнила: 5%\\n3 Горнила: 10%\\n4 Горнила: 15%\\n5 і більше: 20%",
+     "uk_ai": "• Видобуває ресурси •\\nБонус сталі — знижує вартість урук-хаїв\\n2 Горнила: 5%\\n3 Горнила: 10%\\n4 Горнила: 15%\\n5 і більше: 20%",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": ""
@@ -1016,7 +1016,7 @@
      "type": "Підказка",
      "en": "Manufactures thick armour and broad shields as a resource based on available terrain\\nResearches weapon and armour upgrades\\n Reduces cost of upgrades \\n Increases command point limit by 50 \\n Build time: 15s",
      "ru": "Производит ресурсы\\nПозволяет исследовать усовершенствования оружия и брони\\nСнижает стоимость улучшений\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nПокращення зброї та обладунків\\nДекілька зброярень знижують вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек.",
+     "uk_ai": "• Видобуває ресурси •\\nПокращення зброї та обладунків\\nДекілька зброярень знижують вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек.",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": "",
@@ -1043,7 +1043,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\n Surplus Bonus - Reduced cost of upgrades \\n 2 Armouries: 5% \\n 3 Armouries: 10% \\n 4 Armouries: 15% \\n 5+ Armouries: 20%",
      "ru": "Производит ресурсы на доступной местности\\nСнижает стоимость улучшений\\n2 оружейни: 5%\\n3 оружейни: 10%\\n4 оружейни: 15%\\n5 и более: 20%",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус запасів — знижує вартість покращень\\n2 Зброярні: 5%\\n3 Зброярні: 10%\\n4 Зброярні: 15%\\n5 і більше: 20%",
+     "uk_ai": "• Видобуває ресурси •\\nБонус запасів — знижує вартість покращень\\n2 Зброярні: 5%\\n3 Зброярні: 10%\\n4 Зброярні: 15%\\n5 і більше: 20%",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": ""
@@ -1655,6 +1655,7 @@
        "uk": "",
        "btn": "Command_ToggleFormationIsengardFighter",
        "btn_en": "Shield Wall Formation (&W)",
+       "btn_ua": "Стрій «Стіна щитів» (&W)",
        "icon": "UCFormation_ShieldWall"
       },
       {
@@ -1739,6 +1740,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeIsengardForgedBlades",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "BIIsenFB",
        "cost": {
         "gold": 300
@@ -1882,6 +1884,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeIsengardFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "BIIsenFireArrow",
        "cost": {
         "gold": 300
@@ -1898,6 +1901,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeIsengardFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "BIIsenFireArrow",
        "cost": {
         "gold": 300
@@ -2075,6 +2079,7 @@
        "див": "Будівлі › Uruk Pit › Fighting Uruk-hai",
        "btn": "Command_PurchaseUpgradeIsengardForgedBlades",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "BIIsenFB",
        "cost": {
         "gold": 300
@@ -2252,6 +2257,7 @@
        "див": "Будівлі › Uruk Pit › Fighting Uruk-hai",
        "btn": "Command_PurchaseUpgradeIsengardForgedBlades",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "BIIsenFB",
        "cost": {
         "gold": 300
@@ -3599,6 +3605,7 @@
        "див": "Будівлі › Uruk Pit › Fighting Uruk-hai",
        "btn": "Command_PurchaseUpgradeIsengardForgedBladesDunland",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "UIdunlandforgedblades",
        "cost": {
         "gold": 300
@@ -3741,6 +3748,7 @@
        "див": "Будівлі › Uruk Pit › Uruk-hai Crossbowmen",
        "btn": "Command_PurchaseUpgradeIsengardFireArrowsDunland",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "UIdunlandfirearrows",
        "cost": {
         "gold": 300
@@ -3753,6 +3761,7 @@
        "див": "Будівлі › Uruk Pit › Uruk-hai Crossbowmen",
        "btn": "Command_PurchaseUpgradeIsengardFireArrowsDunland",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "UIdunlandfirearrows",
        "cost": {
         "gold": 300
@@ -3891,6 +3900,7 @@
        "див": "Будівлі › Uruk Pit › Fighting Uruk-hai",
        "btn": "Command_PurchaseUpgradeIsengardForgedBladesDunland",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "UIdunlandforgedblades",
        "cost": {
         "gold": 300
@@ -4293,6 +4303,7 @@
        "uk": "",
        "btn": "Command_SpecialAbilityWargHowl",
        "btn_en": "Howl (&W)",
+       "btn_ua": "Виття (&W)",
        "icon": "UCWarg_Howl"
       },
       {
@@ -4302,6 +4313,7 @@
        "див": "Будівлі › Uruk Pit › Fighting Uruk-hai",
        "btn": "Command_PurchaseUpgradeIsengardForgedBlades",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "BIIsenFB",
        "cost": {
         "gold": 300
@@ -4721,7 +4733,7 @@
      "type": "Опис",
      "en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output",
      "ru": "Оборонительное сооружение, атакующее ближайших врагов стрелами\\nДля увеличения наносимого урона в башне может быть размещен отряд лучников",
-     "uk_ai": "Оборонна вежа, що стріляє по ворогах, які наближаються\\n Можна розмістити лучників для збільшення пошкоджень",
+     "uk_ai": "Оборонна вежа, що атакує ворогів поблизу\\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": ""
@@ -6119,7 +6131,7 @@
     "type": "Підказка",
     "en": "Modifier Type: Buff \\n Target allies gain +25% damage, +25% armour for 60 seconds\\n \\n Recharge time: 3m \\nLeft click icon then left click on target units",
     "ru": "Тип модификатора: Усиление\\nСоюзники наносят +25% урона и получают +25% брони\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды",
-    "uk_ai": "Обрані союзники отримують бонус +25% до пошкоджень і +25% броні на 60 сек.\\n\\nТип ефекту: Посилення\\nЧас відновлення: 3 хв.\\nКлікніть на іконку, потім оберіть потрібні загони",
+    "uk_ai": "Обрані союзники отримують бонус +25% до пошкоджень та броні на 60 сек.\\n\\nТип ефекту: Посилення\\nЧас відновлення: 3 хв.\\nКлікніть на іконку, потім оберіть потрібні загони",
     "status": "вичитано",
     "джерело": "Factions/Isengard_reviewed.json",
     "uk": "",

@@ -1,0 +1,2777 @@
+{
+ "exported": "2026-11-24T10:32:35.816Z",
+ "edits": [
+  {
+   "var": "CampaignName:LordoftheRings",
+   "mission": "001_The Lord of the Rings",
+   "en": "The Lord of the Rings",
+   "uk": "Володар Перснів",
+   "reviewed": false
+  },
+  {
+   "var": "SCRIPT:Objective02_LOTR",
+   "mission": "001_The Lord of the Rings",
+   "en": "Kill Celebrimbor",
+   "uk": "Вбийте Келебрімбора",
+   "reviewed": false
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron013B",
+   "mission": "001_The Lord of the Rings",
+   "en": "Sauron: But Melkor is not so. He is the Giver of Freedom. He shall free you from this prison of deception, \n and lead you to everlasting greatness. You shall surpass them all. Valinor is yours if you would but claim it.",
+   "uk": "Саурон: Але Мелькор не такий. Він — Той, хто дарує свободу. Він визволить вас із цієї в'язниці брехні \\n й поведе до нескінченної величі. Ви перевершите їх усіх. Валінор ваш — варто лише його забрати.",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:Pelargir",
+   "mission": "004_The Return of the King",
+   "en": "The Return of the King",
+   "uk": "Повернення короля",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornHidden",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Aragorn Hidden: ",
+   "uk": "Невидимість — Араґорн схований:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornHidden2",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Chase On: ",
+   "uk": "Невидимість  — погоня:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornHidden3",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Chase Delay: ",
+   "uk": "Невидимість — затримка погоні:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornHidden5",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Patrol Moving Reset: ",
+   "uk": "Невидимість  — скидання руху патруля:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:LootersKilled",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Looters Killed: ",
+   "uk": "Невидимість  — убито мародерів:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornHidden4",
+   "mission": "004_The Return of the King",
+   "en": "Stealth - Enemies Attacking: ",
+   "uk": "Невидимість  — вороги атакують:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Liberate the outpost.",
+   "uk": "Звільніть аванпост.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Capture the dock to the south.",
+   "uk": "Захопіть причал на півдні.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Light the Great Lighthouse to hasten the arrival of Angbor",
+   "uk": "Запаліть Великий маяк, щоб прискорити прибуття Анґбора",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Open the Main Gate to the city",
+   "uk": "Відчиніть головну браму міста",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective05_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Destroy the firepot cache to lure away gate guards",
+   "uk": "Знищте склад вогняних горщиків, щоб відволікти вартових брами",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective06_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Destroy the Haradrim forces in Pelargir",
+   "uk": "Знищте війська харадримів у Пеларґірі",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective07_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Reclaim all guard towers in Pelargir",
+   "uk": "Відвоюйте всі сторожові вежі Пеларґіра",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective08_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Destroy the corsair fleet around the citadel",
+   "uk": "Знищте піратський флот біля цитаделі",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective09_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Defeat Cassimir",
+   "uk": "Здолайте Кассіміра",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective02_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Kill at least 2 Corsair looters",
+   "uk": "Вбийте щонайменше 2 піратів-мародерів",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective03_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Free all captives in Pelargir",
+   "uk": "Звільніть усіх полонених у Пеларґірі",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Aragorn_Board",
+   "mission": "004_The Return of the King",
+   "en": "Use the captured fishing boat to transport Aragorn to Barad Ciryn.",
+   "uk": "Скористайтеся захопленим рибальським човном, щоб переправити Араґорна на Барад-Кірин.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad040",
+   "mission": "004_The Return of the King",
+   "en": "I will lend you my aid, kinsmen.",
+   "uk": "Я допоможу тобі, брате.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad054",
+   "mission": "004_The Return of the King",
+   "en": "Flee back to Umbar!",
+   "uk": "Тікайте назад до Умбару!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad048",
+   "mission": "004_The Return of the King",
+   "en": "Gather arms, Men! Help us reclaim your city!",
+   "uk": "До зброї, люди! Допоможіть нам відвоювати місто!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan064",
+   "mission": "004_The Return of the King",
+   "en": "These Haradrim are fierce warriors. We must be careful.",
+   "uk": "Ці харадрими — запеклі воїни. Треба бути обережними.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer017",
+   "mission": "004_The Return of the King",
+   "en": "They've raised scaffolds around the tower! Strike them down!",
+   "uk": "Вони оточили вежу помостами! Знищте їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer010",
+   "mission": "004_The Return of the King",
+   "en": "This looks like it was hidden here recently... must've been looted by these raiders.",
+   "uk": "Схоже, це сховали тут нещодавно... мабуть, це те що вони намародерили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan047",
+   "mission": "004_The Return of the King",
+   "en": "This place has been overrun by Corsairs!",
+   "uk": "Тут повно піратів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir021",
+   "mission": "004_The Return of the King",
+   "en": "Sauron has darkened their very hearts!",
+   "uk": "Саурон затьмарив  їхні серця!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer009",
+   "mission": "004_The Return of the King",
+   "en": "We have taken the dock!",
+   "uk": "Ми захопили причал!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn408",
+   "mission": "004_The Return of the King",
+   "en": "This vessel will do.",
+   "uk": "Цей човен згодиться.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas122",
+   "mission": "004_The Return of the King",
+   "en": "We will wait for you, until you open the gates.",
+   "uk": "Ми чекатимемо на тебе, доки ти не відчиниш браму.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli129",
+   "mission": "004_The Return of the King",
+   "en": "Be careful, laddie.",
+   "uk": "Обережно там, хлопче.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn409",
+   "mission": "004_The Return of the King",
+   "en": "I must reach the beacon...",
+   "uk": "Мені треба дістатися маяка...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn365",
+   "mission": "004_The Return of the King",
+   "en": "These tokens are symbols of Umbarian authority. It could come in useful...",
+   "uk": "Ці знаки — символи влади Умбару. Можуть стати в пригоді...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn412",
+   "mission": "004_The Return of the King",
+   "en": "It is done. This should hasten Angbor's forces. Now I must reach the city and make for the gate before we are discovered.",
+   "uk": "Готово. Це пришвидшить війська Анґбора. Тепер треба дістатися міста й прослизнути до брами, поки нас не викрили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn396",
+   "mission": "004_The Return of the King",
+   "en": "This tower was built long ago, when Númenorean Mariners first established this City. I am glad to see it has escaped destruction.",
+   "uk": "Цю вежу збудували давно, тоді коли нуменорські мореплавці заснували це Місто. Радий, що вона вціліла.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn371",
+   "mission": "004_The Return of the King",
+   "en": "That looks like the safest place to enter the City...",
+   "uk": "Схоже, що це найбезпечніше місце щоб потрапити в Місто...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn413",
+   "mission": "004_The Return of the King",
+   "en": "I have been discovered! I cannot hide from this assassin... I must fight!",
+   "uk": "Мене викрили! Від цього вбивці не сховатися... Доведеться битися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn404",
+   "mission": "004_The Return of the King",
+   "en": "I cannot get close. I must find a way to distract them.",
+   "uk": "Мені не підійти ближче. Треба якось їх відволікти.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair043",
+   "mission": "004_The Return of the King",
+   "en": "Did you see that huge stack of firepots? Wonder what the bosun's planning...",
+   "uk": "Бачив ту здоровенну купу вогняних горщиків? Цікаво, що боцман задумав...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair044",
+   "mission": "004_The Return of the King",
+   "en": "I reckon they're going to blow up the lighthouse. That's gonna be quite a blast...",
+   "uk": "Гадаю, вони хочуть підірвати маяк. Рване по дорослому...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair045",
+   "mission": "004_The Return of the King",
+   "en": "Oh aye, it'll be heard for miles around!",
+   "uk": "Еге ж, буде чутно у всіх околицях!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn405",
+   "mission": "004_The Return of the King",
+   "en": "If I could set off this cache of firepots, it should draw their attention.",
+   "uk": "Якщо підпалити цей склад вогняних горщиків, це має привернути їхню увагу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn406",
+   "mission": "004_The Return of the King",
+   "en": "It is alight. I must get to safety!",
+   "uk": "Займається. Треба сховатися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn407",
+   "mission": "004_The Return of the King",
+   "en": "That will bring them running. Perhaps I can reach the gate now.",
+   "uk": "Тепер вони збіжаться. Може, тепер я дістануся брами.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mfotr_aragorn399",
+   "mission": "004_The Return of the King",
+   "en": "The Water Gate. Opening this will free up passage from the River.",
+   "uk": "Водяна брама. Якщо її відчинити, звільниться прохід з Ріки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad046",
+   "mission": "004_The Return of the King",
+   "en": "Look, they have captured more soldiers!",
+   "uk": "Дивіться, вони захопили ще воїнів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad047",
+   "mission": "004_The Return of the King",
+   "en": "More captives!",
+   "uk": "Ще полонені!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer016",
+   "mission": "004_The Return of the King",
+   "en": "My lord, the corsairs are using our guard towers to reinforce their army! We must reclaim them!",
+   "uk": "Мій володарю, пірати використовують наші сторожові вежі, щоб поповнювати військо! Треба їх повернути під наш контроль!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir051",
+   "mission": "004_The Return of the King",
+   "en": "Capture the tower, quick!",
+   "uk": "Захопіть вежу, швидше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir049",
+   "mission": "004_The Return of the King",
+   "en": "Claim it!",
+   "uk": "Займіть її!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan003",
+   "mission": "004_The Return of the King",
+   "en": "Thorongil comes! He pursues a vain ambition. The deep one will come for all.",
+   "uk": "Торонґіл іде! Марні його абміції. Той, хто з глибин, прийде по всіх.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan004",
+   "mission": "004_The Return of the King",
+   "en": "Draw steel!",
+   "uk": "Оголюйте клинки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan005",
+   "mission": "004_The Return of the King",
+   "en": "Awaken the sleeper!",
+   "uk": "Розбудіть сплячого!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan006",
+   "mission": "004_The Return of the King",
+   "en": "Obey, creature!",
+   "uk": "Корись, створіння!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan007",
+   "mission": "004_The Return of the King",
+   "en": "Come forth from the darkest depths!",
+   "uk": "Підіймись з глибин!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan008",
+   "mission": "004_The Return of the King",
+   "en": "We are not strong enough yet... back! Across the bridge!",
+   "uk": "Ми ще недостатньо сильні... назад! Через міст!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad052",
+   "mission": "004_The Return of the King",
+   "en": "We will oust you, pretenders!",
+   "uk": "Ми вас виженемо, самозванці!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn459",
+   "mission": "004_The Return of the King",
+   "en": "The dread horn is sounded! Beware! They will fight with strength renewed!",
+   "uk": "Ріг засурмив! Стережіться! Вони відновили сили й знову стають до бою!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli138",
+   "mission": "004_The Return of the King",
+   "en": "Their fell horn rouses them again! We must destroy it!",
+   "uk": "Їхній  ріг знову піднімає їх! Ми мусимо його знищити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan046",
+   "mission": "004_The Return of the King",
+   "en": "This city burns!",
+   "uk": "Місто палає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir022",
+   "mission": "004_The Return of the King",
+   "en": "If we do not act quickly, all the free peoples shall share the grim fate of this city!",
+   "uk": "Якщо не діятимемо швидко, всі вільні народи спіткає похмура доля цього міста!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir050",
+   "mission": "004_The Return of the King",
+   "en": "We must save all that we can!",
+   "uk": "Ми мусимо врятувати все, що зможемо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad051",
+   "mission": "004_The Return of the King",
+   "en": "You and your lords will pay for your incursions!",
+   "uk": "Ви та ваші володарі заплатите за свої набіги!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas124",
+   "mission": "004_The Return of the King",
+   "en": "Steel yourselves. The Enemy comes!",
+   "uk": "Готуйтеся. Ворог наступає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad049",
+   "mission": "004_The Return of the King",
+   "en": "They have set the streets ablaze! We must rescue all that we can!",
+   "uk": "Вони підпалили вулиці! Мусимо врятувати всіх, кого зможемо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer018",
+   "mission": "004_The Return of the King",
+   "en": "The outer district is secure. We must push onto the citadel!",
+   "uk": "Зовнішній квартал у безпеці. Тепер — на цитадель!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad050",
+   "mission": "004_The Return of the King",
+   "en": "We will push you back into the sea!",
+   "uk": "Ми відкинемо вас назад у море!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer019",
+   "mission": "004_The Return of the King",
+   "en": "Look ahead - they've blocked our passage. We'll have to smash through it!",
+   "uk": "Попереду — вони перекрили нам шлях. Доведеться прорубуватися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas131",
+   "mission": "004_The Return of the King",
+   "en": "The landing is clear, but the island is heavily guarded.",
+   "uk": "Місце висадки вільне, але острів добре охороняють.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli114",
+   "mission": "004_The Return of the King",
+   "en": "Pah, nothing we haven't faced before.",
+   "uk": "Пф, нічого такого, з чим ми ще не стикалися.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn424",
+   "mission": "004_The Return of the King",
+   "en": "Come, my friends! It is time to reclaim Tol Rammath!",
+   "uk": "Вперед, друзі! Час відвоювати Тол-Раммат!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad053",
+   "mission": "004_The Return of the King",
+   "en": "You will fear the sons of Arnor!",
+   "uk": "Ви пізнаєте страх перед синами Арнору!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir005",
+   "mission": "004_The Return of the King",
+   "en": "The Blood of the West courses through my veins!",
+   "uk": "У моїх жилах тече кров заходу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir010",
+   "mission": "004_The Return of the King",
+   "en": "You will pay!",
+   "uk": "Ти заплатиш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir011",
+   "mission": "004_The Return of the King",
+   "en": "Fall like the dog you really are!",
+   "uk": "Здохни, як пес, яким ти і є!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir006",
+   "mission": "004_The Return of the King",
+   "en": "I will not fall... I will not!",
+   "uk": "Я не впаду... не впаду!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir008",
+   "mission": "004_The Return of the King",
+   "en": "The high blood of Umbar is not yet spent!",
+   "uk": "Висока кров Умбару ще не вичерпана!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir009",
+   "mission": "004_The Return of the King",
+   "en": "Vengeance is mine!",
+   "uk": "Помста — моя!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir013",
+   "mission": "004_The Return of the King",
+   "en": "I will not die!",
+   "uk": "Я не помру!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir007",
+   "mission": "004_The Return of the King",
+   "en": "No... my line...",
+   "uk": "Ні... мої побратими...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad057",
+   "mission": "004_The Return of the King",
+   "en": "Lord Angbor is in trouble!",
+   "uk": "Володар Анґбор у біді!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli111",
+   "mission": "004_The Return of the King",
+   "en": "Gimli: What is this place? This rock? I have never seen its like.",
+   "uk": "Ґімлі: Що це за місце? Що за камінь? Я такого ще не бачив.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn367A",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: It is the Stone of Erech. Brought out of the ruin of Númenor, it was placed here by Isildur when he landed in Gondor.",
+   "uk": "Араґорн: Це Камінь Ереха. Його винесли з руїн Нуменору, і поставив його тут Ісілдур, коли висадився в Ґондорі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn367B",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: It was at this Oathstone that the Men of the Mountain swore their false fealty, and sealed their fate.",
+   "uk": "Араґорн: Саме на цьому Камені Присяги люди гір присягнули у брехливій вірності — і вирішили свою долю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas120",
+   "mission": "004_The Return of the King",
+   "en": "Legolas: They have followed us here.",
+   "uk": "Леґолас: Вони пішли за нами сюди.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn237",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Oathbreakers, why have you come?",
+   "uk": "Араґорн: Порушники присяги, навіщо ви прийшли?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_kod031",
+   "mission": "004_The Return of the King",
+   "en": "King of the Dead: To fulfil our oath and have peace.",
+   "uk": "Король Мертвих: Щоб виконати нашу клятву й здобути спокій.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn238",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: The hour of doom is now upon us. I will go to Pelargir upon Anduin, and you shall come after me.",
+   "uk": "Араґорн: Судна година вже настала. Я піду до Пеларґіра над Андуїном, а ви підете за мною.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn239",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: And when this land is clean of the servants of Sauron, I will hold the oath fulfilled, and you shall have peace and depart.",
+   "uk": "Араґорн: І коли цю землю буде очищено від слуг Саурона, я визнаю присягу виконаною, і ви здобудете спокій і підете.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn240",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: For I am Elessar, the Heir of Isildur of Gondor.",
+   "uk": "Араґорн: Бо я — Елессар, спадкоємець Ісілдура з Ґондору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan049",
+   "mission": "004_The Return of the King",
+   "en": "Elladan: The wind carries the sounds of battle!",
+   "uk": "Елладан: Вітер доносить звуки битви!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas121",
+   "mission": "004_The Return of the King",
+   "en": "Legolas: Look ahead! A skirmish!",
+   "uk": "Леґолас: Дивіться, попереду битва!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn370",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Let us hasten to their aid!",
+   "uk": "Араґорн: Поспішімо їм на допомогу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer001",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: You have my thanks. But who are you? Why have you come upon Pelargir in its hour of ruin?",
+   "uk": "Офіцер Пеларґіра: Дякую вам. Але хто ви? Чому прийшли до Пеларґіра в годину його загибелі?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn241",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: I am Aragorn, son of Arathorn. My companions and I have come to liberate the lands of Gondor.",
+   "uk": "Араґорн: Я — Араґорн, син Араторна. Ми з друзями прийшли визволити землі Ґондору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer002",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: My lord... Pelargir burns. The Southrons have come in numbers as yet unseen in our lifetimes.",
+   "uk": "Офіцер Пеларґіра: Мій володарю... Пеларґір палає. Південці прийшли в такій силі, якої ми ще не бачили за все життя.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer003",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: They are inside the walls, and guard all passages into the City, by land or by water.\n I fear that soon there will be naught left but smouldering stone.",
+   "uk": "Офіцер Пеларґіра: Вони вже в стінах і стережуть усі шляхи до Міста — і суходолом, і водою.\\n Боюся, скоро тут лишиться саме тліюче каміння.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer004",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: We have received word that Angbor of Lamedon is coming, but time is against us\n - and we have no means of entering the City.",
+   "uk": "Офіцер Пеларґіра: Ми отримали звістку, що йде Анґбор із Ламедону, але час проти нас\\n — і нам нема як потрапити в Місто.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn242",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: And yet we must. That Gate needs to be opened from within.",
+   "uk": "Араґорн: А все ж мусимо. Ту Браму треба відчинити зсередини.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer005",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: But how?",
+   "uk": "Офіцер Пеларґіра: Але як?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn267",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: I will go.",
+   "uk": "Араґорн: Я піду.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli112",
+   "mission": "004_The Return of the King",
+   "en": "Gimli: It is a dangerous task...",
+   "uk": "Ґімлі: Це небезпечна справа...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn268",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Do not worry, Gimli. I can avoid being seen if I wish.",
+   "uk": "Араґорн: Не хвилюйся, Ґімлі. Якщо захочу, мене ніхто не побачить.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer006",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: We might hasten Angbor's arrival by reclaiming the island of Barad Ciryn.\n The beacon can be seen from afar, and does not burn by day unless catastrophe is upon the City.",
+   "uk": "Офіцер Пеларґіра: Прибуття Анґбора можна пришвидшити, якщо відвоювати острів Барад-Кірин.\\n Його маяк видно здалеку, і вдень він горить лише тоді, коли місту загрожує лихо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn364",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Then I will reclaim it. But first, I need a boat.",
+   "uk": "Араґорн: Тоді я його відвоюю. Але спершу мені потрібен човен.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer007",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: There is an old dock not far from here. But the southrons covet this landing, and will fight to keep it.",
+   "uk": "Офіцер Пеларґіра: Неподалік є старий причал. Але люди півдня зазіхають на цю пристань і битимуться за неї.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer008",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: We will need our full strength to reclaim the beach. Let us establish a camp and bolster our forces.",
+   "uk": "Офіцер Пеларґіра: Щоб відвоювати берег, нам знадобляться всі сили. Розіб'ємо табір і укріпимо військо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv004",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: You... who are you?",
+   "uk": "Умираючий вартовий: Ти... хто ти?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv001",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: They are everywhere... Pelargir has fallen.",
+   "uk": "Умираючий вартовий: Вони всюди... Пеларґір пав.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn372",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Not yet. Help will come.",
+   "uk": "Араґорн: Ще ні. Допомога прийде.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv002",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: They are guarding the gate. None can make it out or in.",
+   "uk": "Умираючий вартовий: Вони стережуть браму. Ніхто не може ні вийти, ні ввійти.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv006",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: They're stockpiling their infernal firepots. Who knows what they're planning...",
+   "uk": "Умираючий вартовий: Вони збирають свої пекельні вогняні горщики. Хтозна, що вони задумали...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn373",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Save your strength.",
+   "uk": "Араґорн: Бережи сили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv003",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: It matters little. Cloaked in black... he appeared from\nthe shadows... and shot me with a poisoned bolt.",
+   "uk": "Умираючий вартовий: Це вже не важливо. У чорному плащі... він вийшов із\\nтіні... і влучив у мене отруйною стрілою.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn397",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Be still.",
+   "uk": "Араґорн: Не ворушись.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn398",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: That should slow the poison and stem the bleeding.\nStay out of sight until this is over.",
+   "uk": "Араґорн: Це сповільнить дію отрути й зупинить кровотечу.\\nНе висовуйся, доки все не скінчиться.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirciv005",
+   "mission": "004_The Return of the King",
+   "en": "Dying Guard: Thank you... my lord.",
+   "uk": "Умираючий вартовий: Дякую... мій володарю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn400",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Black cloaks... poisoned darts. The Hasharin have come.",
+   "uk": "Араґорн: Чорні плащі... отруйні дротики. Прийшли гашаріни.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn427x",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: They are a dangerous foe... and the streets are teeming with guards.\nI should stay out of sight, lest I bring the whole garrison down upon my head.",
+   "uk": "Араґорн: Це небезпечний ворог... а на вулицях аж кишить вартою.\\nКраще не показуватися, щоб не накликати на себе весь гарнізон.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:hint_hasharin_warning02",
+   "mission": "004_The Return of the King",
+   "en": "Killing too many guards will alert Hasharin assassins. They must be defeated for Aragorn to remain undetected.",
+   "uk": "Якщо вбити забагато вартових, це насторожить гашарінських вбивць. Щоб Араґорна не викрили, їх треба знищити.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:hint_hasharin_warning03",
+   "mission": "004_The Return of the King",
+   "en": "Hasharin will always detect Aragorn, even when he is stealthed, if he enters their vision.",
+   "uk": "Гашаріни завжди помітять Араґорна, навіть у режимі скритності, якщо він потрапить у їхнє поле зору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn428",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: I can use these alleyways to slip past the guards.",
+   "uk": "Араґорн: Цими провулками можна прослизнути повз вартових.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:hint_hasharin_warning04",
+   "mission": "004_The Return of the King",
+   "en": "While undetected, Aragorn can use these areas to avoid guards.",
+   "uk": "Поки його не помітили, Араґорн може ховатися в цих місцях від вартових.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_angbor001",
+   "mission": "004_The Return of the King",
+   "en": "Angbor: The heir of Isildur emerges unscathed from amongst the wreckage\n of the Enemy. We live in strange times indeed.",
+   "uk": "Анґбор: Спадкоємець Ісілдура виходить неушкодженим з-поміж уламків\\n ворожого війська. Дивні ж настали часи.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn401",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Hail, Lord Angbor. Your arrival is most timely.",
+   "uk": "Араґорн: Вітаю, володарю Анґборе. Ти прибув якраз вчасно.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli115",
+   "mission": "004_The Return of the King",
+   "en": "Gimli: Well done, lad! Now, allow us to do our part.",
+   "uk": "Ґімлі: Молодець, хлопче! А тепер дозволь і нам зробити своє.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas125",
+   "mission": "004_The Return of the King",
+   "en": "Legolas: This city of Men will be free once more.",
+   "uk": "Леґолас: Це місто знову буде вільним.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer011",
+   "mission": "004_The Return of the King",
+   "en": "Look! They're raising the bridge!",
+   "uk": "Дивіться! Вони піднімають міст!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer012",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: We've driven them back, but the fight is not yet over.",
+   "uk": "Офіцер Пеларґіра: Ми їх відкинули, але бій ще не скінчено.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer013",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: It seems they intend to withstand us from the Citadel.",
+   "uk": "Офіцер Пеларґіра: Схоже, вони збираються оборонятися в Цитаделі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer014",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: They're defending the island by blockade. We must attempt to break through, and land where the wall has been breached!",
+   "uk": "Офіцер Пеларґіра: Вони заблокували острів. Треба спробувати прорватися й висадитися там, де стіну пробито!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pelargirofficer015",
+   "mission": "004_The Return of the King",
+   "en": "Pelargir Officer: There is an abandoned black ship nearby. Let us board this vessel and take the fight to them!",
+   "uk": "Офіцер Пеларґіра: Неподалік стоїть покинутий чорний корабель. Піднімімося на борт і понесімо бій до них!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn414",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Your time is at hand, Men of the Mountain! Come forth and lend us your aid!",
+   "uk": "Араґорн: Ваш час настав, люди гір! Виходьте й допоможіть нам!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_kod032",
+   "mission": "004_The Return of the King",
+   "en": "King of the Dead: Stand, ye wrathful dead! Fight now, and earn the rest you crave!",
+   "uk": "Король Мертвих: Вставайте, мерці! Бийтеся з люттю — і здобудете спокій, якого прагнете!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan001",
+   "mission": "004_The Return of the King",
+   "en": "Burodapan: You old fool! We should have left when we had the chance! Now he is upon us!",
+   "uk": "Буродапан: Старий ти дурню! Треба було тікати, поки була змога! Тепер він уже тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir001",
+   "mission": "004_The Return of the King",
+   "en": "Cassimir: Be off then, you plundering coward! I will avenge our father.",
+   "uk": "Кассімір: То тікай, боягузе! Я помщуся за нашого батька.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir002",
+   "mission": "004_The Return of the King",
+   "en": "Cassimir: Thorongil's head will be on a spike outside of my palace, and all shall know the supremacy of the line of Herumor!",
+   "uk": "Кассімір: Голова Торонґіла стирчатиме на списі перед моїм палацом, і всі схиляться перед величчю роду Герумора!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_burodapan002",
+   "mission": "004_The Return of the King",
+   "en": "Burodapan: I will not die for your lordship, brother. This war is a fool's errand. I serve a greater purpose.",
+   "uk": "Буродапан: Я не помиратиму за твою владу, брате. Ця війна — безглузда. Я служу вищій меті.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn425",
+   "mission": "004_The Return of the King",
+   "en": "The Enemy sends forth more of their ships. I will send the Dead to bar their passage.",
+   "uk": "Ворог посилає нові кораблі. Я відправлю мертвих перекрити їм шлях.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir003",
+   "mission": "004_The Return of the King",
+   "en": "Cassimir: Thorongil! Today, I will do what my father could not. Your false line ends here!",
+   "uk": "Кассімір: Торонґіле! Сьогодні я зроблю те, чого не зміг мій батько. Твій фальшивий рід скінчиться тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn426",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: Surrender, lord, and I will grant you clemency.",
+   "uk": "Араґорн: Здайся, володарю, і я тебе помилую.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir004",
+   "mission": "004_The Return of the King",
+   "en": "Cassimir: I will not bow. Draw your sword!",
+   "uk": "Кассімір: Я не схилюся. Оголюй меч!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_cassimir012",
+   "mission": "004_The Return of the King",
+   "en": "Once you have fallen, your city will be next!",
+   "uk": "Коли ти впадеш, наступним буде твоє місто!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_kod015",
+   "mission": "004_The Return of the King",
+   "en": "King of the Dead: Release us!",
+   "uk": "Король Мертвих: Звільни нас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_kod016",
+   "mission": "004_The Return of the King",
+   "en": "King of the Dead: You gave us your word!",
+   "uk": "Король Мертвих: Ти дав нам слово!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli069",
+   "mission": "004_The Return of the King",
+   "en": "Gimli: They have fought mightily. Their debt is surely paid.",
+   "uk": "Ґімлі: Вони билися відважно. Їхній борг напевно сплачено.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn227",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn: I hold your oath fulfilled... Go... be at peace.",
+   "uk": "Араґорн: Я визнаю вашу присягу виконаною... Ідіть... спочивайте в мирі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:FailsafeTimer",
+   "mission": "004_The Return of the King",
+   "en": "Stuck hero will be teleported in:",
+   "uk": "Героя, що застряг, буде перенесено через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:stealth_kills",
+   "mission": "004_The Return of the King",
+   "en": "Kills Until Detection :",
+   "uk": "Вбивств до викриття:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Reinforcements",
+   "mission": "004_The Return of the King",
+   "en": "Reinforcements have landed in the north.",
+   "uk": "На півночі висадилося підкріплення.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Horn_Timer",
+   "mission": "004_The Return of the King",
+   "en": "Horn of Karna is sounded in:",
+   "uk": "Ріг Карни засурмить через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Horn_Start",
+   "mission": "004_The Return of the King",
+   "en": "Burodapan possesses the Horn of Karna. When it sounds, the Corsairs under his command grow far more dangerous.",
+   "uk": "У Буродапана є Ріг Карни. Коли він сурмить, пірати під його проводом стають набагато небезпечнішими.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Horn_Fire",
+   "mission": "004_The Return of the King",
+   "en": "The Horn of Karna drives the Corsairs to madness. They will deal more damage while under its influence",
+   "uk": "Ріг Карни доводить піратів до стану люті. Під його впливом вони завдають більше шкоди",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective01_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Find all hidden treasures",
+   "uk": "Знайдіть усі сховані скарби",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AngborTimer_RotK",
+   "mission": "004_The Return of the King",
+   "en": "Angbor will arrive in:",
+   "uk": "Анґбор прибуде через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli113",
+   "mission": "004_The Return of the King",
+   "en": "Baruk Khazad!",
+   "uk": "Барук Казад! (Дворфійські сокири!)",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair040",
+   "mission": "004_The Return of the King",
+   "en": "Hark! Who are you, and where'd you come from?",
+   "uk": "Стій! Хто ти й звідки взявся?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair041",
+   "mission": "004_The Return of the King",
+   "en": "Oh, aye? I think not. Get him!",
+   "uk": "Ага, аякже? Щось не віриться. Хапай його!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair042",
+   "mission": "004_The Return of the King",
+   "en": "Get over here! We’re getting clobbered!",
+   "uk": "Сюди! Нас просто нищать!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bnum029",
+   "mission": "004_The Return of the King",
+   "en": "Who contests our right of conquest!?",
+   "uk": "Хто сміє ставити під сумнів наше право на здобич?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn410",
+   "mission": "004_The Return of the King",
+   "en": "Your cruelty ends here!",
+   "uk": "Твоїй жорстокості настав кінець!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn411",
+   "mission": "004_The Return of the King",
+   "en": "You should not have entered Gondor!",
+   "uk": "Не слід було тобі приходити в Ґондор!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:hint_hasharin_warning01",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn must avoid being detected.",
+   "uk": "Араґорн НЕ повинен потрапити на очі ворогам.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn374",
+   "mission": "004_The Return of the King",
+   "en": "They seek to overrun us!",
+   "uk": "Вони хочуть нас знищити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_corsair004",
+   "mission": "004_The Return of the King",
+   "en": "We have been deceived! Defend the port!",
+   "uk": "Нас обдурили! Захищайте порт!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_angbor002",
+   "mission": "004_The Return of the King",
+   "en": "Let us be rid of these Southron invaders!",
+   "uk": "Позбудьмося цих південних загарбників!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_angbor003",
+   "mission": "004_The Return of the King",
+   "en": "Clear them out! Throw them back into the sea!",
+   "uk": "Виженіть їх! Скиньте назад у море!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_angbor004",
+   "mission": "004_The Return of the King",
+   "en": "Give them no quarter! No reprieve!",
+   "uk": "Жодної пощади! Жодного перепочинку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_angbor011",
+   "mission": "004_The Return of the King",
+   "en": "Show them the wrath of Lamedon!",
+   "uk": "Покажіть їм гнів Ламедону!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Towers",
+   "mission": "004_The Return of the King",
+   "en": "All guard towers in Pelargir must be reclaimed.",
+   "uk": "Треба відвоювати всі сторожові вежі Пеларґіра.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan044",
+   "mission": "004_The Return of the King",
+   "en": "Draw your weapons!",
+   "uk": "До зброї!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan045",
+   "mission": "004_The Return of the King",
+   "en": "Push forward!",
+   "uk": "Вперед!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan048",
+   "mission": "004_The Return of the King",
+   "en": "We must hold this position!",
+   "uk": "Ми мусимо втримати позицію!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir047",
+   "mission": "004_The Return of the King",
+   "en": "Fight with all your might!",
+   "uk": "Бийтеся щосили!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir048",
+   "mission": "004_The Return of the King",
+   "en": "let nothing stand in our way!",
+   "uk": "Ніщо не стане нам на заваді!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir052",
+   "mission": "004_The Return of the King",
+   "en": "They seek to overrun us!",
+   "uk": "Вони хочуть нас розчавити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir020",
+   "mission": "004_The Return of the King",
+   "en": "Flee or be slain where you stand!",
+   "uk": "Тікайте, або загинете прямо тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir023",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn, watch out!",
+   "uk": "Араґорне, обережно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad039",
+   "mission": "004_The Return of the King",
+   "en": "This is Aragorn, son of Arathorn. He is the heir of Elendil, and to the Throne of Gondor.",
+   "uk": "Це Араґорн, син Араторна. Він спадкоємець Еленділа й Трону Ґондору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad041",
+   "mission": "004_The Return of the King",
+   "en": "Soon we will return north, to the ruins of Annuminas. Though I suspect it will not be ruined for long.",
+   "uk": "Незабаром ми повернемося на північ, до руїн Аннуміноса. Хоча, гадаю, руїнами він лишатиметься недовго.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad042",
+   "mission": "004_The Return of the King",
+   "en": "We've done it. The tower is ours!",
+   "uk": "Нам вдалося. Вежа наша!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad043",
+   "mission": "004_The Return of the King",
+   "en": "Their banners have been struck! This tower belongs to us.",
+   "uk": "Їхні стяги спущено! Ця вежа належить нам.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad044",
+   "mission": "004_The Return of the King",
+   "en": "Only one tower remains to them, let us claim it!",
+   "uk": "У них лишилася тільки одна вежа — займімо її!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad045",
+   "mission": "004_The Return of the King",
+   "en": "The forces of Umbar overrun this area. We should find another way.",
+   "uk": "Тут хазяйнують війська Умбару. Треба шукати інший шлях.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad055",
+   "mission": "004_The Return of the King",
+   "en": "They bring up reinforcements!",
+   "uk": "Вони підтягують підкріплення!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad056",
+   "mission": "004_The Return of the King",
+   "en": "Stand your ground, more are coming!",
+   "uk": "Тримайте позиції, йдуть іще!",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:AragornRangerSubtlety",
+   "mission": "004_The Return of the King",
+   "en": "Ranger's Subtlety (&T)",
+   "uk": "Пильність слідопита (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:AragornRareGift",
+   "mission": "004_The Return of the King",
+   "en": "A Rare Gift (&C)",
+   "uk": "Рідкісний дар (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:AragornShipSleeplessDead",
+   "mission": "004_The Return of the King",
+   "en": "The Sleepless Dead (&T)",
+   "uk": "Безсонні Мерці (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:AragornSwiftDispatch",
+   "mission": "004_The Return of the King",
+   "en": "Swift Dispatch (&R)",
+   "uk": "Швидка розправа (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:AragornToken",
+   "mission": "004_The Return of the King",
+   "en": "Token of Umbar (&V)",
+   "uk": "Трофей Умбару (&V)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:BlackUrukVenomArrows",
+   "mission": "004_The Return of the King",
+   "en": "Venom-tipped Arrows (&W)",
+   "uk": "Отруйні стріли (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradUmbarBoatswain",
+   "mission": "004_The Return of the King",
+   "en": "Umbar Boatswain (&T)",
+   "uk": "Умбарський боцман (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradUmbarDeckguardHorde",
+   "mission": "004_The Return of the King",
+   "en": "Umbar Deck-guards (&R)",
+   "uk": "Умбарська палубна варта (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradUmbarMarksmanHorde",
+   "mission": "004_The Return of the King",
+   "en": "Umbar Marksmen (&E)",
+   "uk": "Умбарські стрільці (&E)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradUmbarRaiderHorde",
+   "mission": "004_The Return of the King",
+   "en": "Umbar Raiders (&W)",
+   "uk": "Умбарські грабіжники (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithHasharinBlade",
+   "mission": "004_The Return of the King",
+   "en": "Hasharin Blade (&S)",
+   "uk": "Клинок гашаріну (&S)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorBarricadeExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Barricade Expansion (&E)",
+   "uk": "Прибудова: Барикада (&E)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorGateWatchersExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Gate Watchers Expansion (&R)",
+   "uk": "Прибудова: Вартові брами (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorWallCatapultExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Catapult Expansion (&W)",
+   "uk": "Прибудова: Катапульта (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ElessarOathbreakerRotK",
+   "mission": "004_The Return of the King",
+   "en": "Fulfill Your Oath! (&C)",
+   "uk": "Виконайте свою присягу! (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:FellowshipAragornBlademasterRotK",
+   "mission": "004_The Return of the King",
+   "en": "Faithful Protector (&R)",
+   "uk": "Вірний захисник (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:FellowshipAthelasRotK",
+   "mission": "004_The Return of the King",
+   "en": "Kingsfoil (&W)",
+   "uk": "Атгелас — королівське листя (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:KarnaBloodCurse",
+   "mission": "004_The Return of the King",
+   "en": "Blood Curse of Kârna (&R)",
+   "uk": "Криваве прокляття Карни (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAragornRangerSubtlety",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn gains +150% vision range for 25 seconds\nLeft click to activate",
+   "uk": "Араґорн отримує бонус +150% дальності огляду на 25 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:TooltipAragornRareGift",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn becomes stealthed and can neither attack nor be attacked for 10 seconds\nLeft click to activate",
+   "uk": "Араґорн стає невидимим: 10 сек. він не може ні атакувати, ні зазнати атаки\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAragornSwiftDispatch",
+   "mission": "004_The Return of the King",
+   "en": "Aragorn quickly throws his knife, dealing strong damage to the targeted enemy unit\nLeft click then left click on target",
+   "uk": "Араґорн кидає ніж, завдаючи сильних пошкоджень  ворожому загону\\nКлікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAragornToken",
+   "mission": "004_The Return of the King",
+   "en": "Enemy units within the radius are stunned for 8 seconds\n Left click icon then left click on target",
+   "uk": "Ворожі загони в радіусі дії приголомшені на 8 сек.\\n Клікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBlackUrukVenomArrows",
+   "mission": "004_The Return of the King",
+   "en": "Black Uruk Hunters shoot venom-tipped arrows that cause damage over time for 15 seconds\nLeft click icon then left click on target",
+   "uk": "Чорні уруки-мисливці стріляють отруєними стрілами, що завдають періодичних пошкоджень на 15 сек.\\nКлікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradUmbarBoatswain",
+   "mission": "004_The Return of the King",
+   "en": "Strong vs. Swordsmen and Pikemen\nUnquestionably loyal to Burôdapân, the Boatswain keeps the Black Fleet's crew in order through fear - woe to those foolish enough to question the Bosun's orders.",
+   "uk": "Ефективний проти: мечники й пікінери\\nБезмежно відданий Буродапанові, боцман тримає команду Чорного флоту в покорі страхом — горе тим, хто наважиться перечити його наказам.",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildHaradUmbarDeckguardHorde",
+   "mission": "004_The Return of the King",
+   "en": "Strong vs. Cavalry and Heroes \n Able to switch formation for improved defensive capabilities\n\nPlunderer Bonus\nModifier Type: Spell\nCorsairs of Umbar gain +5% damage for every nearby Corsair horde, up to a maximum of +35% damage\n \n Under the command of the Lord of Waves, the Corsairs of Umbar bring terror to the seas - leaving ruin and destruction in their wake.",
+   "uk": "Ефективні проти: кавалерія й герої \\n Можуть змінювати стрій для кращого захисту\\n\\nБонус грабіжників\\nТип ефекту: Заклинання\\nПірати Умбару отримують бонус +5% до пошкоджень за кожну орду піратів поблизу, але не більше +35%\\n \\n Під командуванням Володаря Хвиль пірати Умбару сіють жах на морях, лишаючи по собі руїни й спустошення.",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:VortexFear",
+   "mission": "004_The Return of the King",
+   "en": "Vortex of Fear (&R)",
+   "uk": "Вир страху (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithNumenoreanVanguard",
+   "mission": "004_The Return of the King",
+   "en": "Black Númenórean Vanguard (&R)",
+   "uk": "Авангард чорних нуменорців (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructHaradwaithWatchersofKarnaHorde",
+   "mission": "004_The Return of the King",
+   "en": "Watchers of Kârna (&T)",
+   "uk": "Вартові Карни (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorBarricadeExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Defensive arrow tower that fires at enemy units",
+   "uk": "Оборонна вежа з лучниками, атакує ворогів",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorGateWatchersExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Causes enemy units to flee in terror\n Modifier Type: Passive Debuff \n Nearby enemy units suffer -25% damage and -20% armour",
+   "uk": "Змушує ворожі загони тікати в жаху\\n Тип ефекту: Пасивне ослаблення \\n Ворожі загони поблизу отримують штраф -25% пошкоджень і -20% броні",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorWallCatapultExpansion",
+   "mission": "004_The Return of the King",
+   "en": "Long range defensive weapon",
+   "uk": "Оборонна зброя великої дальності",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:MinasTirithInner",
+   "mission": "007_Defence of the White City",
+   "en": "Defence of the White City",
+   "uk": "Оборона Білого Міста",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_MinasInner",
+   "mission": "007_Defence of the White City",
+   "en": "Defend the second level.",
+   "uk": "Захистіть 2-й ярус.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_MinasInner",
+   "mission": "007_Defence of the White City",
+   "en": "Defeat the Witch-king.",
+   "uk": "Здолайте Короля-чаклуна.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_MinasInner",
+   "mission": "007_Defence of the White City",
+   "en": "Keep at least thirty civilians alive.",
+   "uk": "Збережіть живими щонайменше 30 городян.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf377",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: You cannot enter here. Go back to the abyss prepared for you! Go back!\nFall into the nothingness that awaits you and your Master. Go!",
+   "uk": "Ґендальф: Тобі сюди не увійти. Повертайся в безодню, що тобі вготована! Геть!\\nПровалися в порожнечу, що чекає на тебе й твого Господаря. Геть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking002",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: Do you not know death when you see it, old man?",
+   "uk": "Король-чаклун: Хіба ти не впізнаєш смерті, коли бачиш її, старий?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking003",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: This is my hour!",
+   "uk": "Король-чаклун: Мій час настав!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking004",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: You have failed.",
+   "uk": "Король-чаклун: Ти зазнав поразки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking005",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: The world of men will fall.",
+   "uk": "Король-чаклун: Світ людей паде.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf389",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: Victory is slipping from your grasp even as you stretch out your hand to seize it!",
+   "uk": "Ґендальф: Перемога вислизає з твоїх рук саме тоді, коли ти простягаєш руку, щоб її схопити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking016",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: My arm is long, and you are but an aged conjurer.\nI have many weapons at my disposal.",
+   "uk": "Король-чаклун: Рука в мене довга, а ти лише старий фокусник.\\nУ моєму розпорядженні безліч знарядь.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin048",
+   "mission": "007_Defence of the White City",
+   "en": "Pippin: Gandalf!",
+   "uk": "Піпін: Ґендальфе!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf205",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: Peregrin Took!",
+   "uk": "Ґендальф: Переґріне Туку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf206",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: Go back to the citadel!",
+   "uk": "Ґендальф: Повертайся до цитаделі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf207",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: This is no place for a hobbit.",
+   "uk": "Ґендальф: Гобітові тут не місце.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin050",
+   "mission": "007_Defence of the White City",
+   "en": "Pippin: Denethor has lost his mind!",
+   "uk": "Піпін: Денетор збожеволів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin051",
+   "mission": "007_Defence of the White City",
+   "en": "Pippin: He's burning Faramir alive!",
+   "uk": "Піпін: Він спалює Фараміра живцем!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgmoria_gandalf032",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf: Hurry!",
+   "uk": "Ґендальф: Швидше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:1STWAVETIMER",
+   "mission": "007_Defence of the White City",
+   "en": "Time Remaining:",
+   "uk": "Лишилося часу:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Counter_Civilians_Alive",
+   "mission": "007_Defence of the White City",
+   "en": "Civilians left alive:",
+   "uk": "Живих городян:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf378",
+   "mission": "007_Defence of the White City",
+   "en": "I am a servant of the Secret Fire!",
+   "uk": "Я служитель Таємного Вогню!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf379",
+   "mission": "007_Defence of the White City",
+   "en": "Your fell sorcery will not avail you!",
+   "uk": "Твої лихі чари не допоможуть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf380",
+   "mission": "007_Defence of the White City",
+   "en": "Perish, foul servant of Sauron!",
+   "uk": "Згинь, мерзенний посіпака Саурона!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf381",
+   "mission": "007_Defence of the White City",
+   "en": "You and your Black Master shall be cast into the Void!",
+   "uk": "Тебе й твого Чорного Господаря буде скинуто в Порожнечу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf382",
+   "mission": "007_Defence of the White City",
+   "en": "You will not take this City!",
+   "uk": "Тобі не взяти це місто!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf383",
+   "mission": "007_Defence of the White City",
+   "en": "Silence, fell creature!",
+   "uk": "Мовчи, лихе створіння!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf384",
+   "mission": "007_Defence of the White City",
+   "en": "Go back to the Shadow!",
+   "uk": "Повертайся в Тінь!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf385",
+   "mission": "007_Defence of the White City",
+   "en": "Your end draws near!",
+   "uk": "Твій кінець близько!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf386",
+   "mission": "007_Defence of the White City",
+   "en": "Fall, thing of Shadow!",
+   "uk": "Впади, породження Тіні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf387",
+   "mission": "007_Defence of the White City",
+   "en": "The Light of Anar will cast you down!",
+   "uk": "Світло Анара тебе скине!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf388",
+   "mission": "007_Defence of the White City",
+   "en": "You cannot overtake the Light!",
+   "uk": "Світла тобі не здолати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking001",
+   "mission": "007_Defence of the White City",
+   "en": "Witch-king: Do not come between the Nazgul and his prey",
+   "uk": "Король-чаклун: Не ставай між назґулом і його здобиччю",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking006",
+   "mission": "007_Defence of the White City",
+   "en": "You will kneel!",
+   "uk": "На коліна!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking007",
+   "mission": "007_Defence of the White City",
+   "en": "Your death has come!",
+   "uk": "Твоя смерть прийшла!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking008",
+   "mission": "007_Defence of the White City",
+   "en": "You will not hinder me!",
+   "uk": "Ти мене не зупиниш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking009",
+   "mission": "007_Defence of the White City",
+   "en": "Shrivel before my might!",
+   "uk": "Зів'янь перед моєю могутністю!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking010",
+   "mission": "007_Defence of the White City",
+   "en": "Victory eludes you.",
+   "uk": "Перемога вислизає від тебе.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking011",
+   "mission": "007_Defence of the White City",
+   "en": "There is nowhere to hide...",
+   "uk": "Сховатися нема де...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking012",
+   "mission": "007_Defence of the White City",
+   "en": "All this land belongs to the Dark Lord",
+   "uk": "Уся ця земля належить Темному Володарю",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking013",
+   "mission": "007_Defence of the White City",
+   "en": "This is the hour of your doom!",
+   "uk": "Це момент твоєї загибелі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking014",
+   "mission": "007_Defence of the White City",
+   "en": "A grim fate befalls thee...",
+   "uk": "Похмура доля спіткає тебе...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_witchking015",
+   "mission": "007_Defence of the White City",
+   "en": "I have the mastery!",
+   "uk": "Я досяг досконалості!",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:CampaignWKWordofPower",
+   "mission": "007_Defence of the White City",
+   "en": "This is My Hour! (&T)",
+   "uk": "Настав мій час! (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:GandalfBanishEvil",
+   "mission": "007_Defence of the White City",
+   "en": "Banish Evil (&R)",
+   "uk": "Вигнання зла (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:LightofAnar",
+   "mission": "007_Defence of the White City",
+   "en": "Light of Anar (&T)",
+   "uk": "Світло Анара (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:PiercingLight",
+   "mission": "007_Defence of the White City",
+   "en": "Sun's Radiance (&C)",
+   "uk": "Сонячне сяйво (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ShieldBubbleMT",
+   "mission": "007_Defence of the White City",
+   "en": "Aegis of Aman (&W)",
+   "uk": "Егіда Аману (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCampaignWKWordofPower",
+   "mission": "007_Defence of the White City",
+   "en": "Requires Level 10 \n Blasts back and damages units in a wide radius surrounding the Witch-king\nEnemy heroes take damage over time for 10 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 10 \\n Відкидає й ранить загони у великому радіусі навколо Короля-чаклуна\\nВорожі герої отримують періодичні пошкодження на 10 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGandalfBanishEvil",
+   "mission": "007_Defence of the White City",
+   "en": "Instantly destroys target Darkened Wraith\nDeals minimal damage to the Witch-king\nLeft click then left click target unit",
+   "uk": "Миттєво знищує вказаного Затьмареного привида\\nЗавдає мінімальних пошкоджень Королю-чаклуну\\nКлікніть на іконку, потім оберіть потрібний загін",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLightofAnar",
+   "mission": "007_Defence of the White City",
+   "en": "Gandalf casts a spell on enemies\nwithin a radius, dealing heavy damage\nLeft click icon then left click on target enemies",
+   "uk": "Ґендальф накладає чари на ворогів\\nу радіусі дії, завдаючи великих пошкоджень\\nКлікніть на іконку, потім оберіть ворогів",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPiercingLight",
+   "mission": "007_Defence of the White City",
+   "en": "Beam of light that deals little damage but knocks down the enemy heroes, interrupting their spellcasting \n Left click icon then left click on target",
+   "uk": "Промінь світла, що завдає незначних пошкоджень, але збиває з ніг ворожих героїв і перериває їхні чари \\n Клікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWKEnvelopingDarkness",
+   "mission": "007_Defence of the White City",
+   "en": "Requires Level 10\nThe Witch-king slowly eminates darkness which deals damage to nearby enemy units and knocks back enemies close to the Witch-king\nThe Witch-king cannot move or attack whilst the ability is active\nLeft click to activate and deactivate",
+   "uk": "Необхідно: Рівень 10\\nКороль-чаклун повільно випромінює темряву, що завдає пошкоджень ворожим загонам поблизу й відкидає тих, хто підійшов надто близько\\nПоки здібність діє, Король-чаклун не може рухатися чи атакувати\\nКлікніть, щоб увімкнути або вимкнути",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:WKEnvelopingDarkness",
+   "mission": "007_Defence of the White City",
+   "en": "Enveloping Darkness (&R)",
+   "uk": "Всеосяжна темрява (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:ManyPartings",
+   "mission": "012_Many Partings",
+   "en": "Many Partings",
+   "uk": "Багато прощань",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_ManyPartings",
+   "mission": "012_Many Partings",
+   "en": "Approach Gandalf at the steps of the Hall of Kings.",
+   "uk": "Підійдіть до Ґендальфа біля сходів Королівської Палати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_ManyPartings",
+   "mission": "012_Many Partings",
+   "en": "Speak with Frodo, Sam, Merry and Pippin.",
+   "uk": "Поговоріть із Фродо, Семом, Меррі та Піпіном.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf045",
+   "mission": "012_Many Partings",
+   "en": "Gandalf: Now come the days of the king.",
+   "uk": "Ґендальф: Ось і настають дні короля.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf301",
+   "mission": "012_Many Partings",
+   "en": "Gandalf: And may they be blessed.",
+   "uk": "Ґендальф: І хай вони будуть благословенні.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn065",
+   "mission": "012_Many Partings",
+   "en": "Elessar: This day does not belong to one man, but to all.",
+   "uk": "Елессар: Цей день належить не одній людині, а всім.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn427",
+   "mission": "012_Many Partings",
+   "en": "Elessar: Let us together rebuild this world, that we may share in days of peace.",
+   "uk": "Елессар: Відбудуймо разом цей світ, щоб разом зустріти дні миру.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ElessarSong01",
+   "mission": "012_Many Partings",
+   "en": "Elessar: Out of the Great Sea...",
+   "uk": "Елессар: З Великого Моря...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ElessarSong02",
+   "mission": "012_Many Partings",
+   "en": "Elessar: ...to Middle-earth I am come.",
+   "uk": "Елессар: ...до Середзем'я я прийшов.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ElessarSong03",
+   "mission": "012_Many Partings",
+   "en": "Elessar: In this place I will abide...",
+   "uk": "Елессар: Тут я житиму...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ElessarSong04",
+   "mission": "012_Many Partings",
+   "en": "Elessar: ...and my heirs...",
+   "uk": "Елессар: ...і мої спадкоємці...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ElessarSong05",
+   "mission": "012_Many Partings",
+   "en": "Elessar: ...unto the ending of the world.",
+   "uk": "Елессар: ...аж до кінця світу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn252",
+   "mission": "012_Many Partings",
+   "en": "Elessar: My friends.",
+   "uk": "Елессар: Друзі мої.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn253",
+   "mission": "012_Many Partings",
+   "en": "Elessar: You bow to no one.",
+   "uk": "Елессар: Чим вам схилятися?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn433",
+   "mission": "012_Many Partings",
+   "en": "You have travelled far, honoured guests. What news from the North?",
+   "uk": "Ви здолали далеку путь, шановні гості. Які вісті з Півночі?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gloin016",
+   "mission": "012_Many Partings",
+   "en": "Hail, great King. We bring word from the Lonely Mountain, and from Dale. Thorin, son of Dáin, now rules in Erebor, after his father fell during the Easterling siege.",
+   "uk": "Вітаю, великий Королю. Ми несемо вісті з Самотньої Гори й Дейла. В Еребору тепер править Торін, син Дайна, — його батько поліг під час облоги істерлінґів.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_barding018",
+   "mission": "012_Many Partings",
+   "en": "Brand of Dale perished also, and his son, Bard the Second, now rules the Kingdom of Dale.",
+   "uk": "Бранд із Дейла теж загинув, і тепер Королівством Дейл править його син, Бард Другий.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gloin017",
+   "mission": "012_Many Partings",
+   "en": "When word of their Master's fall reached them, the Enemy faltered, and together the former Princes broke the siege and drove them back to Rhûn!",
+   "uk": "Коли до Ворога дійшла звістка про падіння їхнього Господаря, вони похитнулися, і колишні принци разом прорвали облогу й відкинули їх назад до Руну!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_barding019",
+   "mission": "012_Many Partings",
+   "en": "We have come to bear witness to the dawn of an age of peace and prosperity, and of friendship between our realms.",
+   "uk": "Ми прийшли засвідчити світанок доби миру й достатку та дружби між нашими королівствами.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn434",
+   "mission": "012_Many Partings",
+   "en": "We shall mourn the loss of your Kings, and honour the sacrifice of your people. If the Enemy had been allowed to establish a foothold at Erebor, the armies of Rhûn would have overwhelmed us before our gambit could have played out.",
+   "uk": "Ми оплакуватимемо ваших Королів і шануватимемо жертву вашого народу. Якби Ворог закріпився в Еребору, війська Руну знищили б нас ще до того, як наш задум устиг би здійснитися.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn446",
+   "mission": "012_Many Partings",
+   "en": "At last, I am come to the end of my trials.",
+   "uk": "Нарешті я дійшов до кінця своїх випробувань.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_arwen005",
+   "mission": "012_Many Partings",
+   "en": "In my heart, I knew that you would. Luthien's choice now falls to me, and I have made it.",
+   "uk": "Серцем я знала, що так і буде. Вибір Лутієн тепер за мною, і я його зробила.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn447",
+   "mission": "012_Many Partings",
+   "en": "Then walk with me, my lady.",
+   "uk": "Тоді ходімо зі мною, міледі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir106",
+   "mission": "012_Many Partings",
+   "en": "Today is yours, my captain. My King.",
+   "uk": "Сьогодні твій день, мій капітане. Мій Королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn375",
+   "mission": "012_Many Partings",
+   "en": "We are brothers, Boromir. Honour me with your council, given freely.",
+   "uk": "Ми брати, Боромире. Вшануй мене своєю порадою, даною від щирого серця.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_faramir087",
+   "mission": "012_Many Partings",
+   "en": "Hail, Elessar. By your leave, I should like to remove to Ithilien, to rebuild what I can.",
+   "uk": "Вітаю, Елессаре. З твого дозволу я хотів би переїхати до Ітілієну й відбудувати все, що зможу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_faramir089",
+   "mission": "012_Many Partings",
+   "en": "Hail, Elessar. The last Steward of Gondor begs leave to surrender his office.",
+   "uk": "Вітаю, Елессаре. Останній Намісник Ґондору просить дозволу скласти свої повноваження.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn377",
+   "mission": "012_Many Partings",
+   "en": "So you shall, Faramir. But not as a captain. Yours is the Princedom of Ithilien.",
+   "uk": "Так і буде, Фараміре. Але не як капітан. Тобі належить князівство Ітілієн.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn378",
+   "mission": "012_Many Partings",
+   "en": "That office has not ended. It will be yours and your heirs', so long as your line lasts.",
+   "uk": "Ця посада не скасована. Вона належатиме тобі й твоїм спадкоємцям, доки триватиме твій рід.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_faramir088",
+   "mission": "012_Many Partings",
+   "en": "You honour me, my King.",
+   "uk": "Ти вшановуєш мене, мій королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn273",
+   "mission": "012_Many Partings",
+   "en": "Hail to the new King of Rohan. Soon we shall renew that ancient oath between our peoples.",
+   "uk": "Слава новому Королю Рогану. Незабаром ми відновимо давню присягу між нашими народами.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_eomer035",
+   "mission": "012_Many Partings",
+   "en": "Seldom before has the Oath of Eorl and Cirion borne more importance.",
+   "uk": "Рідко коли Присяга Еорла й Кіріона важила більше, ніж нині.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf420",
+   "mission": "012_Many Partings",
+   "en": "At last, we have arrived at the end of our long labour. Enjoy this day of revelry, Aragorn.",
+   "uk": "Нарешті ми дійшли до кінця нашої довгої роботи. Насолоджуйся цим святковим днем, Араґорне.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn432",
+   "mission": "012_Many Partings",
+   "en": "I am forever grateful for your guidance, Gandalf. My heart tells me that you will depart, now that your task is complete. Middle-earth will not be the same without its Grey Pilgrim.",
+   "uk": "Я довіку вдячний тобі за твій провід, Ґендальфе. Серце підказує мені, що ти підеш, тепер, коли твоє завдання виконано. Середзем'я не буде таким, як раніше, без свого Сірого Мандрівника.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf421",
+   "mission": "012_Many Partings",
+   "en": "So it must be, my old friend.",
+   "uk": "Так має бути, мій старий друже.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn272",
+   "mission": "012_Many Partings",
+   "en": "What will you do now that the war is ended, master Dwarf?",
+   "uk": "Що ти робитимеш тепер, коли війна скінчилася, майстре дворфе?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli071",
+   "mission": "012_Many Partings",
+   "en": "I will go and see the Glittering Caves! Immeasurable halls",
+   "uk": "Піду подивлюся на Блискучі Печери! Безмежні зали,",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli072",
+   "mission": "012_Many Partings",
+   "en": "filled with an everlasting music of water that tinkles into pools as fair as Kheled-zaram in the starlight. The Elf-prince will accompany me.",
+   "uk": "сповнені вічною музикою води, що дзвенить, стікаючи в озерця, прекрасні, як Келед-Зарам у сяйві зірок. Ельфійський принц піде зі мною.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn271",
+   "mission": "012_Many Partings",
+   "en": "You have been by my side through great hardship, my friend. What follows for the Prince of the Woodland Realm?",
+   "uk": "Ти був поруч зі мною в найтяжчі часи, друже. Що чекає на принца Лісового Королівства?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas088",
+   "mission": "012_Many Partings",
+   "en": "By Fangorn's leave, I will visit the deep places of the Entwood and see such trees as are nowhere else to be found in Middle-earth.",
+   "uk": "З дозволу Фанґорна я відвідаю глибини Ентового Лісу й побачу такі дерева, яких більше ніде в Середзем'ї не знайти.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas089",
+   "mission": "012_Many Partings",
+   "en": "Gimli shall come with me, and thus we will journey on together to our own lands in the Greenwood and beyond.",
+   "uk": "Ґімлі піде зі мною, і так ми разом мандруватимемо до наших власних земель у Зеленоліссі й далі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn376",
+   "mission": "012_Many Partings",
+   "en": "A great labour lies before us, my friend.",
+   "uk": "Попереду на нас чекає нелегка робота, мій друже.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_eowyn006",
+   "mission": "012_Many Partings",
+   "en": "You have brought hope to the hopeless, my Lord. In time, perhaps this world may heal from the hurt that was inflicted upon it.",
+   "uk": "Ти приніс надію безнадійним, мій володарю. З часом, можливо, цей світ загоїть рани, яких йому завдали.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn379",
+   "mission": "012_Many Partings",
+   "en": "It will, Eowyn. In time.",
+   "uk": "Так і буде, Еовін. З часом.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_imrahil008",
+   "mission": "012_Many Partings",
+   "en": "Your wish is mine to command, o liege-lord, King of Gondor returned.",
+   "uk": "Ваша воля для мене — наказ, о королю Ґондору, що повернувся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn380",
+   "mission": "012_Many Partings",
+   "en": "Great were the deeds of the Swan Knights and their Lord. I thank you for all that you have done.",
+   "uk": "Великими були звершення Лицарів Лебедя та їхнього Володаря. Дякую тобі за все, що ти зробив.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_celeborn008",
+   "mission": "012_Many Partings",
+   "en": "Gi suilon, Elessar. We have prevailed over the utmost peril, but great victory is oft delivered at great cost.",
+   "uk": "Ґі суілон, Елессаре. Ми подолали найбільшу небезпеку, але велика перемога часто дістається великою ціною.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_celeborn009",
+   "mission": "012_Many Partings",
+   "en": "May your doom be other than mine, and your treasure remain with you to the end.",
+   "uk": "Хай твоя доля буде не такою, як моя, і хай твій скарб лишається з тобою до кінця.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn381",
+   "mission": "012_Many Partings",
+   "en": "Annon allen, Golwendor.\n\nThank you, wise lord.",
+   "uk": "Аннон аллен(Я складаю тобі подяку), Ґолвендоре.\\n\\nДякую, мудрий володарю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_galadriel019",
+   "mission": "012_Many Partings",
+   "en": "Elfstone, through darkness you have come to your hope, and have now all your desire.",
+   "uk": "Ельфійський Камінь, крізь темряву ти прийшов до своєї надії, і тепер маєш усе, чого бажав.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_galadriel020",
+   "mission": "012_Many Partings",
+   "en": "Use well the days! Namarië. We will not meet again.",
+   "uk": "Використай же ці дні добре! Намаріе. Ми більше не зустрінемося.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn382",
+   "mission": "012_Many Partings",
+   "en": "The West bears a great debt to the wisdom of the Lady of Lorien.",
+   "uk": "Захід у великому боргу перед мудрістю леді Лоріену.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrond040",
+   "mission": "012_Many Partings",
+   "en": "The Third Age is over, and the Days of the Rings have ended. Bitter is this parting of father and daughter, one that must endure beyond the ends of the world.",
+   "uk": "Третя Епоха скінчилася, і Дні Перснів минули. Гірке це прощання батька з дочкою — прощання, що триватиме й за межами світу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrond041",
+   "mission": "012_Many Partings",
+   "en": "It soothes me to know that Arwen has found her happiness.",
+   "uk": "Мене втішає те, що Арвен знайшла своє щастя.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn383",
+   "mission": "012_Many Partings",
+   "en": "Your guidance has ever illuminated my path, foster-father.",
+   "uk": "Твій настанови завжди освітлювали мені шлях, мій названий батьку.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn384",
+   "mission": "012_Many Partings",
+   "en": "Though I completed the task set out before me, I believe I may have need of it still.",
+   "uk": "Хоч я й виконав покладене на мене завдання, гадаю, він мені ще знадобиться.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrond042",
+   "mission": "012_Many Partings",
+   "en": "What you need is already at your disposal, Estel. The strength of Numenor resides within you.",
+   "uk": "Те, що тобі потрібно, вже у твоїх руках, Естеле. Сила Нуменору живе в тобі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_denethor064",
+   "mission": "012_Many Partings",
+   "en": "At long last, Gondor sees the return of its King. I did not think this day would come.",
+   "uk": "Нарешті Ґондор бачить повернення свого Короля. Я не думав, що цей день настане.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_denethor065",
+   "mission": "012_Many Partings",
+   "en": "The Last Steward of Gondor begs leave to surrender his office.",
+   "uk": "Останній Намісник Ґондору просить дозволу скласти свої повноваження.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn385",
+   "mission": "012_Many Partings",
+   "en": "Gondor owes much to the perseverance of the House of Stewards, and that office has not ended.",
+   "uk": "Ґондор багато чим завдячує стійкості Дому Намісників, і ця посада не скасована.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn386",
+   "mission": "012_Many Partings",
+   "en": "It will remain yours, and your heirs', so long as your line lasts.",
+   "uk": "Вона лишиться за тобою й твоїми спадкоємцями, доки триватиме твій рід.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir038",
+   "mission": "012_Many Partings",
+   "en": "May the realms of Elves and Men be ever close in friendship and alliance.",
+   "uk": "Хай королівства ельфів і людей завжди будуть близькі в дружбі й союзі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn387",
+   "mission": "012_Many Partings",
+   "en": "May it be so, Haldir of Lorien.",
+   "uk": "Хай так і буде, Галдіре з Лоріену.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan074",
+   "mission": "012_Many Partings",
+   "en": "At long last, you have completed the path set out before you.",
+   "uk": "Нарешті ти пройшов шлях, що лежав перед тобою.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir075",
+   "mission": "012_Many Partings",
+   "en": "And now a new path is revealed. Tread it wisely, my friend. Our counsel is ever at your disposal.",
+   "uk": "А тепер відкривається новий шлях. Іди ним мудро, друже. Наша порада завжди до твоїх послуг.",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:GreyHavens",
+   "mission": "014_Grey Havens",
+   "en": "Grey Havens",
+   "uk": "Сірі Гавані",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:CINE_2011A",
+   "mission": "014_Grey Havens",
+   "en": "I am the Magic Plate of Fudge.\nYou have succeeded in completing every bonus objective of this campaign.",
+   "uk": "Я — Чарівна Солодка Плитка.\\nВи виконали всі додаткові завдання цієї кампанії.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:CINE_2011B",
+   "mission": "014_Grey Havens",
+   "en": "Send a message to ModMail on the Age of the Ring Discord server containing this secret code: lotsoffudge.\nThen you will be rewarded.",
+   "uk": "Надішліть у ModMail на Discord-сервері Age of the Ring повідомлення з цим секретним кодом: lotsoffudge.\\nІ ви отримаєте в нагороду титул якого варті.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:CINE_2011C",
+   "mission": "014_Grey Havens",
+   "en": "Ok, bye.",
+   "uk": "Ну, бувай.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_GreyHavens",
+   "mission": "014_Grey Havens",
+   "en": "Bring the Hobbits to the dock.",
+   "uk": "Приведіть гобітів до причалу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo107",
+   "mission": "014_Grey Havens",
+   "en": "Frodo: Bilbo once told me... his part in this tale would end... that each of us must come and go in the telling",
+   "uk": "Фродо: Колись Більбо сказав мені... що його роль у цій історії скінчиться... адже кожному з нас судилося з'явитися й піти зі сторінок цієї оповіді.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo108",
+   "mission": "014_Grey Havens",
+   "en": "Frodo: Bilbo's story was now over... there would be no more journeys for him... save one.",
+   "uk": "Фродо: Тепер історія Більбо скінчилася... більше не буде для нього мандрів... крім однієї.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo005",
+   "mission": "014_Grey Havens",
+   "en": "Bilbo: Tell me again lad... where are we going?",
+   "uk": "Більбо: Нагадай-но, хлопче... куди ми йдемо?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo109",
+   "mission": "014_Grey Havens",
+   "en": "Frodo: To the harbour Bilbo... the elves have accorded you a special honour...\n a place on the last ship to leave Middle-Earth.",
+   "uk": "Фродо: До гавані, Більбо... ельфи виявили тобі особливу честь —\\n місце на останньому кораблі, що покидає Середзем'я.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf428",
+   "mission": "014_Grey Havens",
+   "en": "Gandalf: Once you are ready, my dear Bilbo, come and see me at the dock. \n But do not be too hasty, for this is an adventure that neither you nor I shall return from.",
+   "uk": "Ґендальф: Коли будеш готовий, мій любий Більбо, приходь до мене на причал. \\n Але не поспішай, бо з цієї пригоди не повернемося ні ти, ні я.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet001",
+   "mission": "014_Grey Havens",
+   "en": "To the Sea, to the Sea... the white gulls are crying...",
+   "uk": "До Моря, до Моря... білі чайки кричать...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet002",
+   "mission": "014_Grey Havens",
+   "en": "The wind is blowing, and the white foam is flying.",
+   "uk": "Вітер віє, а біла морська піна здіймається в повітря.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet003",
+   "mission": "014_Grey Havens",
+   "en": "West, west away, the round sun is falling.",
+   "uk": "Захід, захід далекий, кругле сонце сідає.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet004",
+   "mission": "014_Grey Havens",
+   "en": "Grey ship, grey ship, do you hear them calling.",
+   "uk": "Сірий корабель, сірий корабель, чи чуєш — вони гукають.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet005",
+   "mission": "014_Grey Havens",
+   "en": "The voices of my people that have gone before me.",
+   "uk": "Голоси мого народу, що пішов раніше від мене.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet006",
+   "mission": "014_Grey Havens",
+   "en": "I will leave, I will leave the woods that bore me.",
+   "uk": "Я покину, покину ліси, що мене породили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet007A",
+   "mission": "014_Grey Havens",
+   "en": "For our days are ending...",
+   "uk": "Бо наші дні добігають кінця...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet007B",
+   "mission": "014_Grey Havens",
+   "en": "and our years failing.",
+   "uk": "і роки наші згасають.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet008",
+   "mission": "014_Grey Havens",
+   "en": "I will pass the wide waters lonely sailing.",
+   "uk": "Я пропливу широкі води самотнім вітрилом.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet009",
+   "mission": "014_Grey Havens",
+   "en": "Long are the waves on the Last Shore falling..",
+   "uk": "Довгі хвилі на Останній Берег спадають..",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet010",
+   "mission": "014_Grey Havens",
+   "en": "Sweet are the voices in the Lost Isle calling.",
+   "uk": "Солодкі голоси на Загубленому Острові кличуть.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet011A",
+   "mission": "014_Grey Havens",
+   "en": "In Eressëa...",
+   "uk": "На Ерессеа...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet011B",
+   "mission": "014_Grey Havens",
+   "en": "in Elvenhome...",
+   "uk": "в Ельфійській Домівці...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet011C",
+   "mission": "014_Grey Havens",
+   "en": "that no man can discover.",
+   "uk": "якої жодна людина не знайде.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet012A",
+   "mission": "014_Grey Havens",
+   "en": "Where the leaves fall not...",
+   "uk": "Де листя не опадає...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfpoet012B",
+   "mission": "014_Grey Havens",
+   "en": "land of my people for ever...",
+   "uk": "край мого народу навіки...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo009",
+   "mission": "014_Grey Havens",
+   "en": "Bilbo: Oh! Well, here's a sight I have never seen before.",
+   "uk": "Більбо: О! Ну, такого я ще ніколи не бачив.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin139",
+   "mission": "014_Grey Havens",
+   "en": "I wonder if a Took has ever walked these paths before...",
+   "uk": "Цікаво, чи ходив колись цими стежками хтось із Туків...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry035",
+   "mission": "014_Grey Havens",
+   "en": "Have they all left?",
+   "uk": "Вони всі вже відпливли?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam173",
+   "mission": "014_Grey Havens",
+   "en": "It appears their time has ended...",
+   "uk": "Схоже, їхній час скінчився...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo012",
+   "mission": "014_Grey Havens",
+   "en": "My what a beautiful place",
+   "uk": "Ох, яке ж гарне місце",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo015",
+   "mission": "014_Grey Havens",
+   "en": "Look at that tree... how old do you think it is?",
+   "uk": "Поглянь на те дерево... як гадаєш, скільки йому років?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo006",
+   "mission": "014_Grey Havens",
+   "en": "Frodo... any chance of seeing that old ring of mine again? The one I gave you.",
+   "uk": "Фродо... а можна ще раз побачити той мій старий перстень? Той, що я тобі віддав.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo110",
+   "mission": "014_Grey Havens",
+   "en": "Sorry, Uncle... I'm afraid I lost it",
+   "uk": "Вибач, дядьяку... боюся, я його загубив",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo007",
+   "mission": "014_Grey Havens",
+   "en": "Oh... pity",
+   "uk": "О... так шкода",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bilbo008",
+   "mission": "014_Grey Havens",
+   "en": "Should like to have held it one last time.",
+   "uk": "Хотілося б потримати його востаннє.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin152",
+   "mission": "014_Grey Havens",
+   "en": "Ereinion Gil-galad; Last High King of the Noldor.",
+   "uk": "Ерейніон Ґіл-ґалад; останній Верховний Король нолдорів.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam188",
+   "mission": "014_Grey Havens",
+   "en": "Gil-galad was an elven-king.\n Of him the harpers sadly sing;",
+   "uk": "Ґіл-ґалад був ельфів король.\\n Про нього арфи плачуть досі;",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam189",
+   "mission": "014_Grey Havens",
+   "en": "the last whose realm was fair and free,\n between the Mountains and the Sea.",
+   "uk": "останній, чий був вільний край\\n між Горами й Морем, повний розквіту.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam190",
+   "mission": "014_Grey Havens",
+   "en": "His sword was long, his lance was keen.\n His shining helm afar was seen;",
+   "uk": "Довгим був меч, гострим — спис.\\n Сяйний шолом здаля видніє;",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam191",
+   "mission": "014_Grey Havens",
+   "en": "the countless stars of heaven's field,\n were mirrored in his silver shield.",
+   "uk": "безліч зірок небесних нив\\n у срібнім щиті його мріє.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam192",
+   "mission": "014_Grey Havens",
+   "en": "But long ago he rode away,\n and where he dwelleth none can say;",
+   "uk": "Та він давно поїхав геть,\\n і де живе — не скаже жоден;",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam193",
+   "mission": "014_Grey Havens",
+   "en": "for into darkness fell his star,\n in Mordor where the shadows are.",
+   "uk": "бо в темряву зоря його впала,\\n в Мордорі, де тіні там ходять.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gildor013",
+   "mission": "014_Grey Havens",
+   "en": "It brightens my spirit to see you, Frodo. Word of your bravery and sacrifice has reached far.\n I hope the end of your journey will bring you peace.",
+   "uk": "Радіє дух мій, бачачи тебе, Фродо. Звістка про твою хоробрість і жертовність розлетілася далеко.\\n Сподіваюся, кінець твоєї подорожі принесе тобі спокій.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo112",
+   "mission": "014_Grey Havens",
+   "en": "Your aid proved invaluable, Gildor Inglorion. Middle-earth owes you a great debt.",
+   "uk": "Твоя допомога була неоціненною, Ґілдоре Інґлоріоне. Середзем'я у великому боргу перед тобою.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gildor014",
+   "mission": "014_Grey Havens",
+   "en": "Think nothing of it, my friends. May the light of Telperion ever illuminate your paths.",
+   "uk": "Пусте, друзі мої. Хай світло Тельперіона завжди осяює ваші шляхи.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam174",
+   "mission": "014_Grey Havens",
+   "en": "What does it say, mister Frodo?",
+   "uk": "Що там написано, містере Фродо?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo137",
+   "mission": "014_Grey Havens",
+   "en": "It is a stone commemorating the first arrival of the Men of Westernesse in Middle-earth, in the year 600 of the Second Age.",
+   "uk": "Це камінь на пам'ять про перше прибуття людей Вестернесу до Середзем'я, у 600 році Другої Епохи.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo138",
+   "mission": "014_Grey Havens",
+   "en": "Veantur was their captain's name. Their ship was Entulesse.",
+   "uk": "Їхнього капітана звали Веантур. А корабель — Ентулессе.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam183",
+   "mission": "014_Grey Havens",
+   "en": "What a pretty thing.",
+   "uk": "Яка гарна річ.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin153",
+   "mission": "014_Grey Havens",
+   "en": "It reminds me of Rivendell.",
+   "uk": "Нагадує мені Рівенделл.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin154",
+   "mission": "014_Grey Havens",
+   "en": "It's so quiet.",
+   "uk": "Тут так тихо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry053",
+   "mission": "014_Grey Havens",
+   "en": "It's like we're the only ones left in the world.",
+   "uk": "Наче ми лишилися єдині на всьому світі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry054",
+   "mission": "014_Grey Havens",
+   "en": "How old is this place?",
+   "uk": "Скільки ж років цьому місцю?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry055",
+   "mission": "014_Grey Havens",
+   "en": "Listen, I can hear the birds.",
+   "uk": "Слухай, я чую птахів.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam194",
+   "mission": "014_Grey Havens",
+   "en": "I never thought I'd see the sea Mr Frodo.",
+   "uk": "Ніколи не думав, що побачу море, пане Фродо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam195",
+   "mission": "014_Grey Havens",
+   "en": "Look at those flowers, they're still blooming even though there's no one to see them.",
+   "uk": "Погляньте на ці квіти — вони досі цвітуть, хоч їх ніхто й не бачить.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:RivendellRevelerX",
+   "mission": "014_Grey Havens",
+   "en": "Elf poet",
+   "uk": "Ельфійський поет",
+   "reviewed": true
+  }
+ ]
+}

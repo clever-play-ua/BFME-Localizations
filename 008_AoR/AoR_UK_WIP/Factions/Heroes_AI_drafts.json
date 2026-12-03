@@ -338,6 +338,1116 @@
    "var": "CONTROLBAR:ToolTipShireGildorTelperion",
    "en": "Gildor reveals his blessed Lantern, causing enemy units to flee in terror \\n Left click to activate",
    "uk_ai": "Ґілдор відкриває свій благословенний ліхтар, і ворожі загони тікають у жаху\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:CreateAHeroHotkey",
+   "en": "&Captain",
+   "uk_ai": "Капітан (&C)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipAragornHotkey",
+   "en": "Aragorn (&D)",
+   "uk_ai": "Араґорн (&D)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignLothrandirHotkey",
+   "en": "Lothrandir (&S)",
+   "uk_ai": "Лотрандир (&S)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignAmdirHotkey",
+   "en": "Amdir (&D)",
+   "uk_ai": "Амдір (&D)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignElegostHotkey",
+   "en": "Elegost (&F)",
+   "uk_ai": "Елеґост (&F)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignToradanHotkey",
+   "en": "Toradan (&G)",
+   "uk_ai": "Торадан (&G)"
+  },
+  {
+   "var": "CONTROLBAR:GandalfTheWhiteHotkey",
+   "en": "Gandalf (&F)",
+   "uk_ai": "Ґендальф (&F)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipGimliHotkey",
+   "en": "Gimli (&T)",
+   "uk_ai": "Ґімлі (&T)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipLegolasHotkey",
+   "en": "Legolas (&S)",
+   "uk_ai": "Леґолас (&S)"
+  },
+  {
+   "var": "CONTROLBAR:BotFALegolasHotkey",
+   "en": "Legolas (&N)",
+   "uk_ai": "Леґолас (&N)"
+  },
+  {
+   "var": "CONTROLBAR:MordorWitchKingOnFellBeastHotkey",
+   "en": "The Witch-king of Angmar (&G)",
+   "uk_ai": "Король-чаклун Анґмару (&G)"
+  },
+  {
+   "var": "CONTROLBAR:AdvAngmarWitchKingHotkey",
+   "en": "The Witch-king of Angmar (&F)",
+   "uk_ai": "Король-чаклун Анґмару (&F)"
+  },
+  {
+   "var": "CONTROLBAR:MorgulWitchKingHotkey",
+   "en": "The Witch-king of Angmar (&G)",
+   "uk_ai": "Король-чаклун Анґмару (&G)"
+  },
+  {
+   "var": "CONTROLBAR:MordorFellBeastHotkey",
+   "en": "&Fellbeast",
+   "uk_ai": "Крилатий жах (&F)"
+  },
+  {
+   "var": "CONTROLBAR:MordorMouthofSauronHotkey",
+   "en": "Mouth of Sauron (&D)",
+   "uk_ai": "Вісник Саурона (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenGlorfindelHotkey",
+   "en": "Glorfindel (&S)",
+   "uk_ai": "Ґлорфіндел (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenThranduilHotkey",
+   "en": "King Thranduil (&F)",
+   "uk_ai": "Король Трандуїл (&F)"
+  },
+  {
+   "var": "CONTROLBAR:BotFAThranduilHotkey",
+   "en": "King Thranduil (&M)",
+   "uk_ai": "Король Трандуїл (&M)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardLurtzHotkey",
+   "en": "Lurtz (&S)",
+   "uk_ai": "Лурц (&S)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardLurtzHotKey_WhiteHand",
+   "en": "Lurtz (&S)",
+   "uk_ai": "Лурц (&S)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardMogHotkey",
+   "en": "Móg (&D)",
+   "uk_ai": "Моґ (&D)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardSarumanHotkey",
+   "en": "Saruman (&D)",
+   "uk_ai": "Саруман (&D)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardSarumanHotKey_WhiteHand",
+   "en": "Saruman (&F)",
+   "uk_ai": "Саруман (&F)"
+  },
+  {
+   "var": "CONTROLBAR:GloinHotkey",
+   "en": "Glóin (&R)",
+   "uk_ai": "Ґлоїн (&R)"
+  },
+  {
+   "var": "CONTROLBAR:WildGoblinKingHotkey",
+   "en": "Golfimbul (&T)",
+   "uk_ai": "Ґольфімбул (&T)"
+  },
+  {
+   "var": "CONTROLBAR:WildDrogothHotkey",
+   "en": "Smaug the Magnificent (&A)",
+   "uk_ai": "Смоґ Величний (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenArwenHotkey",
+   "en": "Arwen (&W)",
+   "uk_ai": "Арвен (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenHaldirHotkey",
+   "en": "Haldir (&T)",
+   "uk_ai": "Галдир (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenElrondHotkey",
+   "en": "Elrond (&D)",
+   "uk_ai": "Елронд (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenCridanHotkey",
+   "en": "Círdan (&S)",
+   "uk_ai": "Кірдан (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenFrodoHotkey",
+   "en": "Frodo (&A)",
+   "uk_ai": "Фродо (&A)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardWormtongueHotkey",
+   "en": "Wormtongue (&W)",
+   "uk_ai": "Червеуст (&W)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardSharkuHotkey",
+   "en": "Sharku (&E)",
+   "uk_ai": "Шарку (&E)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardSharkuHotKey_WhiteHand",
+   "en": "Sharku (&R)",
+   "uk_ai": "Шарку (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ShelobHotkey",
+   "en": "&Shelob",
+   "uk_ai": "Шелоб (&S)"
+  },
+  {
+   "var": "CONTROLBAR:BlackRiderHotkey",
+   "en": "&Nazgûl",
+   "uk_ai": "Назґул (&N)"
+  },
+  {
+   "var": "CONTROLBAR:GaladrielHotkey",
+   "en": "Galad&riel",
+   "uk_ai": "Ґаладріель (&R)"
+  },
+  {
+   "var": "CONTROLBAR:SauronHotkey",
+   "en": "Sauron (&A)",
+   "uk_ai": "Саурон (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorArvelegHotkey",
+   "en": "Ar&veleg",
+   "uk_ai": "Арвелеґ (&V)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorArgelebHotkey",
+   "en": "Ar&geleb",
+   "uk_ai": "Арґелеб (&G)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarMorgramirHotkey",
+   "en": "&Morgomir",
+   "uk_ai": "Морґомір (&M)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarHwaldarHotkey",
+   "en": "Hwa&ldar",
+   "uk_ai": "Гвалдар (&L)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarRogashHotkey",
+   "en": "Ro&gash",
+   "uk_ai": "Роґаш (&G)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarKarshHotkey",
+   "en": "&Karsh",
+   "uk_ai": "Карш (&K)"
+  },
+  {
+   "var": "CONTROLBAR:MordorKhamulHotkey",
+   "en": "Khamûl the Easterling (&S)",
+   "uk_ai": "Хамул Істерлінґ (&S)"
+  },
+  {
+   "var": "CONTROLBAR:RhunKhamulHotkey",
+   "en": "Khamûl the Easterling (&T)",
+   "uk_ai": "Хамул Істерлінґ (&T)"
+  },
+  {
+   "var": "CONTROLBAR:MordorMorgomirHotkey",
+   "en": "Akhô&rahil",
+   "uk_ai": "Ахорагіл (&R)"
+  },
+  {
+   "var": "CONTROLBAR:MordorGothmogHotkey",
+   "en": "Gothmog (&S)",
+   "uk_ai": "Ґотмоґ (&S)"
+  },
+  {
+   "var": "CONTROLBAR:MorgulGothmogHotkey",
+   "en": "Gothmog (&T)",
+   "uk_ai": "Ґотмоґ (&T)"
+  },
+  {
+   "var": "CONTROLBAR:WildAzogHotKey",
+   "en": "The Real Azog",
+   "uk_ai": "Справжній Азоґ"
+  },
+  {
+   "var": "CONTROLBAR:AngmarWitchKingHotkey",
+   "en": "The &Witch-king",
+   "uk_ai": "Король-чаклун (&W)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenCaptainofDaleHotkey",
+   "en": "Bard the Bowman (&D)",
+   "uk_ai": "Бард Лучник (&D)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenCaptainofDaleHotkeyOld",
+   "en": "King Brand, King of Dale (&T)",
+   "uk_ai": "Король Бранд, король Дейла (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenCaptainofDaleHotkey_Dorwinion",
+   "en": "King Brand, King of Dale (&R)",
+   "uk_ai": "Король Бранд, король Дейла (&R)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThrorHotkey",
+   "en": "&Thrór",
+   "uk_ai": "Трор (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThrainHotkey",
+   "en": "&Thráin",
+   "uk_ai": "Траїн (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenKiliHotkey",
+   "en": "Kili (&R)",
+   "uk_ai": "Кілі (&R)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenKiliHotkey_Adventure",
+   "en": "Kili (&E)",
+   "uk_ai": "Кілі (&E)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenFiliHotkey",
+   "en": "Fili (&T)",
+   "uk_ai": "Філі (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenFiliHotkey_Adventure",
+   "en": "Fili (&R)",
+   "uk_ai": "Філі (&R)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThorinHotkey",
+   "en": "Thorin Oakenshield (&C)",
+   "uk_ai": "Торін Дубощит (&C)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThorinHotkey_Adventure",
+   "en": "Thorin Oakenshield (&F)",
+   "uk_ai": "Торін Дубощит (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenBalinHotkey",
+   "en": "Balin (&S)",
+   "uk_ai": "Балін (&S)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenBalinHotkey_Adventure",
+   "en": "Balin (&T)",
+   "uk_ai": "Балін (&T)"
+  },
+  {
+   "var": "CONTROLBAR:RivendellAragornHotkey",
+   "en": "Aragorn (&T)",
+   "uk_ai": "Араґорн (&T)"
+  },
+  {
+   "var": "CONTROLBAR:LugHotkeyNew",
+   "en": "Lug the Mauled (&T)",
+   "uk_ai": "Луґ Пошматований (&T)"
+  },
+  {
+   "var": "CONTROLBAR:LugHotkeyNewSaF",
+   "en": "Lug the Mauled (&R)",
+   "uk_ai": "Луґ Пошматований (&R)"
+  },
+  {
+   "var": "CONTROLBAR:BolgHotkeyNew",
+   "en": "Bolg of the North (&D)",
+   "uk_ai": "Болґ із Півночі (&D)"
+  },
+  {
+   "var": "CONTROLBAR:BolgHotkey",
+   "en": "&Bolg",
+   "uk_ai": "Болґ (&B)"
+  },
+  {
+   "var": "CONTROLBAR:WildMuzgashHotKey",
+   "en": "Mûzgash (&W)",
+   "uk_ai": "Музґаш (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenRumilHotkey",
+   "en": "Rumil (&E)",
+   "uk_ai": "Руміл (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenOrophinHotkey",
+   "en": "Orophin (&W)",
+   "uk_ai": "Орофін (&W)"
+  },
+  {
+   "var": "CONTROLBAR:GondorImrahilHotKey",
+   "en": "Imrahil (&S)",
+   "uk_ai": "Імрагіль (&S)"
+  },
+  {
+   "var": "CONTROLBAR:GondorImrahilHotKey_GC",
+   "en": "Imrahil (&R)",
+   "uk_ai": "Імрагіль (&R)"
+  },
+  {
+   "var": "CONTROLBAR:MordorMollokHotKey",
+   "en": "Mollok (&F)",
+   "uk_ai": "Моллок (&F)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenRadagastHotKey",
+   "en": "&Radagast the Brown",
+   "uk_ai": "Радаґаст Бурий (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenGaladrielHotkey",
+   "en": "Galadriel (&D)",
+   "uk_ai": "Ґаладріель (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenLorienCelebornHotKey",
+   "en": "Celeborn (&S)",
+   "uk_ai": "Келеборн (&S)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardUglukHotKey",
+   "en": "Uglúk (&R)",
+   "uk_ai": "Углук (&R)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardUglukHotKey_WhiteHand",
+   "en": "Uglúk (&T)",
+   "uk_ai": "Углук (&T)"
+  },
+  {
+   "var": "CONTROLBAR:VahRusHotkey",
+   "en": "Vâh-rús (&S)",
+   "uk_ai": "Вах-рус (&S)"
+  },
+  {
+   "var": "CONTROLBAR:BelokhZaHotkey",
+   "en": "Houndmaster Bélohk (&W)",
+   "uk_ai": "Псар Белох (&W)"
+  },
+  {
+   "var": "CONTROLBAR:KhrenTakHotkey",
+   "en": "Khren-ták (&R)",
+   "uk_ai": "Хрен-так (&R)"
+  },
+  {
+   "var": "CONTROLBAR:RhunRazariHotkey",
+   "en": "Razári (&E)",
+   "uk_ai": "Разарі (&E)"
+  },
+  {
+   "var": "CONTROLBAR:WildGreatGoblinHotkey",
+   "en": "Great Goblin (&S)",
+   "uk_ai": "Верховний ґоблін (&S)"
+  },
+  {
+   "var": "CONTROLBAR:UvathaHotkey",
+   "en": "Nazgûl (&T)",
+   "uk_ai": "Назґул (&T)"
+  },
+  {
+   "var": "CONTROLBAR:AkhorahilHotkey",
+   "en": "Nazgûl (&R)",
+   "uk_ai": "Назґул (&R)"
+  },
+  {
+   "var": "CONTROLBAR:WildGolfimbulHotkey",
+   "en": "Golfimbul (&E)",
+   "uk_ai": "Ґольфімбул (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenIdrialHotkey",
+   "en": "Idrial (&R)",
+   "uk_ai": "Ідріал (&R)"
+  },
+  {
+   "var": "CONTROLBAR:WildUrshakHotkey",
+   "en": "Urshak (&R)",
+   "uk_ai": "Уршак (&R)"
+  },
+  {
+   "var": "CONTROLBAR:WildUrshakHotkeySaF",
+   "en": "Urshak (&E)",
+   "uk_ai": "Уршак (&E)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardWulfgarHotKey",
+   "en": "Wulfgar (&T)",
+   "uk_ai": "Вульфґар (&T)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardBalcharHotKey",
+   "en": "Balchar Fragarach (&T)",
+   "uk_ai": "Балхар Фраґарах (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenBilboHotkey",
+   "en": "Bilbo (&A)",
+   "uk_ai": "Більбо (&A)"
+  },
+  {
+   "var": "CONTROLBAR:BotFABilboHotkey",
+   "en": "Bilbo (&W)",
+   "uk_ai": "Більбо (&W)"
+  },
+  {
+   "var": "CONTROLBAR:DwalinHotkey",
+   "en": "Dwalin (&G)",
+   "uk_ai": "Двалін (&G)"
+  },
+  {
+   "var": "CONTROLBAR:DwalinHotkey_Adventure",
+   "en": "Dwalin (&D)",
+   "uk_ai": "Двалін (&D)"
+  },
+  {
+   "var": "CONTROLBAR:DwalinOldHotkey_Adventure",
+   "en": "Dwalin (&S)",
+   "uk_ai": "Двалін (&S)"
+  },
+  {
+   "var": "CONTROLBAR:GandalfTheGreyHotkey",
+   "en": "Gandalf (&U)",
+   "uk_ai": "Ґендальф (&U)"
+  },
+  {
+   "var": "CONTROLBAR:EreborRoacHotkey",
+   "en": "Roäc (&W)",
+   "uk_ai": "Роак (&W)"
+  },
+  {
+   "var": "CONTROLBAR:EreborRoacHotkeyBotFA",
+   "en": "Roäc (&E)",
+   "uk_ai": "Роак (&E)"
+  },
+  {
+   "var": "CONTROLBAR:EreborArcahHotkey",
+   "en": "Arcah (&W)",
+   "uk_ai": "Арках (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ElladanHotkey",
+   "en": "Elladan (&S)",
+   "uk_ai": "Елладан (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ElladanHotkeyGC",
+   "en": "Elladan (&R)",
+   "uk_ai": "Елладан (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ElrohirHotkey",
+   "en": "Elrohir (&D)",
+   "uk_ai": "Елрохір (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ElrohirHotkeyGC",
+   "en": "Elrohir (&T)",
+   "uk_ai": "Елрохір (&T)"
+  },
+  {
+   "var": "CONTROLBAR:GildorHotkey",
+   "en": "Gildor (&E)",
+   "uk_ai": "Ґілдор (&E)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenDainHotkey",
+   "en": "Lord Dáin Ironfoot (&F)",
+   "uk_ai": "Володар Дайн Залізностоп (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenDainHotkey_Adventure",
+   "en": "Lord Dáin Ironfoot (&S)",
+   "uk_ai": "Володар Дайн Залізностоп (&S)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenKingDainHotkey",
+   "en": "King Dáin (&F)",
+   "uk_ai": "Король Дайн (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenKingDainAdventureHotkey",
+   "en": "King Dáin (&G)",
+   "uk_ai": "Король Дайн (&G)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignAngborHotkey",
+   "en": "Angbor the Fearless (&E)",
+   "uk_ai": "Анґбор Безстрашний (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignHirluinHotkey",
+   "en": "Lord Hirluin (&E)",
+   "uk_ai": "Лорд Гірлуїн (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignDuinhirHotkey",
+   "en": "Lord Duinhir (&E)",
+   "uk_ai": "Лорд Дуїнгір (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignDuilinHotkey",
+   "en": "Duilin (&E)",
+   "uk_ai": "Дуїлін (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignDerufinHotkey",
+   "en": "Derufin (&E)",
+   "uk_ai": "Деруфін (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignDervorinHotkey",
+   "en": "Dervorin (&E)",
+   "uk_ai": "Дерворін (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignGolasgilHotkey",
+   "en": "Lord Golasgil (&E)",
+   "uk_ai": "Лорд Ґоласґіл (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignIrolasHotKey",
+   "en": "Hurin of the Keys (&S)",
+   "uk_ai": "Гурін Ключник (&S)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignHurinoftheKeysHotkey",
+   "en": "Hurin of the Keys (&S)",
+   "uk_ai": "Гурін Ключник (&S)"
+  },
+  {
+   "var": "CONTROLBAR:MordorGuritzHotkey",
+   "en": "Guritz (&R)",
+   "uk_ai": "Ґуріц (&R)"
+  },
+  {
+   "var": "CONTROLBAR:MordorMurgashHotkey",
+   "en": "Murgash the Enforcer (&E)",
+   "uk_ai": "Мурґаш Кістколам (&E)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipBardIIHotkey",
+   "en": "Prince Bard II (&W)",
+   "uk_ai": "Принц Бард II (&W)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipAgmundHotkey",
+   "en": "Agmund (&W)",
+   "uk_ai": "Аґмунд (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ErlandHotkey",
+   "en": "Erland of Brandford (&E)",
+   "uk_ai": "Ерланд із Брендфорда (&E)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipViduHotkey",
+   "en": "Legate Vidú (&R)",
+   "uk_ai": "Леґат Віду (&R)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignGrondGuardTrollHotkey",
+   "en": "Bûrghâsh the Conflagrant (&F)",
+   "uk_ai": "Бургаш Палаючий (&F)"
+  },
+  {
+   "var": "CONTROLBAR:FellowshipArathornHotkey",
+   "en": "Arathorn (&W)",
+   "uk_ai": "Араторн (&W)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignSharkeyHotkey",
+   "en": "Sharkey (&T)",
+   "uk_ai": "Шаркі (&T)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignWormHotkey",
+   "en": "Worm (&E)",
+   "uk_ai": "Черв (&E)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignBillFernyHotkey",
+   "en": "Bill Ferny (&R)",
+   "uk_ai": "Білл Ферні (&R)"
+  },
+  {
+   "var": "CONTROLBAR:CampaignTedSandymanHotkey",
+   "en": "Ted Sandyman (&W)",
+   "uk_ai": "Тед Сендімен (&W)"
+  },
+  {
+   "var": "CONTROLBAR:LAAmrothHotkey",
+   "en": "Amroth (&D)",
+   "uk_ai": "Амрот (&D)"
+  },
+  {
+   "var": "CONTROLBAR:LAAmdirHotkey",
+   "en": "Amdír (&D)",
+   "uk_ai": "Амдір (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ElvenOropherHotkey",
+   "en": "King Oropher (&F)",
+   "uk_ai": "Король Орофер (&F)"
+  },
+  {
+   "var": "CONTROLBAR:SecondAgeElendilHotkey",
+   "en": "Elendil the Tall (&T)",
+   "uk_ai": "Еленділ Високий (&T)"
+  },
+  {
+   "var": "CONTROLBAR:SecondAgeIsildurHotkey",
+   "en": "Isildur (&R)",
+   "uk_ai": "Ісілдур (&R)"
+  },
+  {
+   "var": "CONTROLBAR:SecondAgeAnarionHotkey",
+   "en": "Anárion (&E)",
+   "uk_ai": "Анаріон (&E)"
+  },
+  {
+   "var": "CONTROLBAR:SecondAgeElrondHotkey",
+   "en": "Elrond (&W)",
+   "uk_ai": "Елронд (&W)"
+  },
+  {
+   "var": "CONTROLBAR:SecondAgeGilgaladHotkey",
+   "en": "High King Gil-galad (&S)",
+   "uk_ai": "Верховний король Ґіл-ґалад (&S)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenBofurHotkey",
+   "en": "&Bofur",
+   "uk_ai": "Бофур (&B)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenBifurHotkey",
+   "en": "&Bifur",
+   "uk_ai": "Біфур (&B)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenOinHotkey",
+   "en": "Óin",
+   "uk_ai": "Оїн"
+  },
+  {
+   "var": "CONTROLBAR:BomburHotkey",
+   "en": "Bombur (&W)",
+   "uk_ai": "Бомбур (&W)"
+  },
+  {
+   "var": "CONTROLBAR:OriHotkey",
+   "en": "Ori (&W)",
+   "uk_ai": "Орі (&W)"
+  },
+  {
+   "var": "CONTROLBAR:NoriHotkey",
+   "en": "Nori (&W)",
+   "uk_ai": "Норі (&W)"
+  },
+  {
+   "var": "CONTROLBAR:DoriHotkey",
+   "en": "Dori (&W)",
+   "uk_ai": "Дорі (&W)"
+  },
+  {
+   "var": "CONTROLBAR:GuldurThrainHotKey",
+   "en": "Thráin the Broken (&W)",
+   "uk_ai": "Траїн Зломлений (&W)"
+  },
+  {
+   "var": "CONTROLBAR:GuldurKrimpulHotKey",
+   "en": "Krimpûl the Torturer (&E)",
+   "uk_ai": "Крімпул Душогуб (&E)"
+  },
+  {
+   "var": "CONTROLBAR:GuldurCargastHotkey",
+   "en": "Cargást (&R)",
+   "uk_ai": "Карґаст (&R)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarCargastHotkey",
+   "en": "Cargást (&E)",
+   "uk_ai": "Карґаст (&E)"
+  },
+  {
+   "var": "CONTROLBAR:GuldurSaenathraHotKey",
+   "en": "Queen Saenathra (&T)",
+   "uk_ai": "Королева Саенатра (&T)"
+  },
+  {
+   "var": "CONTROLBAR:NecromancerHotkey",
+   "en": "The Necromancer (&D)",
+   "uk_ai": "Некромант (&D)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThorinHelmHotkey",
+   "en": "Thorin III Stonehelm (&D)",
+   "uk_ai": "Торін III Кам'яний Шолом (&D)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenThorinHelmAdventureHotkey",
+   "en": "Thorin III Stonehelm (&F)",
+   "uk_ai": "Торін III Кам'яний Шолом (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenHadhodHotkey",
+   "en": "Hadhod the Dwarf (&E)",
+   "uk_ai": "Дворф Гадгод (&E)"
+  },
+  {
+   "var": "CONTROLBAR:LaketownMasterHotkey",
+   "en": "Master of Lake-town (&E)",
+   "uk_ai": "Бурмістр Озерного міста (&E)"
+  },
+  {
+   "var": "CONTROLBAR:TrueAzogHotkey",
+   "en": "Azog",
+   "uk_ai": "Азоґ"
+  },
+  {
+   "var": "CONTROLBAR:MordorGorbagHotkey",
+   "en": "Gorbag (&W)",
+   "uk_ai": "Ґорбаґ (&W)"
+  },
+  {
+   "var": "CONTROLBAR:MordorShagratHotkey",
+   "en": "Shagrat (&E)",
+   "uk_ai": "Шаґрат (&E)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardGrishnakhHotkey",
+   "en": "Grishnákh",
+   "uk_ai": "Ґрішнах"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGalionHotkey",
+   "en": "Galion (&W)",
+   "uk_ai": "Ґаліон (&W)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodFerenHotkey",
+   "en": "Feren (&R)",
+   "uk_ai": "Ферен (&R)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodFerenHotkeyBotFA",
+   "en": "Feren (&V)",
+   "uk_ai": "Ферен (&V)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGrimbeornHotkey",
+   "en": "Grimbeorn (&S)",
+   "uk_ai": "Ґрімбеорн (&S)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGrimbeornHotkey_Dorwinion",
+   "en": "Grimbeorn (&T)",
+   "uk_ai": "Ґрімбеорн (&T)"
+  },
+  {
+   "var": "CONTROLBAR:BotFABeornHotkey",
+   "en": "Beorn the Skin-changer",
+   "uk_ai": "Беорн Перевертень"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodRadagastHotkey",
+   "en": "Radagast (&T)",
+   "uk_ai": "Радаґаст (&T)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodTaurielHotkey",
+   "en": "Tauriel (&E)",
+   "uk_ai": "Тауріель (&E)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodFrumgarHotkey",
+   "en": "Frumgar (&E)",
+   "uk_ai": "Фрумґар (&E)"
+  },
+  {
+   "var": "CONTROLBAR:HaradZigurHotkey",
+   "en": "Zigûr (&A)",
+   "uk_ai": "Зіґур (&A)"
+  },
+  {
+   "var": "CONTROLBAR:HaradSuladanHotkey",
+   "en": "Sûladan (&T)",
+   "uk_ai": "Суладан (&T)"
+  },
+  {
+   "var": "CONTROLBAR:HaradCassimirHotkey",
+   "en": "Câssimir (&S)",
+   "uk_ai": "Кассімір (&S)"
+  },
+  {
+   "var": "CONTROLBAR:HaradBurodapanHotkey",
+   "en": "Burôdapân (&R)",
+   "uk_ai": "Буродапан (&R)"
+  },
+  {
+   "var": "CONTROLBAR:HaradBeruthielHotkey",
+   "en": "Berúthiel (&W)",
+   "uk_ai": "Берутіель (&W)"
+  },
+  {
+   "var": "CONTROLBAR:HaradCaranLambarHotkey",
+   "en": "Caran-Lambar (&D)",
+   "uk_ai": "Каран-Ламбар (&D)"
+  },
+  {
+   "var": "CONTROLBAR:HaradSyarRhulHotkey",
+   "en": "Syâr-Rhul (&E)",
+   "uk_ai": "Сіар-Рул (&E)"
+  },
+  {
+   "var": "CONTROLBAR:HaradGoldenKingHotkey",
+   "en": "The Golden King of Abrakhân (&F)",
+   "uk_ai": "Золотий король Абрахану (&F)"
+  },
+  {
+   "var": "CONTROLBAR:RomestamoHotkey",
+   "en": "Rómestámo the Blue (&D)",
+   "uk_ai": "Роместамо Синій (&D)"
+  },
+  {
+   "var": "CONTROLBAR:MorinehtarHotkey",
+   "en": "Morinehtar the Blue (&S)",
+   "uk_ai": "Моринегтар Синій (&S)"
+  },
+  {
+   "var": "CONTROLBAR:IsengardGrishnakhHotkeyWhiteHand",
+   "en": "Grishnákh (&E)",
+   "uk_ai": "Ґрішнах (&E)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarNaglurHotkey",
+   "en": "Naglûr (&W)",
+   "uk_ai": "Наґлур (&W)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarNaurothHotkey",
+   "en": "Nauroth (&R)",
+   "uk_ai": "Наурот (&R)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarGorgHotkey",
+   "en": "Gorg the Wicked (&D)",
+   "uk_ai": "Ґорґ Безжальний (&D)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarCarghulHotkey",
+   "en": "Carghûl (&E)",
+   "uk_ai": "Карґул (&E)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarAkhorahilHotkey",
+   "en": "Akhôrahil, Fourth of the Nine (&S)",
+   "uk_ai": "Ахорагіл, Четвертий із Дев'яти (&S)"
+  },
+  {
+   "var": "CONTROLBAR:AngmarValdugrHotkey",
+   "en": "Úlf the Váldúgr (&T)",
+   "uk_ai": "Ульф Вальдуґр (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorMalbethHotkey",
+   "en": "Malbeth the Seer (&W)",
+   "uk_ai": "Малбет Провидець (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorArveduiHotkey",
+   "en": "Arvedui, King of Arthedain (&R)",
+   "uk_ai": "Арведуї, король Артедайну (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorAranarthHotkey",
+   "en": "Aranarth, Prince of Arthedain (&E)",
+   "uk_ai": "Аранарт, принц Артедайну (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ArnorElrondHotkey",
+   "en": "Lord Elrond (&A)",
+   "uk_ai": "Володар Елронд (&A)"
+  },
+  {
+   "var": "CONTROLBAR:BalrogHotkey",
+   "en": "Durin's Bane (&T)",
+   "uk_ai": "Дурінова загибель (&T)"
+  },
+  {
+   "var": "CONTROLBAR:SpectralSeerHotkey",
+   "en": "The Spectral Seer (&E)",
+   "uk_ai": "Примарний провидець (&E)"
+  },
+  {
+   "var": "CONTROLBAR:SpectralChampionHotkey",
+   "en": "The Treasonous Champion (&R)",
+   "uk_ai": "Зрадливий чемпіон (&R)"
+  },
+  {
+   "var": "CONTROLBAR:BoneWitchHotkey",
+   "en": "The Bone Witch (&T)",
+   "uk_ai": "Кістяна відьма (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DunharrowIsildurHotkey",
+   "en": "Shade of Isildur (&A)",
+   "uk_ai": "Тінь Ісілдура (&A)"
+  },
+  {
+   "var": "CONTROLBAR:MorgulAkhorahilHotkey",
+   "en": "Nazgûl (&S)",
+   "uk_ai": "Назґул (&S)"
+  },
+  {
+   "var": "CONTROLBAR:MorgulUvathaHotkey",
+   "en": "Nazgûl (&D)",
+   "uk_ai": "Назґул (&D)"
+  },
+  {
+   "var": "CONTROLBAR:KotDHotkey",
+   "en": "The King of the Dead (&R)",
+   "uk_ai": "Король Мертвих (&R)"
+  },
+  {
+   "var": "CONTROLBAR:DunharrowKotDHotkey",
+   "en": "The King of the Dead (&W)",
+   "uk_ai": "Король Мертвих (&W)"
+  },
+  {
+   "var": "CONTROLBAR:IthilienMadrilHotkey",
+   "en": "Madril (&T)",
+   "uk_ai": "Мадріл (&T)"
+  },
+  {
+   "var": "CONTROLBAR:IthilienMablungHotkey",
+   "en": "Mablung (&E)",
+   "uk_ai": "Маблунґ (&E)"
+  },
+  {
+   "var": "CONTROLBAR:IthilienDamrodHotkey",
+   "en": "Damrod (&W)",
+   "uk_ai": "Дамрод (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ShireGafferGamgeeHotkey",
+   "en": "Hamfast Gamgee (&W)",
+   "uk_ai": "Гемфаст Ґемджі (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ShireFarmerMaggotHotkey",
+   "en": "Farmer Maggot (&E)",
+   "uk_ai": "Фермер Меґот (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ShireFattyBolgerHotkey",
+   "en": "Fatty Bolger (&R)",
+   "uk_ai": "Товстун Болджер (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ShirePippinHotkey",
+   "en": "Peregrin Took (&T)",
+   "uk_ai": "Переґрін Тук (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ShireMeriadocHotkey",
+   "en": "Meriadoc Brandybuck (&S)",
+   "uk_ai": "Меріадок Брендібак (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ShireSamHotkey",
+   "en": "Samwise Gamgee (&D)",
+   "uk_ai": "Семвайз Ґемджі (&D)"
+  },
+  {
+   "var": "CONTROLBAR:ShireFrodoHotkey",
+   "en": "Frodo Baggins (&F)",
+   "uk_ai": "Фродо Беґінз (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothLothirielHotkey",
+   "en": "Lothíriel (&W)",
+   "uk_ai": "Лотіріель (&W)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothAmrothosHotkey",
+   "en": "Amrothos (&E)",
+   "uk_ai": "Амротос (&E)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothErchirionHotkey",
+   "en": "Erchirion (&R)",
+   "uk_ai": "Ерхіріон (&R)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothElphirHotkey",
+   "en": "Elphir (&T)",
+   "uk_ai": "Елфір (&T)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothImrahilHotkey",
+   "en": "Imrahil (&F)",
+   "uk_ai": "Імрагіль (&F)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothFaramirHotkey",
+   "en": "Faramir (&E)",
+   "uk_ai": "Фарамір (&E)"
+  },
+  {
+   "var": "CONTROLBAR:DolAmrothBoromirHotkey",
+   "en": "Boromir (&R)",
+   "uk_ai": "Боромир (&R)"
+  },
+  {
+   "var": "CONTROLBAR:LastAllianceDurinHotkey",
+   "en": "Durin the Deathless (&T)",
+   "uk_ai": "Дурін Безсмертний (&T)"
+  },
+  {
+   "var": "CONTROLBAR:GenericRecruitHero",
+   "en": "Recruit %s",
+   "uk_ai": "Завербувати: %s"
+  },
+  {
+   "var": "CONTROLBAR:GenericReviveHero",
+   "en": "Revive %s",
+   "uk_ai": "Відродити: %s"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGenericRecruitHero",
+   "en": "Recruits Hero to fight for your cause",
+   "uk_ai": "Вербує героя, який битиметься за вас"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGenericReviveHero",
+   "en": "Resurrects Hero back from the dead to fight for you once again",
+   "uk_ai": "Повертає полеглого героя до життя, щоб він знову бився за вас"
   }
  ]
 }

@@ -47,6 +47,7 @@ WIP = os.path.join(os.path.dirname(AOR10), 'AoR_UK_WIP')
 WIP_DIRS = ('heroes', 'Skirmish', 'RoTK')  # editor files that override the xlsx (see load_wip)
 SERHII_JSON = os.path.join(WIP, 'Serhii_strings.json')  # community translation, field «sergii»
 FACTIONS = os.path.join(WIP, 'Factions')  # <Faction>_AI_drafts.json from the faction pages (see load_uk)
+REVIEWED = {}  # var(lower) -> (proofread text, file): filled by load_uk, checked against the final csf (check_reviewed)
 SHIP_MEDIA = False  # the subtitled intro (media/data/movies/CS01.vp6) is on hold
 # "No intro": tools/nointro/<path> ships as <path> - CS01.vp6 = first 4 (black) frames of the original intro, audio
 # chunks dropped (~0.17 s; ffmpeg's EA demuxer cannot open fewer than 4); CS01.mp3 = 0.13 s silence (the intro's
@@ -68,7 +69,7 @@ AOR_VIDEO_INI = 'F:/BFME-AgeoftheRing/aotr/data/ini/video.ini'
 MOVIE_FONT, MOVIE_PITCH = 'Albertus MT', 24
 BRANDING_IMAGES = [('splash.png', '_rotwk_/EnglishSplash.jpg', (800, 600)),
                    ('loading.png', 'art/compiledtextures/in/installload.jpg', (1920, 1440))]
-VERSION = '0.20'  # also names the zip: ukrainian-localization_0.20.zip
+VERSION = '0.29'  # also names the zip: ukrainian-localization_0.29.zip
 # 'shadow': stay English, override the stock albertusmt.otf with the designer font (no registry needed)
 # 'slot':   own rotwk\lang\Ukrainian.big language slot (needs registry Language=ukrainian)
 MODE = 'shadow'
@@ -95,7 +96,7 @@ def fit_to_font(uk):
         for a, b in GLYPH_FALLBACK.items():
             text = text.replace(a, b)
         uk[k] = text
-        for ch in set(text) - {'\n'}:
+        for ch in set(text) - {'\n'} - set(os.environ.get('AOR_ALLOW_GLYPHS', '')):  # in-game glyph tests only
             if ord(ch) not in cmap:
                 bad[ch].append(k)
     if bad:
@@ -151,12 +152,22 @@ def load_uk():
     menu_strings.json, «Усі рядки»."""
     wb = load_workbook(XLSX, read_only=True)
     uk = {}
-    # community proofread from the faction pages (Factions/<Faction>_reviewed.json) wins over everything
+    # community proofread from the faction pages (Factions/<Faction>_reviewed.json) wins over everything.
+    # A label proofread on two pages (shared hero / building) -> the NEWEST proofread wins (by 'date', then file order);
+    # 2026-11-29: before, the alphabetically first file won and a newer Misty Mountains edit never reached the game.
+    best = {}
     for fn in sorted(os.listdir(FACTIONS)) if os.path.isdir(FACTIONS) else []:
         if fn.endswith('_reviewed.json'):
             for r in json.load(open(os.path.join(FACTIONS, fn), encoding='utf-8'))['strings']:
-                if (r.get('uk') or '').strip() and r['var'].lower() not in uk:
-                    uk[r['var'].lower()] = r['uk'].strip().replace('\\n', '\n')
+                t = (r.get('uk') or '').strip().replace('\\n', '\n')
+                if t:
+                    k = r['var'].lower()
+                    if k not in best or (r.get('date') or '') >= best[k][0]:
+                        best[k] = (r.get('date') or '', t, fn)
+    REVIEWED.clear()
+    REVIEWED.update({k: (t, fn) for k, (_d, t, fn) in best.items()})
+    for k, (_d, t, _fn) in best.items():
+        uk[k] = t
     load_wip(uk)
     for name in UK_SHEETS:
         if name == ALL_SHEET:
@@ -181,6 +192,29 @@ def load_uk():
                 if text and r['var'].lower() not in uk:
                     uk[r['var'].lower()] = text.replace('\\n', '\n')
     return uk
+
+
+def check_reviewed(labels, strings):
+    """2026-11-29 guard: every proofread line must end up in the game exactly as proofread. Reports labels that the
+    game does not have (typo in var / label missing from strings.json) and labels whose final text differs (overridden
+    by extra_uk.json etc.). See 008_AoR/AoR_10/tools/COVERAGE.md."""
+    norm = lambda t: re.sub(r'\s+', ' ', t.replace('\\n', '\n')).strip()
+    have = {s['var'].lower(): s['var'] for s in strings}
+    missing, differs = [], []
+    for k, (t, fn) in sorted(REVIEWED.items()):
+        if k not in have:
+            missing.append(f'{fn}: {k}')
+            continue
+        final = labels[have[k]]
+        for a, b in GLYPH_FALLBACK.items():
+            t = t.replace(a, b)
+        if norm(final) != norm(t):
+            differs.append(f'{fn}: {have[k]}')
+    print(f'proofread check: {len(REVIEWED)} lines, not in game {len(missing)}, text differs {len(differs)}')
+    for x in missing[:30]:
+        print('  NOT IN GAME', x)
+    for x in differs[:30]:
+        print('  DIFFERS', x)
 
 
 def build_big(files):
@@ -223,6 +257,7 @@ def main():
         else:
             labels[s['var']] = s['en']
         order.append(s['var'])
+    check_reviewed(labels, strings)
     movies = {}
     if SHIP_MOVIE_SUBS:
         for v, d in json.load(open(MOVIE_SUBS, encoding='utf-8')).items():
@@ -331,15 +366,16 @@ def main():
         'slug': 'ukrainian-localization',  # the published mod (Submod ID assigned)
         'display_name': 'Українізатор AotR 10.0',
         'version': VERSION,
-        # same text as the user's description in the launcher's Creator Tools (0.10), typos fixed
-        'description': 'Українська локалізація для AoR 10\n\n'
-                       'УВАГА ПЕРЕКЛАД В АКТИВНІЙ РОБОТІ ТА МАЄ РЕГУЛЯРНІ ОНОВЛЕННЯ\n\n'
-                       'Перекладено та вичитано:\n\n'
-                       '- Меню та налаштування\n'
-                       '- Кампанія «Братство Персня» та кампанія «Дві вежі»\n'
-                       '- Загальні тексти та тексти фракції Ґондор у режимі «Битва»\n\n'
-                       'Чорновий переклад\n\n'
-                       '- Всі сюжетні діалоги кампанії «Повернення короля»',
+        # the user's description for the launcher's Creator Tools (0.25, same text as the official Discord post)
+        'description': 'УВАГА ПЕРЕКЛАД В АКТИВНІЙ РОБОТІ ТА МАЄ РЕГУЛЯРНІ ОНОВЛЕННЯ\n\n'
+                       'Перекладено та вичитано:\n'
+                       '• Меню та налаштування\n'
+                       '• Субтитри до сюжетних відео\n'
+                       '• Всі 3 сюжетні кампанії: «Братство Персня», «Дві вежі» та «Повернення Короля»\n'
+                       '• Всі здібності всіх героїв кампанії\n'
+                       '• Всі 11 фракцій у режимі «Битва»: Ґондор, Роган, Еребор, Мордор, Ізенґард, Імлисті гори, Дол-Ґулдур, Лотлоріен, Рівендел, Харадвайт, Лісове королівство\n\n'
+                       'Питання/зауваження/пропозиції\n'
+                       '• https://t.me/clever_play_chat/36',
         'author': 'Clever Play UA',
         'aotr_version': '10.0.2',  # launcher Creator Tools wants X.Y.Z (strings.json updated to the 10.0.2 lotr.str)
         'genre': 'Translation',
@@ -360,6 +396,8 @@ def main():
     print(f'zip: {zip_path}')
     print(f'mode {MODE}: {shipped}' + (f' | Ukrainian.big: {sorted(files)}' if files else ''))
     print(f'-> {OUT}')
+    import check_visible  # 2026-11-29 guard: skirmish labels a player can see that are still English (COVERAGE.md)
+    check_visible.main(os.path.join(OUT, 'lotr.csf'), os.path.join(HERE, 'visible_english.json'))
 
 
 if __name__ == '__main__':

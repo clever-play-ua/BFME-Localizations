@@ -67,7 +67,7 @@
      "v": "CONTROLBAR:ToolTipFaramirSummonLeadership",
      "t": "Tooltip",
      "en": "Requires Level 3 \\n Faramir calls a group of Rangers and one of their lieutenants to defend targeted location. They are immobile, but remain stealthed and will attack any enemy that approaches.\\n At level 7, summons a larger group of Rangers\\n Left click icon then left click on pathable location \\n\\n Modifier Type: Leadership \\n Ithilien Rangers near Faramir gain +15% armour and damage and earn experience 33% faster\\n Passive ability",
-     "uk": "Необхідно: Рівень 3\\nФарамір кличе загін слідопитів з їхнім лейтенантом захищати обране місце. Вони не рухаються, але лишаються невидимими й атакують ворогів, що наближаються.\\n\\nНа 7 рівні прикликає ще більший загін слідопитів\\nКлікніть на іконку, потім оберіть ділянку\\n\\nТип ефекту: Лідерство\\nСлідопити Ітілієну поряд із Фараміром отримують бонус +15% броні й пошкоджень і на 33% швидше набирають досвід\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "uk": "Необхідно: Рівень 3\\nФарамір прикликає загін слідопитів з їхнім лейтенантом захищати обране місце. Вони не рухаються, але лишаються невидимими й атакують ворогів.\\n\\nНа 7 рівні прикликає ще більший загін слідопитів\\nКлікніть на іконку, потім оберіть ділянку\\n\\nТип ефекту: Лідерство\\nСлідопити Ітілієну поряд із Фараміром отримують бонус +15% броні та пошкоджень і на 33% швидше набирають досвід\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
      "st": "ok"
     },
     {
@@ -81,7 +81,7 @@
      "v": "CONTROLBAR:ToolTipWoundingArrow",
      "t": "Tooltip",
      "en": "Requires Level 6 \\n Single ranged attack\\nCauses target monster to flee\\nCan only use with bow equipped\\nLeft click icon then left click on target",
-     "uk": "Необхідно: Рівень 6\\nОдиночний постріл\\nОбрана істота тікає\\nДоступно лише з луком\\nКлікніть на іконку, потім оберіть ціль",
+     "uk": "Необхідно: Рівень 6\\nОдиночний постріл\\nУражена істота тікає\\nДоступно лише з луком\\nКлікніть на іконку, потім оберіть ціль",
      "st": "ok"
     },
     {

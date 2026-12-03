@@ -1,0 +1,677 @@
+[
+{
+"var": "OBJECT:ElvenFortress",
+"type": "Назва",
+"en": "Fortress"
+},
+{
+"var": "OBJECT:ElvenFortressDescription",
+"type": "Опис",
+"en": "Recruits Builders and Heroes \\n Can be upgraded with improvements and expansions"
+},
+{
+"var": "CONTROLBAR:BorderPatrol",
+"type": "Кнопка",
+"en": "Border Patrol (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBorderPatrol",
+"type": "Підказка",
+"en": "Requires Veteran Marchwardens upgrade \\n Summons a trio of individual Marchwardens anywhere on the map to reveal the area, detect stealth, and fire on nearby enemies\\nLeft click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:EarendilVision",
+"type": "Кнопка",
+"en": "Eärendil's Guidance (&S)"
+},
+{
+"var": "CONTROLBAR:TooltipEarendilVision",
+"type": "Підказка",
+"en": "Requires Eärendil's Guidance upgrade \\n Covers the area around the fortress in light for 30 seconds, healing nearby friendly units and causing nearby enemy units to flee in fear \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeLothlorienFortressBanners",
+"type": "Кнопка",
+"en": "Banners of the Golden Wood (&W)"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressBlessedMist",
+"type": "Кнопка",
+"en": "Mists of the Anduin (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressBlessedMist",
+"type": "Підказка",
+"en": "Nearby allies become camouflaged \\n Modifier Type: Passive Debuff \\n Nearby enemy units suffer -25% damage and -20% armour"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressMysticFountains",
+"type": "Кнопка",
+"en": "Waters of the Celebrant (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressMysticFountains",
+"type": "Підказка",
+"en": "Provides healing to nearby troops and replenishes fallen units\\n Heroes revive 25% faster at this Fortress"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressCrystalMoat",
+"type": "Кнопка",
+"en": "Protection of Nenya (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressCrystalMoat",
+"type": "Підказка",
+"en": "Increases Fortress armour by 65%"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressFlamingMunitions",
+"type": "Кнопка",
+"en": "Veteran Marchwardens (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressFlamingMunitions",
+"type": "Підказка",
+"en": "Places Silvan Scouts upgraded with Mallorn Bows onto Fortress\\n Adds magic damage to the Fortress\\n Unlocks 'Border Patrol', which allows the player to summon a trio of individual Marchwardens anywhere on the map to reveal the area, detect stealth, and fire on nearby enemies"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressEncasingVines",
+"type": "Кнопка",
+"en": "Blessed Lanterns (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressEncasingVines",
+"type": "Підказка",
+"en": "Enemy units near the fortress are slowed more the closer they come to it, with a maximum of -33% \\n Prerequisite to Eärendil's Guidance"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeElvenFortressEarendilLorien",
+"type": "Кнопка",
+"en": "Eärendil's Guidance (&F)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressEarendilLorien",
+"type": "Підказка",
+"en": "Unlocks Eärendil's Guidance power \\n Increases Fortress vision range"
+},
+{
+"var": "CONTROLBAR:ConstructElvenWatchtowerExpansion",
+"type": "Кнопка",
+"en": "Talan Expansion (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructElvenWatchtowerExpansion",
+"type": "Підказка",
+"en": "Defensive Talan that fires at nearby enemy units"
+},
+{
+"var": "OBJECT:ElvenWatchtowerExpansion",
+"type": "Назва",
+"en": "Talan Expansion"
+},
+{
+"var": "CONTROLBAR:ConstructElvenAxeElfGarrisonExpansion",
+"type": "Кнопка",
+"en": "Axe-elf Garrison Expansion (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructElvenAxeElfGarrisonExpansion",
+"type": "Підказка",
+"en": "Axe-elves will defend the garrison and attack nearby enemy units \\n May purchase Forth, Axe-elves! upgrade, which allows the Axe-elf Garrison to summon a horde of warriors onto enemy battalions and siege engines"
+},
+{
+"var": "OBJECT:ElvenAxeElfGarrisonExpansion",
+"type": "Назва",
+"en": "Axe-elf Garrison Expansion"
+},
+{
+"var": "CONTROLBAR:PurchaseForthAxeElves",
+"type": "Кнопка",
+"en": "Purchase Forth, Axe-elves! Upgrade (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseForthAxeElves",
+"type": "Підказка",
+"en": "Allows the Axe-elf Garrison to summon a horde\\nof Axe-elves"
+},
+{
+"var": "CONTROLBAR:ForthAxeElves",
+"type": "Кнопка",
+"en": "Forth, Axe-elves! (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipForthAxeElves",
+"type": "Підказка",
+"en": "Summons a horde of Axe-elves to fight for 40 seconds \\nLeft click icon then left click on target"
+},
+{
+"var": "OBJECT:Lorilinde",
+"type": "Назва",
+"en": "Lórilinde"
+},
+{
+"var": "CONTROLBAR:ConstructElvenMallornTree",
+"type": "Кнопка",
+"en": "Build Mallorn Tree (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipMallornTree",
+"type": "Підказка",
+"en": "Provides Mallorn Wood as a resource based on available terrain \\n Can be specialised to become a Galadhrim Garrison,\\n Green Pasture or Storehouse"
+},
+{
+"var": "OBJECT:ElvenMallornTree",
+"type": "Назва",
+"en": "Mallorn Tree"
+},
+{
+"var": "OBJECT:MallornTreeDescription",
+"type": "Опис",
+"en": "Generates resources based on available terrain\\n Can be specialised to become a Galadhrim Garrison,\\n Green Pasture or Storehouse"
+},
+{
+"var": "CONTROLBAR:UpgradeMallornNiphredilBloom",
+"type": "Кнопка",
+"en": "Primary Upgrade: Niphredil Bloom (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeMallornNiphredilBloom",
+"type": "Підказка",
+"en": "Increases resource production of the Mallorn Tree \\n Increases command point limit by 50"
+},
+{
+"var": "CONTROLBAR:UpgradeMallornGaladhrimGarrison",
+"type": "Кнопка",
+"en": "Primary Upgrade: Galadhrim Garrison (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeMallornGaladhrimGarrison",
+"type": "Підказка",
+"en": "Turns the Mallorn Tree into a Galadhrim Garrison \\n Allows the recruitment of Lothlórien's infantry units \\n Increases armour of the Mallorn Tree by 33% \\n Increases command point limit by 25"
+},
+{
+"var": "CONTROLBAR:UpgradeMallornGreenPasture",
+"type": "Кнопка",
+"en": "Primary Upgrade: Green Pasture (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeMallornGreenPasture",
+"type": "Підказка",
+"en": "Turns the Mallorn Tree into a Green Pasture \\n Allows the recruitment of Riders of the Naith \\n Increases armour of the Mallorn Tree by 33% \\n Increases command point limit by 25"
+},
+{
+"var": "CONTROLBAR:UpgradeMallornStorehouse",
+"type": "Кнопка",
+"en": "Primary Upgrade: Storehouse (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeMallornStorehouse",
+"type": "Підказка",
+"en": "Turns the Mallorn Tree into a Storehouse \\n Increases resource production of the Mallorn Tree \\n Allows the purchase of various upgrades \\n  Reduces cost of upgrades \\n Increases command point limit by 50"
+},
+{
+"var": "CONTROLBAR:ConstructElvenHiddenSanctum",
+"type": "Кнопка",
+"en": "Build Hidden Sanctum (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenHiddenSanctum",
+"type": "Підказка",
+"en": "Trains Radiant-maidens, Knights of Amroth Amdírion and Nandor Hîr-Hathol \\n Limited to 1"
+},
+{
+"var": "OBJECT:HiddenSanctum",
+"type": "Назва",
+"en": "Hidden Sanctum"
+},
+{
+"var": "OBJECT:HiddenSanctumDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:LongMemory",
+"type": "Кнопка",
+"en": "Long Memory (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipLongMemory",
+"type": "Підказка",
+"en": "Targeted units are permanently upgraded with +15% attack range, +25% vision and immunity to terror but gain -33% experience  \\n  Left click icon then left click on target units"
+},
+{
+"var": "CONTROLBAR:ArmorofDoriath",
+"type": "Кнопка",
+"en": "Armour of Doriath (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipArmorofDoriath",
+"type": "Підказка",
+"en": "Requires Level 2 Hidden Sanctum\\nTargeted units are permanently upgraded with time-worn armour\\n Targeted units autoheal +50% better, gain +60 health and reflect damage taken but lose -10% movement speed \\n Left click icon then left click on target units"
+},
+{
+"var": "CONTROLBAR:StatueOfAmroth",
+"type": "Кнопка",
+"en": "Statue of Amroth (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipStatueofAmroth",
+"type": "Підказка",
+"en": "Modifier Type: Spell\\n +50% recharge speed for Hidden Sanctum spells and -15% crush deceleration for Knights of Amroth Amdírion\\n Recharges Hidden Sanctum spells upon purchase \\nPassive ability"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHiddenSenctumLevel2",
+"type": "Кнопка",
+"en": "Upgrade Hidden Sanctum to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHiddenSenctumLevel2",
+"type": "Підказка",
+"en": "Allows training of Knights of Amroth Amdírion\\nUnlocks Armour of Doriath ability\\n+10% faster build speed"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHiddenSenctumLevel3",
+"type": "Кнопка",
+"en": "Upgrade Hidden Sanctum to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHiddenSenctumLevel3",
+"type": "Підказка",
+"en": "Allows training of Nandor Hîr-Hathol\\n+25% faster build speed \\n Adds defensive arrow tower"
+},
+{
+"var": "CONTROLBAR:ConstructHandmaidenHorde",
+"type": "Кнопка",
+"en": "Alcarwen (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHandmaidenHorde",
+"type": "Підказка",
+"en": "Radiant-maiden\\nStrong unit that provides buffs to friendly units \\n\\n These elf-maidens were part of the Lady's innermost circle. Learned in the subtle magic of the Eldar, their abilities have been infused with the splendour of Nenya."
+},
+{
+"var": "OBJECT:ElvenHandmaiden",
+"type": "Назва",
+"en": "Alcarwen"
+},
+{
+"var": "CONTROLBAR:HandmaidenFaithfulService",
+"type": "Кнопка",
+"en": "Faithful Service"
+},
+{
+"var": "CONTROLBAR:ToolTipHandmaidenFaithfulService",
+"type": "Підказка",
+"en": "Modifier Type: Spell \\n Handmaiden grants +15% armour to Galadriel when she is nearby \\nPassive ability"
+},
+{
+"var": "CONTROLBAR:HandmaidenGoldenWoodGlaive",
+"type": "Кнопка",
+"en": "Golden Wood Glaive (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipHandmaidenGoldenWoodGlaive",
+"type": "Підказка",
+"en": "Upgrades the Handmaiden with a Golden Wood Glaive \\n When equipped, adds minor splash damage to the Handmaiden's attacks"
+},
+{
+"var": "CONTROLBAR:HandmaidenRadiance",
+"type": "Кнопка",
+"en": "Radiance"
+},
+{
+"var": "CONTROLBAR:ToolTipHandmaidenRadiance",
+"type": "Підказка",
+"en": "Modifier Type: Spell \\n Each consecutive attack grants nearby Lorien melee units +5% attack damage up to a maximum of 20% for 8 seconds \\nPassive ability"
+},
+{
+"var": "CONTROLBAR:GleamOfNenya",
+"type": "Кнопка",
+"en": "Gleam of Nenya (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipGleamOfNenya",
+"type": "Підказка",
+"en": "Requires Level 3 \\n Wielding a fragment of Nenya's power allows the Handmaiden to cleanse the land before her, knocking back and dealing minor damage to enemy units in a straight line\\n Left click icon then left click on target"
+},
+{
+"var": "CONTROLBAR:ElvenHealLorien",
+"type": "Кнопка",
+"en": "Lembas"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenHealLorien",
+"type": "Підказка",
+"en": "Requires Level 2\\nElven units regain health while outside of combat\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:ConstructElvenAmrothKnightHorde",
+"type": "Кнопка",
+"en": "Amroth-na-Erphin (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildElvenAmrothKnightHorde",
+"type": "Підказка",
+"en": "Knights of Amroth Amdírion\\n Requires Level 2 Hidden Sanctum \\nElite Cavalry \\nStrong vs. Archers \\n \\n Though their King has long disappeared, these Sindarin nobles continue to hold their oaths and ride forth to defend Lórien as Amroth's household guard."
+},
+{
+"var": "OBJECT:HordeElvenAmrothKnight",
+"type": "Назва",
+"en": "Amroth-na-Erphin"
+},
+{
+"var": "OBJECT:ElvenAmrothKnight",
+"type": "Назва (воїн загону)",
+"en": "Amroth-na-Arphen"
+},
+{
+"var": "CONTROLBAR:ConstructNandorBlademasterHorde",
+"type": "Кнопка",
+"en": "Nandor Hîr-Hathol (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildNandorBlademasterHorde",
+"type": "Підказка",
+"en": "Requires Level 3 Hidden Sanctum \\nHero Unit. Limited to 2 \\nStrong vs. All Units \\n \\n Before the Galadhrim arrived, these Telerin elves had already lived in Lórien for millenia. They carry with them great wisdom and strength, and are counted amongst the greatest warriors in all of Elvendom."
+},
+{
+"var": "OBJECT:HordeNandorBlademaster",
+"type": "Назва",
+"en": "Nandor Hîr-Hathol"
+},
+{
+"var": "OBJECT:NandorBlademaster",
+"type": "Назва (воїн загону)",
+"en": "Nandor Hîr-Hathol"
+},
+{
+"var": "CONTROLBAR:ToggleNandorWeaponsAxe",
+"type": "Кнопка",
+"en": "Switch to Axe (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleNandorWeapons",
+"type": "Підказка",
+"en": "Left click to switch weapons\\n\\n Swords strong vs. infantry and heroes \\n Axes strong vs. buildings, cavalry, monsters, and siege machines"
+},
+{
+"var": "CONTROLBAR:NandorPassive",
+"type": "Кнопка",
+"en": "Laegrim"
+},
+{
+"var": "CONTROLBAR:ToolTipNandorPassive",
+"type": "Підказка",
+"en": "Modifier Type: Spell\\n Nandor Hîr-Hathol are immune to fear, terror and knockback\\n Passive ability"
+},
+{
+"var": "CONTROLBAR:NandorUnscathed",
+"type": "Кнопка",
+"en": "For Lórinand! (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipNandorUnscathed",
+"type": "Підказка",
+"en": "Required: Rank 3\\n Nandor Hîr-Hathol temporarily deal additional magic damage and will reflect damage to attacking enemies for 30 seconds \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:NandorTreasure",
+"type": "Кнопка",
+"en": "Treasures of Ossiriand (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipNandorTreasure",
+"type": "Підказка",
+"en": "Required: Rank 6\\nGrants Tempered Blades, Elven Armour, and Mallorn Bows to units in radius\\n Left click on icon then left click on target units"
+},
+{
+"var": "CONTROLBAR:ToggleNandorWeaponsSword",
+"type": "Кнопка",
+"en": "Switch to Sword (&W)"
+},
+{
+"var": "CONTROLBAR:ConstructEntMoot",
+"type": "Кнопка",
+"en": "Build Ent Moot (&N)"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenEntMoot",
+"type": "Підказка",
+"en": "Recruits Ents"
+},
+{
+"var": "OBJECT:ElvenEntsMoot",
+"type": "Назва",
+"en": "Ent Moot"
+},
+{
+"var": "OBJECT:ElvenEntMootDescription",
+"type": "Опис",
+"en": "Recruits Ents"
+},
+{
+"var": "CONTROLBAR:ConstructEnt",
+"type": "Кнопка",
+"en": "Ent (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildEnt",
+"type": "Підказка",
+"en": "Strong vs. Structures, Swordsmen and Archers\\n Limited to 8 \\n \\n The Elves began it: waking up the trees, teaching them to speak."
+},
+{
+"var": "CONTROLBAR:ConstructElvenBattleTower",
+"type": "Кнопка",
+"en": "Build Lórien Talan (&Y)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructTalan",
+"type": "Підказка",
+"en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output \\n Passively increases production of nearby Mallorn Trees by 10%"
+},
+{
+"var": "OBJECT:LothlorienFlet",
+"type": "Назва",
+"en": "Talan"
+},
+{
+"var": "CONTROLBAR:TalanPassiveEco",
+"type": "Кнопка",
+"en": "Radiant Presence"
+},
+{
+"var": "CONTROLBAR:ToolTipTalanPassiveEco",
+"type": "Підказка",
+"en": "The Talan passively increases production of nearby mallorn trees by +10% \\n Passive Ability"
+},
+{
+"var": "CONTROLBAR:UpgradeTalanHiddenVolley",
+"type": "Кнопка",
+"en": "Research Hidden Volley (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeTalanHiddenVolley",
+"type": "Підказка",
+"en": "Unlocks the Hidden Volley ability"
+},
+{
+"var": "CONTROLBAR:UpgradeTalanTenebrousBoughs",
+"type": "Кнопка",
+"en": "Research Tenebrous Boughs (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeTalanTenebrousBoughs",
+"type": "Підказка",
+"en": "Unlocks Tenebrous Boughs, which hides the Talan from sight"
+},
+{
+"var": "CONTROLBAR:UpgradeTalanMarchwardenGarrison",
+"type": "Кнопка",
+"en": "Research Marchwarden Garrison (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeTalanMarchwardenGarrison",
+"type": "Підказка",
+"en": "Unlocks Marchwarden Garrison, allows Talan to temporarily summon a small battalion of bow-wielding Marchwardens for 40 seconds"
+},
+{
+"var": "CONTROLBAR:UpgradeTalanNiphredilBloom",
+"type": "Кнопка",
+"en": "Research Niphredil Bloom (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeTalanNiphredilBloom",
+"type": "Підказка",
+"en": "The Talan grants additional +10% production to nearby Mallorn Trees"
+},
+{
+"var": "CONTROLBAR:UpgradeTalanStatue",
+"type": "Кнопка",
+"en": "Research Border Fences (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeTalanStatue",
+"type": "Підказка",
+"en": "Modifier Type: Leadership \\n Allies near the Talan gain \\n +25% damage, +25% armour, \\nearn experience +33% faster,\\nand become immune to fear and terror"
+},
+{
+"var": "CONTROLBAR:TalanHiddenVolley",
+"type": "Кнопка",
+"en": "Hidden Volley (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipTalanHiddenVolley",
+"type": "Підказка",
+"en": "A volley of arrows deals damage to attacking enemies \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:TalanSummonMarchwardenGarrison",
+"type": "Кнопка",
+"en": "Marchwarden Garrison (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipSummonTalanMarchwardenGarrison",
+"type": "Підказка",
+"en": "Summons a small battalion of bow-wielding Marchwardens for 40 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructGaladrielsWell",
+"type": "Кнопка",
+"en": "Build Mirror of Galadriel (&M)"
+},
+{
+"var": "OBJECT:GMirrorDescription",
+"type": "Підказка",
+"en": "Researches special faction upgrades \\n Detects stealth \\n Limited to 1"
+},
+{
+"var": "OBJECT:ElvenMirrorofGaladriel",
+"type": "Назва",
+"en": "Mirror of Galadriel"
+},
+{
+"var": "CONTROLBAR:ThingsthatAre",
+"type": "Кнопка",
+"en": "Things That Are (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildThingsthatAre",
+"type": "Підказка",
+"en": "Increases production speed of Silvan Levy, Silvan Sentries, Silvan Scouts, Sindar Pathstalkers, Sentinels of Cerin Amroth, and Marchwardens by 100% for 55 seconds"
+},
+{
+"var": "CONTROLBAR:ThingsthatWere",
+"type": "Кнопка",
+"en": "Things That Were (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildThingsthatWere",
+"type": "Підказка",
+"en": "Decreases cost of Knights of Amroth Amdírion and the Nandor Hîr-Hathol by 20% \\n Player must maintain a Mirror to benefit from this upgrade"
+},
+{
+"var": "CONTROLBAR:ConstructGrandHarvestUpgradeLorien",
+"type": "Кнопка",
+"en": "Things That Will Be (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildGrandHarvestUpgradeLorien",
+"type": "Підказка",
+"en": "Grants +25% armour to unupgraded Mallorn Trees, \\n Niphredil Bloom Trees and Storehouses \\n Player must maintain a Mirror to benefit from this upgrade"
+},
+{
+"var": "CONTROLBAR:ConstructElvenWallHub",
+"type": "Кнопка",
+"en": "Build Wall Hub (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructElvenWallHub",
+"type": "Підказка",
+"en": "Allows the construction of walls"
+},
+{
+"var": "OBJECT:ElvenCastleWallHub",
+"type": "Назва",
+"en": "Wall Hub"
+},
+{
+"var": "CONTROLBAR:ElvenOrophinRecruit",
+"type": "Текст вербування",
+"en": "Recruit the strong-armed Marchwarden of Lothlórien, Orophin. \\n \\n A swift and silent guardian of the Golden Wood, Orophin commands a force of Marchwardens to keep safe the southern border of Lothlórien."
+},
+{
+"var": "CONTROLBAR:ElvenOrophinRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen warrior, Orophin"
+},
+{
+"var": "CONTROLBAR:ElvenRumilRecruit",
+"type": "Текст вербування",
+"en": "Recruit the keen-eyed Marchwarden of Lothlórien, Rumil. \\n \\n Rumil is a skilled Elven archer, tasked with leading a group of Marchwardens to watch over the banks of the Nimrodel, where orc incursions have increased of late."
+},
+{
+"var": "CONTROLBAR:ElvenRumilRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen warrior, Rumil"
+},
+{
+"var": "CONTROLBAR:IdrialRecruit",
+"type": "Текст вербування",
+"en": "Recruit Idrial, handmaiden to Galadriel. \\n \\n Idrial is one of Galadriel's most trusted handmaidens and was sent by her to aid Berethor in his quest to Rivendell."
+},
+{
+"var": "CONTROLBAR:IdrialRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Idrial"
+},
+{
+"var": "CONTROLBAR:HaldirRecruit",
+"type": "Текст вербування",
+"en": "Recruit the captain of the Marchwardens. \\n \\n 'The world is indeed full of peril, and in it there are many dark places; but still there is much that is fair, and though in all lands love is now mingled with grief, it grows perhaps the greater.'"
+},
+{
+"var": "CONTROLBAR:HaldirRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Haldir"
+},
+{
+"var": "CONTROLBAR:ElvenLorienCelebornRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Lord of the Galadhrim, Celeborn \\n \\n 'Do not despise the lore that has come down from distant years; for oft it may chance that old wives keep in memory word of things that once were needful for the wise to know.'"
+},
+{
+"var": "CONTROLBAR:ElvenLorienCelebornRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Celeborn"
+},
+{
+"var": "CONTROLBAR:ElvenGaladrielRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Lady of the Galadhrim, Galadriel \\n \\n 'Even the smallest person can change the course of the future.'"
+},
+{
+"var": "CONTROLBAR:ElvenGaladrielRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Galadriel"
+}
+]

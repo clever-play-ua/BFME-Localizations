@@ -46,7 +46,7 @@
      "v": "CONTROLBAR:ToolTipFerenCommander",
      "t": "Tooltip",
      "en": "Requires Level 3 \\nSummons a battalion of Silvan Rangers \\nAt rank 5, includes an additional battalion of Greenwood Spearmen\\nAt rank 8, includes an additional battalion of Silvan Rangers\\nAt rank 10, two of both\\nLeft click icon then left click on target location",
-     "uk": "Необхідно: Рівень 3\\nПрикликає 1 загін сильванських слідопитів\\nНа 5 рівні — додатково 1 загін списоносців Зеленолісся\\nНа 8 рівні — додатково 1 загін сильванських слідопитів\\nНа 10 рівні — по 2 загони кожного виду\\nКлікніть на іконку, потім оберіть ділянку",
+     "uk": "Необхідно: Рівень 3\\nПрикликає 1 загін сильванських слідопитів\\nНа 5 рівні — додатково ще 1 загін списоносців Зеленолісся\\nНа 8 рівні — додатково ще 1 загін сильванських слідопитів\\nНа 10 рівні — по 2 загони кожного виду\\nКлікніть на іконку, потім оберіть ділянку",
      "st": "ok"
     },
     {
@@ -60,7 +60,7 @@
      "v": "CONTROLBAR:ToolTipFerenSoundAlarm",
      "t": "Tooltip",
      "en": "Requires Level 5\\nFeren blows his horn\\nCan be cast on a structure to decrease recruitment time by 75% for 90 seconds,\\n on friendly units to increase movement speed by 25% for 15 seconds,\\nor on enemy units to decrease movement speed by 25% for 15 seconds\\nCannot be cast on Beorning Lodge\\nLeft click icon then left click on target",
-     "uk": "Необхідно: Рівень 5\\nФерен сурмить у ріг\\nПри застосуванні на СПОРУДУ — на 90 сек. тренує загони на 75% швидше,\\nна СОЮЗНІ загони — на 15 сек. збільшує швидкість руху на 25%,\\nна ВОРОЖІ загони — на 15 сек. знижує швидкість руху на 25%\\nНе можна застосувати до Хатини беорнінгів\\nКлікніть на іконку, потім оберіть ціль",
+     "uk": "Необхідно: Рівень 5\\nФерен сурмить у ріг\\nПри застосуванні на СПОРУДУ — вона 90 сек. тренує загони на 75% швидше,\\nна СОЮЗНІ загони — їхня швидкість руху на 15 сек. ЗБІЛЬШУЄТЬСЯ на 25%,\\nна ВОРОЖІ загони — їхня швидкість руху на 15 сек. ЗНИЖУЄТЬСЯ на 25%\\nНе можна застосувати до Оселі беорнінґів\\nКлікніть на іконку, потім оберіть ціль",
      "st": "ok"
     },
     {

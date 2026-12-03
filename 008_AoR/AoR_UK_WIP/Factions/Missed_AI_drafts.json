@@ -1,0 +1,1632 @@
+{
+ "meta": {
+  "faction": "Missed",
+  "note": "Visible skirmish labels that never reached the faction pages (2026-11-29). AI drafts, proofread on /review/missed/."
+ },
+ "strings": [
+  {
+   "var": "CONTROLBAR:AttackMove",
+   "en": "&Attack Move",
+   "uk_ai": "Атакувати під час руху (&A)",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:BuildMordorWorker",
+   "en": "Orc Laborer (&W)",
+   "uk_ai": "Орк-робітник (&W)",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор"
+  },
+  {
+   "var": "CONTROLBAR:CancelWallSpan",
+   "en": "Cancel Wall Span",
+   "uk_ai": "Скасувати будівництво стіни",
+   "group": "1. Загальні кнопки",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:CaptureBuilding",
+   "en": "Capture Building",
+   "uk_ai": "Захопити споруду",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:Command_DwarvenCastleWallHub_BeginWallSpan",
+   "en": "Build Wall (&W)",
+   "uk_ai": "Будувати стіну (&W)",
+   "group": "1. Загальні кнопки",
+   "factions": "Еребор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:Command_ElvenCastleWallHub_BeginWallSpan",
+   "en": "Build Wall (&W)",
+   "uk_ai": "Будувати стіну (&W)",
+   "group": "1. Загальні кнопки",
+   "factions": "Рівендел, Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorBase",
+   "en": "Build Base",
+   "uk_ai": "Збудувати базу",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:GenericMountTooltip",
+   "en": "Left click to switch between mounted and on foot",
+   "uk_ai": "Клікніть, щоб сісти верхи чи спішитися",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Ґондор, Мордор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:GoHarvest",
+   "en": "Harvest Resources (&W)",
+   "uk_ai": "Збирати ресурси (&W)",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:SellBuilding",
+   "en": "Demolish Building",
+   "uk_ai": "Знести споруду",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToggleHouseColours",
+   "en": "House Colours",
+   "uk_ai": "Кольори гравців",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAttackMove",
+   "en": "Attack all the enemies encountered en route to the destination.",
+   "uk_ai": "Атакувати всіх ворогів, що трапляються дорогою до місця призначення.",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMordorWorker",
+   "en": "Gathers resources for the Lumber Mill \n Recruit time: 5s",
+   "uk_ai": "Збирає ресурси для лісопильні\nЧас вербування: 5 сек.",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCancelWallSpan",
+   "en": "Destroys the wall and refunds resources",
+   "uk_ai": "Руйнує стіну й повертає ресурси",
+   "group": "1. Загальні кнопки",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCaptureBuilding",
+   "en": "Take control of targeted structure",
+   "uk_ai": "Захоплює вказану споруду",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorBase",
+   "en": "Build a Mordor Base",
+   "uk_ai": "Збудувати базу Мордору",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGoHarvest",
+   "en": "Click to allow this unit to auto-acquire resources",
+   "uk_ai": "Клікніть, щоб загін сам шукав і збирав ресурси",
+   "group": "1. Загальні кнопки",
+   "factions": "Ізенґард, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSellBuilding",
+   "en": "Demolish",
+   "uk_ai": "Знести",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleHouseColours",
+   "en": "Activate to toggle House Colours",
+   "uk_ai": "Клікніть, щоб увімкнути або вимкнути кольори гравців",
+   "group": "1. Загальні кнопки",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:TooltipCommand_ElvenCastleWallHub_BeginWallSpan",
+   "en": "Left click and drag to construct a Wall",
+   "uk_ai": "Затисніть ліву кнопку миші й протягніть, щоб збудувати стіну",
+   "group": "1. Загальні кнопки",
+   "factions": "Рівендел, Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ToggleBlockFormation",
+   "en": "Shield Wall Formation (&W)",
+   "uk_ai": "Стрій «Стіна щитів» (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Рівендел, Еребор, Ізенґард, Ґондор, Лісове королівство, Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToggleFountainGuardFormation",
+   "en": "Spear Wall Formation (&W)",
+   "uk_ai": "Стрій «Стіна списів» (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToggleMorgulPikeFormation",
+   "en": "Pikes in Front! (&W)",
+   "uk_ai": "Піки вперед! (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:TogglePorcupineFormation",
+   "en": "Porcupine Formation (&W)",
+   "uk_ai": "Стрій «Їжак» (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Рівендел, Еребор, Дол-Ґулдур, Ґондор, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToggleSchiltronFormation",
+   "en": "Schiltron Formation (&W)",
+   "uk_ai": "Стрій «Шилтрон» (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToggleSpearWallFormation",
+   "en": "Spear Wall Formation (&W)",
+   "uk_ai": "Стрій «Стіна списів» (&W)",
+   "group": "2. Строї загонів",
+   "factions": "Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleGFighterLineToBlockFormationElite",
+   "en": "+40% armour\n-33% speed",
+   "uk_ai": "+40% броні\n-33% швидкості",
+   "group": "2. Строї загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleLorienSentryLineToPorcupineFormation",
+   "en": "\"The units form a circle with pikes extended\nBattalion cannot move, gains +75% armour and decelerate crush\"",
+   "uk_ai": "Загони шикуються колом, виставивши піки\nЗагін не може рухатися, отримує бонус +75% броні й менше сповільнюється під час топтання",
+   "group": "2. Строї загонів",
+   "factions": "Рівендел, Дол-Ґулдур, Ґондор, Лісове королівство, Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleTowerGuardLineToPorcupineFormation",
+   "en": "The units form a circle with pikes extended\nBattalion cannot move, gains +75% armour and decelerate crush",
+   "uk_ai": "Загони шикуються колом, виставивши піки\nЗагін не може рухатися, отримує бонус +75% броні й менше сповільнюється під час топтання",
+   "group": "2. Строї загонів",
+   "factions": "Еребор, Дол-Ґулдур, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleTowerGuardLineToSpearWallFormation",
+   "en": "The units form a Spear Wall\n Units gain +40% armour, resistance to knockback and decelerates crush, but lose 33% speed",
+   "uk_ai": "Загони шикуються стіною списів\nЗагони отримують бонус +40% броні, стійкість до відкидання й менше сповільнюються під час топтання, але втрачають 33% швидкості",
+   "group": "2. Строї загонів",
+   "factions": "Харадвайт, Рівендел, Еребор, Ґондор, Лісове королівство, Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFireArrowUpgrade",
+   "en": "Purchase Swan-Feathered Arrows (&C)",
+   "uk_ai": "Придбати для загону «Стріли з лебединим пір'ям» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:FireArrowUpgrade",
+   "en": "Fire Arrows (&C)",
+   "uk_ai": "Вогняні стріли (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ізенґард, Ґондор, Мордор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeAngmarSpikedCollars",
+   "en": "Purchase Shields (&T)",
+   "uk_ai": "Придбати для загону «Щити» (&T)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeArnorBasicTraining",
+   "en": "Purchase Banners of the Noldorin (&V)",
+   "uk_ai": "Придбати для загону «Стяги нолдорів» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeArnorForgedBlades",
+   "en": "Purchase Tengwar-Inscribed Blades (&C)",
+   "uk_ai": "Придбати для загону «Клинки з тенґвар» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDwarvenBasicTraining",
+   "en": "Purchase Thrór's Banners (&V)",
+   "uk_ai": "Придбати для загону «Стяги Трора» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDwarvenForgedBlades",
+   "en": "Purchase Khûzdul Runes (&C)",
+   "uk_ai": "Придбати для загону «Кхуздульські руни» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDwarvenMithrilMail",
+   "en": "Purchase Dwarven Plate (&T)",
+   "uk_ai": "Придбати для загону «Дворфійські лати» (&T)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeElderRacesBasicTraining",
+   "en": "Purchase Banners of the Golden Wood (&V)",
+   "uk_ai": "Придбати для загону «Стяги Золотого лісу» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeElvenForgedBlades",
+   "en": "Purchase Tempered Blades (&C)",
+   "uk_ai": "Придбати для загону «Загартовані клинки» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeGondorFireStones",
+   "en": "Purchase Fire Stones (&T)",
+   "uk_ai": "Придбати для требушета «Вогняне каміння» (&T)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeIsengardForgedBlades",
+   "en": "Purchase Cruel Blades (&C)",
+   "uk_ai": "Придбати для загону «Нещадні клинки» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMorderHeavyArmor",
+   "en": "Purchase Jagged Steel Armour (&T)",
+   "uk_ai": "Придбати для загону «Броня із зазубреної сталі» (&T)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMordorBasicTraining",
+   "en": "Purchase Banners of the Red Eye (&V)",
+   "uk_ai": "Придбати для загону «Стяги Червоного Ока» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMordorForgedBlades",
+   "en": "Purchase Cruel Blades (&C)",
+   "uk_ai": "Придбати для загону «Нещадні клинки» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRohanBasicTraining",
+   "en": "Purchase Heraldry of the Riddermark (&V)",
+   "uk_ai": "Придбати для загону «Стяг Ріддермарку» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRohanForgedBlades",
+   "en": "Purchase Mundburg Steel Blades (&C)",
+   "uk_ai": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRohanHeavyArmor",
+   "en": "Mundburg Steel Armour (&T)",
+   "uk_ai": "Обладунки із мундбурзької сталі (&T)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWildBasicTraining",
+   "en": "Purchase Banners of Bolg (&V)",
+   "uk_ai": "Придбати для загону «Стяги Болґа» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWildBasicTrainingWarg",
+   "en": "Purchase Pack Alpha (&V)",
+   "uk_ai": "Придбати для зграї «Ватажок зграї» (&V)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWildForgedBlade",
+   "en": "Purchase Scavenged Blades (&C)",
+   "uk_ai": "Придбати для загону «Трофейні клинки» (&C)",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyGondorFireStones",
+   "en": "Allows Trebuchets to purchase the Fire Stones upgrade \n When equipped, significantly increases the damage done by Trebuchets",
+   "uk_ai": "Дає змогу кожному требушету придбати покращення «Вогняне каміння»\nПісля оснащення значно збільшує пошкодження требушетів",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarSpikedCollars",
+   "en": "When equipped, reduces the amount of pike and archer damage taken by +25%",
+   "uk_ai": "Після оснащення зменшує пошкодження від пікінерів і лучників на 25%",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorBasicTraining",
+   "en": "Increases a unit to Level 2 \n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorBasicTrainingForElves",
+   "en": "Increases a unit to Level 2\nAllows to regain health outside of combat\n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nДає змогу відновлювати здоров'я поза боєм\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел, Лотлоріен, Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorFireArrows",
+   "en": "Increases base damage and adds magic damage to arrows \n Left click to upgrade this unit",
+   "uk_ai": "Збільшує базові пошкодження стріл і додає їм пошкодження магією\nКлікніть, щоб покращити цей загін",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorForgedBlades",
+   "en": "Increases damage done by melee weapons \n Left click to upgrade this unit",
+   "uk_ai": "Збільшує пошкодження в ближньому бою\nКлікніть, щоб покращити цей загін",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenForgedBlades",
+   "en": "Upgrades this battalion with Khûzdul Runes \n Increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін кхуздульськими рунами\nЗбільшує пошкодження в ближньому бою",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenMithrilMail",
+   "en": "Upgrades this battalion with Dwarven Plate \n Significantly reduces the amount of damage taken",
+   "uk_ai": "Оснащує цей загін дворфійськими латами\nЗначно зменшує отримувані пошкодження",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenTraining",
+   "en": "Increases this battalion to Level 2 \n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenForgedBlades",
+   "en": "Upgrades this battalion with Tempered Blades \n When equipped, increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін загартованими клинками\nПісля оснащення збільшує пошкодження в ближньому бою",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorBasicTraining",
+   "en": "Increases this battalion to Level 2 \n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Рівендел, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeGondorFireStones",
+   "en": "Upgrades this Trebuchet with Fire Stones \n Significantly increases the Trebuchet's damage",
+   "uk_ai": "Оснащує цей требушет вогняним камінням\nЗначно збільшує пошкодження требушета",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeIsengardBasicTraining",
+   "en": "Increases this horde to Level 2 \n Can only be equipped at Level 1 \n Research time: 10s",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні\nЧас дослідження: 10 сек.",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeIsengardForgedBlades",
+   "en": "Upgrades this horde with Cruel Blades \n Increases the damage done by melee weapons \n Research time: 10s",
+   "uk_ai": "Оснащує цей загін нещадними клинками\nЗбільшує пошкодження в ближньому бою\nЧас дослідження: 10 сек.",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorBasicTraining",
+   "en": "Increases horde to Level 2 \n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorFireArrows",
+   "en": "Upgrades this horde with Fire Arrows \n Significantly increases the damage done by arrows",
+   "uk_ai": "Оснащує цей загін вогняними стрілами\nЗначно збільшує пошкодження від стріл",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorForgedBlades",
+   "en": "Upgrades this horde with Cruel Blades \n Increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін нещадними клинками\nЗбільшує пошкодження в ближньому бою",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMordorHeavyArmor",
+   "en": "Upgrades this horde with Jagged Steel Armour \n Significantly reduces the amount of damage taken",
+   "uk_ai": "Оснащує цей загін бронею із зазубреної сталі\nЗначно зменшує отримувані пошкодження",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanFireArrows",
+   "en": "Upgrades this battalion with Fire Arrows \n Significantly increases the damage done by arrows",
+   "uk_ai": "Оснащує цей загін вогняними стрілами\nЗначно збільшує пошкодження від стріл",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanForgedBlades",
+   "en": "Upgrades this battalion with Mundburg Steel Blades \n Increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін зброєю із мундбурзької сталі\nЗбільшує пошкодження в ближньому бою",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRohanHeavyArmor",
+   "en": "Upgrades this battalion with Mundburg Steel Armour \n Significantly reduces the amount of damage taken",
+   "uk_ai": "Оснащує цей загін обладунками із мундбурзької сталі\nЗначно зменшує отримувані пошкодження",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeSentryTowerFireArrows",
+   "en": "Upgrades this Tower with Fire Arrows \n Increases damage done by arrows \n Research time: 30s",
+   "uk_ai": "Дає цій вежі вогняні стріли\nЗбільшує пошкодження від стріл\nЧас дослідження: 30 сек.",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Харадвайт, Ізенґард, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeWildBasicTraining",
+   "en": "Increases this horde to Level 2 \n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeWildForgedBlade",
+   "en": "Upgrades this horde with Scavenged Blades \n When equipped, increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін трофейними клинками\nПісля оснащення збільшує пошкодження в ближньому бою",
+   "group": "3. Покращення, що купуються в загоні",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:AlleyCatScratch",
+   "en": "Alley Cat Scratch",
+   "uk_ai": "Подряпина вуличного кота",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:AmrothPastGlories",
+   "en": "Past Glories (&R)",
+   "uk_ai": "Минула слава (&R)",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:AmrothSeasonedRiders",
+   "en": "Seasoned Riders",
+   "uk_ai": "Досвідчені вершники",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:AngmarChargeAttack",
+   "en": "Charge Attack (&R)",
+   "uk_ai": "Атака з розгону (&R)",
+   "group": "4. Здібності загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ArcherBarrage",
+   "en": "Bombard (&W)",
+   "uk_ai": "Обстрілювати (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Рівендел, Еребор, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:BloodthirstyMordor",
+   "en": "Mark of the Red Eye",
+   "uk_ai": "Знак Червоного Ока",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:DarkSustenance",
+   "en": "Dark Sustenance",
+   "uk_ai": "Темна пожива",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:DwarvenGuardianChargeAttack",
+   "en": "Charge Attack (&W)",
+   "uk_ai": "Атака з розгону (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ElvenHealRivendell",
+   "en": "Miruvor",
+   "uk_ai": "Мірувор",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ElvenRangerCloak",
+   "en": "Woodscraft (&V)",
+   "uk_ai": "Лісове ремесло (&V)",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ForcedService",
+   "en": "Forced Service (&R)",
+   "uk_ai": "Примусова служба (&R)",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:FoulRecovery",
+   "en": "Foul Recovery",
+   "uk_ai": "Мерзенне відновлення",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Дол-Ґулдур, Ізенґард, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:GondorArmaments",
+   "en": "Armaments of the White City",
+   "uk_ai": "Обладунки Білого міста",
+   "group": "4. Здібності загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:GuldurWargLunge",
+   "en": "Lunge (&W)",
+   "uk_ai": "Кидок (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:IntrepidCorpse",
+   "en": "Intrepid Corpse",
+   "uk_ai": "Безстрашний мрець",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:MonstrousRecovery",
+   "en": "Monstrous Recovery",
+   "uk_ai": "Відновлення істот",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Дол-Ґулдур, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:MorgulPikemenLeadership",
+   "en": "Form Ranks, Maggots!",
+   "uk_ai": "Шикуйтеся, черв'яки!",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:NecromancerDeathMask",
+   "en": "Death Mask",
+   "uk_ai": "Маска смерті",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:NoldorWeaponSong",
+   "en": "&Weapon Song",
+   "uk_ai": "Пісня зброї (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:RDSickness",
+   "en": "Dread Spirits",
+   "uk_ai": "Моторошні духи",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ReinforcementRhun",
+   "en": "Reinforcements from Rhûn",
+   "uk_ai": "Підкріплення з Руну",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ReinforcementWR",
+   "en": "Silvan Alliance",
+   "uk_ai": "Сильванський союз",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:RelentlessCharge",
+   "en": "Relentless Charge (&W)",
+   "uk_ai": "Невпинна атака (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:SerratedArmor",
+   "en": "Serrated Armour",
+   "uk_ai": "Зазубрена броня",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:SongToElbereth",
+   "en": "Song to Elbereth (&W)",
+   "uk_ai": "Пісня до Елберет (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:SoundHornofKarna",
+   "en": "Sound the Horn of Kârna (&W)",
+   "uk_ai": "Засурмити в Ріг Карни (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:StopRightThereMirkwood",
+   "en": "Stop Right There! (&T)",
+   "uk_ai": "Ні кроку далі! (&T)",
+   "group": "4. Здібності загонів",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:SummonedWightDebuff",
+   "en": "Black Dread",
+   "uk_ai": "Чорний жах",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:SwiftRecovery",
+   "en": "Swift Recovery",
+   "uk_ai": "Швидке відновлення",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Ізенґард"
+  },
+  {
+   "var": "CONTROLBAR:ThrowFireBombs",
+   "en": "Firebombs (&R)",
+   "uk_ai": "Вогняні бомби (&R)",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ToggleElvenWarriorWeapons",
+   "en": "Alternate Weapon (&W)",
+   "uk_ai": "Інша зброя (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToggleLegolasEreborWeapons",
+   "en": "Toggle Weapon (&W)",
+   "uk_ai": "Змінити зброю (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:TogglePrisonGuardWeapons",
+   "en": "Alternate Weapon (&R)",
+   "uk_ai": "Інша зброя (&R)",
+   "group": "4. Здібності загонів",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ToggleRhunWeapon",
+   "en": "Bombard (&T)",
+   "uk_ai": "Обстрілювати (&T)",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAlleyCatScratch",
+   "en": "Attacking an enemy unit causes the cat to leap at them and inflict area-effect damage. \nAttacking causes the cat to be removed from play \nPassive ability",
+   "uk_ai": "Атакуючи ворожий загін, кіт кидається на нього й завдає пошкоджень по площі.\nПісля атаки кіт зникає з поля бою\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAmrothPastGlories",
+   "en": "Requires Level 3 \n All nearby allied troops gain +100% experience for 1 minute \n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 3\nУсі союзні війська поблизу на 1 хв. набирають досвід на 100% швидше\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipAmrothSeasonedRiders",
+   "en": "Modifier Type: Leadership\nNearby Riders of the Naith gain +33% armour\n Passive ability",
+   "uk_ai": "Тип ефекту: Лідерство\nВершники Наїту поблизу отримують бонус +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBarrage",
+   "en": "Continuously bombard target area with a volley of projectiles\n Left click icon then left click on target area",
+   "uk_ai": "Безперервно обстрілює вказану ділянку залпами снарядів\nКлікніть на іконку, потім оберіть ділянку",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Рівендел, Еребор, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBloodthirstyMordorFighter",
+   "en": "Requires Level 2\n Bloodlust grants Orc Warriors\n+25% damage\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nЖага крові дає воїнам-оркам\nбонус +25% до пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCannonUnstableConcoction",
+   "en": "The Dragonfire Cannon explodes if destroyed via fire, damaging all surrounding units and structures\nPassive ability",
+   "uk_ai": "Драконяча гармата вибухає, якщо її знищити вогнем, і завдає пошкоджень усім загонам і спорудам навколо\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDarkSustenance",
+   "en": "Requires Level 2\nRisen Dead quickly regain health and restore their horde while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nПовсталі мерці поза боєм швидко відновлюють здоров'я й поповнюють загін\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenHealRivendell",
+   "en": "Requires Level 2\nElven units regain health while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nЕльфійські загони відновлюють здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipEotheodHorseMastery",
+   "en": "Requires Level 2\n Éothéod Warriors gain +25% armour and +20% speed for 30 seconds\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 2\nВоїни Еотеоду на 30 сек. отримують бонус +25% броні й +20% швидкості\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFireBombs",
+   "en": "Short range thrown explosives",
+   "uk_ai": "Вибухівка, яку кидають на близьку відстань",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFoulRecovery",
+   "en": "Requires Level 2\nHeroic units regain health while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nГероїчні загони відновлюють здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Дол-Ґулдур, Ізенґард, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGondorArmamentsNew",
+   "en": "Requires Level 4\n Modifier Type: Level\n Units permanently gain 20% armour",
+   "uk_ai": "Необхідно: Рівень 4\nТип ефекту: Рівень\nЗагони назавжди отримують бонус +20% броні",
+   "group": "4. Здібності загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGuldurWargLunge",
+   "en": "Deals strong damage to selected enemy and causes bleeding for 10 seconds \n The warg is healed for a small amount \n Left click icon then left click on target",
+   "uk_ai": "Завдає вказаному ворогові сильних пошкоджень і спричиняє кровотечу на 10 сек.\nВарґ трохи зцілюється\nКлікніть на іконку, потім оберіть ціль",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipIntrepidCorpse",
+   "en": "Risen Dead are immune to all fear and terror effects\nPassive ability",
+   "uk_ai": "Повсталі мерці мають імунітет до будь-якого страху та жаху\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodGimliAxeThrow",
+   "en": "Powerful ranged attack with radius damage\nLeft click icon then left click on target",
+   "uk_ai": "Потужна атака здалеку з пошкодженнями по площі\nКлікніть на іконку, потім оберіть ціль",
+   "group": "4. Здібності загонів",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMonstrousRecovery",
+   "en": "Requires Level 3\nMonster units regain health while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 3\nІстоти відновлюють здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Дол-Ґулдур, Мордор, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMorgulPikeBuff",
+   "en": "Morgul Pikemen grant +15% damage to nearby orc archers\nPassive ability",
+   "uk_ai": "Моргульські пікінери дають оркам-лучникам поблизу бонус +15% до пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNecromancerDeathMask",
+   "en": "Requires Level 4 \n Modifier Type: Passive Debuff \n Nearby enemy units suffer -25% damage and -20% armour\n Passive ability",
+   "uk_ai": "Необхідно: Рівень 4\nТип ефекту: Пасивне ослаблення\nВорожі загони поблизу отримують штраф -25% пошкоджень і -20% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipNoldorWeaponSong",
+   "en": "Requires Level 5 \n Noldor Warriors gain\n50% damage, +100% armour \n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 5\nВоїни-нолдори отримують бонус\n+50% до пошкоджень і +100% броні\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRDSickness",
+   "en": "Requires Level 5\nEnemies slain by Risen Dead have a small chance to be temporarily reanimated on the player's side\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 5\nВороги, яких убили повсталі мерці, мають невеликий шанс тимчасово повстати на боці гравця\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRelentlessCharge",
+   "en": "Iron Hills Riders lose -50% trample deceleration and gain +50% resistance to pikes for 20 seconds \n Left click to activate",
+   "uk_ai": "Вершники Залізних пагорбів на 20 сек. на 50% менше сповільнюються під час топтання й отримують бонус +50% стійкості до пік\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSerratedArmor",
+   "en": "Requires Level 3\nA small amount of received melee damage\nis reflected back to the attacker\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 3\nНевелика частина пошкоджень, отриманих у ближньому бою,\nповертається нападникові\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSmeagolLeadership",
+   "en": "Sméagol is passively stealthed unless he attacks and can detect other stealthed units \n Nearby heroes gain +33% speed \n Passive ability",
+   "uk_ai": "Смеаґол постійно невидимий, поки не атакує, і виявляє інших невидимих\nГерої поблизу отримують бонус +33% швидкості\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongToElbereth",
+   "en": "Nearby friendly units become immune to fear and terror for 20 seconds\nLeft click to activate",
+   "uk_ai": "Союзні загони поблизу на 20 сек. отримують імунітет до страху та жаху\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSorcerousSteelMorgulPikeSummoned",
+   "en": "Melee attacks decrease enemy armour by 15% for 5 seconds\nDebuff does not stack with itself\nPassive ability",
+   "uk_ai": "Атаки ближнього бою на 5 сек. знижують броню ворога на 15%\nОслаблення не поєднується саме з собою\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityDwarvenGuardianChargeAttack",
+   "en": "Requires Level 4 \n Order Warriors to charge the enemy \n Modifier Type: Buff \n Guardians gain +50% damage and +50% armour \nCauses meta impact \n Left click icon then left click on target",
+   "uk_ai": "Необхідно: Рівень 4\nНаказати воїнам кинутися на ворога\nТип ефекту: Посилення\nОхоронці отримують бонус +50% до пошкоджень і +50% броні\nЗбиває ворогів з ніг\nКлікніть на іконку, потім оберіть ціль",
+   "group": "4. Здібності загонів",
+   "factions": "Еребор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityGondorChargeAttack",
+   "en": "Requires Level 2 \n Order Soldiers to charge the enemy \n Modifier Type: Buff \n Soldiers gain +50% damage and +50% armour for 20 seconds \nCauses meta impact \n Left click icon then left click on target",
+   "uk_ai": "Необхідно: Рівень 2\nНаказати воїнам кинутися на ворога\nТип ефекту: Посилення\nВоїни на 20 сек. отримують бонус +50% до пошкоджень і +50% броні\nЗбиває ворогів з ніг\nКлікніть на іконку, потім оберіть ціль",
+   "group": "4. Здібності загонів",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSummonedWightDebuff",
+   "en": "Modifier Type: Passive Debuff \n Nearby enemy units suffer -25% damage and -20% armour\n Passive ability",
+   "uk_ai": "Тип ефекту: Пасивне ослаблення\nВорожі загони поблизу отримують штраф -25% пошкоджень і -20% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSwiftRecovery",
+   "en": "Requires Level 2\n Regains health while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nВідновлює здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Ізенґард"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipTrollFindTree",
+   "en": "Find a tree to use as a weapon",
+   "uk_ai": "Знайти дерево, щоб використати його як зброю",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipValorousRecovery",
+   "en": "Requires Level 2\nHeroic units regain health while outside of combat\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\nГероїчні загони відновлюють здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел, Лотлоріен, Роган"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWargRiderHowl",
+   "en": "Modifier Type: Buff \n Wargs gain +33% damage and +33% armour for 45 seconds\nLeft click to activate",
+   "uk_ai": "Тип ефекту: Посилення\nВарґи на 45 сек. отримують бонус +33% до пошкоджень і +33% броні\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:TooltipForcedService",
+   "en": "Requires Level 3\n Heltân-hârax quickly replenish their forces with 4 new recruits \nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 3\nХелтан-харакс швидко поповнюють загін 4 новобранцями\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:TooltipForcedServiceArchers",
+   "en": "Requires Level 3\n Heltân-yûnax quickly replenish their forces with 4 new recruits \nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 3\nХелтан-юнакс швидко поповнюють загін 4 новобранцями\nКлікніть, щоб активувати",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:TooltipReinforcementRhun",
+   "en": "As long as there is a Rhûn Commander on the battlefield, structure is permanently able to recruit units from Rhûn",
+   "uk_ai": "Поки на полі бою є командир Руну, ця споруда може постійно вербувати загони Руну",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:TooltipReinforcementWR",
+   "en": "As long as there is a Woodland Realm Commander on the battlefield, structure is permanently able to recruit units from Woodland Realm",
+   "uk_ai": "Поки на полі бою є командир Лісового королівства, ця споруда може постійно вербувати загони Лісового королівства",
+   "group": "4. Здібності загонів",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "CONTROLBAR:TooltipSoundHornofKarna",
+   "en": "When sounded, the Horn invokes the Fury of the Deep, which causes nearby units to fight amongst themselves for 30 seconds\n Affects both enemy and allied units\n Left click, then left click on target area",
+   "uk_ai": "Коли в ріг сурмлять, він пробуджує Лють безодні, і загони поблизу 30 сек. б'ються між собою\nДіє і на ворожі, і на союзні загони\nКлікніть на іконку, потім оберіть ділянку",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:TrollFindTree",
+   "en": "Find a Tree (&C)",
+   "uk_ai": "Знайти дерево (&C)",
+   "group": "4. Здібності загонів",
+   "factions": "Харадвайт, Рівендел, Еребор, Лотлоріен, Дол-Ґулдур, Ізенґард, Ґондор, Лісове королівство, Мордор, Роган, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:UnstableConcoction",
+   "en": "Unstable Concoction",
+   "uk_ai": "Нестійка суміш",
+   "group": "4. Здібності загонів",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ValorousRecovery",
+   "en": "Valorous Recovery",
+   "uk_ai": "Звитяжне відновлення",
+   "group": "4. Здібності загонів",
+   "factions": "Рівендел, Лотлоріен, Роган"
+  },
+  {
+   "var": "CONTROLBAR:WargRiderHowl",
+   "en": "Howl (&W)",
+   "uk_ai": "Виття (&W)",
+   "group": "4. Здібності загонів",
+   "factions": "Ізенґард, Імлисті гори"
+  },
+  {
+   "var": "CONTROLBar:ToolTipDominateTroll_TrollDestroyer",
+   "en": "Requires Level 3 \n Take control of target enemy troll \n Left click icon then left click on target troll",
+   "uk_ai": "Необхідно: Рівень 3\nПідкоряє собі вказаного ворожого троля\nКлікніть на іконку, потім оберіть троля",
+   "group": "4. Здібності загонів",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorRangerHorde",
+   "en": "Rangers of the North (&W)",
+   "uk_ai": "Слідопити Півночі (&W)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ConstructAuxillaryArcherHorde_Serf",
+   "en": "Heltân-yûnax (&S)",
+   "uk_ai": "Хелтан-юнакс (&S)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGoblinTownFighterHorde",
+   "en": "Goblin-town Warriors (&W)",
+   "uk_ai": "Воїни Ґоблін-міста (&W)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGuldurBrokenRabbleHordeKrimpul",
+   "en": "Broken Rabble (&W)",
+   "uk_ai": "Зломлена наволоч (&W)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGuldurRisenDeadHorde",
+   "en": "Risen &Dead",
+   "uk_ai": "Повсталі мерці (&D)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodEotheodHorde",
+   "en": "Éotheod Warriors (&E)",
+   "uk_ai": "Воїни Еотеоду (&E)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorCorsairsOfUmbarHorde",
+   "en": "Corsairs of Umbar (&W)",
+   "uk_ai": "Пірати Умбару (&W)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRhunCannon_Serf",
+   "en": "Khârtan-gâsh (&E)",
+   "uk_ai": "Хартан-гаш (&E)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRhunVariagHorseArcherHorde",
+   "en": "Variag Outriders (&E)",
+   "uk_ai": "Вершники-варіаґи (&E)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ConstructTribalAuxillaryHorde_Serf",
+   "en": "Heltâin-hârainax (&T)",
+   "uk_ai": "Хелтайн-харайнакс (&T)",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorRangerHorde",
+   "en": "Versatile unit able to be upgraded for different situations\nInitially start with bows \n Strong at Range\nCan stealth near trees\n\n These dour, silent men thanklessly guard the borders of the Shire and the Breeland against those that would see it burn.",
+   "uk_ai": "Універсальний загін, який можна покращувати для різних ситуацій\nСпочатку озброєні луками\nСильні на відстані\nСтають невидимими поблизу дерев\n\nЦі похмурі мовчазні люди без жодної подяки стережуть кордони Ширу й Брі від тих, хто хотів би бачити їх у вогні.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildAuxillaryArcherHorde",
+   "en": "Serf Bowmen\nStrong vs. Infantry and Monsters \n\nHorde Bonus \n Modifier Type: Spell \n All Serf Spearmen and Serf Bowmen gain +35% armour when gathered in numbers of 40 or more\n \nThe hunters of the plains and darkwoods of the distant East are not free: they belong to whichever warlord lays claim upon their hunting grounds, and must serve him when called upon in times of war.",
+   "uk_ai": "Кріпаки-лучники\nЕфективні проти піхоти та істот\n\nБонус орди\nТип ефекту: Заклинання\nУсі кріпаки-списоносці й кріпаки-лучники отримують бонус +35% броні, якщо зібрані в кількості 40 і більше\n\nМисливці рівнин і темних лісів далекого Сходу не вільні: вони належать тому воєначальникові, що зазіхає на їхні мисливські угіддя, і мусять служити йому, коли він кличе на війну.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGoblinFighterHorde",
+   "en": "Strong vs. Pikemen \n\n Horde Bonus \n Modifier Type: Spell \n All Moria-orc Screechers, Moria-orc Archers and Moria-orc Spearmen gain +50% damage when gathered in numbers of 150 or more\n \n After the Dwarves abandoned Khazad-dûm, these Orcish usurpers plundered and desecrated its emptied halls.",
+   "uk_ai": "Ефективні проти пікінерів\n\nБонус орди\nТип ефекту: Заклинання\nУсі орки-крикуни, орки-лучники й орки-списоносці Морії отримують бонус +50% до пошкоджень, якщо зібрані в кількості 150 і більше\n\nКоли дворфи покинули Кхазад-дум, ці орочі загарбники пограбували й осквернили його спорожнілі зали.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGoblinTownFighterHorde",
+   "en": "Strong vs. Pikemen  \n\n Greater Swarm \n Modifier Type: Spell \n Goblin-town Warriors gain +20% damage and armour for every two Goblin-town battalions, up to a maximum of +100% damage and armour\n\n This wretched swarm of diseased, mutilated troglodytes is united by one thing alone: their fearful worship of The Great Fat One - an abominable orcish warlord who has managed to wield their collective villainy to construct the great settlement of Goblin-town.",
+   "uk_ai": "Ефективні проти пікінерів\n\nВеликий рій\nТип ефекту: Заклинання\nВоїни Ґоблін-міста отримують бонус +20% до пошкоджень і броні за кожні 2 загони Ґоблін-міста, максимум +100% до пошкоджень і броні\n\nЦей жалюгідний рій хворих, скалічених печерників об'єднує лише одне: боязке поклоніння Великому Товстуну — мерзенному орочому ватажкові, що зумів спрямувати їхнє спільне лиходійство на будівництво великого поселення Ґоблін-місто.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGuldurRisenDeadHorde",
+   "en": "Strong vs. Pikemen\n\nThe Necromancer is in command of a great number of phantoms and fell spirits, which he sends forth in number to inhabit the corpses of the fallen, both his own soldiers and those of the enemy. Their lifeless husks are re-animated and fight with a renewed vigour that few armies can withstand.",
+   "uk_ai": "Ефективні проти пікінерів\n\nНекромант командує безліччю привидів і лихих духів, яких посилає вселятися в тіла полеглих — і своїх воїнів, і ворожих. Їхні бездиханні оболонки оживають і б'ються з новою силою, якій мало яке військо може протистояти.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodEotheodHorde",
+   "en": "Requires Level 3 Beorning Lodge \n Strong vs. Archers \n \n It was after the Battle of the Plains that the Éothéod, a remnant of the Northmen, became a distinct people, dwelling in the Vales of Anduin between the Carrock and the Gladden Fields.",
+   "uk_ai": "Необхідно: Оселя беорнінґів 3 рівня\nЕфективні проти лучників\n\nСаме після Битви на рівнинах еотеоди, залишок північан, стали окремим народом, що жив у долинах Андуїну між Скелею та Ірисовими полями.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildRhunCannon_Serf",
+   "en": "Dragonfire Cannon\nStrong vs. Structures \n\n Fueled by wyrmsfire, a substance concocted whose mysterious origins were taught by Sauron in ages past, the khârtan-gâshan are capable of inflicting heavy losses amongst the enemy ranks, leaving naught but blackened stone in their wake.",
+   "uk_ai": "Драконяча гармата\nЕфективні проти споруд\n\nЗаправлені змієвим вогнем — сумішшю, таємницю якої Саурон відкрив у давні віки, — хартан-гашани здатні завдати великих втрат ворожим лавам, лишаючи по собі тільки почорніле каміння.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildRhunVariagHorseArcherHorde",
+   "en": "Strong vs. Archers \n\n Practiced in the art of horse archery from an early age, Variag warriors are known for their swift raiding parties, riding forth on their plains-horses to release a volley of deadly arrows before retreating out from the enemy's range.",
+   "uk_ai": "Ефективні проти лучників\n\nЗмалку навчені стріляти з коня, воїни-варіаґи славляться стрімкими набігами: вони вилітають на своїх степових конях, випускають залп смертоносних стріл і відступають, перш ніж ворог зможе їх дістати.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildTribalAuxillaryHorde",
+   "en": "Serf Spearmen\nStrong vs. Cavalry and Heroes \n\nHorde Bonus \n Modifier Type: Spell \n All Serf Spearmen and Serf Bowmen gain +35% armour when gathered in numbers of 40 or more\n \n When the Khâns gathered their Golden Hordes to march to Mordor, they passed many villages and farms, where they demanded able-bodied Men to abandon their families and bolster the horde.",
+   "uk_ai": "Кріпаки-списоносці\nЕфективні проти кавалерії та героїв\n\nБонус орди\nТип ефекту: Заклинання\nУсі кріпаки-списоносці й кріпаки-лучники отримують бонус +35% броні, якщо зібрані в кількості 40 і більше\n\nКоли хани збирали свої Золоті орди в похід на Мордор, вони проходили повз численні села й хутори, де вимагали, щоб здорові чоловіки покидали родини й поповнювали орду.",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructWildGoblinFissure_Moria",
+   "en": "Trains Trolls of Moria and Giant Bats",
+   "uk_ai": "Тренує тролів Морії й велетенських кажанів",
+   "group": "5. Загони, що з'являються через здібності",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:FireWorksObj",
+   "en": "Dwarven Firework",
+   "uk_ai": "Дворфійський феєрверк",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Еребор"
+  },
+  {
+   "var": "OBJECT:Amroth",
+   "en": "Amroth Amdírion",
+   "uk_ai": "Амрот Амдіріон",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:AngmarThrallMaster",
+   "en": "Thrall Master",
+   "uk_ai": "Володар рабів",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:ArnorMaggotsHound",
+   "en": "Maggot's Hound",
+   "uk_ai": "Пес Меґота",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "OBJECT:AuxillaryArcherHorde",
+   "en": "Heltân-yûnax",
+   "uk_ai": "Хелтан-юнакс",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Мордор"
+  },
+  {
+   "var": "OBJECT:BalinBanner",
+   "en": "Banner of Durin",
+   "uk_ai": "Стяг Дуріна",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Еребор"
+  },
+  {
+   "var": "OBJECT:BannerofArwen",
+   "en": "Banner of Arwen Undómiel",
+   "uk_ai": "Стяг Арвен Ундоміель",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "OBJECT:BeruthielsCat",
+   "en": "Berúthiel's Cat",
+   "uk_ai": "Кіт Берутіель",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:BolgBodyGuard",
+   "en": "Bolg's Bodyguard",
+   "uk_ai": "Охоронець Болґа",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "OBJECT:CassmirsBanner",
+   "en": "Banner of the King's Men",
+   "uk_ai": "Стяг людей короля",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:CrowBanner",
+   "en": "Crow Banner",
+   "uk_ai": "Воронячий стяг",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "OBJECT:ElvenGrove",
+   "en": "Elven Grove",
+   "uk_ai": "Ельфійський гай",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард, Роган, Імлисті гори"
+  },
+  {
+   "var": "OBJECT:FellowshipSmeagol",
+   "en": "Sméagol",
+   "uk_ai": "Смеаґол",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "OBJECT:FishBarrel",
+   "en": "Fish Barrel",
+   "uk_ai": "Бочка з рибою",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Еребор"
+  },
+  {
+   "var": "OBJECT:GreatGoblinTotem",
+   "en": "Totem of the Swarm",
+   "uk_ai": "Тотем рою",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "OBJECT:GuldurBlackWolf",
+   "en": "Black Warg",
+   "uk_ai": "Чорний варґ",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:GuldurKrimpulGaol",
+   "en": "Krimpûl's Gaol",
+   "uk_ai": "В'язниця Крімпула",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:GuldurKrimpulGaolDescription",
+   "en": "Casts Dark Presence",
+   "uk_ai": "Застосовує «Темну присутність»",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:GuldurRisenDead",
+   "en": "Risen Dead",
+   "uk_ai": "Повсталі мерці",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:GuldurTumorousAcorn",
+   "en": "Tumorous Acorn",
+   "uk_ai": "Пухлинний жолудь",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур"
+  },
+  {
+   "var": "OBJECT:HaradHoarmurath",
+   "en": "Hoarmûrath, Third of the Nine",
+   "uk_ai": "Хоармурат, Третій із Дев'яти",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:HordeBardingCavalry",
+   "en": "Barding Outriders",
+   "uk_ai": "Бардінґські вершники-розвідники",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Еребор"
+  },
+  {
+   "var": "OBJECT:HordeEotheod",
+   "en": "Éotheod Warriors",
+   "uk_ai": "Воїни Еотеоду",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:HordeGoblinTownFighters",
+   "en": "Goblin-town Warriors",
+   "uk_ai": "Воїни Ґоблін-міста",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "OBJECT:HordeGondorTowerGuard",
+   "en": "Guards of the Citadel",
+   "uk_ai": "Варта Цитаделі",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "OBJECT:HordeRhunVariagHorseArcher",
+   "en": "Variag Outriders",
+   "uk_ai": "Вершники-варіаґи",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Мордор"
+  },
+  {
+   "var": "OBJECT:HornofKarna",
+   "en": "Horn of Kârna",
+   "uk_ai": "Ріг Карни",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:HornofKarnaDescription",
+   "en": "When sounded, the Horn invokes the Fury of the Deep, which causes nearby units to fight amongst themselves\nLimited to 1",
+   "uk_ai": "Коли в ріг сурмлять, він пробуджує Лють безодні, і загони поблизу починають битися між собою\nМаксимум 1 одночасно",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:IsengardSarumanRingHero",
+   "en": "Saruman of Many Colours",
+   "uk_ai": "Саруман Різнобарвний",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "OBJECT:IsengardStormOfOrthanc",
+   "en": "Storm of Orthanc",
+   "uk_ai": "Буря Ортханку",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "OBJECT:IsengardWulfgarHuginn",
+   "en": "Huginn",
+   "uk_ai": "Гуґін",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "OBJECT:IsengardWulfgarMuginn",
+   "en": "Muninn",
+   "uk_ai": "Мунін",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ізенґард"
+  },
+  {
+   "var": "OBJECT:KarnaMonster",
+   "en": "Fury of the Deep",
+   "uk_ai": "Лють безодні",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:MaggotsFarm",
+   "en": "Bamfurlong",
+   "uk_ai": "Бамфурлонґ",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "OBJECT:MaggotsFarmDescription",
+   "en": "Generates a large amount of resources",
+   "uk_ai": "Видобуває багато ресурсів",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "OBJECT:MinasTirithFemale",
+   "en": "Civilian",
+   "uk_ai": "Мирний житель",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "OBJECT:MinasTirithNoble",
+   "en": "Minas Tirith Nobleman",
+   "uk_ai": "Шляхтич Мінас-Тіріта",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Ґондор"
+  },
+  {
+   "var": "OBJECT:MordorBarricade",
+   "en": "Barricade",
+   "uk_ai": "Барикада",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "OBJECT:MordorBarricadeDescription",
+   "en": "Defensive tower garrisoned with archers \n \n All nearby allied units gain +25% armour",
+   "uk_ai": "Оборонна вежа з лучниками\n\nУсі союзні загони поблизу отримують бонус +25% броні",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "OBJECT:NaturesWrath",
+   "en": "Tornado",
+   "uk_ai": "Смерч",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лотлоріен"
+  },
+  {
+   "var": "OBJECT:Oathbreaker",
+   "en": "Oathbreaker",
+   "uk_ai": "Клятвопорушник",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:RhunCannon",
+   "en": "Khârtan-gâsh",
+   "uk_ai": "Хартан-гаш",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Мордор"
+  },
+  {
+   "var": "OBJECT:SacredOak",
+   "en": "Sacred Oak",
+   "uk_ai": "Священний дуб",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:SacredOakDescription",
+   "en": "Generates a small amount of resources",
+   "uk_ai": "Видобуває трохи ресурсів",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:StewPot",
+   "en": "Rabbit Stew",
+   "uk_ai": "Кроляче рагу",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "OBJECT:SuladanBanner",
+   "en": "Banner of the Black Serpent",
+   "uk_ai": "Стяг Чорного Змія",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Харадвайт"
+  },
+  {
+   "var": "OBJECT:TaintedLand",
+   "en": "Tainted Land",
+   "uk_ai": "Спотворена земля",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Дол-Ґулдур, Лісове королівство"
+  },
+  {
+   "var": "OBJECT:Tree",
+   "en": "Tree",
+   "uk_ai": "Дерево",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Роган"
+  },
+  {
+   "var": "OBJECT:TribalAuxillaryHorde",
+   "en": "Heltâin-hârainax",
+   "uk_ai": "Хелтайн-харайнакс",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Мордор"
+  },
+  {
+   "var": "OBJECT:WardingStones",
+   "en": "Warding Stones",
+   "uk_ai": "Охоронні камені",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:WardingStonesDescription",
+   "en": "Friendly units within the circle receive +33% armour",
+   "uk_ai": "Союзні загони в колі отримують бонус +33% броні",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Лісове королівство"
+  },
+  {
+   "var": "OBJECT:Whirlwind",
+   "en": "Tornado",
+   "uk_ai": "Смерч",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Рівендел"
+  },
+  {
+   "var": "OBJECT:WhiteWarg",
+   "en": "White Wolf",
+   "uk_ai": "Білий вовк",
+   "group": "6. Призвані об'єкти та загони",
+   "factions": "Імлисті гори"
+  },
+  {
+   "var": "CONTROLBAR:BilboRecruit",
+   "en": "Recruit the noble hobbit from the Shire\n\n'Sorry! I don't want any adventures, thank you. Not today. Good morning! But please come to tea - any time you like! Why not tomorrow? Good bye!'",
+   "uk_ai": "Завербувати шляхетного гобіта з Ширу\n\n«Даруйте! Не хочу я жодних пригод, дякую. Не сьогодні. Доброго ранку! Але приходьте на чай — коли забажаєте! Чому б не завтра? До побачення!»",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Еребор, Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:BilboRevive",
+   "en": "Revive the fallen Hero, Bilbo \n \n The Road goes ever on and on...",
+   "uk_ai": "Відродити полеглого в бою Більбо\n\nА шлях біжить усе вперед...",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Еребор, Лісове королівство"
+  },
+  {
+   "var": "CONTROLBAR:FrodoRecruit",
+   "en": "Recruit the noble Hobbit from the Shire",
+   "uk_ai": "Завербувати шляхетного гобіта з Ширу",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:FrodoRevive",
+   "en": "Revive the fallen Hero, Frodo",
+   "uk_ai": "Відродити полеглого в бою Фродо",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Рівендел, Еребор, Лотлоріен, Ґондор, Роган"
+  },
+  {
+   "var": "CONTROLBAR:MordorGorbagRecruit",
+   "en": "Recruit the orc captain of Cirith Ungol \n \n 'It's going to the Great Eye! Along with everything else.'",
+   "uk_ai": "Завербувати орочого капітана Кіріт-Унґолу\n\n«Воно піде до Великого Ока! Разом з усім іншим».",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:MordorGorbagRevive",
+   "en": "Revive the fallen Hero, Gorbag",
+   "uk_ai": "Відродити полеглого в бою Ґорбаґа",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:MordorShagratRecruit",
+   "en": "Recruit the Uruk chieftain of Cirith Ungol \n \n 'I don't take orders from stinking Morgul rats!'",
+   "uk_ai": "Завербувати урука-ватажка Кіріт-Унґолу\n\n«Я не виконую наказів смердючих моргульських щурів!»",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Мордор"
+  },
+  {
+   "var": "CONTROLBAR:MordorShagratRevive",
+   "en": "Revive the fallen Hero, Shagrat",
+   "uk_ai": "Відродити полеглого в бою Шаґрата",
+   "group": "7. Наймання й відродження героїв",
+   "factions": "Мордор"
+  }
+ ]
+}

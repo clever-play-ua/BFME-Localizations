@@ -935,7 +935,7 @@
   {
    "var": "CONTROLBAR:ToolTipFurnace",
    "en": "Provides worked metals as a resource based on available terrain\nReduces the cost of Uruks\nIncreases command point limit by 50\nBuild time: 15s",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nЗнижує вартість уруків\nЗбільшує ліміт очок командування на 50 од.\nЧас будівництва: 15 сек.",
+   "uk": "• Видобуває ресурси •\nЗнижує вартість уруків\nЗбільшує ліміт очок командування на 50 од.\nЧас будівництва: 15 сек.",
    "by": "FoLD",
    "date": "2026-11-10",
    "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
@@ -943,7 +943,7 @@
   {
    "var": "OBJECT:FurnaceDescription",
    "en": "Generates resources based on available terrain\nSteel Bonus - Reduced cost of Uruk-hai\n2 Furnaces: 5%\n3 Furnaces: 10%\n4 Furnaces: 15%\n5+ Furnaces: 20%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nБонус сталі — знижує вартість урук-хаїв\n2 Горнила: 5%\n3 Горнила: 10%\n4 Горнила: 15%\n5 і більше: 20%",
+   "uk": "• Видобуває ресурси •\nБонус сталі — знижує вартість урук-хаїв\n2 Горнила: 5%\n3 Горнила: 10%\n4 Горнила: 15%\n5 і більше: 20%",
    "by": "FoLD",
    "date": "2026-11-10",
    "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
@@ -1031,7 +1031,7 @@
   {
    "var": "CONTROLBAR:ToolTipIsengardArmory",
    "en": "Manufactures thick armour and broad shields as a resource based on available terrain\nResearches weapon and armour upgrades\nReduces cost of upgrades\nIncreases command point limit by 50\nBuild time: 15s",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nПокращення зброї та обладунків\nДекілька зброярень знижують вартість покращень\nЗбільшує ліміт очок командування на 50 од.\nЧас будівництва: 15 сек.",
+   "uk": "• Видобуває ресурси •\nПокращення зброї та обладунків\nДекілька зброярень знижують вартість покращень\nЗбільшує ліміт очок командування на 50 од.\nЧас будівництва: 15 сек.",
    "by": "FoLD",
    "date": "2026-11-10",
    "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
@@ -1039,7 +1039,7 @@
   {
    "var": "OBJECT:IsengardArmoryDescription",
    "en": "Generates resources based on available terrain\nSurplus Bonus - Reduced cost of upgrades\n2 Armouries: 5%\n3 Armouries: 10%\n4 Armouries: 15%\n5+ Armouries: 20%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nБонус запасів — знижує вартість покращень\n2 Зброярні: 5%\n3 Зброярні: 10%\n4 Зброярні: 15%\n5 і більше: 20%",
+   "uk": "• Видобуває ресурси •\nБонус запасів — знижує вартість покращень\n2 Зброярні: 5%\n3 Зброярні: 10%\n4 Зброярні: 15%\n5 і більше: 20%",
    "by": "FoLD",
    "date": "2026-11-10",
    "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
@@ -1575,10 +1575,10 @@
   {
    "var": "OBJECT:GenericSentryTowerDescription",
    "en": "Defensive tower that fires arrows at nearby enemies\nCan be garrisoned with archers to increase damage output",
-   "uk": "Оборонна вежа, що стріляє по ворогах, які наближаються\n Можна розмістити лучників для збільшення пошкоджень",
+   "uk": "Оборонна вежа, що атакує ворогів поблизу\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
    "by": "FoLD",
-   "date": "2026-11-10",
-   "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
   },
   {
    "var": "CONTROLBAR:PurchaseUpgradeSentryTowerFireArrows",
@@ -1631,10 +1631,10 @@
   {
    "var": "CONTROLBAR:ToolTipWarChant",
    "en": "Modifier Type: Buff\nTarget allies gain +25% damage, +25% armour for 60 seconds\n\nRecharge time: 3m\nLeft click icon then left click on target units",
-   "uk": "Обрані союзники отримують бонус +25% до пошкоджень і +25% броні на 60 сек.\n\nТип ефекту: Посилення\nЧас відновлення: 3 хв.\nКлікніть на іконку, потім оберіть потрібні загони",
+   "uk": "Обрані союзники отримують бонус +25% до пошкоджень та броні на 60 сек.\n\nТип ефекту: Посилення\nЧас відновлення: 3 хв.\nКлікніть на іконку, потім оберіть потрібні загони",
    "by": "FoLD",
-   "date": "2026-11-10",
-   "file": "AoR_UA_FoLD_2026-11-10-18-16.json"
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
   },
   {
    "var": "CONTROLBAR:TooltipPalantirVision",

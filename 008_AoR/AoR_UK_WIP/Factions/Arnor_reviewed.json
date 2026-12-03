@@ -1,0 +1,1920 @@
+{
+ "meta": {
+  "faction": "Arnor",
+  "note": "Community proofread lines (highest priority in the build and on the site)."
+ },
+ "strings": [
+  {
+   "var": "Object:ArnorFortress",
+   "en": "Conservatory",
+   "uk": "Консерваторія",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:SelectUpgradesArnorFortress",
+   "en": "Fortress Upgrades (&R)",
+   "uk": "Удосконалення консерваторії (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCommandSelectUpgradesArnorFortress",
+   "en": "Purchase upgrades and additional defenses for the Fortress",
+   "uk": "Придбання покращень та укріплення оборони",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:SarumanThunderBoltFort",
+   "en": "Lightning Strike (&S)",
+   "uk": "Удар блискавки (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSarumanThunderBoltFort",
+   "en": "Requires the White Council Observatory upgrade\n\nBefore his fall, Saruman the White employed his considerable skill at magic to the benefit of the Free Peoples of Middle-earth.\n\nStrikes a powerful lightning bolt against targeted enemies\nLeft click icon then left click on target",
+   "uk": "Потребує покращення «Обсерваторія Білої ради»\n\nДо свого падіння Саруман Білий використовував неабияку чародійську майстерність на благо вільних народів Середзем'я.\n\nЗавдає потужного удару блискавкою по вказаних ворогах\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLordOfHavens",
+   "en": "Requires the White Council Observatory upgrade\n\nPermanently summons Círdan the Shipwright\nCírdan is unable to attack and will remain nearby the Conservatory unless ordered otherwise\nLeft click to activate",
+   "uk": "Потребує покращення «Обсерваторія Білої ради»\n\nНазавжди прикликає Кірдана Корабельника\nКірдан не атакує й лишається біля консерваторії, якщо не наказати інакше\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:LordOfHavens",
+   "en": "Lord of the Havens (&D)",
+   "uk": "Володар Гаваней (&D)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRivendellFortEagle",
+   "en": "Aiwendil, Bird-Friend (&F)",
+   "uk": "Айвендил, друг птахів (&F)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortEagle",
+   "en": "Requires the White Council Observatory upgrade\n\nRadagast the Brown, also known as Aiwendil, 'lover of birds', maintained great friendship with Gwaihir's folk.\n\nAllows the Conservatory to summon a Giant Eagle",
+   "uk": "Потребує покращення «Обсерваторія Білої ради»\n\nРадаґаст Бурий, відомий також як Айвендил, «друг птахів», щиро дружив із народом Ґвайгіра.\n\nДає змогу прикликати велетенського орла",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRivendellFortressBanners",
+   "en": "Banners of Gil-galad (&W)",
+   "uk": "Стяги Ґіл-ґалада (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressBanners",
+   "en": "Modifier Type: Leadership\nAllies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\n\nReduces Hero cost by 10%\nReduces Hero recruit time by 10%\nReduces cost of builders by 20%\nOnly applies to heroes recruited at the Conservatory",
+   "uk": "Тип ефекту: Лідерство\nСоюзники біля консерваторії отримують бонус +33% до пошкоджень, +33% броні й на 50% швидше набирають досвід\n\nЗнижує вартість та скорочує час вербування героїв на 10%\nЗнижує вартість будівельників на 20%\nДіє лише на героїв, завербуваних у консерваторії",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRivendellFortressFlamingMunitions",
+   "en": "Wardens of Imladris (&R)",
+   "uk": "Вартові Імладрису (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressFlamingMunitions",
+   "en": "Adds magic damage to the fortress and to all attached towers",
+   "uk": "Фортеця й усі прибудовані вежі завдають пошкоджень магією",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressMoat",
+   "en": "Increases Conservatory's armour by 65%\nNearby units are healed and fallen units are replenished",
+   "uk": "Збільшує броню консерваторії на 65%\nЗцілює загони поблизу й поновлює полеглих у загонах",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRivendellFortressMoat",
+   "en": "Girdle of Imladris (&T)",
+   "uk": "Пояс Імладрису (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressObservatory",
+   "en": "Unlocks three spells that can be cast from the Conservatory\nLord of the Havens: Permanently summons Círdan the Shipwright to patrol the Conservatory\nLightning Strike: Saruman's magic deals high damage to units within its radius\nAiwendil, Bird-Friend: Radagast's friendship with Gwaihir's folk allows the fortress to temporarily summon a Giant Eagle",
+   "uk": "Відкриває три заклинання, які можна застосовувати з консерваторії\nВолодар Гаваней: назавжди прикликає Кірдана Корабельника патрулювати консерваторію\nУдар блискавки: магія Сарумана завдає великих пошкоджень загонам у радіусі\nАйвендил, друг птахів: дружба Радаґаста з народом Ґвайгіра дає консерваторії змогу тимчасово прикликати велетенського орла",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackObservatoy",
+   "en": "Requires the Girdle of Imladris upgrade\nUnlocks three spells that can be cast from the Conservatory\nLord of the Havens: Permanently summons Círdan the Shipwright to patrol the Conservatory\nLightning Strike: Saruman's magic deals high damage to units within its radius\nAiwendil, Bird-Friend: Radagast's friendship with Gwaihir's folk allows the fortress to temporarily summon a Giant Eagle",
+   "uk": "Потребує покращення «Пояс Імладрису»\nВідкриває три заклинання, які можна застосовувати з консерваторії\nВолодар Гаваней: назавжди прикликає Кірдана Корабельника патрулювати консерваторію\nУдар блискавки: магія Сарумана завдає великих пошкоджень загонам у радіусі\nАйвендил, друг птахів: дружба Радаґаста з народом Ґвайгіра дає консерваторії змогу тимчасово прикликати велетенського орла",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRivendellFortressObservatory",
+   "en": "White Council Observatory (&S)",
+   "uk": "Обсерваторія Білої ради (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorFortress",
+   "en": "Rivendell Conservatory (Fortress) (&I)",
+   "uk": "Консерваторія Рівенделу (Фортеця) (&I)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorFortress",
+   "en": "Recruits Builders and Heroes\nCan be upgraded with improvements and expansions",
+   "uk": "Навчання будівельників, вербування героїв\nМожна покращувати й розширювати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArwenRecruit",
+   "en": "Recruit the daughter of Elrond, Arwen Undómiel.\n\n'Mine is the choice of Lúthien, and as she so I have chosen, both the sweet and the bitter.'",
+   "uk": "Завербувати доньку Елронда, Арвен Ундоміель\n\n«Мій вибір — вибір Лутієн, і, як вона, я обрала і солодке, і гірке».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArwenRevive",
+   "en": "Revive the fallen Hero, Arwen",
+   "uk": "Відродити полеглу в бою Арвен",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorFarm",
+   "en": "Build Rivendell Orchard (&W)",
+   "uk": "Фруктовий сад Рівенделу (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorFarm",
+   "en": "Generates resources based on available terrain\nIncreases command point limit by 50\nFruit Bonus - Reduced cost of cavalry\n2 Orchards: 5%\n3 Orchards: 10%\n4 Orchards: 15%\n5 Orchards: 20%\n6+ Orchards: 25%",
+   "uk": "• Видобуває ресурси •\nЗбільшує ліміт очок командування на 50 од.\nБонус фруктів — знижена вартість кавалерії\n2 сади: 5%\n3 сади: 10%\n4 сади: 15%\n5 садів: 20%\n6+ садів: 25%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorFarm",
+   "en": "Rivendell Orchard",
+   "uk": "Фруктовий сад Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDescriptionArnorFarm",
+   "en": "Generates resources based on available terrain\nFruit Bonus - Reduced cost of cavalry\n2 Orchards: 5%\n3 Orchards: 10%\n4 Orchards: 15%\n5 Orchards: 20%\n6+ Orchards: 25%",
+   "uk": "• Видобуває ресурси •\nБонус фруктів — знижена вартість кавалерії\n2 сади: 5%\n3 сади: 10%\n4 сади: 15%\n5 садів: 20%\n6+ садів: 25%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRivendellBlacksmith",
+   "en": "Build Rivendell Forge (&R)",
+   "uk": "Ковальня Рівенделу (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructRivendellBlacksmith",
+   "en": "Researches weapons and armour upgrades\nGenerates resources based on available terrain\nIncreases command point limit by 50\nSteel Bonus - Reduces cost of upgrades\n2 Forges: 5%\n3 Forges: 10%\n4 Forges: 15%\n5 Forges: 20%\n6+ Forges: 25%",
+   "uk": "Досліджує покращення зброї та обладунків\n• Видобуває ресурси •\nЗбільшує ліміт очок командування на 50 од.\nБонус сталі — знижена вартість покращень\n2 ковальні: 5%\n3 ковальні: 10%\n4 ковальні: 15%\n5 ковалень: 20%\n6+ ковалень: 25%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:RivendellBlacksmith",
+   "en": "Rivendell Forge",
+   "uk": "Ковальня Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:RivendellBlacksmithDescription",
+   "en": "Researches weapons and armour upgrades\nGenerates resources based on available terrain\nSteel Bonus - Reduced cost of upgrades\n2 Forges: 5%\n3 Forges: 10%\n4 Forges: 15%\n5 Forges: 20%\n6+ Forges: 25%",
+   "uk": "Досліджує покращення зброї та обладунків\n• Видобуває ресурси •\nБонус сталі — знижена вартість покращень\n2 ковальні: 5%\n3 ковальні: 10%\n4 ковальні: 15%\n5 ковалень: 20%\n6+ ковалень: 25%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyArnorBasicTraining",
+   "en": "Research Banners of the Noldorin (&W)",
+   "uk": "Стяги нолдорів (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorBasicTraining",
+   "en": "Allows hordes to purchase the Banners of the Noldorin upgrade\nIncreases a battalion to Level 2",
+   "uk": "Дає змогу кожному загону придбати покращення «Стяги нолдорів»\nПідвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyArnorForgedBlades",
+   "en": "Research Tengwar-Inscribed Blades (&E)",
+   "uk": "Клинки з тенґвар (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorForgedBlades",
+   "en": "Purchase Tengwar-Inscribed Blade Upgrade\nIncreases damage done by melee weapons\nWhen equipped, increases the damage done by melee weapons\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу кожному загону придбати покращення «Клинки з тенґвар»\nЗбільшує пошкодження в ближньому бою\nПісля оснащення збільшує пошкодження в ближньому бою\nПісля дослідження миттєво покращує зброю всіх патрулів навколо будівель",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorForgedBladesTechnology",
+   "en": "Requires Level 2 Rivendell Forge",
+   "uk": "Необхідно: Ковальня Рівенделу 2 рівня",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyArnorHeavyArmor",
+   "en": "Research Noldorin Armour (&R)",
+   "uk": "Нолдорська броня (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorHeavyArmor",
+   "en": "Purchase Noldorin Armour Upgrade\nWhen equipped, significantly reduces the amount of damage taken\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу кожному загону придбати покращення «Нолдорська броня»\nПісля оснащення значно зменшує отримувані пошкодження\nПісля дослідження миттєво покращує обладунки всіх патрулів навколо будівель",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyArnorFireArrows",
+   "en": "Research Swan-Feathered Arrows (&T)",
+   "uk": "Стріли з лебединим пір'ям (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorFireArrows",
+   "en": "Purchase Swan-Feathered Arrows Upgrade\nIncreases base damage and adds magic damage to arrows\n\nWill upgrade all patrols instantly once upgrade is purchased",
+   "uk": "Дає змогу кожному загону придбати покращення «Стріли з лебединим пір'ям»\nЗбільшує базові пошкодження стріл і додає їм пошкодження магією\n\nПісля дослідження миттєво покращує стріли всіх патрулів навколо будівель",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorFireArrowsTechnology",
+   "en": "Requires Level 3 Rivendell Forge",
+   "uk": "Необхідно: Ковальня Рівенделу 3 рівня",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellAnduril",
+   "en": "Andúril, the Flame of the West (&S)",
+   "uk": "Андуріл, Полум'я Заходу (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackLayofLeithianlvl3ForgeTechnology",
+   "en": "Requires Level 3 Rivendell Forge and The Lay of Leithian",
+   "uk": "Необхідно: Ковальня Рівенделу 3 рівня і «Пісня про Лейтіан»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellAnduril",
+   "en": "Reforge the Sword of Elendil\n\nAragorn takes up his claim to the throne of Gondor\nAragorn gains +40% magic damage and +50% damage vs Heroes",
+   "uk": "Перекувати Меч Еленділа\n\nАраґорн заявляє своє право на трон Ґондору\nАраґорн отримує бонус +40% до пошкоджень магією й +50% до пошкоджень героям",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorStatue",
+   "en": "Build Statue of Gil-galad (&U)",
+   "uk": "Статуя Ґіл-ґалада (&U)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorStatue",
+   "en": "Leadership bonus to nearby troops\nReduces cost of infantry",
+   "uk": "Бонус лідерства для військ поблизу\nЗнижує вартість піхоти",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:RivendellStatue",
+   "en": "Statue of Gil-galad",
+   "uk": "Статуя Ґіл-ґалада",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorWell",
+   "en": "Well of Celebrian",
+   "uk": "Криниця Келебріан",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorWell",
+   "en": "Build Well of Celebrian (&G)",
+   "uk": "Криниця Келебріан (&G)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorSentryTower",
+   "en": "Build Rivendell Battle Tower (&Y)",
+   "uk": "Оборонна вежа Рівенделу (&Y)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenBattleTower",
+   "en": "Battle Tower",
+   "uk": "Оборонна вежа",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:UpgradeArnorFireArrowsBattleTower",
+   "en": "Swan-Feathered Arrows (&W)",
+   "uk": "Стріли з лебединим пір'ям (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPurchaseUpgradeArnorFireArrowsBattleTower",
+   "en": "Upgrade this Battle Tower's Archer with Swan-Feathered Arrows\nIncreases damage done by arrows",
+   "uk": "Надає лучникам, що всередині вежі, стріли з лебединим пір'ям\nЗбільшує пошкодження від стріл",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorMarketPlace",
+   "en": "Build Elrond's Library (&M)",
+   "uk": "Бібліотека Елронда (&M)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorMarketPlace",
+   "en": "Elrond's Library holds many ancient books that can be accessed for unique upgrades and effects\nLimited to 1",
+   "uk": "У бібліотеці Елронда зберігається багато стародавніх книг, що дають унікальні покращення й ефекти\nМаксимум 1 одночасно",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorMarket",
+   "en": "Elrond's Library",
+   "uk": "Бібліотека Елронда",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorMarketPlaceDescription",
+   "en": "Holds many ancient tomes that can be accessed for unique upgrades and effects",
+   "uk": "Зберігає багато стародавніх книг, що дають унікальні покращення й ефекти",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellMedicine",
+   "en": "Elvish Medicine: A Compendium (&W)",
+   "uk": "Ельфійська медицина: збірник (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellMedicine",
+   "en": "Authored by Elrond himself, this book is essential material for those wishing to learn the secrets of healing.\n\nAllows Bree-land, Dúnedain, and Hobbit units to heal when outside of combat",
+   "uk": "Цю книгу написав сам Елронд, і вона необхідна кожному, хто прагне пізнати таємниці зцілення.\n\nЗагони Брі, дунедайнів і гобітів відновлюють здоров'я поза боєм",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellLeithian",
+   "en": "The Lay of Leithian (&E)",
+   "uk": "Пісня про Лейтіан (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellLeithian",
+   "en": "The classic story of love between an Elf maiden and a mortal man. Translated into the common tongue by Bilbo Baggins.\n\nAllows the Grey Company to be purchased from the Dúnedain\nGathering, and Anduril from the Rivendell Forge",
+   "uk": "Класична історія кохання ельфійської діви й смертного чоловіка.\nПереклав Більбо Беґінз.\n\nДозволяє придбати Сірий загін у Зборі\nдунедайнів, а Андуріл — у Ковальні Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellYavanna",
+   "en": "Reverence of Yavanna (&R)",
+   "uk": "Шанування Яванни (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellYavanna",
+   "en": "Documentation of various rites and songs concerning the Vala Yavanna, collected and edited by the lady Celebrian.\n\nIncreases Orchard production by 15%",
+   "uk": "Опис різних обрядів і пісень про Валу Яванну, які зібрала й упорядкувала володарка Келебріан.\n\nЗбільшує видобуток фруктів у садах на 15%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellFeanorSmithing",
+   "en": "Practical Application of Fëanorian Smithing (&T)",
+   "uk": "Практичне застосування феанорівського ковальства (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellFeanorSmithing",
+   "en": "This exhaustive treatise on Noldorin smithing techniques was authored by Celebrimbor.\n\nPermanently reduces cost of unit upgrades by 20%",
+   "uk": "Цей вичерпний трактат про нолдорські ковальські прийоми написав Келебрімбор.\n\nНазавжди знижує вартість покращень загонів на 20%",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellDagorlad",
+   "en": "Reflections Upon the Battle of Dagorlad (&S)",
+   "uk": "Роздуми про битву на Даґорладі (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellDagorlad",
+   "en": "A collection of writings on the Battle of Dagorlad. Timelines, battleplans and poetry, gathered by Valandil, son of Isildur.\n\nAllows for an additional battalion of Veterans of the Last Alliance to be recruited from the Dormitory",
+   "uk": "Збірка записів про битву на Даґорладі: літописи, бойові плани й вірші, зібрані Валанділом, сином Ісілдура.\n\nДозволяє вербувати в Покоях додатковий загін ветеранів Останнього союзу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyRivendellMalice",
+   "en": "A Sleepless Malice:\nReflections on the Nature of Evil (&D)",
+   "uk": "Невсипуща злоба:\nРоздуми про природу зла (&D)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellMalice",
+   "en": "A passionate appeal to watchfulness and warning against inertia in times of apparent peace, written by King Thranduil.\n\nPermanently stations Laurëthalion at Orchards and Forges",
+   "uk": "Палкий заклик до пильності й застереження від безтурботності в часи уявного миру, який написав король Трандуїл.\n\nНазавжди розміщує Лауреталіонів у садах і ковальнях",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:NoldorVeterans",
+   "en": "Laurëthalion",
+   "uk": "Лауреталіон",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleVeteranLAWeapons",
+   "en": "Veterans of Many Wars (&W)",
+   "uk": "Ветерани багатьох воєн (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleVeteranLAWeapons",
+   "en": "Left click to switch weapons\n\nThe Veterans have fought many battles and witnessed great triumphs and tragic defeats,\nand are learned in the art of war.",
+   "uk": "Клікніть, щоб змінити зброю\n\nВетерани пройшли безліч битв, бачили великі тріумфи й трагічні поразки,\nі добре знаються на військовому мистецтві.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:LAVeteranEregion",
+   "en": "Siege of Eregion (&R)",
+   "uk": "Облога Ереґіону (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLAVeteranEregion",
+   "en": "The Veterans were there during Sauron's attack on the Noldorin realm of Eregion.\n\nThe battalion gains +33% armour and is immune to knockback, trample and fear for 30 seconds\nLeft click to activate.\n\nOnly one ability may be active at a time.",
+   "uk": "Ветерани бачили напад Саурона на нолдорське королівство Ереґіон.\n\nНа 30 сек. загін отримує бонус +33% броні й імунітет до відкидання, топтання та страху\nКлікніть, щоб активувати.\n\nОдночасно може діяти лише одна здібність.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:LAVeteranLastAlliance",
+   "en": "War of the Last Alliance (&T)",
+   "uk": "Війна Останнього союзу (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLAVeteranLastAlliance",
+   "en": "Requires Level 4\nThe Veterans were there during the Battle of Dagorlad and the final siege of Barad-dûr.\n\nNearby Dúnedain and Bree-landers gain +50% armour for 30 seconds\nwhile nearby Elven units gain +50% damage for 30 seconds\nLeft click to activate.\n\nOnly one ability may be active at a time.",
+   "uk": "Необхідно: Рівень 4\nВетерани билися на Даґорладі й в останній облозі Барад-дуру.\n\nДунедайни й мешканці Брі поблизу на 30 сек. отримують бонус +50% броні,\nа ельфійські загони поблизу на 30 сек. +50% до пошкоджень\nКлікніть, щоб активувати.\n\nОдночасно може діяти лише ОДНА здібність.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:LAVeteranFallOfAngmar",
+   "en": "Fall of Angmar (&C)",
+   "uk": "Падіння Анґмару (&C)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipLAVeteranFallOfAngmar",
+   "en": "Requires Level 7\nThe Veterans were there alongside Glorfindel in the decisive battle against the Lord of Angmar.\n\nMelee attacks deal area-of-effect damage and +50% damage versus structures. Ranged attack speed is doubled.\nVeterans can't switch weapons for the duration of the ability.\nLasts for 30 seconds\nLeft click to activate.\n\nOnly one ability may be active at a time.",
+   "uk": "Необхідно: Рівень 7\nВетерани билися пліч-о-пліч із Ґлорфінделом у вирішальній битві з Володарем Анґмару.\n\nУдари ближнього бою завдають пошкоджень по площі й +50% до пошкоджень спорудам. Швидкість стрільби подвоюється.\nПоки діє здібність, ветерани не можуть змінювати зброю.\nТриває 30 сек.\nКлікніть, щоб активувати.\n\nОдночасно може діяти лише одна здібність.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructNoldorVeteransHorde",
+   "en": "Laurëthelyn (&S)",
+   "uk": "Лауретелін (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeNoldorVeterans",
+   "en": "Laurëthelyn",
+   "uk": "Лауретелін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildNoldorVeteransHorde",
+   "en": "Veterans of the Last Alliance\nRequires Level 3 Dormitory\nHero Unit. Limited to 1\nStrong vs. All Unit Types\nCan switch between Bow and Sword\n\nSauron's fall came at great cost. With Gil-galad slain, many Elven veterans chose to linger in Rivendell, house of their late King's herald.",
+   "uk": "Ветерани Останнього союзу\nНеобхідно: Покої Рівенделу 3 рівня\nГероїчний загін. Максимум 1 одночасно\nЕфективні проти всіх типів ворогів\nМожуть перемикатися між луком і мечем\n\nПадіння Саурона дісталося дорогою ціною. Після загибелі Ґіл-ґалада багато ельфійських ветеранів вирішили лишитися в Рівенделі, домі глашатая їхнього покійного короля.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildNoldorVeteransGilGaladHorde",
+   "en": "Veterans of the Last Alliance\nRequires Level 3 Dormitory\nHero Unit. Limit increased to 2\nStrong vs. All Unit Types\n\nSauron's fall came at great cost. With Gil-galad slain, many Elven veterans chose to linger in Rivendell, house of their late King's herald.",
+   "uk": "Ветерани Останнього союзу\nНеобхідно: Покої Рівенделу 3 рівня\nГероїчний загін. Ліміт збільшено до 2\nЕфективні проти всіх типів загонів\n\nПадіння Саурона дісталося дорогою ціною. Після загибелі Ґіл-ґалада багато ельфійських ветеранів вирішили лишитися в Рівенделі, домі глашатая їхнього покійного короля.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:BuildElvenRivendellLancers",
+   "en": "Roquentari (&T)",
+   "uk": "Роквентарі (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeElvenRivendellLancer",
+   "en": "Roquentari",
+   "uk": "Роквентарі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildElvenRivendellLancers",
+   "en": "Knights of Rivendell\nRequires Level 3 Dormitory\nCan switch between Bow and Glaive\nStrong vs. Infantry, Archers, and Siege\n\nWhen the lands beyond the Valley are in danger, these Knights will ride out to vanquish any orcish warband they encounter.",
+   "uk": "Лицарі Рівенделу\nНеобхідно: Покої Рівенделу 3 рівня\nМожуть перемикатися між луком і глефою\nЕфективні проти піхоти, лучників і облогових машин\n\nКоли землям за Долиною загрожує небезпека, ці лицарі виїжджають, щоб розгромити кожну орочу ватагу, яка трапиться на шляху.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenRivendellLancer",
+   "en": "Roquentar",
+   "uk": "Роквентар",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToggleRivendellKnightWeapons",
+   "en": "Alternate Weapon (&W)",
+   "uk": "Інша зброя (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongForVictoryKnights",
+   "en": "The seasoned warriors sing a song of past victories\nKnights of Rivendell gain -25% reduced trample deceleration for 15 seconds\nLeft click to activate",
+   "uk": "Досвідчені воїни співають пісню про давні перемоги\nЛицарі Рівенделу на 15 сек. на 25% менше сповільнюються під час топтання\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructElvenImladrisWarriorHorde",
+   "en": "Quingar (&R)",
+   "uk": "Квінґар (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeElvenRivendellArcher",
+   "en": "Quingar",
+   "uk": "Квінґар",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildElvenImladrisWarriorHordeWithNoPrerequisites",
+   "en": "Rivendell Archers\nRequires Level 2 Dormitory\nStrong vs. Infantry, Monsters, and Siege\n\nThe Valley of Imladris is hidden largely thanks to Elrond's Ring, and in part thanks to these archers making sure no encroaching enemy lives to tell of its location.",
+   "uk": "Лучники Рівенделу\nНеобхідно: Покої Рівенделу 2 рівня\nЕфективні проти піхоти, істот і облогових машин\n\nДолина Імладрис схована здебільшого завдяки Персню Елронда, в якості вдячності цим лучникам, що дбають, аби жоден ворог, який наблизився, не вижив і не розповів, де вона.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenRivendellArcher",
+   "en": "Quinga",
+   "uk": "Квінґа",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongForVictoryArchers",
+   "en": "The seasoned warriors sing a song of past victories\nRivendell Archers gain +20% attack range and vision for 15 seconds\nLeft click to activate",
+   "uk": "Досвідчені воїни співають пісню про давні перемоги\nЛучники Рівенделу на 15 сек. отримують бонус +20% дальності атаки й огляду\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorShieldGuardHorde",
+   "en": "Ehtyari (&E)",
+   "uk": "Ехтярі (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeArnorTowerGuard",
+   "en": "Ehtyari",
+   "uk": "Ехтярі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorShieldGuardHorde",
+   "en": "Rivendell Glaivesmen\nStrong vs. Cavalry, Siege and Heroes\nAble to switch formation for improved defensive capabilities\n\nThe elegant art of fighting with a long glaive is a time-honored and battle-tested Noldorin tradition.",
+   "uk": "Глефоносці Рівенделу\nЕфективні проти кавалерії, облогових машин і героїв\nЗдатні змінювати стрій для підвищення оборони\n\nВитончене мистецтво бою довгою глефою — освячена часом і перевірена в боях нолдорська традиція.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorTowerShieldGuard",
+   "en": "Ehtyar",
+   "uk": "Ехтяр",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongForVictoryGlaivesmen",
+   "en": "The seasoned warriors sing a song of past victories\nRivendell Glaivesmen gain +33% armour for 15 seconds\nLeft click to activate",
+   "uk": "Досвідчені воїни співають пісню про давні перемоги\nГлефоносці Рівенделу на 15 сек. отримують бонус +33% броні\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructElvenImladrisWarriorHordeS",
+   "en": "Macari (&W)",
+   "uk": "Макарі (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeElvenRivendellWarrior",
+   "en": "Macari",
+   "uk": "Макарі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildElvenImladrisWarriorHordeWithNoPrerequisitesS",
+   "en": "Rivendell Guardsmen\nStrong vs. Pikemen and Siege\n\nThere is no Elf in Rivendell that has not been trained, at one point or another, to masterfully wield a longsword.",
+   "uk": "Вартові Рівенделу\nЕфективні проти пікінерів і облогових машин\n\nУ Рівенделі немає ельфа, якого б колись не навчили майстерно володіти довгим мечем.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenRivendellWarrior",
+   "en": "Macar",
+   "uk": "Макар",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:SongForVictory",
+   "en": "Song of Finwë (&R)",
+   "uk": "Пісня Фінве (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongForVictoryGuards",
+   "en": "The seasoned warriors sing a song of past victories\nRivendell Guardsmen gain +33% damage for 15 seconds\nLeft click to activate",
+   "uk": "Досвідчені воїни співають пісню про давні перемоги\nВартові Рівенделу на 15 сек. отримують бонус +33% до пошкоджень\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeArnorHeavyArmor",
+   "en": "Purchase Noldorin Armour (&T)",
+   "uk": "Нолдорська броня (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorHeavyArmor",
+   "en": "Upgrades this battalion with Noldorin Armour\nSignificantly reduces the amount of damage taken",
+   "uk": "Оснащує цей загін нолдорською бронею\nПісля оснащення значно зменшує отримувані пошкодження",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorHeavyArmor",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, significantly reduces the amount of damage taken",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення значно зменшує отримувані пошкодження",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Tooltip:LackArnorBasicTrainingForElves",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases this battalion to Level 2\nand allows to regain health outside of combat",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2\nі дає змогу відновлювати здоров'я поза боєм",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorBarracks",
+   "en": "Gathers the Elves of Rivendell",
+   "uk": "Скликає ельфів Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorBarracks",
+   "en": "Build Rivendell Dormitory (&V)",
+   "uk": "Покої Рівенделу (&V)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorBarracks",
+   "en": "Rivendell Dormitory",
+   "uk": "Покої Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorBarracksDescription",
+   "en": "Level 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Рівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorBarracks2Upgrade",
+   "en": "Upgrade Dormitory to Level 2 (&A)",
+   "uk": "Покращити Покої до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorBarracksLevel2Upgrade",
+   "en": "Level 2: +10% faster build speed\nAllows recruitment of Rivendell Archers",
+   "uk": "Рівень 2: +10% до швидкості тренування\nДозволяє вербувати лучників Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorBarracksLevel3Upgrade",
+   "en": "Upgrade Dormitory to Level 3 (&A)",
+   "uk": "Покращити Покої до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorBarracksLevel3Upgrade",
+   "en": "Level 3: +25% faster build speed\nAllows recruitment of Veterans of the Last Alliance and Knights of Rivendell\nStations a defensive Rivendell Archer",
+   "uk": "Рівень 3: +25% до швидкості тренування\nДозволяє вербувати ветеранів Останнього союзу й лицарів Рівенделу\nРозміщує на будівлі лучника Рівенделу для оборони",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorArcheryRange",
+   "en": "Build Bree-land Encampment (&T)",
+   "uk": "Табір Брі (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipArnorArcheryRange",
+   "en": "Recruits Bree-landers and Halflings from Eriador",
+   "uk": "Вербування мешканців Брі та напівросликів з Еріадору",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorArcheryRangeDescription",
+   "en": "Trains Hobbits and Men from Bree\nLevel 2: +10% faster build speed\nLevel 3: +25% faster build speed",
+   "uk": "Вербування гобітів і людей з Брі\nРівень 2: +10% до швидкості тренування\nРівень 3: +25% до швидкості тренування",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorArcherRange",
+   "en": "Bree-land Encampment",
+   "uk": "Табір Брі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:DancingHobbits",
+   "en": "Unexpected Party",
+   "uk": "Несподівана вечірка",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDancingHobbits",
+   "en": "Ho! Ho! Ho! To the bottle I go\nTo heal my heart and drown my woe\nRain may fall and wind may blow\nAnd many miles be still to go\nBut under a tall tree I will lie\nAnd let the clouds go sailing by",
+   "uk": "Го! Го! Го! До пляшки іду я,\nЩоб серце зцілить і втопити біду;\nХай дощ поливає і вітер лютує,\nХай довга дорога ще жде на ходу,\nА я під високим деревом ляжу\nІ хмари пливучі очима проводжу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorArcheryRangeLevel2Upgrade",
+   "en": "Upgrade Bree-land Encampment to Level 2 (&A)",
+   "uk": "Покращити Табір Брі до 2-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorArcheryRangeLevel2Upgrade",
+   "en": "Level 2: +10% faster build speed\nAllows recruitment of Fatty Bolger and Battering Rams",
+   "uk": "Рівень 2: +10% до швидкості тренування\nДозволяє вербувати Товстуна Болджера й тарани",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorArcheryRangeLevel3Upgrade",
+   "en": "Upgrade Bree-land Encampment to Level 3 (&A)",
+   "uk": "Покращити Табір Брі до 3-го рівня (&A)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildArnorArcheryRangeLevel3Upgrade",
+   "en": "Level 3: +25% faster build speed\nAllows recruitment of Farmer Maggot\nHeals nearby damaged siege engines",
+   "uk": "Рівень 3: +25% до швидкості тренування\nДозволяє вербувати фермера Меґота\nЛагодить пошкоджені облогові машини поблизу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRivendellHobbitShirrif",
+   "en": "Bounders (&W)",
+   "uk": "Межові вартові (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeRivendellHobbits",
+   "en": "Bounders",
+   "uk": "Межові вартові",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRivendellHobbitShirrif",
+   "en": "Strong vs. Infantry\nCan stealth near trees\n\nThe Bounders are peace-keepers, patrolling the roads, paths, and borders of the Shire, settling disputes and keeping an eye out for wicked things and foreigners alike. During the last days of the Third Age, their numbers were greatly increased by Mayor Whitfoot, who could feel trouble brewing in the wild lands beyond.",
+   "uk": "Ефективні проти піхоти\nСтають невидимими поблизу дерев\n\nМежові вартові підтримують лад: патрулюють дороги, стежки й кордони Ширу, розв'язують суперечки й пильнують, щоб не пробралися лихі істоти чи чужинці. В останні дні Третьої епохи бургомістр Вайтфут, який відчував, що в диких краях назріває біда, значно збільшив їхню кількість.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:RivendellHobbit",
+   "en": "Bounder",
+   "uk": "Межовий вартовий",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipThrowRocksRank3",
+   "en": "Requires Rank 2\nSwitch to rock throwing mode",
+   "uk": "Необхідно: Рівень 2\nПерейти в режим кидання каміння",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeShireBasicTraining",
+   "en": "Purchase Shirriff (&V)",
+   "uk": "ШИРиф (&V)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Tooltip:LackArnorBasicTraining",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases this battalion to Level 2",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Tooltip:LackDunedainCaptainBasicTrainingBree",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases this battalion to Level 2",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildTookArcherHorde",
+   "en": "Strong vs. Infantry\nCan stealth near trees\n\nLike all Hobbits, these archers are blessed with keen eyes and steady hands, with an added dose of courage native to the Took family.",
+   "uk": "Ефективні проти піхоти\nСтають невидимими поблизу дерев\n\nЯк і всі гобіти, ці лучники мають гостре око й тверду руку, а до того ще й туківську відвагу.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructTookArcherHorde",
+   "en": "Took Archers (&E)",
+   "uk": "Лучники Туків (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeTookArchers",
+   "en": "Took Archers",
+   "uk": "Лучники Туків",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:TookArcher",
+   "en": "Took Archer",
+   "uk": "Лучник Туків",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorFireArrowsHobbits",
+   "en": "Increases base damage and adds additional piercing damage to arrows\nLeft click to upgrade this unit",
+   "uk": "Збільшує пошкодження від стріл\nКлікніть, щоб покращити цей загін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorFireArrows",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, significantly increases the damage done by arrows",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення значно збільшує пошкодження стріл",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructBreeTownsguardHorde",
+   "en": "Bree-land Townsguard (&R)",
+   "uk": "Міська варта Брі (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeBreeTownsguard",
+   "en": "Bree-land Townsguard",
+   "uk": "Міська варта Брі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:BreeTownsguard",
+   "en": "Bree-land Townsguard",
+   "uk": "Міська варта Брі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildBreeTownsguardHorde",
+   "en": "Strong vs. Cavalry and Heroes\nAble to switch formation for improved defensive capabilities\n\nThough the Dúnedain Rangers silently protected the denizens of the Breeland from the darkness that sought to overtake them, the villages still maintained a small, voluntary militia, to take care of problems occuring from within.",
+   "uk": "Ефективні проти кавалерії та героїв\nЗдатні змінювати стрій для підвищення оборони\n\nХоча слідопити-дунедайни потай боронили мешканців Брі від темряви, що хотіла їх поглинути, села все ж утримували невелике добровольче ополчення, щоб давати раду власним негараздам.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:BreeArmor",
+   "en": "Armour from the Barrows",
+   "uk": "Обладунки з курганів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBreeArmor",
+   "en": "Requires Level 3\nModifier Type: Level\nUnits permanently gain 33% armour",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Рівень\nЗагони назавжди отримують бонус +33% броні",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorForgedBlades",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases the damage done by melee weapons",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення збільшує пошкодження в ближньому бою",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDunedainCaptainforBree",
+   "en": "Dúnedain Captain Upgrade (&V)",
+   "uk": "Капітан дунедайнів (&V)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDunedainCaptain",
+   "en": "Dúnedain Captain Upgrade (&V)",
+   "uk": "Капітан дунедайнів (&V)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforBree",
+   "en": "Increases a unit to Level 2\nCan only be equipped at Level 1",
+   "uk": "Підвищує рівень загону до 2\nМожна придбати лише на 1 рівні",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorBatteringRam",
+   "en": "Battering Ram (&T)",
+   "uk": "Таран (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildImladrisBatteringRam",
+   "en": "Requires Level 2 Encampment\nBreaks down castle gates and enemy structures\n\nA battering ram is a basic tool for siege warfare. Easy to make, and simple in use. Straight-forward, like the Men of Bree.",
+   "uk": "Необхідно: Табір Брі 2 рівня\nРуйнує брами замків і ворожі споруди\n\nТаран — найпростіше знаряддя облогової війни. Легко зробити, просто вживати. Прямолінійний, як і люди Брі.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeArnorRanger",
+   "en": "Rangers of the North",
+   "uk": "Слідопити Півночі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorRanger",
+   "en": "Ranger",
+   "uk": "Слідопит",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDunedainSwords",
+   "en": "Equip Swords (&R)",
+   "uk": "Мечі (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainSwords",
+   "en": "Permanently equips rangers with swords\nIncreases damage towards infantry and slightly increases armour\nOnly one upgrade may be purchased at a time\nLeft click to upgrade this unit",
+   "uk": "Назавжди озброює слідопитів мечами\nЗбільшує пошкодження піхоті й трохи збільшує броню\n~ Одночасно можна придбати лише ОДНЕ покращення ~\nКлікніть, щоб покращити цей загін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeDunedainSpears",
+   "en": "Equip Spears (&T)",
+   "uk": "Списи (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainSpears",
+   "en": "Permanently equips rangers with spears\nIncreases the damage done towards cavalry and heroes\nOnly one upgrade may be purchased at a time\nLeft click to upgrade this unit",
+   "uk": "Назавжди озброює слідопитів списами\nЗбільшує пошкодження кавалерії й героям\n~ Одночасно можна придбати лише ОДНЕ покращення ~\nКлікніть, щоб покращити цей загін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainArrows",
+   "en": "Permanently equips rangers with bows\nIncreases base damage and adds additional piercing damage to arrows\nOnly one upgrade may be purchased at a time\nLeft click to upgrade this unit",
+   "uk": "Назавжди озброює слідопитів луками\nЗбільшує пошкодження від стріл\n~ Одночасно можна придбати лише ОДНЕ покращення ~\nКлікніть, щоб покращити цей загін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "TOOLTIP:LackArnorFireArrowsDunedain",
+   "en": "Research upgrade at Forge to enable this equipment\nPermanently equips rangers with bows\nIncreases base damage and adds magic damage to arrows\nOnly one upgrade may be purchased at a time",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nНазавжди дає слідопитам луки\nЗбільшує базове пошкодження й додає стрілам магічне пошкодження\nОдночасно можна придбати лише одне покращення",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforDunedainProtectors",
+   "en": "Increases unit to Level 2 and unlocks Protectors of the Small-folk special power\nCan only be equipped at Level 1",
+   "uk": "Підвищує рівень загону до 2 й відкриває особливу силу «Захисники малого народу»\nМожна придбати лише на 1 рівні",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Tooltip:LackDunedainCaptainBasicTrainingProtectors",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases this battalion to Level 2 and unlocks Protectors of the Small-folk special power",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2 і відкриває здібність «Захисники малого народу»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElvenRangerCloakProtectors",
+   "en": "Protectors of the Small-folk (&V)",
+   "uk": "Захисники малого народу (&V)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenRangerCloak",
+   "en": "Requires Level 2\nModifier Type: Leadership\nRangers of the North grant nearby Hobbits +15% armour\nPassive ability\n\nThe battalion becomes invisible when standing still\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nТип ефекту: Лідерство\nСлідопити Півночі дають гобітам поблизу бонус +15% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nЗагін стає невидимим, коли стоїть на місці\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:UpgradeDunedainSpears",
+   "en": "Spears Equipped",
+   "uk": "Оснащено списами",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipUpgradeDunedainSpears",
+   "en": "Increases the damage done towards cavalry and heroes\nPassive Ability",
+   "uk": "Збільшує пошкодження кавалерії й героям\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:UpgradeDunedainSwords",
+   "en": "Swords Equipped",
+   "uk": "Оснащено мечами",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipUpgradeDunedainSwords",
+   "en": "Increases damage towards infantry and slightly increases armour\nPassive Ability",
+   "uk": "Збільшує пошкодження піхоті й трохи збільшує броню\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructDunedainOutriderHorde",
+   "en": "Dúnedain Outriders (&E)",
+   "uk": "Вершники-розвідники дунедайнів (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeDunedainOutrider",
+   "en": "Dúnedain Outriders",
+   "uk": "Вершники-розвідники дунедайнів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildDunedainOutriderHorde",
+   "en": "Strong vs. Archers\nCan stealth near trees\n\nThe wilds of Eriador stretch far and wide, and cannot all be protected by Men wandering on foot.",
+   "uk": "Ефективні проти лучників\nСтають невидимими поблизу дерев\n\nДикі землі Еріадору простягаються далеко й широко, і пішим людям їх усі не вберегти.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:DunedainOutrider",
+   "en": "Dúnedain Outrider",
+   "uk": "Вершник-розвідник дунедайнів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforDunedain",
+   "en": "Increases unit to Level 2 and unlocks Woodscraft special power\nCan only be equipped at Level 1",
+   "uk": "Підвищує рівень загону до 2-го й відкриває особливу силу «Лісове ремесло»\nМожна придбати лише на 1 рівні",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Tooltip:LackDunedainCaptainBasicTraining",
+   "en": "Research upgrade at Forge to enable this equipment\nWhen equipped, increases this battalion to Level 2 and unlocks Woodscraft special power",
+   "uk": "Придбайте покращення в «Ковальні», щоб відкрити це спорядження\nПісля оснащення підвищує рівень загону до 2 і відкриває здібність «Лісове ремесло»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenRangerCloakOutriders",
+   "en": "Requires Level 2\nBecomes stealthed when standing still for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\nСтає невидимим, якщо 20 сек. стоїть на місці\nКлікніть, щоб активувати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRivendellGreyCompanyHorde",
+   "en": "Grey Company (&R)",
+   "uk": "Сірий загін (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeRivendellGreyCompany",
+   "en": "Grey Company",
+   "uk": "Сірий загін",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildRivendellGreyCompanyHorde",
+   "en": "Strong vs. All Normal Troops and Heroes\nRequires the Lay of Leithian from the Library\nCan stealth near trees\nHero Unit\nOnly 1 unit of Grey Company are allowed at any time.\n\nGathered by Halbarad, captain of the Dúnedain, these grim-faced warriors rode South to aid Aragorn, their chieftain.",
+   "uk": "Ефективні проти всіх звичайних військ і героїв\nПотребує «Пісні про Лейтіан» з бібліотеки\nСтають невидимими поблизу дерев\nГероїчний загін\nОдночасно може бути лише 1 Сірий загін.\n\nЗібрані Галбарадом, капітаном дунедайнів, ці суворі воїни вирушили на південь на допомогу Араґорнові, своєму вождеві.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorGreyCompany",
+   "en": "Grey Company Ranger",
+   "uk": "Слідопит Сірого загону",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGreyCompanyGrimResolve",
+   "en": "Nearby enemies lose -10% armour and -10% damage\nEach time a member of the Grey Company falls, the other members of the battalion gain +10% damage and armour boost for 3 seconds\nDoes not stack with itself\nPassive power",
+   "uk": "Вороги поблизу втрачають 10% броні та пошкоджень\nЩоразу, коли гине воїн Сірого загону, решта загону на 3 сек. отримує бонус +10% до пошкоджень і броні\nНе поєднується сам із собою\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GreyCompanyGrimResolve",
+   "en": "Grim Resolve",
+   "uk": "Похмура рішучість",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GreyCompanySilentDefenders",
+   "en": "Silent Defenders (&T)",
+   "uk": "Мовчазні захисники (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGreyCompanySilentDefenders",
+   "en": "Requires Level 3\nAragorn, Halbarad and the Sons of Elrond passively gain +25% damage when around the Grey Company\n\nWhen activated, nearby Hobbits, Bree-landers and Hobbit heroes recruited from the Encampment gain +25% armour while Dúnedain units gain +25% damage for 30 seconds",
+   "uk": "Необхідно: Рівень 3\nАраґорн, Галбарад і сини Елронда поряд із Сірим загоном постійно отримують бонус +25% до пошкоджень\n\nПісля активації гобіти, мешканці Брі та герої-гобіти з Табору Брі поблизу на 30 сек. отримують бонус +25% броні, а загони дунедайнів — +25% до пошкоджень",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GreyCompanyHunt",
+   "en": "Skilled Hunters (&C)",
+   "uk": "Вправні мисливці (&C)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGreyCompanyHunt",
+   "en": "Requires Level 5\nFor 30 seconds, a target unit or hero is marked by the Grey Company\nThe target shares vision with the player, loses -25% speed and takes 50% more damage from Grey Company and Dúnedain attack\nLeft click then left click on target",
+   "uk": "Необхідно: Рівень 5\nНа 30 сек. Сірий загін ставить мітку на загоні або герої\nГравець бачить те саме, що й ціль; ціль втрачає 25% швидкості й отримує на 50% більше пошкоджень від атак Сірого загону та дунедайн\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorStable",
+   "en": "Build Dúnedain Gathering (&C)",
+   "uk": "Збір дунедайнів (&C)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorStable",
+   "en": "Calls upon the Dúnedain of the North",
+   "uk": "Дозволяє прикликати слідопитів-дунедайнів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorStable",
+   "en": "Dúnedain Gathering",
+   "uk": "Збір дунедайнів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorStablesDescription",
+   "en": "Trains Rangers of the Dúnedain",
+   "uk": "Дозволяє прикликати слідопитів-дунедайнів",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ImladrisDunedainGarrison",
+   "en": "Dúnedain Sentries (&T)",
+   "uk": "Варта дунедайнів (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipImladrisDunedainGarrison",
+   "en": "Stations permanent Dúnedain sentries inside the tower.\nLeft click to purchase",
+   "uk": "Розміщує у вежі постійну варту дунедайнів.\nКлікніть, щоб придбати",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructRivendellWatchtowerExpansion",
+   "en": "Tower Expansion (&W)",
+   "uk": "Вежа (&W)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructRivendellWatchtowerExpansion",
+   "en": "Defensive tower that fires at nearby enemy units",
+   "uk": "Оборонна вежа, що атакує ворожі загони",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorArrowTowerExpansionAdventure",
+   "en": "Arrow Tower Expansion (&E)",
+   "uk": "Вежа лучників (&E)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Object:ArnorArrowTowerExpansion",
+   "en": "Arrow Tower Expansion",
+   "uk": "Вежа лучників",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructElvenFloodgateExpansion",
+   "en": "Flood Gate Expansion (&R)",
+   "uk": "Шлюз (&R)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructElvenFloodgateExpansion",
+   "en": "Releases a small flood damaging nearby enemies",
+   "uk": "Випускає невелику повінь, що завдає пошкоджень ворогам поблизу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenFloodgateExpansion",
+   "en": "Floodgate Expansion",
+   "uk": "Шлюз",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCommand_ConstructElvenWallHubExpansion",
+   "en": "Allows the construction of walls",
+   "uk": "Дозволяє будувати стіни",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:Command_ConstructElvenWallHubExpansionCastle",
+   "en": "Wall Hub Expansion (&T)",
+   "uk": "Стінна вежа (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ElvenCastleWallHubExpansion",
+   "en": "Wall Hub Expansion",
+   "uk": "Стінна вежа",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorTrebuchetExpansion",
+   "en": "&Trebuchet Expansion",
+   "uk": "Прибудувати требушет (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "Object:ArnorTrebuchetExpansion",
+   "en": "Trebuchet Expansion",
+   "uk": "Требушет",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorTrebuchetExpansion",
+   "en": "Long range defensive weapon",
+   "uk": "Оборонна зброя великої дальності",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorArrowTowerExpansion",
+   "en": "Short range defensive tower",
+   "uk": "Оборонна вежа ближньої дії",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ConstructArnorDormitory",
+   "en": "&Dormitory Expansion",
+   "uk": "Покої (&D)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:DormitoryExpansion",
+   "en": "Dormitory Expansion",
+   "uk": "Покої",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorDormitory",
+   "en": "Garrisonable defensive structure\nIncreases decommission value of units",
+   "uk": "Оборонна споруда, у якій можна розмістити загони\nЗбільшує повернення ресурсів за розпущені загони",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:ArnorPorter",
+   "en": "Rivendell Builder",
+   "uk": "Будівельник Рівенделу",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:HordeRivendellReveler",
+   "en": "Quentaroli",
+   "uk": "Квентаролі",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "OBJECT:RivendellReveler",
+   "en": "Quentaro",
+   "uk": "Квентаро",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:StoryTeller",
+   "en": "Story-teller",
+   "uk": "Оповідач",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipStoryTeller",
+   "en": "Increases experience gain of friendly units by 10%\nPassively decreases the cooldown of the Hall of Fire's\nvivid retellings by 10%\nPassive ability",
+   "uk": "Союзні загони набирають досвід на 10% швидше\nПостійно скорочує на 10% час відновлення\nяскравих оповідей Зали Вогню\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:StayAWhileAndListen",
+   "en": "Stay Awhile and Listen",
+   "uk": "Стій і послухай",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipStayAWhileAndListen",
+   "en": "Passively decreases the speed and attack damage of enemy units in a wide radius by 15%\nPassive ability",
+   "uk": "Постійно знижує на 15% швидкість і пошкодження ворожих загонів у широкому радіусі\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:SongOfSpring",
+   "en": "Ainulindalë (&T)",
+   "uk": "Айнуліндале (&T)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSongOfSpring",
+   "en": "When cast on an Orchard, its resource production is increased by 50% for 30 seconds\nLeft click icon then left click on target",
+   "uk": "При застосуванні до саду, на 30 сек. збільшує його видобуток на 50%\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:RevelersAkallabeth",
+   "en": "Akallabêth (&C)",
+   "uk": "Акаллабет (&C)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRevelersAkallabeth",
+   "en": "Revelers can target units to decrease their speed by 10% and buildings to decrease their armour by 33% for 7 seconds\nPassive ability\n\nDeals significant damage over time to structures for 15 seconds\nCan be cast from a large distance\nLeft click icon then left click on target",
+   "uk": "Менестрелі можуть на 7 сек. знижувати швидкість загонів на 10%, а броню споруд на 33%\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПротягом 15 сек. завдає спорудам значних періодичних пошкоджень\nМожна застосувати з великої відстані\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenHealRivendellRevelers",
+   "en": "Elven units regain health while outside of combat\nPassive ability",
+   "uk": "Ельфійські загони відновлюють здоров'я поза боєм\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFattyBolgerHotkey",
+   "en": "Fatty Bolger (&S)",
+   "uk": "Товстун Болджер (&S)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFattyBolgerRecruit",
+   "en": "Requires Level 2 Encampment\nRecruit the friendly Hobbit, Fredegar Bolger\n\n'Run, Fatty. Run.'",
+   "uk": "Необхідно: Табір Брі 2 рівня\nЗавербувати привітного гобіта Фредеґара Болджера\n\n«Тікай, Товстуне. Тікай».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFattyBolgerRevive",
+   "en": "Requires Level 2 Encampment\n\n'Run, Fatty. Run.'",
+   "uk": "Необхідно: Табір Брі 2 рівня\n\n«Тікай, Товстуне. Тікай».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFarmerMaggotHotkey",
+   "en": "Farmer Maggot (&D)",
+   "uk": "Фермер Меґот (&D)",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFarmerMaggotRecruit",
+   "en": "Requires Level 3 Encampment\nRecruit the brave Hobbit farmer\n\n'Get out of my field!'",
+   "uk": "Необхідно: Табір Брі 3 рівня\nЗавербувати хороброго гобіта-фермера\n\n«Геть з мого поля!»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ArnorFarmerMaggotRevive",
+   "en": "Requires Level 3 Encampment\n\n'Get out of my field!'",
+   "uk": "Необхідно: Табір Брі 3 рівня\n\n«Геть з мого поля!»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GildorRecruit",
+   "en": "Recruit the wandering Noldor, Gildor.\n\n'Elves seldom give unguarded advice, for advice is a dangerous gift, even from the wise to the wise, and all courses may run ill.'",
+   "uk": "Завербувати мандрівного нолдора Ґілдора\n\n«Ельфи рідко дають необачні поради, бо порада — небезпечний дар, навіть від мудрого мудрому, і будь-який шлях може скінчитися лихом».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GildorRevive",
+   "en": "Revive the fallen warrior, Gildor",
+   "uk": "Відродити полеглого в бою Ґілдора",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElladanRecruit",
+   "en": "Requires The Sons of Elrond spellbook power\nRecruit the Son of Elrond, Elladan\n\nSon of Elrond and brother to Elrohir, Elladan was wise like his father, and a valuable companion to the Grey Company and Aragorn.",
+   "uk": "Потребує сили «Сини Елронда» з Книги сил\nЗавербувати сина Елронда, Елладана\n\nСин Елронда й брат Елрохіра, Елладан був мудрий, як батько, і став цінним супутником Сірого загону й Араґорна.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElladanRevive",
+   "en": "Revive the fallen Hero, Elladan",
+   "uk": "Відродити полеглого в бою Елладана",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElrohirRecruit",
+   "en": "Requires The Sons of Elrond spellbook power\nRecruit the Son of Elrond, Elrohir\n\nSon of Elrond and brother to Elladan, Elrohir was a fearless warrior, fighting alongside his companions throughout the War of the Ring.",
+   "uk": "Потребує сили «Сини Елронда» з Книги сил\nЗавербувати сина Елронда, Елрохіра\n\nСин Елронда й брат Елладана, Елрохір був безстрашним воїном і всю Війну Персня бився пліч-о-пліч зі своїми товаришами.",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElrohirRevive",
+   "en": "Revive the fallen Hero, Elrohir",
+   "uk": "Відродити полеглого в бою Елрохіра",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorHalbaradRecruit",
+   "en": "Recruit the captain of the Dúnedain, Halbarad.\n\n'This is an evil door, and my death lies beyond it. I will dare to pass it nonetheless.'",
+   "uk": "Завербувати капітана дунедайн — Галбарада.\n\n«Це лихі двері, і за ними на мене чекає смерть. Але я все одно наважуся пройти крізь них!»",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:GondorHalbaradRevive",
+   "en": "Revive the fallen Hero, Halbarad",
+   "uk": "Відродити полеглого в бою Галбарада",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:RivendellAragornRecruit",
+   "en": "Recruit Aragorn, the Chieftain of the Dúnedain.\n\n'All that is gold does not glitter, Not all those who wander are lost; The old that is strong does not wither, Deep roots are not reached by the frost. From the ashes a fire shall be woken, A light from the shadows shall spring; Renewed shall be blade that was broken, The crownless again shall be king.'",
+   "uk": "Завербувати Араґорна, вождя дунедайнів\n\n«Не все те золото, що сяє, не кожен, хто мандрує, заблукав; старе й міцне не всихає, коріння глибоке мороз не дістав. Із попелу вогонь воскресне, із тіні світло зродиться знов; зламаний меч відкують знову, а безкоронний стане королем».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:RivendellAragornRevive",
+   "en": "Revive the fallen Hero, Aragorn",
+   "uk": "Відродити полеглого в бою Араґорна",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElvenGlorfindelRecruit",
+   "en": "Recruit the Lord of the House of the Golden Flower\n\n'Glorfindel was tall and straight; his hair was of shining gold,\nhis face fair and young and fearless and full of joy;\nhis eyes were bright and keen, and his voice like music;\non his brow sat wisdom, and in his hand was strength.'",
+   "uk": "Завербувати Володаря дому Золотої Квітки\n\n«Ґлорфіндел був високий і стрункий; волосся мав сяйливо-золоте,\nобличчя — вродливе, юне, безстрашне й радісне;\nочі — ясні й проникливі, а голос — мов музика;\nна чолі його лежала мудрість, а в руці була сила».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElvenGlorfindelRevive",
+   "en": "Revive the fallen Hero, Glorfindel",
+   "uk": "Відродити полеглого в бою Ґлорфіндела",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElrondRecruit",
+   "en": "Recruit the Lord of Rivendell.\n\n'It is perilous to study too deeply the arts of the Enemy, for good or for ill. But such falls and betrayals, alas, have happened before.'",
+   "uk": "Завербувати Володаря Рівенделу\n\n«Небезпечно надто глибоко вивчати мистецтва Ворога, хоч на добро, хоч на лихо. Та такі падіння й зради, на жаль, траплялися й раніше».",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  },
+  {
+   "var": "CONTROLBAR:ElrondRevive",
+   "en": "Revive the fallen Hero, Elrond",
+   "uk": "Відродити полеглого в бою Елронда",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
+  }
+ ]
+}

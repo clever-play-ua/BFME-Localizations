@@ -1,0 +1,1268 @@
+{
+ "meta": {
+  "faction": "Mirkwood",
+  "note": "AI drafts for rows that had no Ukrainian at all (lowest priority: any proofread text wins)."
+ },
+ "strings": [
+  {
+   "var": "CONTROLBAR:EmperorProtection",
+   "en": "Emperor's Protection (&S)",
+   "uk_ai": "Захист Імператора (&S)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipEmperorProtection",
+   "en": "Requires the Emperor's Protection upgrade\\nStructures in a wide radius around the fortress gain +150% armour against siege, fire and magic damage for 30 seconds\\nLeft click to activate",
+   "uk_ai": "Потребує покращення «Захист Імператора»\\nНа 30 сек. споруди у великому радіусі навколо фортеці отримують бонус +150% броні проти облогових, вогняних і магічних пошкоджень\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:HornOfTauron",
+   "en": "Horn of Tauron (&D)",
+   "uk_ai": "Ріг Таурона (&D)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipHornOfTauron",
+   "en": "Requires the Tribute to Oromë upgrade\\nEnemies near the fortress to lose 50% armour for 20 seconds and are stunned in fear\\nLeft click to activate",
+   "uk_ai": "Потребує покращення «Данина Ороме»\\nВороги біля фортеці на 20 сек. втрачають 50% броні й ціпеніють від страху\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodFortressBanners",
+   "en": "Silvan Heraldry (&W)",
+   "uk_ai": "Сильванська геральдика (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMirkwoodFortressBanners",
+   "en": "Modifier Type: Leadership \\n Allies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\\n\\nReduces Hero cost by 10% \\n Reduces Hero recruit time by 10% \\n Reduces the cost of builders by 20%",
+   "uk_ai": "Тип ефекту: Лідерство\\nСоюзники біля фортеці отримують бонус +33% до пошкоджень, +33% броні й на 50% швидше набирають досвід\\n\\nЗнижує вартість та скорочує час вербування героїв на 10%\\nЗнижує вартість будівельників на 20%"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodFortressHouseOfHealing",
+   "en": "Feast of Starlight (&E)",
+   "uk_ai": "Бенкет під зорями (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMirkwoodFortressHouseOfHealing",
+   "en": "Heals nearby allies and replenishes fallen units",
+   "uk_ai": "Зцілює союзників поблизу й поновлює полеглих у загонах"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodFortressEmperorProtection",
+   "en": "Emperor's Protection (&R)",
+   "uk_ai": "Захист Імператора (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressEmperorProtection",
+   "en": "Unlocks the Emperor's Protection ability, which when activated causes structures in a wide radius around the fortress to gain +150% armour against siege, fire and magic damage for 30 seconds\\nDoesn't affect summoned structures",
+   "uk_ai": "Відкриває здібність «Захист Імператора»: після активації споруди у великому радіусі навколо фортеці на 30 сек. отримують бонус +150% броні проти облогових, вогняних і магічних пошкоджень\\nНе діє на прикликані споруди"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodFortressEnchantedRiver",
+   "en": "Enchanted River (&T)",
+   "uk_ai": "Зачарована ріка (&T)"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodFortressGarrison",
+   "en": "Silvan Garrison (&S)",
+   "uk_ai": "Сильванський гарнізон (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressGarrison",
+   "en": "Prequisite to the Tribute to Oromë upgrade\\nStations archers on the parapets",
+   "uk_ai": "Потрібне для покращення «Данина Ороме»\\nРозміщує лучників на мурах"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressOromeTribute",
+   "en": "Requires the Silvan Garrison upgrade\\nUnlocks recruitment of Gilded Guard\\nUnlocks the Horn of Tauron ability, which when activated causes enemies near the fortress to lose 50% armour and become stunned with fear",
+   "uk_ai": "Потребує покращення «Сильванський гарнізон»\\nДозволяє вербувати Золоту варту\\nВідкриває здібність «Ріг Таурона»: після активації вороги біля фортеці втрачають 50% броні й ціпеніють від страху"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodWatchtowerExpansion",
+   "en": "Watchtower (&W)",
+   "uk_ai": "Сторожова вежа (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMirkwoodWatchtowerExpansion",
+   "en": "Defensive tower that fires at nearby enemy units",
+   "uk_ai": "Оборонна вежа, що стріляє по ворожих загонах поблизу"
+  },
+  {
+   "var": "OBJECT:MirkwoodWatchtowerExpansion",
+   "en": "Watchtower",
+   "uk_ai": "Сторожова вежа"
+  },
+  {
+   "var": "OBJECT:ElvenPorter",
+   "en": "Builder",
+   "uk_ai": "Будівельник"
+  },
+  {
+   "var": "OBJECT:GildedGuardHorde",
+   "en": "Tawartirio",
+   "uk_ai": "Тавартіріо"
+  },
+  {
+   "var": "OBJECT:GildedGuard",
+   "en": "Tawartirion",
+   "uk_ai": "Тавартіріон"
+  },
+  {
+   "var": "CONTROLBAR:GildedGuardLeadership",
+   "en": "Elvenking's Bulwark",
+   "uk_ai": "Оплот Короля ельфів"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGildedGuardLeadership",
+   "en": "Modifier Type: Leadership\\nAll nearby heroes gain +15% attack damage, +15% movement speed and +15% armour\\nAt Level 4, Gilded Guard reflect a small amount of damage dealt to them\\nPassive ability",
+   "uk_ai": "Тип ефекту: Лідерство\\nУсі герої поблизу отримують бонус +15% до пошкоджень, +15% швидкості руху й +15% броні\\nНа 4 рівні Золота варта відбиває частину отриманих пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:CallOfTheWild",
+   "en": "Call of the Wild (&R)",
+   "uk_ai": "Поклик дикої природи (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCallOfTheWild",
+   "en": "The Gilded Guard sound their horns,\\ncausing friendly kills to generate resources for 20 seconds\\nLeft click to activate",
+   "uk_ai": "Золота варта сурмить у роги,\\nі на 20 сек. кожен убитий союзниками ворог приносить ресурси\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:WeepingBlades",
+   "en": "Weeping Blades (&T)",
+   "uk_ai": "Плачучі клинки (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWeepingBlades",
+   "en": "Requires Level 4\\nThe Gilded Guard's attacks ignore armour for 30 seconds\\nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 4\\nНа 30 сек. атаки Золотої варти ігнорують броню\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:FuryOfNahar",
+   "en": "Fury of Nahar (&C)",
+   "uk_ai": "Лють Нахара (&C)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipFuryOfNahar",
+   "en": "Requires Level 7\\n The Gilded Guard commence a great charge and gain\\n+40% speed, +50% armour and glide past enemies like the wind for 30 seconds\\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 7\\nЗолота варта йде у велику атаку й на 30 сек. отримує\\nбонус +40% швидкості, +50% броні й мчить повз ворогів, мов вітер\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodHuntingLodge",
+   "en": "Build Hunting Shrine (&W)",
+   "uk_ai": "Мисливське святилище (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodHuntingLodge",
+   "en": "Generates game as a resource based on available terrain \\n Allows training of Feredir \\n Reduces cost of Silvan units \\n Increases command point limit by 50",
+   "uk_ai": "• Видобуває ресурси •\\nДозволяє тренувати Фередірів\\nЗнижує вартість сильванських загонів\\nЗбільшує ліміт очок командування на 50 од."
+  },
+  {
+   "var": "OBJECT:MirkwoodHuntingLodge",
+   "en": "Hunting Shrine",
+   "uk_ai": "Мисливське святилище"
+  },
+  {
+   "var": "OBJECT:MirkwoodHuntingLodgeDescription",
+   "en": "Generates game as a resource based on available terrain \\n Allows training of Feredir \\n Game Bonus - Reduced cost of Silvan units\\n 2 Shrines: 5% \\n 4 Shrines: 10% \\n 6 Shrines: 15% \\n 8 Shrines: 20% \\n 10+ Shrines: 25%",
+   "uk_ai": "• Видобуває ресурси •\\nДозволяє тренувати Фередірів\\nБонус дичини — знижена вартість сильванських загонів\\n2 святилища: 5%\\n4 святилища: 10%\\n6 святилищ: 15%\\n8 святилищ: 20%\\n10+ святилищ: 25%"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSilvanHunter",
+   "en": "Feredir (&W)",
+   "uk_ai": "Фередір (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodSilvanHunter",
+   "en": "Hunter \\n Can move while stealthed \\n Limited to 5\\n\\n The Elves of the Greenwood were highly adept hunters that could stalk their quarry at close distance without ever alerting their prey. Few could enter the Greenwood without their movements going unnoticed, for the Feredir were numerous and kept a close watch on the Elvenking's Road.",
+   "uk_ai": "Мисливець\\nМоже рухатися, лишаючись невидимим\\nМаксимум 5 одночасно\\n\\nЕльфи Зеленолісся були вправними мисливцями: вони підкрадалися до здобичі впритул, нічим себе не видаючи. Мало хто міг увійти в Зеленолісся непоміченим, бо Фередірів було багато, і вони пильно стерегли Шлях Короля ельфів."
+  },
+  {
+   "var": "OBJECT:MirkwoodSilvanHunter",
+   "en": "Feredir",
+   "uk_ai": "Фередір"
+  },
+  {
+   "var": "CONTROLBAR:WoodlandAttire",
+   "en": "Woodland Attire (&W)",
+   "uk_ai": "Лісове вбрання (&W)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipWoodlandAttire",
+   "en": "Silvan Hunters are fast scout units earning resources\\nwhen killing foes\\nPassive ability\\n\\nWhen activated, Hunter becomes stealthed for 30 seconds but will lose stealth if they attack\\nLeft click icon to activate",
+   "uk_ai": "Сильванські мисливці — швидкі розвідники, що здобувають ресурси,\\nвбиваючи ворогів\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nПісля активації мисливець на 30 сек. стає невидимим, але втрачає невидимість, якщо атакує\\nКлікніть на іконку, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:HuntingSnare",
+   "en": "Hunting Snare (&R)",
+   "uk_ai": "Мисливський сілок (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHuntingSnare",
+   "en": "Requires Level 3 \\n The Hunter lays a hunting snare which stuns nearby enemies for 5 seconds\\nDoes not affect creeps\\n\\n Left click then left click target location",
+   "uk_ai": "Необхідно: Рівень 3\\nМисливець ставить сілок, що на 5 сек. приголомшує ворогів поблизу\\nНе діє на нейтральних істот\\n\\nКлікніть на іконку, потім оберіть місце"
+  },
+  {
+   "var": "CONTROLBAR:ElvenHealGreenwood",
+   "en": "Dorwinion Red",
+   "uk_ai": "Червоне дорвініонське"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenHealGreenwood",
+   "en": "Requires Level 2\\nElven units regain health while outside of combat\\nPassive ability",
+   "uk_ai": "Необхідно: Рівень 2\\nЕльфійські загони відновлюють здоров'я поза боєм\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSilvanHunterAI",
+   "en": "Feredir",
+   "uk_ai": "Фередір"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodVineyard",
+   "en": "Build Greenwood Vineyard (&R)",
+   "uk_ai": "Виноградник Зеленолісся (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodVineyard",
+   "en": "Generates wine as a resource based on available terrain \\n Reduces cost of Greenwood units \\n Increases command point limit by 50",
+   "uk_ai": "• Видобуває ресурси •\\nЗнижує вартість загонів Зеленолісся\\nЗбільшує ліміт очок командування на 50 од."
+  },
+  {
+   "var": "OBJECT:MirkwoodVineyard",
+   "en": "Greenwood Vineyard",
+   "uk_ai": "Виноградник Зеленолісся"
+  },
+  {
+   "var": "OBJECT:MirkwoodVineyardDescription",
+   "en": "Generates wine as a resource based on available terrain \\n Wine Bonus - Reduced cost of Greenwood units\\n 2 Vineyards: 5% \\n 3 Vineyards: 10% \\n 4 Vineyards: 15% \\n 5+ Vineyards: 20%",
+   "uk_ai": "• Видобуває ресурси •\\nБонус вина — знижена вартість загонів Зеленолісся\\n2 виноградники: 5%\\n3 виноградники: 10%\\n4 виноградники: 15%\\n5+ виноградників: 20%"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodTrainingGrounds",
+   "en": "Build Silvan Clearing (&T)",
+   "uk_ai": "Сильванська галявина (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMirkwoodTrainingGrounds",
+   "en": "Trains Silvan units",
+   "uk_ai": "Тренує сильванські загони"
+  },
+  {
+   "var": "OBJECT:MirkwoodTrainingGrounds",
+   "en": "Silvan Clearing",
+   "uk_ai": "Сильванська галявина"
+  },
+  {
+   "var": "OBJECT:MirkwoodTrainingGroundsDescription",
+   "en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed",
+   "uk_ai": "Рівень 2: +10% до швидкості тренування\\nРівень 3: +25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodTrainingGrounds2Upgrade",
+   "en": "Upgrade Silvan Clearing to Level 2 (&A)",
+   "uk_ai": "Покращити Сильванську галявину до 2-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodTrainingGroundsLevel2Upgrade",
+   "en": "Allows training of Silvan Spearmen and Silvan Outriders\\n+10% faster build speed",
+   "uk_ai": "Дозволяє тренувати сильванських списоносців і сильванських вершників\\n+10% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodTrainingGroundsLevel3Upgrade",
+   "en": "Upgrade Silvan Clearing to Level 3 (&A)",
+   "uk_ai": "Покращити Сильванську галявину до 3-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodTrainingGroundsLevel3Upgrade",
+   "en": "Adds defensive arrow tower \\n +25% faster build speed",
+   "uk_ai": "Додає захисну вежу\\n+25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodRangerHorde",
+   "en": "Taurdrim (&W)",
+   "uk_ai": "Таурдрім (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodRangerHorde",
+   "en": "Forest-folk \\n Strong vs. Infantry \\n Can stealth near trees \\n\\n Elves of the Woodland Realm took great pride in their woodscraft and hunting traditions, viewing their attunement to the land as a sacred thing.",
+   "uk_ai": "Лісовий народ\\nЕфективні проти піхоти\\nСтають невидимими поблизу дерев\\n\\nЕльфи Лісового королівства пишалися своїм лісовим ремеслом і мисливськими звичаями, а єднання з землею вважали священним."
+  },
+  {
+   "var": "OBJECT:MirkwoodRangerHorde",
+   "en": "Taurdrim",
+   "uk_ai": "Таурдрім"
+  },
+  {
+   "var": "OBJECT:MirkwoodRanger",
+   "en": "Taurdron",
+   "uk_ai": "Таурдрон"
+  },
+  {
+   "var": "CONTROLBAR:SilvanEscape",
+   "en": "Evasion (&R)",
+   "uk_ai": "Ухиляння (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSilvanEscape",
+   "en": "Requires Level 2\\nSilvan units gain 25% armour,\\n 10% speed and knockback resistance for 20 seconds\\nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 2\\nСильванські загони на 20 сек. отримують бонус +25% броні,\\n+10% швидкості й стійкість до відкидання\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ThornedBarbs",
+   "en": "Thorned Barbs (&T)",
+   "uk_ai": "Колючі наконечники (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipThornedBarbs",
+   "en": "Requires Level 3\\nStuns enemy units for 5 seconds \\n Left click icon then left click on target",
+   "uk_ai": "Необхідно: Рівень 3\\nПриголомшує ворожі загони на 5 сек.\\nКлікніть на іконку, потім оберіть ціль"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodSilverthornArrows",
+   "en": "Purchase Silvan Fletching (&C)",
+   "uk_ai": "Сильванське оперення (&C)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPurchaseUpgradeMirkwoodSilverthornArrows",
+   "en": "Upgrades this battalion with Silvan Fletching \\n Significantly increases the damage done by arrows",
+   "uk_ai": "Оснащує цей загін сильванським оперенням\\nЗначно збільшує пошкодження стріл"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodBasicTraining",
+   "en": "Purchase Greenwood Banners (&V)",
+   "uk_ai": "Стяги Зеленолісся (&V)"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodWardenHorde",
+   "en": "Sigilmaethyr (&E)",
+   "uk_ai": "Сіґілмаетір (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodWardenHorde",
+   "en": "Dagger-warriors \\n Strong vs. Pikemen \\n Can stealth near trees \\n\\n The close boughs of the Greenwood were ill-suited for the swinging of longswords, leading many Elves to fight using twin daggers.",
+   "uk_ai": "Воїни з кинджалами\\nЕфективні проти пікінерів\\nСтають невидимими поблизу дерев\\n\\nУ густих хащах Зеленолісся незручно махати довгими мечами, тож багато ельфів билися двома кинджалами."
+  },
+  {
+   "var": "OBJECT:HordeMirkwoodWarden",
+   "en": "Sigilmaethyr",
+   "uk_ai": "Сіґілмаетір"
+  },
+  {
+   "var": "CONTROLBAR:SkinningKnives",
+   "en": "Skinning Knives",
+   "uk_ai": "Ножі для свіжування"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSkinningKnives",
+   "en": "Requires Level 3 \\n Attacks deal a small amount of damage over time for 15 seconds \\n Passive ability",
+   "uk_ai": "Необхідно: Рівень 3\\nАтаки протягом 15 сек. завдають незначних періодичних пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodForgedBlades",
+   "en": "Purchase Silvan Steel (&C)",
+   "uk_ai": "Сильванська сталь (&C)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMirkwoodForgedBlades",
+   "en": "Upgrades this battalion with Silvan Steel \\n When equipped, increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін сильванською сталлю\\nПісля оснащення збільшує пошкодження в ближньому бою"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSpearHorde",
+   "en": "Thelamaethyr (&R)",
+   "uk_ai": "Теламаетір (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodSpearHorde",
+   "en": "Spear-warriors\\nRequires Level 2 Silvan Clearing\\nStrong vs. Cavalry and Heroes \\n Can stealth near trees \\n Able to switch formation for improved defensive capabilities \\n \\n While many Elves hunted their quarry from afar, some preferred to stalk and skewer them from a closer range.",
+   "uk_ai": "Воїни зі списами\\nНеобхідно: Сильванська галявина 2 рівня\\nЕфективні проти кавалерії та героїв\\nСтають невидимими поблизу дерев\\nЗдатні змінювати стрій для підвищення оборони\\n\\nПоки багато ельфів полювали на здобич здалеку, дехто волів підкрадатися ближче й пронизувати її списом."
+  },
+  {
+   "var": "OBJECT:HordeMirkwoodSpear",
+   "en": "Thelamaethyr",
+   "uk_ai": "Теламаетір"
+  },
+  {
+   "var": "CONTROLBAR:ToggleSquareFormation",
+   "en": "Square Formation (&W)",
+   "uk_ai": "Каре (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodOutriderHorde",
+   "en": "Gwairochyn (&T)",
+   "uk_ai": "Ґвайрохин (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodOutriderHorde",
+   "en": "Wild-riders\\nRequires Level 2 Silvan Clearing\\nStrong vs. Archers \\n\\n The Woodland Realm was vast, and Thranduil employed swift and nimble riders to carry messages and orders between its various Elven-homes.",
+   "uk_ai": "Дикі вершники\\nНеобхідно: Сильванська галявина 2 рівня\\nЕфективні проти лучників\\n\\nЛісове королівство було величезним, і Трандуїл тримав прудких і спритних вершників, які розвозили вісті й накази між його ельфійськими оселями."
+  },
+  {
+   "var": "OBJECT:HordeMirkwoodOutrider",
+   "en": "Gwairochyn",
+   "uk_ai": "Ґвайрохин"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodHorseMastery",
+   "en": "Horse Mastery (&R)",
+   "uk_ai": "Майстерність верхової їзди (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodHorseMastery",
+   "en": "Requires Level 2\\n Outriders gain +25% armour and +20% speed for 30 seconds\\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 2\\nВершники на 30 сек. отримують бонус +25% броні й +20% швидкості\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBeorningCabin",
+   "en": "Build Beorning Lodge (&C)",
+   "uk_ai": "Оселя беорнінґів (&C)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodBeorningCabin",
+   "en": "Trains Woodmen and Beornings\\nGenerates a large amount of resources based on available terrain \\n Limited to 3",
+   "uk_ai": "Тренує лісовиків і беорнінґів\\n• Видобуває 1 од. ресурсів кожні 6 сек. •\\nМаксимум 3 одночасно"
+  },
+  {
+   "var": "OBJECT:MirkwoodBeorningCabin",
+   "en": "Beorning Lodge",
+   "uk_ai": "Оселя беорнінґів"
+  },
+  {
+   "var": "OBJECT:MirkwoodBeorningCabinDescription",
+   "en": "Trains Woodmen and Beornings\\n Produces a large amount of resources based on available terrain \\n Level 2: +10% faster build speed \\n Level 3: +25% faster build speed",
+   "uk_ai": "Тренує лісовиків і беорнінґів\\n• Видобуває 1 од. ресурсів кожні 6 сек. •\\nРівень 2: +10% до швидкості тренування\\nРівень 3: +25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeBeekeeping",
+   "en": "Purchase Beekeeping (&T)",
+   "uk_ai": "Бджільництво (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeBeekeeping",
+   "en": "Requires level 3 Beorning Lodge\\n Beorning Lodge resource production is increased by 250%",
+   "uk_ai": "Необхідно: Оселя беорнінґів 3 рівня\\nВидобуток ресурсів Оселі беорнінґів зростає на 250%"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBeorningCabinLevel2Upgrade",
+   "en": "Upgrade Beorning Cabin to Level 2 (&A)",
+   "uk_ai": "Покращити Оселю беорнінґів до 2-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodBeorningCabinLevel2Upgrade",
+   "en": "Allows recruitment of Druid of the Oaken Order\\n+10% faster build speed",
+   "uk_ai": "Дозволяє вербувати друїдів Дубового ордену\\n+10% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:Beekeeping",
+   "en": "Beekeeping",
+   "uk_ai": "Бджільництво"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeekeeping",
+   "en": "Beorning Lodge resource production is increased by 250%\\nPassive ability",
+   "uk_ai": "Видобуток ресурсів Оселі беорнінґів зростає на 250%\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBeorningCabinLevel3Upgrade",
+   "en": "Upgrade Beorning Cabin to Level 3 (&A)",
+   "uk_ai": "Покращити Оселю беорнінґів до 3-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodBeorningCabinLevel3Upgrade",
+   "en": "Allows recruitment of Beorning Berserkers and research of Beekeeping upgrade\\n+25% faster build speed",
+   "uk_ai": "Дозволяє вербувати беорнінґів-берсерків і досліджувати «Бджільництво»\\n+25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructWoodmenMarksmenHorde",
+   "en": "Woodmen Hunters (&W)",
+   "uk_ai": "Лісовики-мисливці (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildWoodmenMarksmenHorde",
+   "en": "Strong vs. Infantry and Structures\\nCan stealth near trees \\n \\n The hunters amongst the Woodmen are veteran warriors, having long needed to wield their great bows in defense of their holdfasts against the hordes of Dol Guldur.",
+   "uk_ai": "Ефективні проти піхоти та споруд\\nСтають невидимими поблизу дерев\\n\\nМисливці лісовиків — досвідчені воїни: їм давно доводиться боронити свої садиби великими луками від орд Дол-Ґулдуру."
+  },
+  {
+   "var": "OBJECT:WoodmenMarksmenHorde",
+   "en": "Woodmen Hunters",
+   "uk_ai": "Лісовики-мисливці"
+  },
+  {
+   "var": "OBJECT:WoodmenMarksmen",
+   "en": "Woodman Hunter",
+   "uk_ai": "Лісовик-мисливець"
+  },
+  {
+   "var": "CONTROLBAR:ToggleWoodmenWeapons",
+   "en": "Switch Weapon (&W)",
+   "uk_ai": "Змінити зброю (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleWoodmenWeapons",
+   "en": "Left click to switch weapons\\n\\n Bows strong vs. normal infantry and monsters \\n Axes strong vs. buildings",
+   "uk_ai": "Клікніть, щоб змінити зброю\\n\\nЛуки ефективні проти звичайної піхоти й істот\\nСокири ефективні проти споруд"
+  },
+  {
+   "var": "CONTROLBAR:MarkofBema",
+   "en": "Mark of Béma (&R)",
+   "uk_ai": "Знак Беми (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMarkofBema",
+   "en": "Target unit or hero is marked by the Woodmen Hunters \\n Marked units lose -10% armour for 20 seconds \\n Left click then left click on target",
+   "uk_ai": "Лісовики-мисливці позначають вказаний загін або героя\\nПозначені загони на 20 сек. втрачають 10% броні\\nКлікніть на іконку, потім оберіть ціль"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeLoyalCompanions",
+   "en": "Purchase Loyal Companions (&T)",
+   "uk_ai": "Вірні супутники (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeLoyalCompanions",
+   "en": "Causes the battalion to be defended by hunting dogs",
+   "uk_ai": "Загін захищають мисливські пси"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodSilverthornArrowsWoodmen",
+   "en": "Purchase Druid-made Fletching (&C)",
+   "uk_ai": "Друїдське оперення (&C)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPurchaseUpgradeMirkwoodSilverthornArrowsWoodmen",
+   "en": "Upgrades this battalion with Druid-made Fletching \\n Significantly increases the damage done by arrows",
+   "uk_ai": "Оснащує цей загін друїдським оперенням\\nЗначно збільшує пошкодження стріл"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeElderRacesBasicTrainingWoodmen",
+   "en": "Purchase Woodman Captain (&V)",
+   "uk_ai": "Капітан лісовиків (&V)"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodForgedBladesWoodmen",
+   "en": "Purchase Well-honed Axes (&C)",
+   "uk_ai": "Гострі сокири (&C)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMirkwoodForgedBladesWoodmen",
+   "en": "Upgrades this battalion with Well-honed Axes \\n When equipped, increases the damage done by melee weapons",
+   "uk_ai": "Оснащує цей загін гострими сокирами\\nПісля оснащення збільшує пошкодження в ближньому бою"
+  },
+  {
+   "var": "CONTROLBAR:ConstructWoodmenDruidsHorde",
+   "en": "Druid of the Oaken Order (&E)",
+   "uk_ai": "Друїд Дубового ордену (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildWoodmenDruidsHorde",
+   "en": "Requires Level 2 Beorning Lodge \\n Support Unit \\n Limited to 5 \\n \\n Learned in the hidden ways of nature, these wise men serve as leaders and healers amongst the people of the Vales of Anduin.",
+   "uk_ai": "Необхідно: Оселя беорнінґів 2 рівня\\nЗагін підтримки\\nМаксимум 5 одночасно\\n\\nЗнавці прихованих шляхів природи, ці мудреці — провідники й цілителі народу долин Андуїну."
+  },
+  {
+   "var": "OBJECT:Druid",
+   "en": "Druid of the Oaken Order",
+   "uk_ai": "Друїд Дубового ордену"
+  },
+  {
+   "var": "CONTROLBAR:FaithfulPremonitions",
+   "en": "Dark Premonitions",
+   "uk_ai": "Темні передчуття"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFaithfulPremonitions",
+   "en": "Druids can target units to decrease their damage by 15% \\nand buildings to decrease their armour by 15% \\n\\n Nearby Woodmen Hunters gain +33% crush armour and resistance to fear and terror \\n Passive ability",
+   "uk_ai": "Друїди можуть знижувати пошкодження загонів на 15%\\nі броню споруд на 15%\\n\\nЛісовики-мисливці поблизу отримують бонус +33% броні проти топтання й стійкість до страху та жаху\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeBlessingofAldaron",
+   "en": "Purchase Blessing of Aldaron (&R)",
+   "uk_ai": "Благословення Алдарона (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeBlessingofAldaron",
+   "en": "Nearby Woodmen Hunters are passively healed over time\\nAllows Druid to use the Blessing of Aldaron ability \\n Can be cast on friendly battalions to moderately heal them\\n and replenish one fallen unit per battalion",
+   "uk_ai": "Лісовики-мисливці поблизу поступово зцілюються\\nДає друїдові здібність «Благословення Алдарона»\\nМожна застосувати до союзних загонів, щоб помірно зцілити їх\\nй поновити одного полеглого в кожному загоні"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeWardingStones",
+   "en": "Purchase Warding Stones (&T)",
+   "uk_ai": "Охоронні камені (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeWardingStones",
+   "en": "Allows Druid to use the Warding Stones ability \\n Places a temporary circle of Warding Stones \\n Friendly units within the circle receive +33% armour",
+   "uk_ai": "Дає друїдові здібність «Охоронні камені»\\nСтавить тимчасове коло Охоронних каменів\\nСоюзні загони всередині кола отримують бонус +33% броні"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeRitualofOak",
+   "en": "Purchase Ritual of Oak (&C)",
+   "uk_ai": "Обряд дуба (&C)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeRitualofOak",
+   "en": "Allows Druid to use the Ritual of Oak ability \\n Summons a sacred Oak tree that produces\\na small number resources \\n Lasts until destroyed, limited to 5",
+   "uk_ai": "Дає друїдові здібність «Обряд дуба»\\nПрикликає священний дуб, що видобуває\\nтрохи ресурсів\\nСтоїть, доки його не знищать, максимум 5"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradePotionofPotency",
+   "en": "Purchase Potion of Potency (&V)",
+   "uk_ai": "Зілля сили (&V)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradePotionofPotency",
+   "en": "Druid permanently gains 200 health\\nAllows Druid to use the Potion of Potency ability \\n Targeted hero is partially healed\\nand gains +25% armour for 30 seconds",
+   "uk_ai": "Друїд назавжди отримує +200 од. здоров'я\\nДає друїдові здібність «Зілля сили»\\nВказаний герой частково зцілюється\\nй на 30 сек. отримує бонус +25% броні"
+  },
+  {
+   "var": "CONTROLBAR:BlessingofAldaron",
+   "en": "Blessing of Aldaron (&R)",
+   "uk_ai": "Благословення Алдарона (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBlessingofAldaron",
+   "en": "Nearby Woodmen Hunters are passively healed over time\\nCan be cast on friendly battalions to moderately heal them\\n and replenish one fallen unit per battalion \\n Left click icon then left click on target area",
+   "uk_ai": "Лісовики-мисливці поблизу поступово зцілюються\\nМожна застосувати до союзних загонів, щоб помірно зцілити їх\\nй поновити одного полеглого в кожному загоні\\nКлікніть на іконку, потім оберіть ділянку"
+  },
+  {
+   "var": "CONTROLBAR:WardingStones",
+   "en": "Warding Stones (&T)",
+   "uk_ai": "Охоронні камені (&T)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipWardingStones",
+   "en": "Places a temporary circle of Warding Stones \\n Friendly units within the circle receive +33% armour \\n Left click icon then left click on target area",
+   "uk_ai": "Ставить тимчасове коло Охоронних каменів\\nСоюзні загони всередині кола отримують бонус +33% броні\\nКлікніть на іконку, потім оберіть ділянку"
+  },
+  {
+   "var": "CONTROLBAR:RitualofOak",
+   "en": "Ritual of Oak (&C)",
+   "uk_ai": "Обряд дуба (&C)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRitualofOak",
+   "en": "Summons a sacred Oak tree that produces\\na small number of resources \\n Lasts until destroyed\\nLimited to 5 \\n Left click icon then left click on target area",
+   "uk_ai": "Прикликає священний дуб, що видобуває\\nтрохи ресурсів\\nСтоїть, доки його не знищать\\nМаксимум 5 одночасно\\nКлікніть на іконку, потім оберіть ділянку"
+  },
+  {
+   "var": "CONTROLBAR:PotionofPotency",
+   "en": "Potion of Potency (&V)",
+   "uk_ai": "Зілля сили (&V)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPotionofPotency",
+   "en": "Modifier Type: Spell \\n Targeted hero is partially healed\\nand gains +25% armour for 30 seconds\\n Left click icon then left click on target hero",
+   "uk_ai": "Тип ефекту: Заклинання\\nВказаний герой частково зцілюється\\nй на 30 сек. отримує бонус +25% броні\\nКлікніть на іконку, потім оберіть героя"
+  },
+  {
+   "var": "CONTROLBAR:ConstructBeorningBerserker",
+   "en": "Beorning Berserkers (&R)",
+   "uk_ai": "Беорнінґи-берсерки (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildBeorningBerserker",
+   "en": "Requires Level 3 Beorning Lodge \\n Strong vs. Infantry, Structures and Heroes \\n \\n Grimbeorn's folk were known for being grim of face and character, and fearsome in combat. Their greatest warriors were capable of tapping into the ancient spirits of the wild, flying into a great, unstoppable battle-rage.",
+   "uk_ai": "Необхідно: Оселя беорнінґів 3 рівня\\nЕфективні проти піхоти, споруд і героїв\\n\\nНарод Ґрімбеорна славився суворими обличчями й норовом і був грізним у бою. Найкращі його воїни вміли кликати давніх духів дикої природи й впадали в нестримну бойову лють."
+  },
+  {
+   "var": "OBJECT:BeorningHorde",
+   "en": "Beorning Berserkers",
+   "uk_ai": "Беорнінґи-берсерки"
+  },
+  {
+   "var": "OBJECT:Beorning",
+   "en": "Beorning Berserker",
+   "uk_ai": "Беорнінґ-берсерк"
+  },
+  {
+   "var": "CONTROLBAR:UrsineBlood",
+   "en": "Ursine Blood",
+   "uk_ai": "Ведмежа кров"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipUrsineBlood",
+   "en": "Allows Beorning Berserkers to quickly recover outside of combat\\nPassive ability",
+   "uk_ai": "Беорнінґи-берсерки швидко відновлюються поза боєм\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:RoughExterior",
+   "en": "Rough Exterior (&R)",
+   "uk_ai": "Груба шкура (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRoughExterior",
+   "en": "Requires Level 3 \\n Increases resistance to ranged damage by +50% for 20 seconds\\nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 3\\nНа 20 сек. збільшує стійкість до пошкоджень здалеку на 50%\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:BeorningRage",
+   "en": "Wild Rage (&T)",
+   "uk_ai": "Дика лють (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBeorningRage",
+   "en": "Requires Level 5\\nThe Beorning Berserkers fly into an uncontrollable battle-rage for 20 seconds\\nThey become resistant to knockback and their movement speed, armour, and attack damage are increased by 33%, but they cannot be controlled for the duration\\nLeft click to activate",
+   "uk_ai": "Необхідно: Рівень 5\\nБеорнінґи-берсерки на 20 сек. впадають у некеровану бойову лють\\nВони отримують стійкість до відкидання, бонус +33% до швидкості руху, броні й пошкоджень, але весь цей час не підкоряються наказам\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodRoyalBarracks",
+   "en": "Build Royal Barracks (&V)",
+   "uk_ai": "Королівські казарми (&V)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMirkwoodRoyalBarracks",
+   "en": "Trains the elite units of Greenwood",
+   "uk_ai": "Тренує елітні загони Зеленолісся"
+  },
+  {
+   "var": "OBJECT:MirkwoodRoyalBarracks",
+   "en": "Royal Barracks",
+   "uk_ai": "Королівські казарми"
+  },
+  {
+   "var": "OBJECT:MirkwoodRoyalBarracksDescription",
+   "en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed",
+   "uk_ai": "Рівень 2: +10% до швидкості тренування\\nРівень 3: +25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodRoyalBarracks2Upgrade",
+   "en": "Upgrade Royal Barracks to Level 2 (&A)",
+   "uk_ai": "Покращити Королівські казарми до 2-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodRoyalBarracksLevel2Upgrade",
+   "en": "Allows training of Greenwood Archers and Palace Guards \\n +10% faster build speed",
+   "uk_ai": "Дозволяє тренувати лучників Зеленолісся й варту палацу\\n+10% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodRoyalBarracksLevel3Upgrade",
+   "en": "Upgrade Royal Barracks to Level 3 (&A)",
+   "uk_ai": "Покращити Королівські казарми до 3-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodRoyalBarracksLevel3Upgrade",
+   "en": "Allows training of Sindar Nobles \\n +25% faster build speed",
+   "uk_ai": "Дозволяє тренувати синдарських вельмож\\n+25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGreenwoodWarriorHorde",
+   "en": "Megilherdir (&W)",
+   "uk_ai": "Меґілгердір (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGreenwoodWarriorHorde",
+   "en": "Sword-masters \\n Strong vs. Pikemen \\n Able to switch formation for improved defensive capabilities \\n \\n After witnessing first-hand the terror of Mordor, Thranduil formed a standing army of richly equipped Elves to ward his realm against its inevitable return.",
+   "uk_ai": "Майстри меча\\nЕфективні проти пікінерів\\nЗдатні змінювати стрій для підвищення оборони\\n\\nПобачивши на власні очі жах Мордору, Трандуїл створив постійне військо багато споряджених ельфів, щоб боронити своє королівство, коли той неминуче повернеться."
+  },
+  {
+   "var": "OBJECT:HordeMirkwoodWarrior",
+   "en": "Megilherdir",
+   "uk_ai": "Меґілгердір"
+  },
+  {
+   "var": "OBJECT:MirkwoodWarrior",
+   "en": "Megilherdor",
+   "uk_ai": "Меґілгердор"
+  },
+  {
+   "var": "CONTROLBAR:ToggleMirkwoodWarriorsBlockFormation",
+   "en": "Block Formation (&W)",
+   "uk_ai": "Щільний стрій (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleMirkwoodWarriorsBlockFormation",
+   "en": "+40% armour\\n-33% speed",
+   "uk_ai": "+40% броні\\n-33% швидкості"
+  },
+  {
+   "var": "CONTROLBAR:ElvenAffinity",
+   "en": "Elven Affinity (&R)",
+   "uk_ai": "Ельфійська спорідненість (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenAffinity",
+   "en": "Requires level 2 \\n Megilherdir and all nearby allied Woodland Realm Elves gain +20% armour for 30 seconds\\nDoes not stack with itself\\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 2\\nМеґілгердір і всі союзні ельфи Лісового королівства поблизу на 30 сек. отримують бонус +20% броні\\nНе поєднується сама з собою\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGreenwoodSlayerHorde",
+   "en": "Theladagnyr (&E)",
+   "uk_ai": "Теладаґнір (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGreenwoodSlayerHorde",
+   "en": "Spear-slayers \\n Strong vs. Spam Infantry \\n Able to switch formation for improved offensive capabilities \\n \\n These warriors wielding dual-bladed glaives are highly adept at cleaving a path through swathes of the Enemy's servants",
+   "uk_ai": "Убивці зі списами\\nЕфективні проти масової піхоти\\nЗдатні змінювати стрій для підвищення атаки\\n\\nЦі воїни з двоклинковими глефами вправно прорубують собі шлях крізь лави прислужників Ворога"
+  },
+  {
+   "var": "OBJECT:GreenwoodSlayerHorde",
+   "en": "Theladagnyr",
+   "uk_ai": "Теладаґнір"
+  },
+  {
+   "var": "OBJECT:GreenwoodSlayer",
+   "en": "Theladagnor",
+   "uk_ai": "Теладаґнор"
+  },
+  {
+   "var": "CONTROLBAR:ToggleLooseFormation",
+   "en": "Loose Formation (&W)",
+   "uk_ai": "Вільний стрій (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleMirkwoodSlayersLooseFormation",
+   "en": "+50% attack speed\\n-25% armour",
+   "uk_ai": "+50% швидкості атаки\\n-25% броні"
+  },
+  {
+   "var": "CONTROLBAR:ElvenProwess",
+   "en": "Elven Prowess",
+   "uk_ai": "Ельфійська звитяга"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenProwess",
+   "en": "Requires Level 2 \\n Consecutive attacks temporarily increase attack damage by 5% up to a maximum of 25% \\n Passive ability",
+   "uk_ai": "Необхідно: Рівень 2\\nКожна наступна атака тимчасово збільшує пошкодження на 5% (максимум 25%)\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGreenwoodArcherHorde",
+   "en": "Cúmaethyr (&R)",
+   "uk_ai": "Кумаетір (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildGreenwoodArcherHorde",
+   "en": "Bow-warriors \\n Requires Level 2 Royal Barracks \\n Strong vs. Infantry \\n \\n Wielding powerful longbows and a quiver full of viciously barbed arrows, the archers of Thranduil's army are drilled to deadly perfection.",
+   "uk_ai": "Воїни з луками\\nНеобхідно: Королівські казарми 2 рівня\\nЕфективні проти піхоти\\n\\nЛучників війська Трандуїла з потужними довгими луками й сагайдаками, повними зазубрених стріл, вимуштрувано до смертоносної досконалості."
+  },
+  {
+   "var": "OBJECT:GreenwoodArcherHorde",
+   "en": "Cúmaethyr",
+   "uk_ai": "Кумаетір"
+  },
+  {
+   "var": "OBJECT:GreenwoodArcher",
+   "en": "Cúmaethor",
+   "uk_ai": "Кумаетор"
+  },
+  {
+   "var": "CONTROLBAR:ElvenPrecision",
+   "en": "Elven Precision (&R)",
+   "uk_ai": "Ельфійська влучність (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipElvenPrecision",
+   "en": "Requires Level 3 \\n Increases attack range and damage by 25% at the cost of 50% movement speed for 25 seconds\\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 3\\nНа 25 сек. збільшує дальність атаки й пошкодження на 25% ціною 50% швидкості руху\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodPalaceGuardHorde",
+   "en": "Tamastirnyr (&T)",
+   "uk_ai": "Тамастірнір (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodPalaceGuardHorde",
+   "en": "Hall-watchers \\n Requires Level 2 Barracks\\nStrong vs. Cavalry and Heroes \\n Able to switch formation for improved defensive capabilities \\n \\n Charged with the protection of the Elvenking's halls, the Palace Guard is a cadre of skilled Elven warriors.",
+   "uk_ai": "Вартові палат\\nНеобхідно: Королівські казарми 2 рівня\\nЕфективні проти кавалерії та героїв\\nЗдатні змінювати стрій для підвищення оборони\\n\\nВарта палацу — загін вправних ельфійських воїнів, яким доручено берегти палати Короля ельфів."
+  },
+  {
+   "var": "OBJECT:HordeMirkwoodPalaceGuard",
+   "en": "Tamastirnyr",
+   "uk_ai": "Тамастірнір"
+  },
+  {
+   "var": "OBJECT:MirkwoodPalaceGuard",
+   "en": "Tamastirnor",
+   "uk_ai": "Тамастірнор"
+  },
+  {
+   "var": "CONTROLBAR:SolemnDuty",
+   "en": "Solemn Duty",
+   "uk_ai": "Урочистий обов'язок"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSolemnDuty",
+   "en": "Requires level 2 \\n Palace Guards grant Legolas and Thranduil +10% armour, up to a maximum of 30% \\n Nearby structures gain +25% armour \\n Passive ability",
+   "uk_ai": "Необхідно: Рівень 2\\nВарта палацу дає Леґоласу й Трандуїлу бонус +10% броні, максимум 30%\\nСпоруди поблизу отримують бонус +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
+  },
+  {
+   "var": "CONTROLBAR:PalaceGuardUnscathed",
+   "en": "Elven Endurance (&T)",
+   "uk_ai": "Ельфійська витривалість (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPalaceGUnscathed",
+   "en": "Required: Rank 4\\n The Palace Guard gain +50% armour and is resistant to knockback but lose 40% speed for 30 seconds\\n Left click to activate",
+   "uk_ai": "Необхідно: Рівень 4\\nВарта палацу на 30 сек. отримує бонус +50% броні й стійкість до відкидання, але втрачає 40% швидкості\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSindarNoblesHorde",
+   "en": "Faenrochyn (&S)",
+   "uk_ai": "Фаенрохин (&S)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildSindarNoblesHorde",
+   "en": "Radiant-riders \\n Requires level 3 Royal Barracks \\n Strong. vs Swordsmen and Archers \\n Able to switch formation for improved offensive capabilities \\n \\n In war, the Sindar nobility of Eryn Galen serve as an elite company of mounted warriors, charging into battle besides their Elvenking.",
+   "uk_ai": "Сяйні вершники\\nНеобхідно: Королівські казарми 3 рівня\\nЕфективні проти мечників і лучників\\nЗдатні змінювати стрій для підвищення атаки\\n\\nУ війні синдарська знать Ерин-Ґалена — елітний загін вершників, що мчить у бій поруч зі своїм Королем ельфів."
+  },
+  {
+   "var": "OBJECT:SindarNobleHorde",
+   "en": "Faenrochyn",
+   "uk_ai": "Фаенрохин"
+  },
+  {
+   "var": "OBJECT:SindarNoble",
+   "en": "Faenrochir",
+   "uk_ai": "Фаенрохір"
+  },
+  {
+   "var": "CONTROLBAR:ToggleLineFormation",
+   "en": "Line Formation (&W)",
+   "uk_ai": "Шереговий стрій (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipToggleSindarNoblesLineFormation",
+   "en": "+15% speed \\n +15% damage \\n -15% armour",
+   "uk_ai": "+15% швидкості\\n+15% до пошкоджень\\n-15% броні"
+  },
+  {
+   "var": "CONTROLBAR:RighteousIndignation",
+   "en": "Righteous Indignation (&R)",
+   "uk_ai": "Праведний гнів (&R)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipRighteousIndignation",
+   "en": "Requires Level 2 \\n Nearby enemy units are terrified and Sindar Nobles gain -33% crush deceleration for 20 seconds\\n Left click to Activate",
+   "uk_ai": "Необхідно: Рівень 2\\nВорожі загони поблизу охоплює жах, а синдарські вельможі на 20 сек. на 33% менше сповільнюються під час топтання\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeSindarNoblesShield",
+   "en": "Purchase Sindar Shields (&T)",
+   "uk_ai": "Синдарські щити (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeSindarNoblesShield",
+   "en": "When equipped, reduces the amount of pike and archer damage taken by +25%",
+   "uk_ai": "Після оснащення зменшує пошкодження від пік і стріл на 25%"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodTreasury",
+   "en": "Build Thranduil's Treasury (&M)",
+   "uk_ai": "Скарбниця Трандуїла (&M)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodTreasury",
+   "en": "Researches Woodland Realm unit upgrades",
+   "uk_ai": "Досліджує покращення загонів Лісового королівства"
+  },
+  {
+   "var": "OBJECT:MirkwoodTreasury",
+   "en": "Thranduil's Treasury",
+   "uk_ai": "Скарбниця Трандуїла"
+  },
+  {
+   "var": "OBJECT:MirkwoodTreasuryDescription",
+   "en": "Researches Woodland Realm unit upgrades",
+   "uk_ai": "Досліджує покращення загонів Лісового королівства"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyMirkwoodBasicTraining",
+   "en": "Research Greenwood Banners (&W)",
+   "uk_ai": "Стяги Зеленолісся (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseUpgradeMirkwoodBasicTraining",
+   "en": "Increases this battalion to Level 2 \\n Can only be equipped at Level 1",
+   "uk_ai": "Підвищує рівень загону до 2\\nМожна придбати лише на 1 рівні"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyMirkwoodForgedBlades",
+   "en": "Research Silvan Steel (&E)",
+   "uk_ai": "Сильванська сталь (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyMirkwoodForgedBlades",
+   "en": "Allows battalions to purchase the Silvan Steel upgrade \\n When equipped, increases the damage done by melee weapons\\n Will upgrade all patrols instantly once upgrade is purchased",
+   "uk_ai": "Дає змогу кожному загону придбати покращення «Сильванська сталь»\\nПісля оснащення збільшує пошкодження в ближньому бою\\nПісля дослідження миттєво покращує зброю всіх патрулів навколо будівель"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseTechnologyMirkwoodSilverthornArrows",
+   "en": "Research Silvan Fletching (&R)",
+   "uk_ai": "Сильванське оперення (&R)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPurchaseTechnologyMirkwoodSilverthornArrows",
+   "en": "Allows battalions to purchase the Silvan Fletching upgrade \\n When equipped, significantly increases the damage done by arrows",
+   "uk_ai": "Дає змогу кожному загону придбати покращення «Сильванське оперення»\\nПісля оснащення значно збільшує пошкодження стріл"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodTreasuryLevel2",
+   "en": "Upgrade Thranduil's Treasury to Level 2 (&A)",
+   "uk_ai": "Покращити Скарбницю Трандуїла до 2-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodTreasuryLevel2",
+   "en": "Allows research of Silvan Steel Upgrade",
+   "uk_ai": "Дозволяє досліджувати покращення «Сильванська сталь»"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodTreasuryLevel3",
+   "en": "Upgrade Thranduil's Treasury to Level 3 (&A)",
+   "uk_ai": "Покращити Скарбницю Трандуїла до 3-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodTreasuryLevel3",
+   "en": "Allows research of Silvan Fletching Upgrade",
+   "uk_ai": "Дозволяє досліджувати покращення «Сильванське оперення»"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSiegeGrounds",
+   "en": "Build Siege Grounds (&N)",
+   "uk_ai": "Облоговий майданчик (&N)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMirkwoodSiegeGrounds",
+   "en": "Constructs siege engines\\n At rank 2, repairs nearby siege engines",
+   "uk_ai": "Будує облогові машини\\nНа 2 рівні лагодить облогові машини поблизу"
+  },
+  {
+   "var": "OBJECT:MirkwoodSiegeGrounds",
+   "en": "Siege Grounds",
+   "uk_ai": "Облоговий майданчик"
+  },
+  {
+   "var": "OBJECT:MirkwoodSiegeGroundsDescription",
+   "en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed",
+   "uk_ai": "Рівень 2: +10% до швидкості тренування\\nРівень 3: +25% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSiegeGroundsLevel2Upgrade",
+   "en": "Upgrade Siege Grounds to Level 2 (&A)",
+   "uk_ai": "Покращити Облоговий майданчик до 2-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodSiegeGroundsLevel2Upgrade",
+   "en": "Allows training of Haehadron \\n Heals nearby damaged siege machines \\n +10% faster build speed",
+   "uk_ai": "Дозволяє тренувати Гаехадрон\\nЛагодить пошкоджені облогові машини поблизу\\n+10% до швидкості тренування"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodSiegeGroundsLevel3Upgrade",
+   "en": "Upgrade Siege Grounds to Level 3 (&A)",
+   "uk_ai": "Покращити Облоговий майданчик до 3-го рівня (&A)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodSiegeGroundsLevel3Upgrade",
+   "en": "+25% faster build speed \\n Increased healing to nearby damaged siege machines",
+   "uk_ai": "+25% до швидкості тренування\\nШвидше лагодить пошкоджені облогові машини поблизу"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBatteringRam",
+   "en": "Beorning Battering Ram (&W)",
+   "uk_ai": "Таран беорнінґів (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodBatteringRam",
+   "en": "Breaks down castle gates and enemy structures \\n \\n Strong as bears, the Beornings of the Anduin Vale are quite capable of uprooting a tree to batter down an enemy's front door.",
+   "uk_ai": "Руйнує брами замків і ворожі споруди\\n\\nДужі, мов ведмеді, беорнінґи з долини Андуїну цілком здатні вирвати з корінням дерево, щоб вибити ним ворожі двері."
+  },
+  {
+   "var": "OBJECT:MirkwoodBatteringRam",
+   "en": "Beorning Battering Ram",
+   "uk_ai": "Таран беорнінґів"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBallista",
+   "en": "Haehadron (&E)",
+   "uk_ai": "Гаехадрон (&E)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBuildMirkwoodBallista",
+   "en": "Distant Thrower\\nRequires Level 2 Siege Grounds \\n Strong vs. Structures\\n \\n The Haehadron is an elegant machine designed for an inelegant task.",
+   "uk_ai": "Далекий метальник\\nНеобхідно: Облоговий майданчик 2 рівня\\nЕфективні проти споруд\\n\\nГаехадрон — витончена машина для невитонченої справи."
+  },
+  {
+   "var": "OBJECT:MirkwoodBallista",
+   "en": "Haehadron",
+   "uk_ai": "Гаехадрон"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodCellarDoor",
+   "en": "Build Cellar Door (&F)",
+   "uk_ai": "Двері підземелля (&F)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipMirkwoodCellarDoor",
+   "en": "An entryway into Thranduil's Halls \\n Generates a small amount of resources based on available terrain \\n Grants access to the tunnel system \\n Limited to 4",
+   "uk_ai": "Вхід до палат Трандуїла\\nПеріодично виробляє трохи ресурсів\\nДає доступ до мережі тунелів\\nМаксимум 4 одночасно"
+  },
+  {
+   "var": "OBJECT:MirkwoodCellarDoor",
+   "en": "Cellar Door",
+   "uk_ai": "Двері підземелля"
+  },
+  {
+   "var": "OBJECT:MirkwoodCellarDoorDescription",
+   "en": "Generates a small amount of resources based on available terrain\\n Grants access to the tunnel system",
+   "uk_ai": "Періодично виробляє трохи ресурсів\\nДає доступ до мережі тунелів"
+  },
+  {
+   "var": "CONTROLBAR:PurchasePrisonGuards",
+   "en": "Purchase Prison Guards (&W)",
+   "uk_ai": "Тюремна варта (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCellarDoorPurchasePrisonGuards",
+   "en": "Allows the Cellar Door to summon one battalion of Prison Guards",
+   "uk_ai": "Дає Дверям підземелля змогу прикликати один загін тюремної варти"
+  },
+  {
+   "var": "CONTROLBAR:PrisonGuards",
+   "en": "Prison Guards (&W)",
+   "uk_ai": "Тюремна варта (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCellarDoorPrisonGuards",
+   "en": "Summons one battalion of Prison Guards to defend the Cellar Door \\n Left click to activate",
+   "uk_ai": "Прикликає один загін тюремної варти, щоб боронити Двері підземелля\\nКлікніть, щоб активувати"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodBattleTower",
+   "en": "Build Woodland Lookout (&Y)",
+   "uk_ai": "Лісова дозорна вежа (&Y)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructArnorSentryTower",
+   "en": "Defensive tower, will fire at enemy units \\n Can be garrisoned with archers for increased damage output",
+   "uk_ai": "Оборонна вежа, що стріляє по ворожих загонах\\nМожна додатково розмістити лучників, щоб збільшити пошкодження"
+  },
+  {
+   "var": "OBJECT:MirkwoodBattleTower",
+   "en": "Woodland Lookout",
+   "uk_ai": "Лісова дозорна вежа"
+  },
+  {
+   "var": "CONTROLBAR:PurchaseUpgradeMirkwoodSilverthornArrowsForBattleTower",
+   "en": "Silvan Fletching (&W)",
+   "uk_ai": "Сильванське оперення (&W)"
+  },
+  {
+   "var": "CONTROLBAR:TooltipPurchaseUpgradeMirkwoodSilverthornArrowsBattleTower",
+   "en": "Upgrade this Woodland Lookout's Archer with Silvan Fletching \\n Increases damage done by arrows",
+   "uk_ai": "Дає лучникові цієї дозорної вежі стріли із сильванським оперенням\\nЗбільшує пошкодження стріл"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodWell",
+   "en": "Build Well of Wine (&G)",
+   "uk_ai": "Винна криниця (&G)"
+  },
+  {
+   "var": "OBJECT:MirkwoodWellDescription",
+   "en": "Heals nearby allies and replenishes fallen units\\n Detects stealth",
+   "uk_ai": "Зцілює союзників поблизу й поновлює полеглих у загонах\\nВиявляє невидимі загони"
+  },
+  {
+   "var": "OBJECT:MirkwoodWell",
+   "en": "Well of Wine",
+   "uk_ai": "Винна криниця"
+  },
+  {
+   "var": "CONTROLBAR:Feast",
+   "en": "Feast! (&W)",
+   "uk_ai": "Бенкет! (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFeast",
+   "en": "Instantly heals units for a moderate amount, but decreases their movement speed by 66% for 30 seconds\\n Left click icon then left click on target area",
+   "uk_ai": "Миттєво помірно зцілює загони, але на 30 сек. знижує їхню швидкість руху на 66%\\nКлікніть на іконку, потім оберіть ділянку"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMirkwoodStatue",
+   "en": "Build Statue of Oropher (&U)",
+   "uk_ai": "Статуя Орофера (&U)"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodHeroicStatueBuild",
+   "en": "Provides a leadership bonus to nearby units",
+   "uk_ai": "Дає бонус лідерства загонам поблизу"
+  },
+  {
+   "var": "OBJECT:MirkwoodStatue",
+   "en": "Statue of Oropher",
+   "uk_ai": "Статуя Орофера"
+  },
+  {
+   "var": "OBJECT:MirkwoodHeroicStatueDescription",
+   "en": "Modifier Type: Leadership \\n Allies near the Statue gain +25% damage, +25% armour, earn experience 33% faster, and become immune to fear and terror",
+   "uk_ai": "Тип ефекту: Лідерство\\nСоюзники біля статуї отримують бонус +25% до пошкоджень та броні, на 33% швидше набирають досвід і отримують імунітет до страху та жаху"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGalionRecruit",
+   "en": "Recruit the Master of Wines, Galion \\n \\n 'Say what you like about our ill-tempered King - he has excellent taste in wine...'",
+   "uk_ai": "Завербувати винаря Ґаліона\\n\\n«Кажіть що хочете про нашого сердитого короля, але вина він знає добрі...»"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGalionRevive",
+   "en": "Revive the fallen hero, Galion",
+   "uk_ai": "Відродити полеглого в бою Ґаліона"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodTaurielRecruit",
+   "en": "Recruit the Captain of the Guard \\n \\n 'When did we allow evil to become stronger than us?'",
+   "uk_ai": "Завербувати капітана варти\\n\\n«Коли ми дозволили злу стати сильнішим за нас?»"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodTaurielRevive",
+   "en": "Revive the fallen hero, Tauriel",
+   "uk_ai": "Відродити полеглу в бою Тауріель"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodFerenRecruit",
+   "en": "Recruit the Royal Guard, Feren \\n \\n Loyal and severe in character, Feren spent the majority of his long years in solemn duty to the Elvenking, keeping safe the borders of the Greenwood.",
+   "uk_ai": "Завербувати королівського вартового Ферена\\n\\nВірний і суворий, Ферен більшість своїх довгих років сумлінно служив Королю ельфів, бережучи кордони Зеленолісся."
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodFerenRevive",
+   "en": "Revive the fallen hero, Feren",
+   "uk_ai": "Відродити полеглого в бою Ферена"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodRadagastRecruit",
+   "en": "Recruit the Brown Wizard\\n\\n'Radagast is, of course, a worthy Wizard, a master of shapes and changes of hue; and he has much lore of herbs and beasts, and birds are especially his friends.'",
+   "uk_ai": "Завербувати Бурого чарівника\\n\\n«Радаґаст, звісно, гідний чарівник, майстер перевтілень і зміни барв; він багато знає про трави й звірів, а птахи — його найкращі друзі»."
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodRadagastRevive",
+   "en": "Revive the fallen hero, Radagast",
+   "uk_ai": "Відродити полеглого в бою Радаґаста"
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGrimbeornRecruit",
+   "en": "Requires a Beorning Lodge to be built\\nRecruit the son of Beorn\\n\\nGrimbeorn the Old, son of Beorn, was now the lord of many sturdy men, and to their land between the Mountains and Mirkwood neither orc nor wolf dared to go.",
+   "uk_ai": "Необхідно: збудована Оселя беорнінґів\\nЗавербувати сина Беорна\\n\\nҐрімбеорн Старий, син Беорна, став володарем багатьох дужих людей, і до їхнього краю між Горами й Лихоліссям не смів потикатися ні орк, ні вовк."
+  },
+  {
+   "var": "CONTROLBAR:MirkwoodGrimbeornRevive",
+   "en": "Revive the fallen hero, Grimbeorn",
+   "uk_ai": "Відродити полеглого в бою Ґрімбеорна"
+  },
+  {
+   "var": "CONTROLBAR:ElvenThranduilRecruit",
+   "en": "Recruit the Elvenking \\n \\n 'Such is the nature of evil. Out there in the vast ignorance of the world it festers and spreads. A shadow that grows in the dark. A sleepless malice as black as the oncoming wall of night. So it ever was. So will it always be. In time all foul things come forth'",
+   "uk_ai": "Завербувати Короля ельфів\\n\\n«Така природа зла. Там, у безмежному невіданні світу, воно гниє й шириться. Тінь, що росте в темряві. Невсипуща злоба, чорна, мов стіна ночі, що насувається. Так було завжди. Так буде повіки. З часом усе мерзенне виповзає назовні»"
+  },
+  {
+   "var": "CONTROLBAR:ElvenThranduilRevive",
+   "en": "Revive the fallen Hero, King Thranduil",
+   "uk_ai": "Відродити полеглого в бою короля Трандуїла"
+  },
+  {
+   "var": "CONTROLBAR:ConstructElvenPorter",
+   "en": "Будівельник (&W)",
+   "uk_ai": "Будівельник (&W)"
+  },
+  {
+   "var": "CONTROLBAR:Tooltipconstructelvenporter",
+   "en": "Будує споруди",
+   "uk_ai": "Будує споруди"
+  },
+  {
+   "var": "CONTROLBAR:TooltipconstructelvenporterWotR",
+   "en": "Будує споруди\nМаксимум 1 одночасно",
+   "uk_ai": "Будує споруди\nМаксимум 1 одночасно"
+  }
+ ]
+}

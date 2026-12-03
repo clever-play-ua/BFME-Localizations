@@ -1,0 +1,5220 @@
+{
+ "exported": "2026-11-26T20:26:43.904Z",
+ "edits": [
+  {
+   "var": "CampaignName:BattleUnderTrees",
+   "mission": "009_Battle under the Trees",
+   "en": "Battle under the Trees",
+   "uk": "Битва під деревами",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hint_Waystone01",
+   "mission": "009_Battle under the Trees",
+   "en": "Use Waystones to teleport units between crossings, or bring reinforcements from the camp.",
+   "uk": "Шляхові камені дозволяють переміщати загони між переправами або відправляти підкріплення з табору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint02_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy burns the Forest! Use the Woodmen to extinguish the flames!",
+   "uk": "Ворог палить Ліс! Гасіть полум'я за допомогою лісовиків!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint03_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Cross the River and destroy the Enemy!",
+   "uk": "Перейдіть ріку й знищте Ворога!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Secure new allies before the Enemy reaches the Forest River",
+   "uk": "Здобудьте собі союзників до того, як ворог дістанеться Лісової Ріки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Organise the defence of the Forest River",
+   "uk": "Організуйте оборону Лісової Ріки",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Destroy the Enemy",
+   "uk": "Знищте Ворога",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Clear out Saenathra's Spawning Glade",
+   "uk": "Зачистіть місце, де Саенатра виводить потомство.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective05_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Uproot the Enemy's camp and banish his Lieutenant",
+   "uk": "Знищте табір Ворога й проженіть його намісника",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective06_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Defeat the Gwanthaur",
+   "uk": "Здолайте Ґвантаура",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective01_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Find at least 10 groups of allies",
+   "uk": "Знайдіть щонайменше 10 загонів союзників",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective03_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Slay Krimpul using Grimbeorn",
+   "uk": "Вбийте Кримпула за допомогою Ґрімбеорна",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective04_ButTHint",
+   "mission": "009_Battle under the Trees",
+   "en": "Toxic fumes linger in this glade. Destroy the mushrooms to lift the poision.",
+   "uk": "На цій галявині отруйні випари. Знищте гриби, щоб позбутися отрути.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective03_ButTComplete",
+   "mission": "009_Battle under the Trees",
+   "en": "Slay Krimpul using Grimbeorn\n\nGrimbeorn will permanently deal 15% more damage",
+   "uk": "Вбийте Кримпула за допомогою Ґрімбеорна\\n\\nҐрімбеорн завжди завдаватиме на 15% більше шкоди",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective04_ButTComplete02",
+   "mission": "009_Battle under the Trees",
+   "en": "All mushrooms are destroyed. Their poision is lifted, and the path is safe.",
+   "uk": "Усі гриби знищено. Отруту розвіяно, шлях безпечний.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective04_ButTComplete01",
+   "mission": "009_Battle under the Trees",
+   "en": "All mushrooms are destroyed. Their toxins are lifted, and there will be fewer spiders to oppose us now.",
+   "uk": "Усі гриби знищено. Отрута розвіялася, і павуків, що нам протистоять, тепер поменшає.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel038",
+   "mission": "009_Battle under the Trees",
+   "en": "We must stand fast!",
+   "uk": "Мусимо вистояти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel034",
+   "mission": "009_Battle under the Trees",
+   "en": "Feren! Be careful!",
+   "uk": "Ферене! Обережно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel035",
+   "mission": "009_Battle under the Trees",
+   "en": "Watch out, my King!",
+   "uk": "Стережіться, мій королю!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren010",
+   "mission": "009_Battle under the Trees",
+   "en": "Do not yield your positions!",
+   "uk": "Тримати позиції!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren006",
+   "mission": "009_Battle under the Trees",
+   "en": "Tauriel needs our aid!",
+   "uk": "Тауріель потрібна наша допомога!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren007",
+   "mission": "009_Battle under the Trees",
+   "en": "Defend the Elvenking!",
+   "uk": "Захищайте Ельфійського короля!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn005",
+   "mission": "009_Battle under the Trees",
+   "en": "Beornings, with me!",
+   "uk": "Беорнінґи, за мною!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel019",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy has entered here!",
+   "uk": "Ворог проник сюди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel029",
+   "mission": "009_Battle under the Trees",
+   "en": "We have gathered many, but our kin are still out there. We must find them!",
+   "uk": "Ми зібрали багатьох, але наші побратими ще десь там. Ми мусимо їх знайти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel027",
+   "mission": "009_Battle under the Trees",
+   "en": "We are running out of time. We must find our allies soon!",
+   "uk": "Часу обмаль. Нам треба швидше відкшукати союзників!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren004",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy draws near and our defences are not ready! We must reinforce the crossings!",
+   "uk": "Ворог вже близько, а наша оборона не готова! Треба посилити переправи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel033",
+   "mission": "009_Battle under the Trees",
+   "en": "Archers take up ambush positions! We can strike at the orcs before they reach open grounds.",
+   "uk": "Лучники, готуйте засідки! Ми вдаримо по орках, перш ніж вони вийдуть на відкрите місце.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel043",
+   "mission": "009_Battle under the Trees",
+   "en": "Take heart! We will not fall here!",
+   "uk": "Тримайтеся! Ми вистоїмо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil005",
+   "mission": "009_Battle under the Trees",
+   "en": "The fell horde approaches. Elves, stand firm and do not falter!",
+   "uk": "Орда наближається. Ельфи, стійте твердо й не вагайтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren003",
+   "mission": "009_Battle under the Trees",
+   "en": "We will not allow a single orc to cross the river!",
+   "uk": "Ми не дозволимо жодному оркові перейти ріку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel042",
+   "mission": "009_Battle under the Trees",
+   "en": "You shall regret coming here!",
+   "uk": "Ви пошкодуєте, що прийшли сюди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren008",
+   "mission": "009_Battle under the Trees",
+   "en": "They are crossing the River!",
+   "uk": "Вони переходять ріку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren015",
+   "mission": "009_Battle under the Trees",
+   "en": "Look out! More are coming!",
+   "uk": "Обережно! Йдуть іще!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil006",
+   "mission": "009_Battle under the Trees",
+   "en": "Stand together, do not falter! For the Woodland Realm!",
+   "uk": "Тримаймося разом, не вагаймося! За Лісове Королівство!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil012",
+   "mission": "009_Battle under the Trees",
+   "en": "Follow your King!",
+   "uk": "За своїм Королем!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel041",
+   "mission": "009_Battle under the Trees",
+   "en": "Aim for the archers!",
+   "uk": "Цільтеся в лучників!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren012",
+   "mission": "009_Battle under the Trees",
+   "en": "Strike them down, one by one!",
+   "uk": "Знищуйте одного за одним!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren013",
+   "mission": "009_Battle under the Trees",
+   "en": "They cannot be allowed to enter here!",
+   "uk": "Не можна дозволити їм увійти сюди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren009",
+   "mission": "009_Battle under the Trees",
+   "en": "Throw them back across the water!",
+   "uk": "Відкиньте їх назад, туди за воду!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel039",
+   "mission": "009_Battle under the Trees",
+   "en": "Hold your positions!",
+   "uk": "Тримати позиції!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil011",
+   "mission": "009_Battle under the Trees",
+   "en": "They have doomed themselves!",
+   "uk": "Вони самі себе прирекли!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil024",
+   "mission": "009_Battle under the Trees",
+   "en": "Stand fast! Do not give in to fear!",
+   "uk": "Стійте твердо! Не піддавайтеся страху!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel040",
+   "mission": "009_Battle under the Trees",
+   "en": "Put an end to these foul creatures!",
+   "uk": "Покладіть край цим мерзенним створінням!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren011",
+   "mission": "009_Battle under the Trees",
+   "en": "They threaten to overrun us!",
+   "uk": "Вони от-от нас знищать!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil007",
+   "mission": "009_Battle under the Trees",
+   "en": "We deal with them here!",
+   "uk": "Ми розберемося з ними тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren020",
+   "mission": "009_Battle under the Trees",
+   "en": "Stand fast elves! Do not waver!",
+   "uk": "Тримайте стрій, ельфи! Не вагайтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren018",
+   "mission": "009_Battle under the Trees",
+   "en": "For the Woodland Realm!",
+   "uk": "За Лісове Королівство!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel036",
+   "mission": "009_Battle under the Trees",
+   "en": "They are swarming!",
+   "uk": "Їх просто тьма!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel037",
+   "mission": "009_Battle under the Trees",
+   "en": "Do not let them surround us!",
+   "uk": "Не дайте їм нас оточити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel013",
+   "mission": "009_Battle under the Trees",
+   "en": "Stand and fight!",
+   "uk": "Стійте й бийтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra001",
+   "mission": "009_Battle under the Trees",
+   "en": "Squirm all you like... you cannot stop this infestation!",
+   "uk": "Опирайтеься скільки завгодно... цю навалу вам не спинити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra006",
+   "mission": "009_Battle under the Trees",
+   "en": "The nerve! Slay them, sisters!",
+   "uk": "Яке зухвальство! Вбийте їх, сестри!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra007",
+   "mission": "009_Battle under the Trees",
+   "en": "No... no... we were promised... so much more...",
+   "uk": "Ні... ні... нам обіцяли... набагато більше...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra002",
+   "mission": "009_Battle under the Trees",
+   "en": "Come to my lair, little creatures... my sisters and I await you!",
+   "uk": "Ходіть до мого лігва, малі створіння... ми з сестрами на вас чекаємо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast005",
+   "mission": "009_Battle under the Trees",
+   "en": "Be careful! These mists are a malevolent poison...",
+   "uk": "Обережно! Цей туман — підступна отрута...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel017",
+   "mission": "009_Battle under the Trees",
+   "en": "They skitter all around...",
+   "uk": "Вони повсюди…",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn008",
+   "mission": "009_Battle under the Trees",
+   "en": "They must be destroyed!",
+   "uk": "Їх треба знищити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra003",
+   "mission": "009_Battle under the Trees",
+   "en": "Foolish elflings, to disturb the home of Shelob's spawn...",
+   "uk": "Дурні ельфійські створіння, як смієте ви турбувати дім нащадків Шелоб...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra005",
+   "mission": "009_Battle under the Trees",
+   "en": "We have had enough of your meddling. Come, my sisters! We feast on elfling tonight!",
+   "uk": "Досить уже вашого втручання. Ходімо, сестри! Сьогодні ласуємо ельфенятиною!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil017",
+   "mission": "009_Battle under the Trees",
+   "en": "That wretched spider is dead.",
+   "uk": "Той мерзенний павук здох.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast012",
+   "mission": "009_Battle under the Trees",
+   "en": "We've made safe a path. Summon your forces, King Thranduil, and let us end this.",
+   "uk": "Ми розчистили шлях. Скликай свої війська, королю Трандуїле, і покладімо цьому край.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil022",
+   "mission": "009_Battle under the Trees",
+   "en": "Come, let us march upon their camp and root out this evil once and for all.",
+   "uk": "Рушайте до їхнього табору, викорінимо це зло раз і назавжди.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast007",
+   "mission": "009_Battle under the Trees",
+   "en": "Our Enemy is well defended. We will need our full strength to break through.",
+   "uk": "Ворог добре захищений. Щоб прорватися, знадобляться всі наші сили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil013",
+   "mission": "009_Battle under the Trees",
+   "en": "To battle, Elves of the Woodland Realm!",
+   "uk": "До бою, ельфи Лісового Королівства!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren016",
+   "mission": "009_Battle under the Trees",
+   "en": "Forward elves!",
+   "uk": "Вперед, ельфи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil009",
+   "mission": "009_Battle under the Trees",
+   "en": "Destroy their fortifications!",
+   "uk": "Знищте їхні укріплення!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil010",
+   "mission": "009_Battle under the Trees",
+   "en": "Burn their wretched hovels!",
+   "uk": "Спаліть їхні жалюгідні халупи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel044",
+   "mission": "009_Battle under the Trees",
+   "en": "Return to the Shadow, foul creatures!",
+   "uk": "Повертайтеся у пітьму, мерзенні створіння!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren017",
+   "mission": "009_Battle under the Trees",
+   "en": "Charge their positions!",
+   "uk": "Штурмуйте їхні позиції!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast006",
+   "mission": "009_Battle under the Trees",
+   "en": "They have been twisted to the Dark Lord's will!",
+   "uk": "Їх підкорено волі Темного Володаря!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren021",
+   "mission": "009_Battle under the Trees",
+   "en": "They are a twisted mockery! Cut them down!",
+   "uk": "Вони — спотворені створіння!  Знищіть їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast008",
+   "mission": "009_Battle under the Trees",
+   "en": "A foul mockery of life!",
+   "uk": "Гидка насмішка над життям!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn004",
+   "mission": "009_Battle under the Trees",
+   "en": "Destroy those towers!",
+   "uk": "Знищте ті вежі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn007",
+   "mission": "009_Battle under the Trees",
+   "en": "They can't hold us back!",
+   "uk": "Їм нас не стримати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel046",
+   "mission": "009_Battle under the Trees",
+   "en": "It is a nightmare!",
+   "uk": "Це справжній жах!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil027",
+   "mission": "009_Battle under the Trees",
+   "en": "We will not cower to this evil! Here we make our final stand!",
+   "uk": "Ми не схилимося перед цим злом! Тут ми дамо останній бій!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn009",
+   "mission": "009_Battle under the Trees",
+   "en": "The beast's strength is waning!",
+   "uk": "Сила звіра слабне!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil032",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: The horror of Mordor has left a shadow in my heart. Its memory dims the light of the sun. \n I have ever known that it would return.",
+   "uk": "Трандуїл: Жах Мордору залишив тінь у моєму серці. Пам'ять про нього затьмарює сонячне світло. \\n Я завжди знав, що він повернеться.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil033",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: For such is the nature of evil. In time, all foul things crawl forth... But I will not idly await its coming.",
+   "uk": "Трандуїл: Бо така природа зла. З часом усе мерзенне виповзає назовні... Але я не чекатиму на це склавши руки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil034",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: While the shadow gathers upon the marches of my Kingdom, we have come to meet it. \n We will beat back the forces of Mordor, and avert the fiery ruin they seek to inflict upon us!",
+   "uk": "Трандуїл: Тінь збирається на підступах до мого Королівства, і ми вийшли їй назустріч. \\n Ми відкинемо війська Мордору й відвернемо ту вогняну руїну, яку вони хочуть на нас накликати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil029",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: Our sentinels report the Enemy is preparing their assault.",
+   "uk": "Трандуїл: Наші вартові доповідають, що ворог готує наступ.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil030",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: War rages to the South...",
+   "uk": "Трандуїл: На півдні вирує війна...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil031",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: ...and many of our wilder kin have taken refuge north of the River.",
+   "uk": "Трандуїл: ...і багато наших побратимів знайшли притулок на північ від Ріки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil002",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: They are not alone. Bands of Woodmen have been sighted travelling in these woods, \n likely seeking our aid in the defence of their homes.",
+   "uk": "Трандуїл: Вони не самі. У цих лісах бачили загони лісовиків, \\n що, певно, шукають нашої допомоги в обороні своїх домівок.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil003",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: We must gather them to bolster our defences.",
+   "uk": "Трандуїл: Ми мусимо зібрати їх, щоб зміцнити оборону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel001",
+   "mission": "009_Battle under the Trees",
+   "en": "Tauriel: I will go at once, my King.",
+   "uk": "Тауріель: Я вирушаю негайно, мій королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel002",
+   "mission": "009_Battle under the Trees",
+   "en": "Our allies are scattered in the forest. If we do not find them quickly they will be forever lost. We cannot tarry!",
+   "uk": "Наші союзники розкидані по лісі. Якщо не знайдемо їх швидко, вони загинуть назавжди. Не можна взолікати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mountedscout000",
+   "mission": "009_Battle under the Trees",
+   "en": "Scout: My King! The Enemy is near! The forest burns!",
+   "uk": "Розвідник: Мій Королю! Ворог близько! Ліс палає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren024",
+   "mission": "009_Battle under the Trees",
+   "en": "Feren: We shall make Mordor pay for this incursion!",
+   "uk": "Ферен: Ми змусимо Мордор заплатити за це вторгнення!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil004",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: Take up positions! We will not yield an inch of our Realm!",
+   "uk": "Трандуїл: Займайте позиції! Ми не віддамо ані клаптика нашого Королівства!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil019",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: The broodmother has fled. But I fear this is not the last we will see of her.",
+   "uk": "Трандуїл: Мати виводку втекла. Але боюся, ми ще її побачимо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast002",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: They will not stop coming unless we root them out at their source.",
+   "uk": "Радаґаст: Вони не перестануть сунути, доки ми не викорінимо їх у лігві.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast003",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: Saenathra makes her lair not far from here. Those fell warrens \n are narrow, and filled with her spawn. Her vile toxins drift all around.",
+   "uk": "Радаґаст: Саенатра має лігво неподалік. Ті лихі нори \\n вузькі й кишать її виводком. А її мерзенні отрути ширяться довкола.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil020",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: I will not risk what forces we have. We shall clear it out ere we march them through.",
+   "uk": "Трандуїл:  Я не наражатиму на небезпеку тих, хто в нас залишився. Спершу очистимо ці землі, а тоді рушимо далі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast004",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: The Orcs come from further south, where the Lieutenant of Dol Guldur has set up his war camp.",
+   "uk": "Радаґаст: Орки йдуть із далекого півдня, де намісник Дол-Ґулдуру розбив свій бойовий табір.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil016",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: Then let us strike while we have the advantage. We cannot allow the Enemy time to reorder his forces.",
+   "uk": "Трандуїл: Тоді вдармо, поки маємо перевагу. Не можна дати ворогу час перегрупувати військо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_khamul002",
+   "mission": "009_Battle under the Trees",
+   "en": "Khamul: Your victory may seem near, but you have forgotten \n about the one who lurks in the dark places... among the blackness of the oldest boughs...",
+   "uk": "Хамул: Ваша перемога може здаватися близькою, але ви забули \\n про того, хто  причаївся в темних місцях... серед чорноти найдавніших гілок...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil025",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: It cannot be...",
+   "uk": "Трандуїл: Не може бути...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel045",
+   "mission": "009_Battle under the Trees",
+   "en": "Tauriel: What is this creature!?",
+   "uk": "Тауріель: Що це за створіння!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel047",
+   "mission": "009_Battle under the Trees",
+   "en": "Tauriel: Twisted roots... a visage of death!",
+   "uk": "Тауріель: Покручене коріння...обличчя смерті!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren019",
+   "mission": "009_Battle under the Trees",
+   "en": "Feren: It is the Gwanthaur!",
+   "uk": "Ферен: Це Ґвантаур!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil026",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: We cannot fall back. Elves ready yourselves, we kill it here!",
+   "uk": "Трандуїл: Відступати нам нікуди. Ельфи, готуйтеся, ми вб'ємо його тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren022",
+   "mission": "009_Battle under the Trees",
+   "en": "Feren: It cannot be killed!",
+   "uk": "Ферен: Його неможливо вбити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast009",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: Look! We are not alone!",
+   "uk": "Радаґаст: Дивіться! Ми не самі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast010",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: This is not the last of them. So long as the old fortress on the Hill of Sorcery remains, \n Greenwood the Great will not be cleansed, and you will not be free of the Dark Lord's memory.",
+   "uk": "Радаґаст: Це ще не останні з них. Доки стоїть стара фортеця на Пагорбі Чаклунства, \\n Велике Зеленолісся не очиститься, і ви не звільнитеся від пам'яті про Темного Володаря.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil028",
+   "mission": "009_Battle under the Trees",
+   "en": "Thranduil: I do not possess the power to bring that place to ruin. Its evil is too great...",
+   "uk": "Трандуїл: Я не маю сили зруйнувати те місце. Його зло завелике...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast011",
+   "mission": "009_Battle under the Trees",
+   "en": "Radagast: There is one who does. In time, she will make her way from the Golden Wood to here. \n Stay vigilant, King Thranduil! This war is not over...",
+   "uk": "Радаґаст: Є та, хто має. З часом вона прийде сюди із Золотого Лісу. \\n Будь пильний, королю Трандуїле! Ця війна ще не скінчена...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel014",
+   "mission": "009_Battle under the Trees",
+   "en": "Begone fell creatures!",
+   "uk": "Геть, лихі створіння!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel012",
+   "mission": "009_Battle under the Trees",
+   "en": "They are surrounded!",
+   "uk": "Їх оточено!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel006",
+   "mission": "009_Battle under the Trees",
+   "en": "You are far from home, Woodmen. The Elvenking will protect you.",
+   "uk": "Ви далеко від дому, лісовики. Ельфійський король вас захистить.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel003",
+   "mission": "009_Battle under the Trees",
+   "en": "My friends, the Enemy has come. We are in need of your aid!",
+   "uk": "Друзі, Ворог прийшов. Нам потрібна ваша допомога!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel005",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy burns all in his path. Join us, Ithilrim!",
+   "uk": "Ворог палить усе на своєму шляху. Приєднуйтеся до нас, ітільрим!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel008",
+   "mission": "009_Battle under the Trees",
+   "en": "We will help you!",
+   "uk": "Ми вам допоможемо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel025",
+   "mission": "009_Battle under the Trees",
+   "en": "With each casualty, our chances of victory grow slimmer.",
+   "uk": "З кожною втратою наші шанси на перемогу тануть.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel028",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy draws near. We cannot tarry here!",
+   "uk": "Ворог близько. Тут не можна зволікати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel015",
+   "mission": "009_Battle under the Trees",
+   "en": "It isn't safe here! Come with us!",
+   "uk": "Тут небезпечно! Ходіть з нами!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel010",
+   "mission": "009_Battle under the Trees",
+   "en": "There, the Enemy seeks to overwhelm them!",
+   "uk": "Он там, Ворог хоче їх знищити!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel007",
+   "mission": "009_Battle under the Trees",
+   "en": "Elves and Men must stand together in the face of this threat!",
+   "uk": "Перед цією загрозою ельфи й люди мусять стояти разом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel011",
+   "mission": "009_Battle under the Trees",
+   "en": "We must reach them, hurry!",
+   "uk": "Ми мусимо до них дістатися, швидше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel009",
+   "mission": "009_Battle under the Trees",
+   "en": "Look there! Our kin needs our aid!",
+   "uk": "Дивіться! Нашим побратимам потрібна допомога!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel004",
+   "mission": "009_Battle under the Trees",
+   "en": "Our lands are under assault. Will you aid us?",
+   "uk": "На наші землі напали. Ви допоможете нам?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel031",
+   "mission": "009_Battle under the Trees",
+   "en": "There is no time left. We must return to King Thranduil!",
+   "uk": "Часу більше немає. Ми мусимо повернутися до короля Трандуїла!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel030",
+   "mission": "009_Battle under the Trees",
+   "en": "Excellent! Our full strength is gathered!",
+   "uk": "Чудово! Усі наші сили зібрано!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel032",
+   "mission": "009_Battle under the Trees",
+   "en": "Come. We must return to King Thranduil!",
+   "uk": "Ходімо. Ми мусимо повернутися до короля Трандуїла!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint01_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "We can use the Waystones to reposition our defences quickly.",
+   "uk": "За допомогою Шляхових каменів ми можемо швидко підсилити нашу оборону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren001",
+   "mission": "009_Battle under the Trees",
+   "en": "Elves, we must strike out now and establish our defences.",
+   "uk": "Ельфи, треба виступати негайно й зайняти оборону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren023",
+   "mission": "009_Battle under the Trees",
+   "en": "We cannot hold them! We must retreat!",
+   "uk": "Нам їх не втримати! Треба відступати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn001",
+   "mission": "009_Battle under the Trees",
+   "en": "Let none survive!",
+   "uk": "Щоб жоден не вижив!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_radagast001",
+   "mission": "009_Battle under the Trees",
+   "en": "Forth, my friends! Let us be rid of this wickedness!",
+   "uk": "Вперед, друзі! Позбудьмося цієї мерзоти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil014",
+   "mission": "009_Battle under the Trees",
+   "en": "Aiwendil! Your aid is most welcome! Help us throw them back across the river!",
+   "uk": "Айвенділе! Твоя допомога вельми доречна! Допоможи нам відкинути їх назад за ріку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn002",
+   "mission": "009_Battle under the Trees",
+   "en": "I will crush this vile orc myself!",
+   "uk": "Я сам розчавлю цього мерзенного орка!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn003",
+   "mission": "009_Battle under the Trees",
+   "en": "Bring them to me!",
+   "uk": "Давайте їх сюди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel022",
+   "mission": "009_Battle under the Trees",
+   "en": "Our allies... we were too late to save them.",
+   "uk": "Наші союзники... ми не встигли їх урятувати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil008",
+   "mission": "009_Battle under the Trees",
+   "en": "Show them no mercy!",
+   "uk": "Жодної пощади!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren005",
+   "mission": "009_Battle under the Trees",
+   "en": "It is done!",
+   "uk": "Зроблено!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil015",
+   "mission": "009_Battle under the Trees",
+   "en": "Our enemies have fallen. Their assault has failed.",
+   "uk": "Вороги полягли. Їхній наступ провалився.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel016",
+   "mission": "009_Battle under the Trees",
+   "en": "This place reeks of filth...",
+   "uk": "Тут смердить гниллю...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel018",
+   "mission": "009_Battle under the Trees",
+   "en": "We cannot allow them to fester...",
+   "uk": "Не можна дозволити їм множитися…",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_grimbeorn006",
+   "mission": "009_Battle under the Trees",
+   "en": "Stomp them into the earth!",
+   "uk": "Втопчіть їх у землю!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren014",
+   "mission": "009_Battle under the Trees",
+   "en": "Cleanse the valley of this wicked brood!",
+   "uk": "Очистьте долину від цього лихого виводку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saenathra004",
+   "mission": "009_Battle under the Trees",
+   "en": "The eggs! Hah... hardly an inconvenience... we will make more!",
+   "uk": "Яйця! Ха... невелика втрата... ми відкладемо ще!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_khamul001",
+   "mission": "009_Battle under the Trees",
+   "en": "A lesser Elf-lord, a mangy skinchanger, and a middling magician. \n You believe that mastery of this forest is yours? The Eye of Sauron is upon me! \n I am empowered by his Will!",
+   "uk": "Нікчемний ельфійський володар, облізлий перевертень  та посередній чарівник. \\n   Гадаєш, цей ліс підвладний тобі? Око Саурона дивиться на мене! \\n Його Воля дає мені силу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil023",
+   "mission": "009_Battle under the Trees",
+   "en": "Your time has come, servant of darkness!",
+   "uk": "Тобі настав кінець, прислужнику пітьми!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective02_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Prevent the enemy from setting fire to the forest north of the River",
+   "uk": "Не дайте ворогові підпалити ліс на північ від Ріки",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective04_ButT",
+   "mission": "009_Battle under the Trees",
+   "en": "Destroy all toxic mushrooms",
+   "uk": "Знищте всі отруйні гриби",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel020",
+   "mission": "009_Battle under the Trees",
+   "en": "We were too late to save them.",
+   "uk": "Ми не встигли їх урятувати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel021",
+   "mission": "009_Battle under the Trees",
+   "en": "They did not make it out alive.",
+   "uk": "Вони не вибралися живими.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel023",
+   "mission": "009_Battle under the Trees",
+   "en": "They're gone. our efforts were in vain.",
+   "uk": "Їх більше немає. Наші зусилля були марними.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel024",
+   "mission": "009_Battle under the Trees",
+   "en": "We have failed them...",
+   "uk": "Ми їх підвели...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_tauriel026",
+   "mission": "009_Battle under the Trees",
+   "en": "The loss of our kin weakens our defences.",
+   "uk": "Втрата побратимів послаблює нашу оборону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_feren002",
+   "mission": "009_Battle under the Trees",
+   "en": "The Enemy will seek to take control of the river fords. It is here that we must halt their advance.",
+   "uk": "Ворог прагнутиме захопити переправи через річку. Саме тут ми мусимо зупинити його наступ.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elf038",
+   "mission": "009_Battle under the Trees",
+   "en": "Our fallen allies!",
+   "uk": "Наші полеглі союзники!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elf039",
+   "mission": "009_Battle under the Trees",
+   "en": "We could have saved them all... now they have risen against us!",
+   "uk": "Ми могли врятувати їх усіх... а тепер вони повстали проти нас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_thranduil018",
+   "mission": "009_Battle under the Trees",
+   "en": "We must gather our forces and march upon their stronghold!",
+   "uk": "Ми мусимо зібрати війська й рушити на їхню фортецю!",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:EchoOfBeorn",
+   "mission": "009_Battle under the Trees",
+   "en": "Echo of Beorn (&T)",
+   "uk": "Відлуння Беорна (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:TooltipEchoOfBeorn",
+   "mission": "009_Battle under the Trees",
+   "en": "Requires Level 3\nThe Beorning Ursa remembers the might of Beorn\nFor a 30 seconds, each consecutive attack summons a temporary Spirit Bear, up to a maximum of 3, for 10 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 3\\nБеорнінґ Урса згадує могуть Беорна\\nПротягом 30 сек. кожна наступна атака закликає тимчасового ведмедя-духа (не більше 3) на 10 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipUrsaLeaderOfThePack",
+   "mission": "009_Battle under the Trees",
+   "en": "The Beorning Ursa is always surrounded by 2 Vale-bears that can be individually controlled\nModifier Type: Leadership\nNearby Vale-bears gain +15 armour and +25 damage\nPassive ability",
+   "uk": "Беорнінґа Урсу завжди супроводжують 2 ведмеді з Долини, якими можна командувати окремо\\nТип ефекту: Лідерство\\nВедмеді з Долини поблизу отримують бонус +15% броні й +25% пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWrathOfTheUrsa",
+   "mission": "009_Battle under the Trees",
+   "en": "Requires Level 2\nThe Beorning Ursa lets out a blood-curdling roar\nNearby enemy units flee in terror\nLeft click to activate",
+   "uk": "Необхідно: Рівень 2\\nБеорнінґ Урса видає моторошний рев\\nВорожі загони поблизу тікають у жаху\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:UrsaLeaderOfThePack",
+   "mission": "009_Battle under the Trees",
+   "en": "Leader of the Pack",
+   "uk": "Ватажок зграї",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:WrathOfTheUrsa",
+   "mission": "009_Battle under the Trees",
+   "en": "Wrath of the Ursa (&R)",
+   "uk": "Гнів Урси (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:BattleofDale",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Battle of Dale and Erebor",
+   "uk": "Битва за Дейл та Еребор",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:1Test",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Second Wave:",
+   "uk": "Друга хвиля:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund007",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "My lord, the enemy comes again!",
+   "uk": "Мій володарю, ворог знову наступає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bardofficer002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Many guards are still fighting among the flames! We must reach them before it's too late!",
+   "uk": "Багато вартових досі б'ються серед полум'я! Треба дістатися до них, поки не пізно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bardofficer003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "The sudden flames have trapped many people inside their homes. We cannot let them burn!",
+   "uk": "Раптова пожежа замкнула багатьох людей у їхніх домівках. Ми не можемо дати їм згоріти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint01_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We can heal our wounded at the statue of Girion.",
+   "uk": "Поранених можна вилікувати біля статуї Ґіріона.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint02_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Destroying collapsed beams will free trapped townspeople.",
+   "uk": "Знищуйте обвалені балки, щоб визволити городян містян.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint04_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Gather reinforcements from the lands surrounding Erebor before they are overrun.",
+   "uk": "Зберіть підкріплення в землях довкола Еребору, поки їх не знищили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint05_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "The forces of the enemy grow by the minute - do not delay!",
+   "uk": "Ворожі сили зростають щохвилини — не зволікайте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint06_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Cross the northern bridge.",
+   "uk": "Перейдіть північний міст.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint07_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prepare your defences on the slopes of Erebor.",
+   "uk": "Підготуйте оборону на схилах Еребору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ObjectiveHint08_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We can use the Horns of Dale to stun surrounding enemies.",
+   "uk": "Роги Дейла можуть приголомшити ворогів поблизу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Rescue Guard-captain Agmund",
+   "uk": "Врятуйте капітана варти Аґмунда",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Free 10 trapped townspeople from their burning homes",
+   "uk": "Визволіть 10 містян, замкнених у палаючих домівках",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Destroy 6 Flamethrowers",
+   "uk": "Знищте 6 вогнеметів",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Cross the northern bridge and join forces with King Dáin and King Brand outside the gates of Erebor.",
+   "uk": "Перейдіть північний міст і обʼєднайтеся з королем Дайном і королем Брандом біля брами Еребору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective05_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Slay Khren-tak, Scourge of Dorwinion.",
+   "uk": "Вбийте Хрен-така, Бич Дорвініону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective06_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Defend Erebor against the Easterling assault.",
+   "uk": "Захистіть Еребор від наступу істерлінґів.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective07_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Defend the body of King Brand.",
+   "uk": "Захистіть тіло короля Бранда.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective01_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Gather 3 battalions of Bardings before reaching Agmund",
+   "uk": "Зберіть 3 загони бардинґів, перш ніж дістатися Аґмунда",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective02_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Reach Vidú and his Dorwinion legions.",
+   "uk": "Дістаньтеся Віду та його дорвініонських легіонів.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective03_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Assist Dwalin at the mining settlement the southwest of the River.",
+   "uk": "Допоможіть Двалінові в шахтарському поселенні на південний захід від Ріки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: The armies of the East have crossed the river Carnen.",
+   "uk": "Принц Бард II: Війська Сходу перейшли ріку Карнен.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: Like a flame through dry tinder, they have ravaged the lands of our kingdom \n and drove my father's forces back to Dale.",
+   "uk": "Принц Бард II: Мов полум'я сухим хмизом, вони спустошили землі нашого королівства \\n й відкинули військо мого батька назад до Дейла.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: With unwavering fury, they have laid siege to our fair capital, \n seeking to destroy all that we have built since the time of Bard the Dragonslayer, my revered ancestor.",
+   "uk": "Принц Бард II: З невгамовною люттю вони взяли в облогу нашу прекрасну столицю, \\n прагнучи знищити все, що ми збудували від часів Барда Драконоборця, мого шанованого предка.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII004",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: My father leads the remnants of the army towards Erebor, to fortify the stronghold. \n But we still have Men fighting here. We must do what we can to gather them before they're overrun.",
+   "uk": "Принц Бард II: Мій батько веде рештки війська до Еребору, щоб зміцнити твердиню. \\n Але тут іще б'ються наші люди. Ми мусимо зробити все, щоб зібрати їх, поки їх не знищили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_bardofficer001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Barding Officer: Prince! Guard-captain Agmund is holding out at the barracks with \n a contingent of Men, but the Easterlings are heavy upon him!",
+   "uk": "Офіцер бардинґів: Принце! Капітан варти Аґмунд тримається в казармах із \\n загоном людей, але істерлінґи сильно на нього тиснуть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII005",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: We will go at once. Follow me, Men of Dale!",
+   "uk": "Принц Бард II: Вирушаймо негайно. За мною, люди Дейла!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII006",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: Their foul machinations rain fire upon home and hearth!",
+   "uk": "Принц Бард II: Їхні мерзенні машини засипають вогнем наші домівки й оселі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII007",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: We must destroy them, and rescue the townspeople from the flames!",
+   "uk": "Принц Бард II: Ми мусимо знищити їх і врятувати містян із полум'я!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund018",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: We will do all we can! Come men! Defend your homes!",
+   "uk": "Аґмунд: Ми зробимо все, що зможемо! Вперед, люди! Захищайте свої домівки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII028",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: We have done all we can. They may take Dale for a time, but we will reclaim it. \n For now, we need to reach the Mountain!",
+   "uk": "Принц Бард II: Ми зробили все, що могли. Вони можуть на якийсь час захопити Дейл, але ми його відвоюємо. \\n А зараз нам треба дістатися Гори!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund008",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: Over the bridge men, hurry!",
+   "uk": "Аґмунд: Через міст, люди, швидше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Brand: This way! Make your way to the mountain!",
+   "uk": "Король Бранд: Сюди! Пробивайтеся до гори!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain005",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Dáin: The horde of Rhûn is upon us!",
+   "uk": "Король Дайн: Орда Руну вже тут!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: Look! They seek to cut us off!",
+   "uk": "Аґмунд: Дивіться! Вони хочуть нас відрізати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: We will never make it through there, we must find another way!",
+   "uk": "Аґмунд: Там нам ніколи не пройти, треба шукати інший шлях!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund004",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: We could take the eastern road and flank them from the rear. \n There may yet be survivors in the nearby villages to bolster our ranks.",
+   "uk": "Аґмунд: Ми могли б піти східним шляхом і вдарити їм у тил. \\n У сусідніх селах ще можуть бути вцілілі, щоб поповнити наші лави.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund005",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: But we must make haste! The Easterling host draws closer by the second.",
+   "uk": "Аґмунд: Але треба поспішати! Військо істерлінґів наближається щомиті.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII029",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: It will take time ere their positions are fortified.",
+   "uk": "Принц Бард II: Їм знадобиться час, щоб укріпити свої позиції.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund006",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: My Prince, we cannot save them all.",
+   "uk": "Аґмунд: Мій принце, нам не врятувати всіх.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII030",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: We must try.",
+   "uk": "Принц Бард II: Ми мусимо спробувати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund010",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Agmund: Hold!",
+   "uk": "Аґмунд: Тримайтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_barding013",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Barding: There are too many!",
+   "uk": "Бардинґ: Їх забагато!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII050",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Bard: Steel yourselves! Do not give in to fear!",
+   "uk": "Бард: Тримайтеся! Не піддавайтеся страху!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Brand: I fear our chance at victory has grown thin. Their armies are endless.",
+   "uk": "Король Бранд: Боюся, наш шанс на перемогу тане. Їхнім військам немає кінця.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_dain001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Dáin: Endless or no, the walls of Erebor will not be breached by these heathens. \n Our stores are bountiful, and our arrows are plenty. We will outlast them.",
+   "uk": "Король Дайн: Хоч би скільки їх було, стіни Еребору не здолати цим дикунам.\\n Наші комори повні, і стріл у нас удосталь. Ми їх пересидимо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Brand: I fear they will not relent ere the Dark Lord himself commands them to, or is dethroned.",
+   "uk": "Король Бранд: Боюся, вони не відступлять, доки сам Темний Володар їм не накаже або доки його не скинуть.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_stonehelm011",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Thorin III Stonehelm: Plenty of glory to be had.",
+   "uk": "Торін III Кам'яний Шолом: Слави тут вистачить на всіх.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII041",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: Hard-won glory, to be sure.",
+   "uk": "Принц Бард II: Тяжко здобутої слави, безперечно.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_stonehelm012",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Thorin III Stonehelm: That is the only glory worth having, my friend!",
+   "uk": "Торін III Кам'яний Шолом: Лише така слава чогось і варта, друже!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand012",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Brand: You will not...conquer us..",
+   "uk": "Король Бранд: Вам не... підкорити нас..",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII047",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: Father! No...",
+   "uk": "Принц Бард II: Батьку! Ні...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII048",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: You will pay for this!",
+   "uk": "Принц Бард II: Ви заплатите за це!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_dain002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Dáin: Thorin! Retreat to the Mountain! This battle is lost!",
+   "uk": "Король Дайн: Торіне! Відступай до Гори! Цю битву програно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_stonehelm019",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Thorin III Stonehelm: No! Durin's Folk do not flee from a fight!",
+   "uk": "Торін III Кам'яний Шолом: Ні! Народ Дуріна не тікає з бою!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_dain003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Dáin: There will be plenty more fighting to be had. You must live to take vengeance another day!",
+   "uk": "Король Дайн: Бійок ще буде вдосталь. Ти мусиш вижити, щоб помститися іншим разом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII049",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard II: My lord Ironfoot...",
+   "uk": "Принц Бард II: Мій пане Залізностопе...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_dain004",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "King Dáin: Go, my boy. Hold the mountain. This is a kingly matter.",
+   "uk": "Король Дайн: Іди, хлопче. Утримай гору. Це справа королівська.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund017",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Prince Bard! You arrived just in time!",
+   "uk": "Принце Барде! Ви прибули якраз вчасно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "You have my thanks, my Prince. My Men are at your command.",
+   "uk": "Дякую вам, мій принце. Мої люди у вашому розпорядженні.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vidu001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "It is the Prince himself! To what do we owe this great honour? Is it the fact that everything is on fire?",
+   "uk": "Та це ж сам Принц! Чим ми заслужили таку велику честь? Може, тим, що все довкола палає?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII008",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Will you fight with us, Men of Dorwinion?",
+   "uk": "Чи будете ви битися з нами, люди Дорвініону?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vidu002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "How could we refuse? Our swords are yours!",
+   "uk": "Хіба ми можемо відмовити? Наші мечі — ваші!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BODE_SIEGE_HINT",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Bard can use Warrior's Wit to stun siege engines.",
+   "uk": "Бард може скористатися «Кмітливістю воїна», щоб приголомшити облогові машини.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwalin002",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Hah! You've the fire of your forebears, my lad. I'll not forget this!",
+   "uk": "Ха! У тобі вогонь твоїх предків, хлопче. Я цього не забуду!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwalin003",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Go on! I'll take the West-road and rally what kin I can find. We'll be back these Easterlings won't know what hit 'em!",
+   "uk": "Іди! Я піду Західним шляхом і зберу всіх родичів, кого знайду. Ми повернемося — ці істерлінґи й не второпають, що на них звалилося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vidu009",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "So ends the story of the Scourge of Dorwinion. May it be swiftly forgotten.",
+   "uk": "Так скінчилася історія Бича Дорвініону. Хай її якнайшвидше забудуть.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund013",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We cannot tarry, the Easterling host will not be far behind.",
+   "uk": "Не можна баритися, військо істерлінґів недалеко позаду.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII051",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We must strike at their forward camp before we are cut-off.",
+   "uk": "Ми мусимо вдарити по їхньому передовому табору, поки нас не відрізали.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund012",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Reinforcements! The prince of Erebor has come!",
+   "uk": "Підкріплення! Прийшов принц Еребору!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_stonehelm001",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "What's the matter, Bardings? Battle's getting a little heated for you? A good thing Stonehelm has come!",
+   "uk": "Що таке, бардинґи? Битва для вас загаряча? Добре, що прийшов Кам'яний Шолом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII039",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Aye, my friend. We could use a few stout axemen.",
+   "uk": "Еге ж, друже. Кілька міцних сокирників нам не завадять.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund014",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We've done it.",
+   "uk": "Ми це зробили.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund015",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "But the town is a ruin. They have destroyed everything.",
+   "uk": "Але місто лежить у руїнах. Вони знищили все.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII053",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We will make them pay, and mourn thereafter. But first, we must make it to the mountain. Our people need us.",
+   "uk": "Ми змусимо їх заплатити, а тоді оплакуватимемо. Але спершу треба дістатися гори. Наш народ потребує нас.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AssaultBegins_BODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Easterling Host Arrives",
+   "uk": "Прибуває військо істерлінґів",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain006",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We must ready our defences! We will not let them reach the gates of Erebor.",
+   "uk": "Ми мусимо підготувати оборону! Ми не дамо їм дійти до брами Еребору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand004",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Take up positions!",
+   "uk": "Займайте позиції!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand005",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "By your hand, Dale will be avenged!",
+   "uk": "Твоєю рукою за Дейл буде помщено!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vahrus03",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Send in the serfs! Soften up their ranks!",
+   "uk": "Женіть кріпаків уперед! Розхитайте їхні лави!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf015",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Look! They're falling back!",
+   "uk": "Погляньте! Вони відступають!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand007",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "No. They are amassing a greater assault. This fight is not over yet!",
+   "uk": "Ні. Вони збирають сили для ще більшого наступу. Цей бій ще не скінчено!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund016",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "They come again!",
+   "uk": "Вони знову йдуть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_barding015",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We've defeated them!",
+   "uk": "Ми їх перемогли!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vahrus04",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Useless! They will know the fury of the Golden Horde!",
+   "uk": "Нікчеми! Вони пізнають лють Золотої Орди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII054",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Make ready for the next assault!",
+   "uk": "Готуйтеся до наступного нападу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand008",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "The Enemy does not relent! Hold your ground!",
+   "uk": "Ворог не відступає! Тримайте позиції!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand009",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Their forces ready themselves for a final push.",
+   "uk": "Їхні війська готуються до останнього удару.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain008",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "And we will be ready to meet them! Dwarves, this is our final stand! Defend Erebor to your last!",
+   "uk": "А ми будемо готові їх зустріти! Дворфи, це наш останній бій! Захищайте Еребор до останнього!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vahrus01",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We will not stop ere this mountain is taken!",
+   "uk": "Ми не спинимося, доки цю гору не буде взято!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vahrus02",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "For Sauron! For the Onyx Emperor!",
+   "uk": "За Саурона! За Оніксового Імператора!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf017",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "A War-drake from Rhûn!",
+   "uk": "Бойовий дракон із Руну!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain025",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Hold fast! We will not cower before this fell beast!",
+   "uk": "Тримайтеся! Ми не схилимося перед цією потворою!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf019",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "We did it! The Drake has fallen!",
+   "uk": "Ми це зробили! Дракона подолано!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf020",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "This is no victory... the enemy still presses forward!",
+   "uk": "Це не перемога... ворог досі наступає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain028",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "And they will meet the same end!",
+   "uk": "І на них чекає той самий кінець!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwalin004",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Du bekar! Forward, to the king!",
+   "uk": "Ду бекар! (До зброї!) Вперед, до короля!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_brand011",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "They are too many!",
+   "uk": "Їх забагато!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain011",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Fall back! Fall back to the mountain!",
+   "uk": "Відступайте! Відступайте до гори!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_BODESHORT",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Cross the northern bridge and join forces with King Dáin and King Brand.",
+   "uk": "Перейдіть північний міст і з'єднайтеся з королем Дайном і королем Брандом.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund009",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Keep moving! They will not stop coming - we must reach the safety of the mountain!",
+   "uk": "Рухайтеся! Вони не перестануть наступати — нам треба дістатися до гори!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_agmund011",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Protect the Prince! Send them back to their dark master!",
+   "uk": "Захищайте Принца! Відправте їх назад до їхнього темного господаря!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf014",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Their fell lord has fallen!",
+   "uk": "Їхній лихий володар упав!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf016",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "There are too many of them!",
+   "uk": "Їх забагато!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_bardII055",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Stand, Men and Dwarves!",
+   "uk": "Стійте, люди й дворфи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgrotk_vahrus05",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Bring up the Dragonflame! Show no mercy!",
+   "uk": "Несіть Драконяче полум'я! Жодної пощади!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dwarf018",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Its gaze... it steals the warmth of my blood!",
+   "uk": "Його погляд... він краде тепло з моєї крові!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain026",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Fire! Stay out of the blaze!",
+   "uk": "Вогонь! Тримайтеся подалі від полум'я!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain027",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "It wanes! Press the attack!",
+   "uk": "Він слабне! Наступайте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_dain012",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Dain: Do not let them touch the fallen King!",
+   "uk": "Дайн: Не дайте їм торкнутися полеглого Короля!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BODE_FINAL_HINT",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Guard King Brand's body.",
+   "uk": "Охороняйте тіло короля Бранда.",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:HornsofDaleCampaign",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Horns of the City (&W)",
+   "uk": "Роги Міста (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:PrinceBardArmySummon",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "To The King! (&V)",
+   "uk": "До короля! (&V)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:PrinceBardIISturdy",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Steadfast Scion (&C)",
+   "uk": "Непохитний нащадок (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:RhunWarBannerBuffLevel1",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Desperate Gambit Level 1",
+   "uk": "Відчайдушна ставка, рівень 1",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:RhunWarBannerBuffLevel2",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Desperate Gambit Level 2",
+   "uk": "Відчайдушна ставка, рівень 2",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:RhunWarBannerBuffLevel3",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Desperate Gambit Level 3",
+   "uk": "Відчайдушна ставка, рівень 3",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBardDragonSlayerLegacy",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Requires Level 5\nModifier Type: Spell\nBard II and nearby allies gain resistance to knockback, +75% damage and +20% Speed for 30 seconds\nStacks with Leadership and Spells\nLeft click to activate",
+   "uk": "Необхідно: Рівень 5\\nТип ефекту: Заклинання\\nБард II і союзники поблизу отримують стійкість до відкидання, +75% до пошкоджень і +20% швидкості на 30 сек.\\nПоєднується з лідерством і заклинаннями\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipBardPrinceOfDale",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Modifier Type: Leadership\nAllies near Prince Bard II gain +33% Damage, +33% Armour, and earn experience 50% faster\nStacks with Buffs and Spells\nPassive ability",
+   "uk": "Тип ефекту: Лідерство\\nСоюзники поряд із принцом Бардом II отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\\nПоєднується з посиленнями та заклинаннями\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDurinsChosenBODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Requires Level 5 \n Thorin and nearby Dwarven units briefly gain resistance to knockback and +33% damage for 30 seconds\nThorin can crush enemies for the duration\n Left click to activate",
+   "uk": "Необхідно: Рівень 5 \\n Торін і ґномські загони поблизу отримують стійкість до відкидання й +33% до пошкоджень на 30 сек.\\nУвесь цей час Торін може топтати ворогів\\n Клікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDwarvenGrudgeBODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Thorin knocks back enemy units and gains +50% attack speed for 15 seconds\nPrince of Erebor bonus is increased to 50% damage during that time\nLeft click icon then left click on target",
+   "uk": "Торін відкидає ворожі загони й отримує бонус +50% швидкості атаки на 15 сек.\\nУвесь цей час бонус «Принц Еребору» зростає до 50% пошкоджень\\nКлікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:TooltipHornsofDaleCampaign",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "When activated, causes nearby enemies to cower in fear for 15 seconds\nLeft click to activate",
+   "uk": "Ворожі загони поблизу, охоплені страхом, ціпеніють на 15 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPrinceBardIISturdy",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Requires Level 7\nBard II becomes invulnerable to damage for 10 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 7\\nБард II стає невразливим на 10 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipPrinceOfEreborBODE",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Whenever Thorin attacks, nearby troops gain +33% damage for 5 seconds\nPassive ability",
+   "uk": "Щоразу, коли Торін атакує, війська поблизу отримують бонус +33% до пошкоджень на 5 сек.\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRhunWarBannerBuffLevel1",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Nearby allies gain +25% armour and +50% experience gain. Desperate Gambit's bonuses increase the longer the banner is alive",
+   "uk": "Союзники поблизу отримують бонус +25% броні й на 50% більше досвіду. Що довше стоїть стяг, то більші бонуси «Відчайдушної ставки»",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRhunWarBannerBuffLevel2",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Nearby allies gain +50% armour, +25% damage, and +100% experience gain. The banner gains 1000 additional health",
+   "uk": "Союзники поблизу отримують бонус +50% броні, +25% до пошкоджень і на 100% більше досвіду. Стяг отримує 1000 од. додаткового здоров'я",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRhunWarBannerBuffLevel3",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Nearby allies gain +50% armour, +50% damage, +100% experience gain, and resistance to knockback. The banner gains 1000 additional health",
+   "uk": "Союзники поблизу отримують бонус +50% броні та до пошкоджень, та на 100% більше досвіду й стійкість до відкидання. Стяг отримує 1000 од. додаткового здоров'я",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:TooltipToTheLastMan",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "Temporarily increases the production speed of Rhûn infantry for 30 seconds \n Left click to activate",
+   "uk": "Тимчасово на 30 сек. прискорює підготовку піхоти Руну \\n Клікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToTheLastMan",
+   "mission": "010_Battle of Dale and Erebor",
+   "en": "To the Last Man (&W)",
+   "uk": "До останнього воїна (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The Battle of the Black Gate",
+   "uk": "Битва біля Чорної брами",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MissionHint01_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Move troops onto marked positions.\nAll 25 battalions must be committed.\nYou may choose 8 heroes to hold the slopes. All remaining heroes will defend the summit.",
+   "uk": "Розставте війська на позначені позиції.\\nУ бій треба відправити всі 25 загонів.\\nВи можете обрати 8 героїв для утримання схилів. Решта героїв захищатиме вершину.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MissionHint02_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Approach heroes to speak to them.",
+   "uk": "Підійдіть до героїв, щоб поговорити з ними.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MissionHint03_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Move Aragorn to the summit once you have finished your preparations.",
+   "uk": "Закінчивши приготування, приведіть Араґорна на вершину.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MissionHint04_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aragorn cannot leave his command at the top of the hill. Use his powers to support your troops during the battle.",
+   "uk": "Араґорн не може залишити командний пост на вершині пагорба. Використовуйте його сили, щоб підтримувати війська під час битви.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Secure all hill positions.",
+   "uk": "Займіть усі позиції на пагорбі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Defeat the Mouth of Sauron.",
+   "uk": "Здолайте Вісника Саурона.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Survive.",
+   "uk": "Виживіть.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hold the hill.",
+   "uk": "Утримайте пагорб.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective05_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Meet them head on!",
+   "uk": "Зустріньте їх лоб у лоб!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad037",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The blood of Westernesse runs true with you, Aragorn. Together, we will emerge victorious.",
+   "uk": "У тобі тече справжня кров Вестернесу, Араґорне. Разом ми переможемо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir036",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I will stand with you, Elessar.",
+   "uk": "Я стоятиму поруч із тобою, Елессаре.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir103",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My sword is yours Aragorn. Let us make our stand together.",
+   "uk": "Мій меч — твій, Араґорне. Станьмо до бою разом.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf292",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I am with you, Aragorn.",
+   "uk": "Я з тобою, Араґорне.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli109",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hmph! The right choice! What took you so long?",
+   "uk": "Гм! Правильний вибір! Чого так довго?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas118",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I am with you Aragorn, I will follow you to the end.",
+   "uk": "Я з тобою, Араґорне, я піду за тобою до кінця.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry034",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For Frodo and Sam!",
+   "uk": "За Фродо й Сема!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin137",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Good one!.. wait, really?!",
+   "uk": "Чудово!.. стривайте, серйозно?!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_eomer038",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Let us draw swords together!",
+   "uk": "Оголімо мечі разом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfhelm007",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My sword is yours, o Great King.",
+   "uk": "Мій меч — твій, о Великий Королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan072",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Our blades are sharp, Elessar. We will fight with you to the end.",
+   "uk": "Наші клинки гострі, Елессаре. Ми битимемося з тобою до кінця.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir073",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Our strength is yours, Elessar.",
+   "uk": "Наша сила — твоя, Елессаре.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_beregond013",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I am honoured to stand by your side, my King",
+   "uk": "Для мене честь стояти поруч із тобою, мій королю",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_golasgil001",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I will do all in my power to aid you, Aragorn. Our country depends on us.",
+   "uk": "Я зроблю все, що в моїх силах, щоб допомогти тобі, Араґорне. Від нас залежить наша країна.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_imrahil001",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Dol Amroth stands with you, my King.",
+   "uk": "Дол-Амрот з тобою, мій королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_faramir094",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I stand with you, Aragorn. This darkness will not endure.",
+   "uk": "Я з тобою, Араґорне. Ця темрява не триватиме вічно.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_Cine100A",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Never thought I'd die fighting side by side with an Elf.",
+   "uk": "Ніколи не думав, що помру пліч-о-пліч з ельфом.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_Cine100B",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "What about side by side with a friend?",
+   "uk": "А пліч-о-пліч із другом?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_Cine100C",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aye - I could do that.",
+   "uk": "Еге ж — на таке я згоден.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad036",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For the Dunedain, and for you, Aragorn. Our swords are yours.",
+   "uk": "За дунедайнів і за тебе, Араґорне. Наші мечі — твої.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir037",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Within you lies the hope of all free peoples, Aragorn.",
+   "uk": "У тобі надія всіх вільних народів, Араґорне.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir104",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I will follow you my brother, my captain, my King. ",
+   "uk": "Я піду за тобою, мій брате, мій капітане, мій королю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gandalf293",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "We have placed our hopes in you. Lead on, Aragorn.",
+   "uk": "Ми поклали на тебе свої надії. Веди нас, Араґорне.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gimli110",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I'm with you lad! But keep the speeches short, eh?",
+   "uk": "Я з тобою, хлопче! Тільки промови покороче, га?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_legolas119",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My bow and my blades are yours, my friend.",
+   "uk": "Мій лук і мої клинки — твої, друже.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry033",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I'll stand with you Aragorn!",
+   "uk": "Я стоятиму з тобою, Араґорне!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin138",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "We must be brave for our friends!",
+   "uk": "Ми мусимо бути хоробрими заради друзів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_eomer039",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "You have our trust and our hearts. For Rohan.",
+   "uk": "Тобі належать наша довіра й наші серця. За Роган.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elfhelm008",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I am with you. For Theoden! For Eomer!",
+   "uk": "Я з тобою. За Теодена! За Еомера!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elladan073",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "May the stars guide us",
+   "uk": "Хай зорі ведуть нас",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_elrohir074",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Let us bring an end to this darkness.",
+   "uk": "Покладімо край цій темряві.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad029A",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "We have achieved many victories, yet all our labours may come to nought.",
+   "uk": "Ми здобули чимало перемог, та всі наші труди можуть піти нанівець.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_beregond014",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Your valour inspires us all, Aragorn. Let us show them the glory of Gondor.",
+   "uk": "Твоя звитяга надихає всіх нас, Араґорне. Покажімо їм славу Ґондору.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_golasgil002",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "You face a grim fate, Aragorn, but you do not face it alone.",
+   "uk": "На тебе чекає похмура доля, Араґорне, але ти зустрічаєш її не сам.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_imrahil002",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "You inspire us all, Aragorn. We will persevere.",
+   "uk": "Ти надихаєш усіх нас, Араґорне. Ми вистоїмо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_faramir095",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The storm has burst at last. So be it.",
+   "uk": "Буря нарешті вибухнула. Хай так і буде.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir105A",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron committed a great force to conquer Minas Tirith.",
+   "uk": "Саурон кинув величезні сили на завоювання Мінас-Тіріта.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir105B",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "He may have been convinced that the White City harboured the One Ring, and that we might attempt to use it against him there.",
+   "uk": "Можливо, він був певен, що Біле Місто ховає Єдиний Перстень і що ми можемо спробувати використати його там проти нього.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_boromir105C",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For all his cunning, Sauron has underestimated our resilience to his corruption.",
+   "uk": "Попри всю свою хитрість, Саурон недооцінив нашу стійкість до його скверни.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn250A",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Indeed, my friend. The Dark Lord believes his victory is inevitable.",
+   "uk": "Саме так, друже. Темний Володар вірить, що його перемога неминуча.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn250B",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "That it lies within the nature of Man's base desires. He must be proven wrong.",
+   "uk": "Що вона закладена в самій природі нікчемних людських бажань. Треба довести, що він помиляється.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad028",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A strange doom unfolds before us. Here we stand, men of valour all, but hopelessly outmatched.",
+   "uk": "Дивна доля розгортається перед нами. Ось ми стоїмо — всі звитяжні мужі, але безнадійно поступаємося силою.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halbarad029B",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Does the ringbearer still live? Does it matter?",
+   "uk": "Чи ще живий Персненосець? Хіба це має значення?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn249",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Frodo is alive. That is what I must believe.",
+   "uk": "Фродо живий. Я мушу в це вірити.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir008",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Even without his ring, Sauron's fell hordes will eventually overrun us all",
+   "uk": "Навіть без свого персня Сауронові його орди зрештою нас усіх знищать",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_haldir009",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "There is no hope for us, but that which we have placed in others.",
+   "uk": "У нас немає надії, крім тієї, яку ми поклали на інших.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn251",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Do not despair Haldir of Lothlorien. There is always hope",
+   "uk": "Не впадай у відчай, Галдіре з Лотлорієну. Надія є завжди",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth014",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My Lord is merciful, you can still save yourself",
+   "uk": "Мій Володар милостивий, ти ще можеш врятуватися",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth017",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A broken sword, and a broken line",
+   "uk": "Зламаний меч і зламаний рід",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth018",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My Master shall reward me greatly for this!",
+   "uk": "Мій Господар щедро винагородить мене за це!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth019",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Your halfling fought better!",
+   "uk": "Твій напіврослик бився краще!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth020",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I am an Emissary! How dare you assault me!",
+   "uk": "Я посланець! Як ти смієш на мене нападати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth022",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "My guards will be more than enough.",
+   "uk": "Моїх вартових більш ніж досить.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth023",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Do you think you stand a chance against my guards?",
+   "uk": "Думаєш, маєш шанс проти вартових?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn335",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aragorn: We will seize this hillock and defend it.",
+   "uk": "Араґорн: Ми займемо цей пагорб і оборонятимемо його.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn336",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aragorn: With luck, we will be able to distract the Dark Lord's gaze long enough.",
+   "uk": "Араґорн: Якщо пощастить, ми зможемо достатньо довго відволікати погляд Темного Володаря.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn337",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Come, let us prepare!",
+   "uk": "Ходімо, готуймося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_Cine084",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: Such a grand fate you have envisioned for yourself. It is clear that your forebears have passed their deluded conceit on to you.",
+   "uk": "Саурон: Яку величну долю ти собі намріяв. Видно, твої предки передали тобі свою оманливу гординю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron058",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: A king of a doomed people, unable to save those he cares for. Surrender to me, or you will join your brethren in death.",
+   "uk": "Саурон: Король приреченого народу, нездатний урятувати тих, кого любить. Скорися мені — або приєднаєшся до свого роду у смерті.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron059",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: A king of a doomed people, destined to fail, just like your forebears. Surrender to me, or you will join them in death.",
+   "uk": "Саурон: Король приреченого народу, якому судилося зазнати поразки, як і твоїм предкам. Скорися мені — або приєднаєшся до них у смерті.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron064",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: Death haunts all your line. So it is fated.",
+   "uk": "Саурон: Смерть переслідує весь твій рід. Така його доля.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron065",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: You could not protect them. You have failed.",
+   "uk": "Саурон: Ти не зміг їх захистити. Ти зазнав поразки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron060",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: He, too, sought to challenge the Might of Mordor. You will share his fate.",
+   "uk": "Саурон: Він теж хотів кинути виклик Могутності Мордору. Ти поділиш його долю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron066",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: Foolishness, thinly veiled as courage. You are just like him.",
+   "uk": "Саурон: Безглуздя, ледь прикрите мужністю. Ти такий самий, як він.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron061",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: So easily did he fall to the power of the Ring. How could you hope to resist?",
+   "uk": "Саурон: Як легко він піддався силі Персня. Як можеш ти сподіватися встояти?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron067",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: You cannot escape the weakness that runs in your blood.",
+   "uk": "Саурон: Тобі не втекти від слабкості, що тече в твоїй крові.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron062",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: He was mighty, yes, but I felled him all the same. Give up, Elessar, and receive my mercy.",
+   "uk": "Саурон: Він був могутній, так, але я все одно його  здолав. Здайся, Елессаре, і прийми мою милість.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sauron063",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sauron: Fool. Resist while you can. In the end, it will cost you everything. Now strike, if you dare!",
+   "uk": "Саурон: Дурню. Опирайся, поки можеш. Зрештою це коштуватиме тобі всього. А тепер бий, якщо смієш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth025",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Mouth of Sauron: There is no power that will avail you now.",
+   "uk": "Вісник Саурона: Тепер тобі не допоможе жодна сила.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth026",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Mouth of Sauron: So ends the line of Isildur.",
+   "uk": "Вісник Саурона: Так кінчається рід Ісілдура.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn139",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "There is always hope.",
+   "uk": "Надія є завжди.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn429",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aragorn: Fall back! Fall back!",
+   "uk": "Араґорн: Відступайте! Відступайте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn430",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aragorn: Stand with me! Together, we will fight to the end!",
+   "uk": "Араґорн: Станьте зі мною! Разом ми битимемося до кінця!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MissionHint05_BlackGate",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Pull Aragorn back to the summit of the hill.",
+   "uk": "Відведіть Араґорна назад на вершину пагорба.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:CaptureTimer",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Forces will transfer in:",
+   "uk": "Війська прибудуть через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:SetupTransferredHeroes",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Heroes remaining: ",
+   "uk": "Лишилося героїв:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:SetupTransferredHordes",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Battalions remaining: ",
+   "uk": "Лишилося загонів:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:SetupCompleteTimer",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Riding out to the Black Gate in:",
+   "uk": "Виступ до Чорної брами через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:OverrunOuter",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Summit will be overrun in:",
+   "uk": "Вершину буде захоплено через:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornMollokWarning",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The Troll-chief approaches from the North-East!",
+   "uk": "З північного сходу наближається ватажок тролів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornNazgul01Warning",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A Nazgul approaches from the North-East!",
+   "uk": "З північного сходу наближається назґул!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornNazgul02Warning",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A Nazgul approaches from the North-West!",
+   "uk": "З північного заходу наближається назґул!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:FrodoMTDOOM",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Time until the Ring's destruction:",
+   "uk": "До знищення Персня лишилося:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth012",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "What chance do you think you have? The Dark Lord has not yet begun to unleash his full might.",
+   "uk": "На що ти сподіваєшся? Темний Володар ще й не почав показувати всю свою могутність.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth013",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "There is no victory to be gained for you. You are all going to die.",
+   "uk": "Перемоги вам не здобути. Ви всі помрете.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth015",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Foolish! Your fate is sealed",
+   "uk": "Безумці! Вашу долю вирішено",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth016",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "None shall remember your name",
+   "uk": "Ніхто не згадає вашого імені",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_mouth021",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Guards... take care of him.",
+   "uk": "Вартові... займіться ним.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn200",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Fall back!",
+   "uk": "Відступайте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn193",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hold your ground! Hold your ground!",
+   "uk": "Тримайте стрій! Тримайте стрій!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn194",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Sons of Gondor, of Rohan, my brothers",
+   "uk": "Сини Ґондору, Рогану, брати мої",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn195",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "I see in your eyes. The same fear that would take the heart of me",
+   "uk": "Я бачу у ваших очах той самий страх, що міг би скорити й моє серце",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn196",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A day may come when the courage of men fails, when we forsake our friends and break all bond of fellowship. But it is not this day!",
+   "uk": "Може настати день, коли мужність людей згасне, коли ми покинемо друзів і розірвемо всі узи братерства. Але не сьогодні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn197",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "An hour of wolves and shattered shields, when the age of men comes crashing down. But it is not this day. This day we fight!",
+   "uk": "Година вовків і розтрощених щитів, коли доба людей завалиться. Але не сьогодні. Сьогодні ми б'ємося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn198",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "By all that you hold dear on this good earth. I bid you stand. Men of the West!",
+   "uk": "Усім, що вам дороге на цій добрій землі, закликаю вас: стійте! Люди Заходу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn199",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For Frodo",
+   "uk": "За Фродо",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn339",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "We must not falter!",
+   "uk": "Ми не повинні вагатися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn340",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "They come! Brace yourselves!",
+   "uk": "Вони йдуть! Тримайтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn341",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hold onto your courage!",
+   "uk": "Не втрачайте мужності!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn342",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Stand now!",
+   "uk": "Стійте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn343",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The fate of Middle-earth rests on us!",
+   "uk": "Доля Середзем'я залежить від нас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn344",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hold the line! Let them come to us!",
+   "uk": "Тримайте стрій! Хай самі йдуть до нас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn345",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Hold the hill!",
+   "uk": "Утримайте пагорб!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn346",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Do not fear!",
+   "uk": "Не бійтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn347",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Stay true, more are coming!",
+   "uk": "Тримайтеся, йдуть іще!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn348",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Easterlings!",
+   "uk": "Істерлінґи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn349",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Men from the far East!",
+   "uk": "Люди з далекого Сходу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn350",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Aim for the trolls!",
+   "uk": "Цільтеся в тролів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn351",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Drums!",
+   "uk": "Барабани!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn352",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Nazgul!",
+   "uk": "Назґул!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn353",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Fight! Fight to the last man!",
+   "uk": "Бийтеся! Бийтеся до останнього!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn354",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "You will fear us!",
+   "uk": "Ми вселимо у вас страх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn355",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "By Elendil!",
+   "uk": "За Еленділа!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn356",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The Heir of Isildur is upon you!",
+   "uk": "Спадкоємець Ісілдура йде на вас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn357",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Death awaits you!",
+   "uk": "На вас чекає смерть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn358",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Crawl back to your Master!",
+   "uk": "Повзіть назад до свого Господаря!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn359",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "The Heir of Isildur has returned!",
+   "uk": "Спадкоємець Ісілдура повернувся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn360",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Do not falter! Stand as one!",
+   "uk": "Не вагайтеся! Стійте як один!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn361",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Fight on! For Gondor! For Rohan!",
+   "uk": "Бийтеся! За Ґондор! За Роган!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn362",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For Frodo!",
+   "uk": "За Фродо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_aragorn363",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "This Evil will not last!",
+   "uk": "Це Зло не триватиме вічно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AragornNazgul03Warning",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A Nazgul approaches from the West!",
+   "uk": "Із заходу наближається назґул!",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:BoromirToggleMount",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Mount/Dismount (&C)",
+   "uk": "Сісти верхи / Спішитися (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:CampaignDarkTowerGlaiveMalice",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Dark Lord's Malice (&R)",
+   "uk": "Злоба Чорного Володаря (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:CampaignDarkTowerSwordCommand",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Dark Lord's Command (&R)",
+   "uk": "Наказ Чорного Володаря (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructCampaignBanneroftheGaladhrim",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Build Banner of the Galadhrim (&W)",
+   "uk": "Стяг ґаладримів (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructCampaignBanneroftheRiddermark",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Build Banner of the Riddermark (&R)",
+   "uk": "Стяг Ріддермарку (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ConstructCampaignBanneroftheWhiteTree",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Build Banner of the White Tree (&E)",
+   "uk": "Стяг Білого Древа (&E)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:DoorWardenImpenetrableWall",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Impenetrable Shield-wall (&R)",
+   "uk": "Непробивна стіна щитів (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:GolasgilShowStrength",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Show of Strength (&C)",
+   "uk": "Показ сили (&C)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:GreyCompanyHuntCampaign_BG",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Skilled Hunters (&R)",
+   "uk": "Вправні мисливці (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:RohanArcherPiercingVolley",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Piercing Volley (&T)",
+   "uk": "Пробивний залп (&T)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:SongOfBattle",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Song of Battle (&W)",
+   "uk": "Пісня битви (&W)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:SpecialAbilityMouthOfSauronMordantTongue",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Mordant Tongue (&R)",
+   "uk": "Отруйний язик (&R)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCampaignDarkTowerGlaiveMalice",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Whilst active, Glaives of the Dark Tower gain +33% armour and knock back enemy units per hit for 20 seconds \n \n Recharge time: 1m 30s \n Left click to activate",
+   "uk": "Поки здібність діє, глефоносці Чорної Вежі отримують бонус +33% броні й кожним ударом відкидають ворожі загони на 20 сек. \\n \\n Час відновлення: 1 хв. 30 с \\n Клікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipCampaignDarkTowerSwordCommand",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Whilst active, Swords of the Dark Tower ignore unit armour and deal bonus damage vs heroes but do not deal splash damage for 20 seconds \n Weak vs structures and spam units \n \n Recharge time: 1m 30s \n Left click to activate",
+   "uk": "Поки здібність діє, мечники Чорної Вежі ігнорують броню загонів і завдають додаткових пошкоджень героям, але не завдають пошкоджень по площі на 20 сек. \\n Слабкі проти споруд і масових загонів \\n \\n Час відновлення: 1 хв. 30 с \\n Клікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructCampaignBanneroftheGaladhrim",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Honour the Galadhrim that fell during the Siege of the Hornburg\nAll nearby ranged units gain +15% damage and +10% range",
+   "uk": "Вшануйте ґаладримів, що полягли під час облоги Горнбурґу\\nУсі загони далекого бою поблизу отримують бонус +15% до пошкоджень і +10% дальності",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructCampaignBanneroftheRiddermark",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Imbue your troops with the courage of Rohan\nAll nearby melee units gain +15% armour",
+   "uk": "Надихніть свої війська відвагою Рогану\\nУсі загони ближнього бою поблизу отримують бонус +15% броні",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructCampaignBanneroftheWhiteTree",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Imbue your troops with the might of Gondor\nAll nearby melee units gain +15% damage",
+   "uk": "Надихніть свої війська могутністю Ґондору\\nУсі загони ближнього бою поблизу отримують бонус +15% до пошкоджень",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipDoorWardenImpenetrableWall",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For 10 seconds, Door-wardens become immune to damage\nLeft click to activate",
+   "uk": "На 10 сек. Вартові брами стають невразливими\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFellowshipBoromirShieldBash_Rohan",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Requires Boromir's Shield equipped\nBoromir slams his shield into his enemy, dealing strong damage and knocking back enemies within an arc in front of him\nLeft click to activate",
+   "uk": "Потрібно мати щит Боромира\\nБоромир б'є ворога щитом, завдаючи сильних пошкоджень і відкидаючи ворогів перед собою\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipGreyCompanyHunt_BG",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "For 30 seconds, a target unit or hero is marked by the Grey Company\nThe target shares vision with the player, loses -25% speed and takes 50% more damage from Grey Company and Dúnedain attack\n Left click then left click on target",
+   "uk": "На 30 сек. Сірий Загін позначає вказаний загін або героя\\nГравець бачить те саме, що й ціль; ціль втрачає 25% швидкості й отримує на 50% більше пошкоджень від атак Сірого Загону та дунедайн\\n Клікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipRohanArcherPiercingVolley",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Yeomen Archers' arrows knock back enemy infantry for 30 seconds\nLeft click to activate",
+   "uk": "Стріли лучників-йоменів відкидають ворожу піхоту на 30 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipSpecialAbilityMouthOfSauronMordantTongue",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "A foul incantation that deals heavy damage and damage over time to target enemy for 10 seconds \n Left click icon then left click on target",
+   "uk": "Мерзенне закляття, що завдає вказаному ворогові великих пошкоджень і періодичних пошкоджень на 10 сек. \\n Клікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipWarCry",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Requires Level 5\n Modifier Type: Spell \n Targeted friendly units gain +33% damage, +20% speed, and resistance to fear and terror for 30 seconds\nLeft click icon then left click on target units",
+   "uk": "Необхідно: Рівень 5\\n Тип ефекту: Заклинання \\n Вказані союзні загони отримують бонус +33% до пошкоджень, +20% швидкості й стійкість до страху та жаху на 30 сек.\\nКлікніть на іконку, потім оберіть потрібні загони",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipEowynMount",
+   "mission": "011_The Battle of the Black Gate",
+   "en": "Left click to switch between mounted and on foot",
+   "uk": "Клікніть, щоб перемкнутися між їздою верхи та пішим ходом",
+   "reviewed": true
+  },
+  {
+   "var": "CampaignName:ScouringoftheShire",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scouring of the Shire",
+   "uk": "Очищення Ширу",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective01_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Return to the Shire",
+   "uk": "Поверніться до Ширу",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective02_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Destroy the two Lumber Camps South of The Water.",
+   "uk": "Знищте два табори лісорубів на південь від Річки.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective03_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Destroy the New Mill.",
+   "uk": "Знищте Новий Млин.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective04_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Confront Ted Sandyman.",
+   "uk": "Дайте відсіч Тедові Сендімену.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective05_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rescue Hobbits from the Work Pit.",
+   "uk": "Врятуйте гобітів із трудової Ями.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective06_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ambush the Ruffians on the Bywater Road.",
+   "uk": "Влаштуйте засідку на розбійників на Байвотерському шляху.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Objective07_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Confront the 'Chief' at Bag End",
+   "uk": "Дайте відсіч «Ватажкові» в Беґ-Енді",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:BonusObjective01_Scouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rouse all Hobbits in the Shire.",
+   "uk": "Підніміть усіх гобітів Ширу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry072",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: A gloom lies upon the land.",
+   "uk": "Меррі: Пітьма огорнула ці краї.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin174",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: A gloom not unfamiliar.",
+   "uk": "Піпін: І вона нам знайома.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam199",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: What's happened to the trees? Magnificent old oaks - why have they been cut down?",
+   "uk": "Сем: Що сталося з деревами? Величні старі дуби — навіщо їх зрубали?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_oldhob001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Old Hob: Oi! Who goes there!",
+   "uk": "Старий Гоб: Гей! Хто там!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_oldhob002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Old Hob: Be off! You can't come in.",
+   "uk": "Старий Гоб: Ідіть геть! Сюди не можна.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_oldhob003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Old Hob: Can't you read the notice: No admittance between sundown and sunrise? We have orders.",
+   "uk": "Старий Гоб: Читати не вмієте? «Від заходу до сходу сонця вхід заборонено». У нас накази.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo159",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Whose orders?",
+   "uk": "Фродо: Чиї накази?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_oldhob004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Old Hob: The Chief's up at Bag End.",
+   "uk": "Старий Гоб: Ватажка, що в Беґ-Енді.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin156",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: If you mean that your precious Chief has been hiring ruffians out of the wild, then we've not come back too soon.",
+   "uk": "Піпін: Якщо ти маєш на увазі, що твій дорогоцінний Ватажок наймає розбійників із диких країв, то ми повернулися якраз вчасно.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian: Oi! Who are you!?",
+   "uk": "Розбійник: Гей! Хто ви такі!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny010",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Troublemakers is it? Thought you'd sneak back in past curfew?",
+   "uk": "Білл Ферні: Шукаєте халепи? Думали прослизнути після комендантської години?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam227",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Bill Ferny! Well, there's a face I'd hoped never to see again...",
+   "uk": "Сем: Білл Ферні! Оце пика, яку я сподівався більше ніколи не побачити...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny011",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Well now, I remember you lot. The folks what bought my pony off me in Bree!\n I'll bet it keeled over 'fore you lot reached Staddle. He he he.",
+   "uk": "Білл Ферні: Ану ж бо, пам'ятаю я вас. Ті самі, що купили в мене поні в Брі!\\n Б'юся об заклад, він здох, ще поки ви до Стеддла дісталися. Хе-хе-хе.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam200",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Don't you speak ill of him! A nobler friend there never was, and he's doing quite alright, I'll have you know!",
+   "uk": "Сем: Не смій про нього погано говорити! Шляхетнішого друга не було, і в нього все гаразд, щоб ти знав!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny012",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Don't mistake me for some softhearted dullard that cares, halfling.",
+   "uk": "Білл Ферні: Не плутай мене з якимось м'якосердим недоумком, якому не байдуже, напіврослику.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny013",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Now be off! Or I'll send you downriver myself!",
+   "uk": "Білл Ферні: А тепер геть! Бо сам відправлю вас униз за течією!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry056",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: Come on, Pippin! Two is enough!",
+   "uk": "Меррі: Ну ж бо, Піпіне! Двох досить!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin157",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: More than enough, Merry. These ruffians don't frighten me one bit.",
+   "uk": "Піпін: Більш ніж досить, Меррі. Ці розбійники мене анітрохи не лякають.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: You think you've got the upper hand, do you? You'll see! You'll see soon enough!",
+   "uk": "Білл Ферні: Думаєте, ваша взяла? Ось побачите! Скоро побачите!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian006",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian: You'll regret crossing us!",
+   "uk": "Розбійник: Ви пошкодуєте, що з нами зв'язалися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo160",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Open the gate, Hob.",
+   "uk": "Фродо: Відчини браму, Гобе.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_oldhob005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Old Hob: You lot have changed, haven't you? Hmm. Very well.",
+   "uk": "Старий Гоб: А ви змінилися, еге ж? Гм. Гаразд.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo161",
+   "mission": "013_Scouring of the Shire",
+   "en": "Let's stop at nearby Frogmorton, and see what there is to see.",
+   "uk": "Зупинімося в сусідньому Фроґмортоні й подивимося, що там і як.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Shirrif: Halt! You're arrested for Gatebreaking, and Tearing up of Rules, and Assaulting Gatekeepers, and Trespassing.",
+   "uk": "Ширриф: Стій! Вас заарештовано за Виламування Брами, Знищення Правил, Напад на Брамників і Порушення Меж.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Shirrif: Chief's orders! We're to take you to Bywater and hand you over to his Men.",
+   "uk": "Ширриф: Наказ Ватажка! Ми маємо відвести вас до Байвотера й передати його людям.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam201",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: You've got some nerve, arresting good Mr. Frodo!",
+   "uk": "Сем: Ну й нахаба ж ти — заарештовувати доброго містера Фродо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo162",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: It's alright, Sam. We'll come along.",
+   "uk": "Фродо: Усе гаразд, Семе. Ми підемо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam202",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Hrmph...",
+   "uk": "Сем: Гм-м...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin158",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: Or rather, you'll come along with us!",
+   "uk": "Піпін: Точніше, це ви підете з нами!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry057",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: To Bywater we go.",
+   "uk": "Меррі: Отже, до Байвотера.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Shirrif: Don't try to run, now! Stay on the road, if you know what's good for you.",
+   "uk": "Ширриф: І не намагайтеся втекти! Тримайтеся дороги, якщо знаєте, що для вас краще.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc009",
+   "mission": "013_Scouring of the Shire",
+   "en": "Half-orc: Where d'you think you're going? You little folk are getting too uppish. You'll do what Sharkey says.",
+   "uk": "Напіворк: Куди це ви зібралися? Ви, малеча, надто вже задираєте носа. Робитимете, що скаже Шаркі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin161",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: Mind yourself, now. You're speaking to a friend of the King! You best ask for pardon!",
+   "uk": "Піпін: Ти обережніше. Ти говориш із другом Короля! Краще проси пробачення!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc010",
+   "mission": "013_Scouring of the Shire",
+   "en": "Half-orc: Is that right? We'll see about that.",
+   "uk": "Напіворк: Он як? Ну, це ми ще побачимо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: Mr. Baggins. Is it really you?",
+   "uk": "Корчмар: Містере Беґінз. Невже це ви?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: We thought you were dead!",
+   "uk": "Корчмар: Ми думали, ви загинули!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo189",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: What's going on here? What's got hold of everyone?",
+   "uk": "Фродо: Що тут діється? Що на всіх найшло?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: Things are in a bad way, Mr. Frodo. Worse than you can imagine.",
+   "uk": "Корчмар: Справи кепські, містере Фродо. Гірші, ніж ви можете уявити.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: They tore down Sandyman's old mill and raised a great ugly thing of brick and iron. \n Nasty place. Smoke pours from it day and night, and it's fouled the air and water for miles.",
+   "uk": "Корчмар: Вони знесли старий млин Сендімена й звели велику бридку споруду з цегли та заліза. \\n Мерзенне місце. Дим із нього валить день і ніч, і він отруїв повітря й воду на милі довкола.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: Ted Sandyman's the master of the New Mill now. \n Him and his cronies have had the run of things, ever since the big folk took over.",
+   "uk": "Корчмар: Тепер Тед Сендімен — господар Нового Млина. \\n Він і його поплічники всім заправляють, відколи владу захопили великі люди.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam211",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: That Sandyman always had the makings of a villain.",
+   "uk": "Сем: Із того Сендімена завжди проглядав лиходій.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep006",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: They've got many of us slaving away in their camps, felling trees and hauling stone. It's a sorry affair, indeed.",
+   "uk": "Корчмар: Багатьох із нас вони змушують гнути спину у своїх таборах — валити дерева й тягати каміння. Сумна справа, що й казати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam212",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: I cannot abide this, Mr. Frodo. We've got to do something.",
+   "uk": "Сем: Я цього не стерплю, містере Фродо. Треба щось робити.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry058",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: We will, Sam! We've not come this far to see the Shire brought to ruin!",
+   "uk": "Меррі: І ми зробимо, Семе! Не для того ми пройшли такий шлях, щоб бачити, як Шир лежить у руїнах!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit030",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbit: That's our sign! We're rising up!",
+   "uk": "Гобіт: Це наш знак! Піднімаймося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit009",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbit: We'll take back the Shire!",
+   "uk": "Гобіт: Ми повернемо собі Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin167",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: The fireworks are set! Ruuuuuuuun!",
+   "uk": "Піпін: Феєрверки готові! Тіка-а-а-а-йте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit019",
+   "mission": "013_Scouring of the Shire",
+   "en": "There, that will show those ruffians! Let's hope they never return.",
+   "uk": "Ось, це буде наука тим розбійникам! Сподіваймося, вони ніколи не повернуться.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo176",
+   "mission": "013_Scouring of the Shire",
+   "en": "Their Chief is holed up at Bag End. Let us waste no time and go to the Party Field.",
+   "uk": "Їхній Ватажок засів у Беґ-Енді. Не гаймо часу, ходімо до Святкового поля.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam216",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: No! They've cut it down! They've cut down the Party Tree!",
+   "uk": "Сем: Ні! Вони його зрубали! Зрубали Святкове Дерево!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: Don't like it, Sam? You were always soft. What d'you want to come back for?",
+   "uk": "Тед Сендімен: Не подобається, Семе? Ти завжди був м'якотілим. Навіщо ти взагалі повернувся?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: We've work to do in the Shire now. Sharkey's made me nice and rich, and he'll build me another mill - if I turn you lot in!",
+   "uk": "Тед Сендімен: Тепер у Ширі є робота. Шаркі зробив мене гарненько багатим, і він збудує мені ще один млин — якщо я здам вас!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam217",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: See here, Master Sandyman, I've a score to pay in this village, \n and don't you make it any longer with your jeering, or you'll foot a bill too big for your purse.",
+   "uk": "Сем: Слухай-но, майстре Сендімене, у мене в цьому селі є рахунки, \\n і не збільшуй їх своїми глузуваннями, бо доведеться сплатити більше, ніж вміщує твій гаманець.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: You can't touch me. I'm a friend of the Boss. But he'll touch you all right, if I have any more of your mouth!",
+   "uk": "Тед Сендімен:  Мені нічого не зробите. Я друг Боса. А от він вас дістане, якщо на мене ще раз пащу роззявите!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: Give 'em what for!",
+   "uk": "Тед Сендімен: Дайте їм прочухана!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman014",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: You win! Stay your hand!",
+   "uk": "Тед Сендімен: Ваша взяла! Опустіть руки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman015",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: You've changed, alright. But you won't stand a chance against the new owner of Bag End.",
+   "uk": "Тед Сендімен: Ви таки змінилися. Але проти нового господаря Беґ-Енду вам не вистояти.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam219",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Is that why you betrayed your kind? Your home?!",
+   "uk": "Сем: То через це ти зрадив своїх же? Свій дім?!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman016",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: I had no choice! The way things were going, it was submit or be thrown out, or worse!",
+   "uk": "Тед Сендімен: Я не мав вибору! Як усе йшло, або скорися, або тебе виженуть, а то й гірше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry065",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: Your Sharkey seems to have taken quite a liking to you, Sandyman.",
+   "uk": "Меррі: Схоже, твій Шаркі тебе неабияк уподобав, Сендімене.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam230",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: I reckon that's not without cause. Now be off, and take your henchmen with you!",
+   "uk": "Сем: Гадаю, не без причини. А тепер забирайся й прихопи своїх посіпак!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman017",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ted Sandyman: You think you've won? This'll come back on you double! They'll have you chained up, just like your Old Gaffer. \n I bet he's breaking his back in the work camp even now, Sam - if he's still alive to find!",
+   "uk": "Тед Сендімен: Думаєте, ви перемогли? Вам це вдвічі повернеться! Вас закують у кайдани, як вашого Старого. \\n Б'юся об заклад, він і зараз надриває спину в робітному таборі, Семе, — якщо його ще знайдеш живим!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian039",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian Guard: Work, or taste the lash!",
+   "uk": "Розбійник-наглядач: Працюй, або скуштуєш батога!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit023",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbit: We've got to set our friends free!",
+   "uk": "Гобіт: Ми мусимо звільнити наших друзів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gaffer002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Gaffer: Samwise! Mr. Baggins! My young friends! I'm so very glad you're back!",
+   "uk": "Старий Ґемджі: Семвайзе! Містере Беґінз! Мої юні друзі! Як же я радий, що ви повернулися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam220",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: What have they done to you, my dear old Gaffer?",
+   "uk": "Сем: Що вони з тобою зробили, мій любий старий батьку?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gaffer003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Gaffer: Nothing that won't heal on its own, dear Sam. There's worse things afoot.",
+   "uk": "Старий Ґемджі: Нічого такого, що саме не загоїться, любий Семе. Є речі й гірші.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gaffer004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Gaffer: I heard them talking about reinforcements. They're sending up more of these ruffians!",
+   "uk": "Старий Ґемджі: Я чув, як вони говорили про підкріплення. Сюди посилають іще цих розбійників!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian: They're rising up! Stop them!",
+   "uk": "Розбійник: Вони повстають! Зупиніть їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian037",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian: The Shire's ours now!",
+   "uk": "Розбійник: Тепер Шир наш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Half-orc: Break their bones!",
+   "uk": "Напіворк: Ламайте їм кістки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin169",
+   "mission": "013_Scouring of the Shire",
+   "en": "Merry: They'll come up Bywater Road. It cuts through an earth-bank. We can waylay them there!",
+   "uk": "Меррі: Вони підуть Байвотерським шляхом. Він прорізає земляний вал. Там ми можемо влаштувати їм засідку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gaffer005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Gaffer: It seems the bridge-guards have abandoned their posts.",
+   "uk": "Старий Ґемджі: Схоже, вартові на мосту покинули свої пости.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry066",
+   "mission": "013_Scouring of the Shire",
+   "en": "We should move quickly!",
+   "uk": "Треба поспішати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty004",
+   "mission": "013_Scouring of the Shire",
+   "en": "I'm with you, Frodo!",
+   "uk": "Я з тобою, Фродо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian034",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ruffian: What!? We're under attack!",
+   "uk": "Розбійник: Що!? На нас напали!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo177",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: It isn't over yet. Bag End is still not free.",
+   "uk": "Фродо: Це ще не кінець. Беґ-Енд досі не вільний.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam222",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Then let us go and see about this Chief of theirs.",
+   "uk": "Сем: Тоді ходімо подивимося на цього їхнього Ватажка.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam223",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: This is worse than Mordor! Our homes, all ruined!",
+   "uk": "Сем: Це гірше за Мордор! Наші домівки — все зруйновано!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo178",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: This is Mordor. Or rather, one of its works.",
+   "uk": "Фродо: Це і є Мордор. Точніше, одна з його справ.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo179",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Saruman. You are the Chief? The one they call Sharkey?",
+   "uk": "Фродо: Сарумане. То ти Ватажок? Той, кого звуть Шаркі?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman048",
+   "mission": "013_Scouring of the Shire",
+   "en": "Saruman: You've heard the name, have you? A term of endearment, no doubt.",
+   "uk": "Саруман: Чув це ім'я, так? Лагідне прізвисько, не інакше.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo180",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Gandalf showed you mercy...",
+   "uk": "Фродо: Ґендальф виявив до тебе милосердя...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman049",
+   "mission": "013_Scouring of the Shire",
+   "en": "Saruman: Gandalf! Do not speak to me of Gandalf!",
+   "uk": "Саруман: Ґендальф! Не говори мені про Ґендальфа!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo181",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Why have you done this?",
+   "uk": "Фродо: Навіщо ти це зробив?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman050_A",
+   "mission": "013_Scouring of the Shire",
+   "en": "Saruman: Why? You ask that? My home, wrecked! Saruman, turned away like a beggar! \nDid you think yourself safe? You are a fool.",
+   "uk": "Саруман: Навіщо? Ти ще питаєш? Мій дім зруйновано! Сарумана прогнали, мов жебрака! \\nДумав, ти в безпеці? Ти дурень.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman050_B",
+   "mission": "013_Scouring of the Shire",
+   "en": "Saruman: I set out to teach you a lesson. \nOne ill turn deserves another.",
+   "uk": "Саруман: Я вирішив провчити вас. \\nЛихо за лихо.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit028",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbit: Don't let him go! He's a villain and a murderer. Kill him! Kill him!",
+   "uk": "Гобіт: Не відпускайте його! Він лиходій і вбивця. Вбийте його! Вбийте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman058",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: Yes, kill him, if you think there are enough of you! But do not think that I am powerless! \n Whoever strikes me shall be accursed. And if my blood stains the Shire, it shall never be healed!",
+   "uk": "Шаркі: Так, убийте, якщо гадаєте, що вас досить! Але не думайте, що я безсилий! \\n Хто вдарить мене, той буде проклятий. І якщо моя кров заплямує Шир, він ніколи не загоїться!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo182",
+   "mission": "013_Scouring of the Shire",
+   "en": "Your words are poison, Saruman. I will have you speak no more, slay him!",
+   "uk": "Твої слова — отрута, Сарумане. Я не дам тобі більше говорити, вбийте його!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo183",
+   "mission": "013_Scouring of the Shire",
+   "en": "Do not believe him! I will not have him slain. It is useless to meet revenge with revenge.",
+   "uk": "Не вірте йому! Я не дозволю його вбити. Марно відповідати помстою на помсту.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo184",
+   "mission": "013_Scouring of the Shire",
+   "en": "Go, Saruman, by the speediest way!",
+   "uk": "Іди, Сарумане, найкоротшим шляхом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman059",
+   "mission": "013_Scouring of the Shire",
+   "en": "To the road again, Worm! These fine fellows and lordlings are turning us adrift again. Come along!",
+   "uk": "Знову в дорогу, Черве! Ці славні молодці й володарі знову женуть нас геть. Ходімо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit032",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbit: We can't let the villain get away! Get him!",
+   "uk": "Гобіт: Не можна дати лиходієві втекти! Хапайте його!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo186",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Stay your weapons!",
+   "uk": "Фродо: Опустіть зброю!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo187",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: He was great once, of a noble kind that we should not dare to raise our hands against. \n I would spare him, in the hope that he may find some cure.",
+   "uk": "Фродо: Колись він був великим, шляхетного роду, на який ми не посміли б підняти руку. \\n Я пощадив би його в надії, що він знайде якийсь порятунок.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman060A",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: You are wise, and cruel. You have robbed my revenge of sweetness, and now I am in debt to your mercy. I hate it and you!",
+   "uk": "Шаркі: Ти мудрий і жорстокий. Ти позбавив мою помсту солодкості, і тепер я в боргу перед твоїм милосердям. Я ненавиджу і його, і тебе!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman060B",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: I will trouble you no more. But do not expect me to wish you health and long life. \n You will have neither. But that is not my doing. I merely foretell.",
+   "uk": "Шаркі: Я більше не турбуватиму вас. Але не чекайте, що я побажаю вам здоров'я й довгого життя. \\n Не буде вам ні того, ні того. Але то не моя справа. Я лише пророкую.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo188",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: Grima! You need not follow him!",
+   "uk": "Фродо: Ґрімо! Ти не мусиш іти за ним!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman063",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: You do what Sharkey says, always, don't you, Worm? Well, now he says - follow! Follow, you wretched cur!",
+   "uk": "Шаркі: Ти ж завжди робиш, що скаже Шаркі, правда, Черве? Ну, то тепер він каже — за мною! За мною, жалюгідний пес!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_wormtongue004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Worm: No!",
+   "uk": "Червеуст: Ні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo192",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: No!",
+   "uk": "Фродо: Ні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam231",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: This was the very last end of the War, I hope.",
+   "uk": "Сем: Сподіваюся, це був самісінький кінець Війни.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo193",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: I hope so too. To think it had to happen here, at the very door of Bag End.",
+   "uk": "Фродо: Я теж сподіваюся. Подумати лише, що це мало статися тут, на самому порозі Беґ-Енду.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam232",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: Now we must clean up the mess. And that'll take a lot of time and work.",
+   "uk": "Сем: Тепер треба прибрати весь цей безлад. А на це піде чимало часу й праці.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ferny_atk2",
+   "mission": "013_Scouring of the Shire",
+   "en": "Show 'm how we do things!",
+   "uk": "Покажіть їм, як у нас роблять!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:ferny_atk5",
+   "mission": "013_Scouring of the Shire",
+   "en": "Shouldn't have crossed Bill Ferny!",
+   "uk": "Не треба було ставати на дорозі Біллу Ферні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry071",
+   "mission": "013_Scouring of the Shire",
+   "en": "We better deal with those camps before we head to the Mill. We don't want any nasty surprises creeping up behind us.",
+   "uk": "Краще розібратися з тими таборами, перш ніж іти до Млина. Нам не потрібні неприємні сюрпризи в спину.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit022",
+   "mission": "013_Scouring of the Shire",
+   "en": "Come on, now's the time!",
+   "uk": "Ну ж бо, час настав!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam213",
+   "mission": "013_Scouring of the Shire",
+   "en": "There's lots of them hanging about. We need to gather as many hobbits as we can!",
+   "uk": "Їх тут чимало вештається. Треба зібрати якомога більше гобітів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam214",
+   "mission": "013_Scouring of the Shire",
+   "en": "If we take care of these camps, more hobbits will come out to help!",
+   "uk": "Якщо розберемося з цими таборами, на допомогу вийде більше гобітів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry059",
+   "mission": "013_Scouring of the Shire",
+   "en": "We've destroyed one of their camps!",
+   "uk": "Ми знищили один з їхніх таборів!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry060",
+   "mission": "013_Scouring of the Shire",
+   "en": "Look! It's another one of their camps!",
+   "uk": "Дивіться! Ще один їхній табір!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin165",
+   "mission": "013_Scouring of the Shire",
+   "en": "Their camps are gone. That'll thin out their patrols.",
+   "uk": "Їхніх таборів більше немає. Патрулів поменшає.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin162",
+   "mission": "013_Scouring of the Shire",
+   "en": "Come! Let us rid ourselves of that foul mill.",
+   "uk": "Ходімо! Позбудьмося того мерзенного млина.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin164",
+   "mission": "013_Scouring of the Shire",
+   "en": "They gather around their camps! We've got to put them out of commission!",
+   "uk": "Вони збираються біля своїх таборів! Треба вивести їх із ладу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian040",
+   "mission": "013_Scouring of the Shire",
+   "en": "Attack these interlopers!",
+   "uk": "Бийте чужинців!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian024",
+   "mission": "013_Scouring of the Shire",
+   "en": "Show 'em what we do to rebels!",
+   "uk": "Покажіть їм, що ми робимо з бунтівниками!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit029",
+   "mission": "013_Scouring of the Shire",
+   "en": "It's begun! Come on!",
+   "uk": "Почалося! Ну ж бо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit007",
+   "mission": "013_Scouring of the Shire",
+   "en": "We'll help you Mr Baggins!",
+   "uk": "Ми допоможемо вам, містере Беґінз!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit010",
+   "mission": "013_Scouring of the Shire",
+   "en": "The revolution's started!",
+   "uk": "Повстання почалося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit011",
+   "mission": "013_Scouring of the Shire",
+   "en": "Come on, grab that pitchfork!",
+   "uk": "Ну ж бо, хапай вила!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit013",
+   "mission": "013_Scouring of the Shire",
+   "en": "Watch out! They're guarding the bridge!",
+   "uk": "Обережно! Вони стережуть міст!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Young Masters Meriadoc and Peregrin have returned!",
+   "uk": "Молоді майстри Меріадок і Переґрін повернулися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit012",
+   "mission": "013_Scouring of the Shire",
+   "en": "It's time! For the Shire!",
+   "uk": "Час настав! За Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit020",
+   "mission": "013_Scouring of the Shire",
+   "en": "They've destroyed that ugly mill!",
+   "uk": "Вони знищили той бридкий млин!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian036",
+   "mission": "013_Scouring of the Shire",
+   "en": "Capture 'em, or kill 'em if you like - Boss won't care!",
+   "uk": "Хапайте їх, а як хочете, то вбивайте — Босові байдуже!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian012",
+   "mission": "013_Scouring of the Shire",
+   "en": "They are trying to destroy the mill!",
+   "uk": "Вони хочуть зруйнувати млин!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian041",
+   "mission": "013_Scouring of the Shire",
+   "en": "Chief'll have us if we let them destroy the mill!",
+   "uk": "Шеф нам голови позносить, якщо дамо їм зруйнувати млин!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin166",
+   "mission": "013_Scouring of the Shire",
+   "en": "We've fought worse fiends!",
+   "uk": "Ми бились і з гіршими лиходіями!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry063",
+   "mission": "013_Scouring of the Shire",
+   "en": "You're the expert, Pippin. You set up the fireworks. Just make sure you stick 'em in the ground.",
+   "uk": "Ти в нас знавець, Піпіне. Ставиш феєрверки ти. Тільки дивись, щоб устромив їх у землю.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry064",
+   "mission": "013_Scouring of the Shire",
+   "en": "To me, friends!",
+   "uk": "До мене, друзі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam215",
+   "mission": "013_Scouring of the Shire",
+   "en": "You lot don't scare me!",
+   "uk": "Ви мене не лякаєте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo175",
+   "mission": "013_Scouring of the Shire",
+   "en": "Stand together, hobbits!",
+   "uk": "Тримайтеся разом, гобіти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit014",
+   "mission": "013_Scouring of the Shire",
+   "en": "The Ruffians will be coming back soon!",
+   "uk": "Розбійники скоро повернуться!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Think I'm alone, Sam!?",
+   "uk": "Думаєш, я сам, Семе!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman006",
+   "mission": "013_Scouring of the Shire",
+   "en": "You've made a big mistake!",
+   "uk": "Ти зробив велику помилку!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman007",
+   "mission": "013_Scouring of the Shire",
+   "en": "Things have changed 'round here!",
+   "uk": "Тут усе змінилося!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Let's settle this, Gamgee!",
+   "uk": "Розберімося, Ґемджі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman009",
+   "mission": "013_Scouring of the Shire",
+   "en": "I ain't scared of no gardener!",
+   "uk": "Не боюся я ніякого садівника!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman010",
+   "mission": "013_Scouring of the Shire",
+   "en": "Come on, help out your employer!",
+   "uk": "Ну ж бо, допоможіть своєму роботодавцеві!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman011",
+   "mission": "013_Scouring of the Shire",
+   "en": "Go back to your fairy stories!",
+   "uk": "Повертайся до своїх казочок!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty003",
+   "mission": "013_Scouring of the Shire",
+   "en": "My friends! You've returned! All of you, and in one piece!",
+   "uk": "Друзі мої! Ви повернулися! Усі, і цілі-неушкоджені!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny004",
+   "mission": "013_Scouring of the Shire",
+   "en": "So, you're back!? Word of your crimes has traveled! Sharkey says I better handle it, so handle it I will! Come on, boys!",
+   "uk": "То ви повернулися!? Чутки про ваші злочини розлетілися! Шаркі каже, щоб я з цим розібрався, тож і розберуся! Ходімо, хлопці!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey'll have you!",
+   "uk": "Шаркі вам покаже!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny007",
+   "mission": "013_Scouring of the Shire",
+   "en": "Where'd you learn to fight!?",
+   "uk": "Де ви навчилися битися!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny006",
+   "mission": "013_Scouring of the Shire",
+   "en": "You can't be treating me like this!",
+   "uk": "Ви не маєте права так зі мною поводитися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny009",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ugh! You'll regret this, all of you, hnngh",
+   "uk": "У-у! Ви всі про це пошкодуєте, м-м-м",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty006",
+   "mission": "013_Scouring of the Shire",
+   "en": "Together, brave hobbits!",
+   "uk": "Разом, хоробрі гобіти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian018",
+   "mission": "013_Scouring of the Shire",
+   "en": "These rats don't look like they're from 'round here! Let's show 'em the new order of things!",
+   "uk": "Ці щурі, схоже, не тутешні! Покажімо їм новий порядок!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian016",
+   "mission": "013_Scouring of the Shire",
+   "en": "What's this? Bunch of halflings on the loose?!",
+   "uk": "Що це? Зграя напіврослків розгулює на волі?!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gaffer001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam! Is that you, my boy? Come and help your old dad!",
+   "uk": "Семе! Це ти, синку? Іди допоможи своєму старому батькові!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit024",
+   "mission": "013_Scouring of the Shire",
+   "en": "The ruffians are getting closer!",
+   "uk": "Розбійники наближаються!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty007",
+   "mission": "013_Scouring of the Shire",
+   "en": "Don't be afraid, now!",
+   "uk": "Не бійтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin171",
+   "mission": "013_Scouring of the Shire",
+   "en": "This is it! Here they come!",
+   "uk": "Ось воно! Ідуть!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry067",
+   "mission": "013_Scouring of the Shire",
+   "en": "We're running out of time!",
+   "uk": "У нас закінчується час!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit025",
+   "mission": "013_Scouring of the Shire",
+   "en": "Look at that! They're getting blasted!",
+   "uk": "Ви тільки гляньте! Їх рознесло!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit031",
+   "mission": "013_Scouring of the Shire",
+   "en": "Greetings, masters! We've gathered what brave hobbits we could. Now, let's remove these ruffians from our lands!",
+   "uk": "Вітаємо, панове! Ми зібрали всіх хоробрих гобітів, кого змогли. А тепер виженімо цих розбійників з наших земель!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin172",
+   "mission": "013_Scouring of the Shire",
+   "en": "More are coming!",
+   "uk": "Ідуть іще!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry069",
+   "mission": "013_Scouring of the Shire",
+   "en": "There's more coming! Stand your ground!",
+   "uk": "Ідуть іще! Тримайтеся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty005",
+   "mission": "013_Scouring of the Shire",
+   "en": "We'll show these villains what for!",
+   "uk": "Ми покажемо цим лиходіям!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit027",
+   "mission": "013_Scouring of the Shire",
+   "en": "We did it!",
+   "uk": "Ми це зробили!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman052",
+   "mission": "013_Scouring of the Shire",
+   "en": "Fight, Worm!",
+   "uk": "Бийся, Черве!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_wormtongue001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Master! They have hurt me!",
+   "uk": "Володарю! Мене поранено!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman051",
+   "mission": "013_Scouring of the Shire",
+   "en": "Even now, you are no match!",
+   "uk": "Навіть тепер вам до мене далеко!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman054",
+   "mission": "013_Scouring of the Shire",
+   "en": "You were mere pawns in Gandalf's game!",
+   "uk": "Ви були лише пішаками в грі Ґендальфа!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman055",
+   "mission": "013_Scouring of the Shire",
+   "en": "Kill them, you pathetic coward!",
+   "uk": "Вбий їх, жалюгідний боягузе!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman056",
+   "mission": "013_Scouring of the Shire",
+   "en": "Worm will take care of you!",
+   "uk": "Черв з вами розбереться!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry070",
+   "mission": "013_Scouring of the Shire",
+   "en": "Your reign is done!",
+   "uk": "Твоєму володарюванню кінець!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin173",
+   "mission": "013_Scouring of the Shire",
+   "en": "We will beat you again!",
+   "uk": "Ми тебе здолаємо, знову!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam224",
+   "mission": "013_Scouring of the Shire",
+   "en": "You will pay for this!",
+   "uk": "Ти за це заплатиш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULEHINT",
+   "mission": "013_Scouring of the Shire",
+   "en": "Return to the notice board to read more rules.",
+   "uk": "Поверніться до дошки оголошень, щоб прочитати інші правила.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE01",
+   "mission": "013_Scouring of the Shire",
+   "en": "THE NEW RULES \n \n As spoken by Sharkey, Lord of the Shire \n Abbreviated for the Purpose of Signage and thus Non-Exhaustive \n For a full Charter, set an appointment with The Chief.",
+   "uk": "НОВІ ПРАВИЛА \\n \\n Правила що проголошені Шаркі, Володарем Ширу \\n Скорочено для Вивіски, а отже, Неповно \\n Щоб ознайомитися з повним Статутом, запишіться на прийом до Ватажка.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE02",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number One \n \n It is hereby Ordered that no Hobbit shall gather, keep, or consume ale, beer, cider, or other strong drink save by Licence duly granted by the Chief's Men, and only in such quantity as they shall deem fit.",
+   "uk": "Правило №1\\n \\n Цим Наказується, що жоден Гобіт не має права збирати, зберігати чи споживати ель, пиво, сидр чи інші міцні напої інакше, ніж за Ліцензією, належно виданою Людьми Ватажка, і лише в тій кількості, яку вони вважатимуть за доречну.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE03",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Two \n \n  No tree shall be felled, pruned, climbed, or otherwise meddled with except by express Written Permission; provided always that the Chief's Men may cut whatsoever trees they require, without notice or appeal.",
+   "uk": "Правило №2\\n \\n  Жодне дерево не можна рубати, обрізати, лазити на нього чи інакше чіпати без чіткого Письмового Дозволу; за умови, що Люди Ватажка можуть рубати будь-які потрібні їм дерева без попередження й права на оскарження.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE04",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Three\n \n Every Hobbit between the ages of fifteen and one hundred shall present himself for Labour when called upon, and any refusal, delay, or complaint shall be deemed wilful Idleness and punished accordingly.",
+   "uk": "Правило №3\\n \\n Кожен Гобіт віком від п'ятнадцяти до ста років мусить з'являтися на Роботи на першу вимогу, а будь-яка відмова, зволікання чи скарга вважатиметься навмисним Неробством і каратиметься відповідно.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE05",
+   "mission": "013_Scouring of the Shire",
+   "en": "... The list goes on.",
+   "uk": "... І так далі.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE06",
+   "mission": "013_Scouring of the Shire",
+   "en": "... The first few pages appear torn off. Only the last few remain:",
+   "uk": "... Перші кілька сторінок, схоже, вирвано. Лишилися тільки останні:",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE07",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Seventeen \n \n No gathering exceeding three persons shall be held in any inn, lane, field, or dwelling after sunset without Leave first obtained from the Shiriffs. Conversation touching upon former customs, absent persons, or matters of governance shall be especially discouraged.",
+   "uk": "Правило №17\\n \\n Після заходу сонця жодні зібрання понад 3 осіб у корчмах, провулках, полях чи оселях не дозволяються без попереднього Дозволу ШИРифів. Особливо НЕ заохочуються розмови про колишні звичаї, відсутніх осіб або справи врядування.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE08",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Eighteen \n \n Any speech tending to bring the Chief, his Rules, his Men, or the New Order into Ridicule, Contempt, or Disrepute shall be accounted Mischief of a Serious Nature, whether spoken plainly, hinted broadly, sung, muttered, or overheard.",
+   "uk": "Правило №18\\n \\n Будь-які промови, що виставляють Ватажка, його Правила, його Людей чи Новий Порядок на Посміх, Зневагу чи Ганьбу, вважаються порушеннями Серйозного Характеру — байдуже, чи сказано їх прямо, натякнуто, проспівано, пробурмотано чи підслухано.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE09",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Nineteen \n \n No weapons of any kind shall be kept or carried by Hobbits without special permission, and any such items found shall be seized.",
+   "uk": "Правило №19\\n \\n Гобітам заборонено зберігати чи носити будь-яку зброю без особливого дозволу, а будь-які такі предмети, якщо їх знайдуть, буде конфісковано.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:NEWRULE10",
+   "mission": "013_Scouring of the Shire",
+   "en": "Rule Number Twenty \n \n All former customs and traditions shall give way to these Rules, which shall take precedence in all matters, and any uncertainty shall be resolved in favour of the Chief and his authority.",
+   "uk": "Правило №20\\n \\n Усі колишні звичаї й традиції поступаються цим Правилам, що мають перевагу в усіх питаннях, а будь-яка неточність тлумачиться на користь Ватажка та його влади.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Such a shame what they've done to the trees...",
+   "uk": "Як шкода, що вони зробили з деревами...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit002",
+   "mission": "013_Scouring of the Shire",
+   "en": "You reckon they'll move on soon?",
+   "uk": "Думаєш, вони скоро підуть?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit003",
+   "mission": "013_Scouring of the Shire",
+   "en": "This is a bad dream...",
+   "uk": "Це якийсь лихий сон...",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_casmoredleaf002",
+   "mission": "013_Scouring of the Shire",
+   "en": "The birds, they're all gone!",
+   "uk": "Птахи — їх усіх немає!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian001",
+   "mission": "013_Scouring of the Shire",
+   "en": "What do you want? Get out of my sight!",
+   "uk": "Чого тобі? Геть з очей!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian002",
+   "mission": "013_Scouring of the Shire",
+   "en": "What are you looking at?",
+   "uk": "Чого витріщився?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian003",
+   "mission": "013_Scouring of the Shire",
+   "en": "What, you think you're better than me!?",
+   "uk": "Що, думаєш, ти кращий за мене!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian023",
+   "mission": "013_Scouring of the Shire",
+   "en": "Haven't seen your smug faces 'round here before!",
+   "uk": "Ваших самовдоволених пик я тут раніше не бачив!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo173",
+   "mission": "013_Scouring of the Shire",
+   "en": "What's happened here? Who are all these Men?",
+   "uk": "Що тут сталося? Хто всі ці люди?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif004",
+   "mission": "013_Scouring of the Shire",
+   "en": "There's been strange folk abound for some time. But their Chief only arrived a month or so ago. Since then, things have changed. Rules, regulations. Lock-holes, overflowing.",
+   "uk": "Дивні люди вештаються тут уже давненько. Але їхній Ватажок прибув лише десь місяць тому. Відтоді все змінилося. Правила, приписи. Холодні переповнені.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam228",
+   "mission": "013_Scouring of the Shire",
+   "en": "What Chief? You mean Bill Ferny?",
+   "uk": "Який Ватажок? Ти про Білла Ферні?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Huh? No, not Bill. The Chief's some outsider. Came buying land and stores little by little, and before long his big folk were giving orders all across the Shire.",
+   "uk": "Га? Ні, не Білл. Ватажок — якийсь чужинець. Потроху скуповував землю й крамниці, і незабаром його великі люди вже роздавали накази по всьому Ширу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo190",
+   "mission": "013_Scouring of the Shire",
+   "en": "You're Will Hayfoot aren't you? I thought I recognised you. I used to see you fishing by Bywater Pool.",
+   "uk": "Ти ж Вілл Гейфут, правда? Мені здалося, що я тебе впізнав. Я колись бачив, як ти рибалив біля Байвотерського ставу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif009",
+   "mission": "013_Scouring of the Shire",
+   "en": "Aye... well. Things are different now, Mr. Frodo. That was before the Rules.",
+   "uk": "Еге ж... ну. Тепер усе інакше, містере Фродо. То було ще до Правил.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:HintMerryHorn",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbits still live in Holes that have white smoking chimneys. Use Merry's 'Rohirric Horn' ability near hobbit holes to summon allies!",
+   "uk": "Гобіти досі живуть у норах, над якими з каміна йде білий дим. Скористайтеся здібністю Меррі «Ріг Рогану» біля гобітських нір, щоб покликати союзників!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian009",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sod this! We need more men! I'll go find some!",
+   "uk": "Та ну його! Нам потрібно більше народу! Піду пошукаю!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:MillFireworksHealth",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin Health",
+   "uk": "Здоров'я Піпіна",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:DefendMillTimer",
+   "mission": "013_Scouring of the Shire",
+   "en": "Defend Pippin for",
+   "uk": "Захищайте Піпіна ще",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:PippinMillHint",
+   "mission": "013_Scouring of the Shire",
+   "en": "Move Pippin to the New Mill to start setting up fireworks. Protect him while he is setting them up for the Ruffians will try to stop you.",
+   "uk": "Приведіть Піпіна до Нового Млина, щоб він почав ставити феєрверки. Захищайте його, поки він працює, бо розбійники спробують вам завадити.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:AmbushSetupTimer",
+   "mission": "013_Scouring of the Shire",
+   "en": "The Ruffian horde will arrive in",
+   "uk": "Орда розбійників прибуде через",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Oh, I remember you. I'll bet that old pony keeled over 'fore you lot reached Staddle. He he he.",
+   "uk": "Білл Ферні: О, пам'ятаю я вас. Б'юся об заклад, той старий поні здох, ще поки ви до Стеддла дісталися. Хе-хе-хе.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bill Ferny: Don't mistake me for some softhearted dullard that cares, halfling. And don't think I've forgotten about that apple, either. I'll throw something at you, now!",
+   "uk": "Білл Ферні: Не плутай мене з якимось м'якосердим недоумком, якому не байдуже, напіврослику. І не думай, що я забув про те яблуко. Зараз і я в тебе чимось жбурну!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif005",
+   "mission": "013_Scouring of the Shire",
+   "en": "They've torn down the Old Mill, and built a new one. Nasty place. It befouls the air and the water. Sandyman's in charge. He seems to like it.",
+   "uk": "Вони знесли Старий Млин і збудували новий. Мерзенне місце. Отруює повітря й воду. Заправляє там Сендімен. Йому, схоже, подобається.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif006",
+   "mission": "013_Scouring of the Shire",
+   "en": "They've got many of us slaving away in their work pits, shaping stone and baking bricks. It's a sorry affair, indeed.",
+   "uk": "Багатьох із нас вони змушують гнути спину у своїх робітних ямах — тесати каміння й випалювати цеглу. Сумна справа, що й казати.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_shirrif007",
+   "mission": "013_Scouring of the Shire",
+   "en": "The Chief's set up at Bag End. He's filled the Party Field with lodgings for his Men. You'll get your say before him. Make it easy, if you want the shortest possible stay in the lock-holes.",
+   "uk": "Ватажок оселився в Беґ-Енді. Святкове поле він забудував житлом для своїх Людей. Ви ще постанете перед ним. Не опирайтеся, якщо хочете якнайменше просидіти в холодній.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo174",
+   "mission": "013_Scouring of the Shire",
+   "en": "Bag End? What a dreadful prospect.",
+   "uk": "У Беґ-Енді? Жахлива перспектива.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_gdinkeep001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: Mr. Baggins! Is it really you?",
+   "uk": "Корчмар: Пане Беґінз! Невже це ви?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: We thought you were dead!",
+   "uk": "Корчмар: Ми думали, ви загинули!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam229",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sam: That Ted always had a mean streak in him.",
+   "uk": "Сем: У тому Теді завжди сиділа підлота.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit006",
+   "mission": "013_Scouring of the Shire",
+   "en": "Innkeep: The big folk have been confiscating fireworks. They've got it all stashed nearby.",
+   "uk": "Корчмар: Великі люди конфіскують феєрверки. Вони все сховали тут неподалік.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin163",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: Fireworks? Good. They'll come in useful.",
+   "uk": "Піпін: Феєрверки? Чудово. Вони стануть у нагоді.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry061",
+   "mission": "013_Scouring of the Shire",
+   "en": "We've destroyed another camp!",
+   "uk": "Ми знищили ще один табір!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian027",
+   "mission": "013_Scouring of the Shire",
+   "en": "Stop them!",
+   "uk": "Зупиніть їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian028",
+   "mission": "013_Scouring of the Shire",
+   "en": "You'll regret this!",
+   "uk": "Ви про це пошкодуєте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry062",
+   "mission": "013_Scouring of the Shire",
+   "en": "I think we've roused them all.",
+   "uk": "Здається, ми підняли всіх.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian010",
+   "mission": "013_Scouring of the Shire",
+   "en": "Go on! Beat them back!",
+   "uk": "Давай! Відкиньте їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian042",
+   "mission": "013_Scouring of the Shire",
+   "en": "You don't stand a chance!",
+   "uk": "У вас немає жодного шансу!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit015",
+   "mission": "013_Scouring of the Shire",
+   "en": "Fight! For the Shire!",
+   "uk": "Бийтеся! За Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit016",
+   "mission": "013_Scouring of the Shire",
+   "en": "We can win this!",
+   "uk": "Ми можемо перемогти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit017",
+   "mission": "013_Scouring of the Shire",
+   "en": "Watch out!",
+   "uk": "Обережно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit018",
+   "mission": "013_Scouring of the Shire",
+   "en": "Keep it up!",
+   "uk": "Так тримати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:PippinNewMill",
+   "mission": "013_Scouring of the Shire",
+   "en": "RUUUUUUUUUUUUUUNNN",
+   "uk": "ТІКА-А-А-А-А-А-А-А-АЙТЕ",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit021",
+   "mission": "013_Scouring of the Shire",
+   "en": "We're taking the Shire back!",
+   "uk": "Ми повертаємо собі Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian035",
+   "mission": "013_Scouring of the Shire",
+   "en": "Gettin' uppity on us, eh!?",
+   "uk": "Задираєте носа, га!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin168",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pippin: I reckon that's not without cause. Now be off, and take your henchmen with you!",
+   "uk": "Піпін: Гадаю, не без причини. А тепер забирайся й прихопи своїх посіпак!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman012",
+   "mission": "013_Scouring of the Shire",
+   "en": "Ow! What're you doing!?",
+   "uk": "Ой! Що ви робите!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sandyman013",
+   "mission": "013_Scouring of the Shire",
+   "en": "How dare you!?",
+   "uk": "Як ви смієте!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:WorkPitHint01",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hobbits have been put to work in the Work Pit, free them and they'll join the fight for the Shire!",
+   "uk": "Гобітів зігнали працювати в Робітну Яму. Звільніть їх, і вони приєднаються до боротьби за Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian017",
+   "mission": "013_Scouring of the Shire",
+   "en": "You think you're tough, eh?",
+   "uk": "Думаєш, ти крутий, га?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ferny008",
+   "mission": "013_Scouring of the Shire",
+   "en": "No more! No more! I yield!",
+   "uk": "Годі! Годі! Я здаюся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Look out!",
+   "uk": "Обережно!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty009",
+   "mission": "013_Scouring of the Shire",
+   "en": "I've got a rock for you!",
+   "uk": "А ось тобі камінчик!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty010",
+   "mission": "013_Scouring of the Shire",
+   "en": "Away with you!",
+   "uk": "Геть звідси!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgnfotr_fatty011",
+   "mission": "013_Scouring of the Shire",
+   "en": "Begone, foul ruffians!",
+   "uk": "Забирайтеся, мерзенні розбійники!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:Hobbitreinforcementsambush",
+   "mission": "013_Scouring of the Shire",
+   "en": "PLACEHOLDER: We'll help you!",
+   "uk": "ЗАГЛУШКА: Ми вам допоможемо!",
+   "reviewed": false
+  },
+  {
+   "var": "SCRIPT:AmbushSetupHint",
+   "mission": "013_Scouring of the Shire",
+   "en": "Move to the Ambush site to prepare your defences.",
+   "uk": "Вирушайте до місця засідки, щоб підготувати оборону.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_pippin170",
+   "mission": "013_Scouring of the Shire",
+   "en": "We can set up some fireworks along the ridge! That'll spook them.",
+   "uk": "Можна розставити феєрверки вздовж гребеня! Це їх налякає.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_merry068",
+   "mission": "013_Scouring of the Shire",
+   "en": "For the Shire!",
+   "uk": "За Шир!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_sam221",
+   "mission": "013_Scouring of the Shire",
+   "en": "Keep their villainy at bay! The Shire is ours!",
+   "uk": "Не дайте їхньому злу поширитися! Шир — наш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_hobbit026",
+   "mission": "013_Scouring of the Shire",
+   "en": "Wicked beasts!",
+   "uk": "Лихі тварюки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian020",
+   "mission": "013_Scouring of the Shire",
+   "en": "They're gonna kill us!",
+   "uk": "Вони нас повбивають!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian021",
+   "mission": "013_Scouring of the Shire",
+   "en": "Send word to the Boss!",
+   "uk": "Повідомте Боса!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian013",
+   "mission": "013_Scouring of the Shire",
+   "en": "It's just a bunch of halflings! Get 'em!",
+   "uk": "Та це ж просто купка напіврослків! Хапайте їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian014",
+   "mission": "013_Scouring of the Shire",
+   "en": "You ain't beating us!",
+   "uk": "Вам нас не здолати!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:HintSharkey",
+   "mission": "013_Scouring of the Shire",
+   "en": "Confront the Boss.",
+   "uk": "Дайте відсіч Босові.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:SharkeyBossfightAbility01",
+   "mission": "013_Scouring of the Shire",
+   "en": "You are too weak!",
+   "uk": "Ви надто слабкі!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:WormTaunt01",
+   "mission": "013_Scouring of the Shire",
+   "en": "Take m boss, I'll make sure no more come from this direction gnehehe!",
+   "uk": "Беріть їх, босе, а я подбаю, щоб із цього боку більше ніхто не прийшов, гне-хе-хе!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman053",
+   "mission": "013_Scouring of the Shire",
+   "en": "Fools!",
+   "uk": "Дурні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman057",
+   "mission": "013_Scouring of the Shire",
+   "en": "I'll take care of you myself!",
+   "uk": "Я сам із вами розберуся!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman046",
+   "mission": "013_Scouring of the Shire",
+   "en": "I have done much that you will find hard to mend or undo in your lives. And it will be pleasant to think of that and set it against my injuries.",
+   "uk": "Я накоїв багато такого, що вам за все життя буде важко виправити чи скасувати. І мені буде приємно думати про це й зважувати проти завданих мені кривд.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman047",
+   "mission": "013_Scouring of the Shire",
+   "en": "It seems that Gandalf's impudence has taken root in you. All that suffering, and no lesson learned.",
+   "uk": "Схоже, Ґендальфове зухвальство пустило у вас коріння. Стільки страждань — і жодного засвоєного уроку.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo185",
+   "mission": "013_Scouring of the Shire",
+   "en": "I offered you mercy, Saruman, and you repaid it with treachery. One ill turn deserves another - kill him.",
+   "uk": "Я виявив до тебе милосердя, Сарумане, а ти відплатив зрадою. Лихо за лихо — вбийте його.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman064",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: Follow! Follow, you wretched cur!",
+   "uk": "Шаркі: За мною! За мною, жалюгідний пес!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_frodo191",
+   "mission": "013_Scouring of the Shire",
+   "en": "Frodo: You can stay here a while, and rest ere you take to the road.",
+   "uk": "Фродо: Ти можеш лишитися тут ненадовго й відпочити, перш ніж рушиш у дорогу.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman061",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: No evil? Oh no! What of poor Lotho? You know, don't you, Worm? Will you tell them?",
+   "uk": "Шаркі: Жодного зла? О ні! А як же бідолашний Лото? Ти ж знаєш, правда, Черве? Розкажеш їм?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_wormtongue002",
+   "mission": "013_Scouring of the Shire",
+   "en": "Worm: No, no!",
+   "uk": "Червеуст: Ні, ні!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_saruman062",
+   "mission": "013_Scouring of the Shire",
+   "en": "Sharkey: Worm killed him. Poor fellow. Stabbed him in his sleep, I believe. Buried him, I hope; \n though Worm has been very hungry lately. You had better leave him to me.",
+   "uk": "Шаркі: Черв його вбив. Бідолаха. Заколов уві сні, здається. Сподіваюся, поховав; \\n хоча Черв останнім часом дуже голодний. Краще залиште його мені.",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_wormtongue003",
+   "mission": "013_Scouring of the Shire",
+   "en": "Worm: You told me to!",
+   "uk": "Червеуст: Ти сам мені наказав!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian007",
+   "mission": "013_Scouring of the Shire",
+   "en": "Remind them of their place!",
+   "uk": "Нагадайте їм, де їхнє місце!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Get to work!",
+   "uk": "До роботи!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian015",
+   "mission": "013_Scouring of the Shire",
+   "en": "We're getting beaten!",
+   "uk": "Нас б'ють!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian019",
+   "mission": "013_Scouring of the Shire",
+   "en": "We'll set you to work!",
+   "uk": "Ми вас до роботи приставимо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian022",
+   "mission": "013_Scouring of the Shire",
+   "en": "The mills! They're destroying them!",
+   "uk": "Млини! Вони їх нищать!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian025",
+   "mission": "013_Scouring of the Shire",
+   "en": "Stop, or we'll have ya!",
+   "uk": "Стій, бо отримаєш!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian026",
+   "mission": "013_Scouring of the Shire",
+   "en": "No slacking!",
+   "uk": "Не лінуватися!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian029",
+   "mission": "013_Scouring of the Shire",
+   "en": "What's happening!?",
+   "uk": "Що діється!?",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian030",
+   "mission": "013_Scouring of the Shire",
+   "en": "No! They're all over!",
+   "uk": "Ні! Вони всюди!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian031",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scream 01",
+   "uk": "Крик 01",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian032",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scream 02",
+   "uk": "Крик 02",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian033",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scream 03",
+   "uk": "Крик 03",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian038",
+   "mission": "013_Scouring of the Shire",
+   "en": "There's work to do!",
+   "uk": "Є робота!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian043",
+   "mission": "013_Scouring of the Shire",
+   "en": "There's too many!",
+   "uk": "Їх забагато!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian044",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scream 04",
+   "uk": "Крик 04",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_ruffian045",
+   "mission": "013_Scouring of the Shire",
+   "en": "Scream 05",
+   "uk": "Крик 05",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc001",
+   "mission": "013_Scouring of the Shire",
+   "en": "Shire-rats! Get 'em!",
+   "uk": "Ширські щурі! Хапайте їх!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc003",
+   "mission": "013_Scouring of the Shire",
+   "en": "You'll answer to the Boss!",
+   "uk": "Відповідатимеш перед Босом!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc004",
+   "mission": "013_Scouring of the Shire",
+   "en": "Worthless maggots!",
+   "uk": "Нікчемні хробаки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc005",
+   "mission": "013_Scouring of the Shire",
+   "en": "Don't let 'em get away!",
+   "uk": "Не дайте їм утекти!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc006",
+   "mission": "013_Scouring of the Shire",
+   "en": "Hit 'em harder!",
+   "uk": "Бийте сильніше!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc007",
+   "mission": "013_Scouring of the Shire",
+   "en": "Know your place, mutts!",
+   "uk": "Знайте своє місце, шавки!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc008",
+   "mission": "013_Scouring of the Shire",
+   "en": "Pathetic! Come then!",
+   "uk": "Жалюгідно! Ну ж бо, підходьте!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc011",
+   "mission": "013_Scouring of the Shire",
+   "en": "We'll tear you apart!",
+   "uk": "Ми вас на шматки розірвемо!",
+   "reviewed": true
+  },
+  {
+   "var": "SCRIPT:mgfotr_halforc012",
+   "mission": "013_Scouring of the Shire",
+   "en": "This place is ours now!",
+   "uk": "Тепер це місце наше!",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:FriendOfTheKing",
+   "mission": "013_Scouring of the Shire",
+   "en": "Friend of the King (&V)",
+   "uk": "Друг короля (&V)",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFellowshipMerryHornScouring",
+   "mission": "013_Scouring of the Shire",
+   "en": "Requires Level 10\nMerry blows the silver horn of Rohan, stunning nearby enemy units with fear for 15 seconds\nRouses Hobbit reinforcements when cast nearby Hobbit-holes\nLeft click to activate",
+   "uk": "Необхідно: Рівень 10\\nМеррі сурмить у срібний ріг Рогану, і ворожі загони поблизу, охоплені страхом, приголомшені на 15 сек.\\nПіднімає на допомогу гобітів, якщо засурмити поряд із гобітськими норами\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipFriendOfTheKing",
+   "mission": "013_Scouring of the Shire",
+   "en": "Requires Level 10 \n Pippin gains +150% armour, knockback resistance and deals +250% damage against Half-orcs for 20 seconds\nLeft click to activate",
+   "uk": "Необхідно: Рівень 10 \\n Піпін отримує бонус +150% броні, стійкість до відкидання й завдає +250% пошкоджень напіворкам на 20 сек.\\nКлікніть, щоб активувати",
+   "reviewed": true
+  },
+  {
+   "var": "CONTROLBAR:ToolTipHoldwinetheGreatSotS",
+   "mission": "013_Scouring of the Shire",
+   "en": "Requires Level 7 \n Merry plunges his Blade of Westernesse into an enemy unit, hero or monster, dealing strong damage and decreasing armour by 33% for 10 seconds.\n Deals minimal damage versus heroes \n Can only use when sword is equipped. \n Left click then left click on target",
+   "uk": "Необхідно: Рівень 7 \\n Меррі встромляє клинок Вестернесу у ворожий загін, героя чи істоту, завдаючи сильних пошкоджень і зменшуючи броню на 33% на 10 сек.\\n Проти героїв завдає мінімальних пошкоджень \\n Доступно лише з мечем. \\n Клікніть на іконку, потім оберіть ціль",
+   "reviewed": true
+  }
+ ]
+}

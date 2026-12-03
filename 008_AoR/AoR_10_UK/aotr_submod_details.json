@@ -1,15 +1,15 @@
 {
     "slug": "ukrainian-localization",
     "display_name": "Українізатор AotR 10.0",
-    "version": "0.20",
-    "description": "Українська локалізація для AoR 10\n\nУВАГА ПЕРЕКЛАД В АКТИВНІЙ РОБОТІ ТА МАЄ РЕГУЛЯРНІ ОНОВЛЕННЯ\n\nПерекладено та вичитано:\n\n- Меню та налаштування\n- Кампанія «Братство Персня» та кампанія «Дві вежі»\n- Загальні тексти та тексти фракції Ґондор у режимі «Битва»\n\nЧорновий переклад\n\n- Всі сюжетні діалоги кампанії «Повернення короля»",
+    "version": "0.29",
+    "description": "УВАГА ПЕРЕКЛАД В АКТИВНІЙ РОБОТІ ТА МАЄ РЕГУЛЯРНІ ОНОВЛЕННЯ\n\nПерекладено та вичитано:\n• Меню та налаштування\n• Субтитри до сюжетних відео\n• Всі 3 сюжетні кампанії: «Братство Персня», «Дві вежі» та «Повернення Короля»\n• Всі здібності всіх героїв кампанії\n• Всі 11 фракцій у режимі «Битва»: Ґондор, Роган, Еребор, Мордор, Ізенґард, Імлисті гори, Дол-Ґулдур, Лотлоріен, Рівендел, Харадвайт, Лісове королівство\n\nПитання/зауваження/пропозиції\n• https://t.me/clever_play_chat/36",
     "author": "Clever Play UA",
     "aotr_version": "10.0.2",
     "genre": "Translation",
     "language": "English",
     "checksums": {
         "lotr.csf": {
-            "checksum": "398c98a8ed4f3de58ab71effd044b1b6ce1518af2271e9ea24d9dfe141a9c4e5"
+            "checksum": "7fc8b7e6d0ba2cdcc0fdf52fc9abdedba86128e573d4aace3514da2aeef1cc50"
         },
         "albertusmt.otf": {
             "checksum": "e921f23bb1c6d767b7d632b70c9811e6f4e92bf51b42502cd05364c05d2e7430"
@@ -18,10 +18,10 @@
             "checksum": "48b6c8cc369ddbfbc43163f25d0375f4bff7ef079492d6406e25ca691627131a"
         },
         "data/english/movies/Overall_Game_Intro.ini": {
-            "checksum": "ba91f6560b8672939823d5fbebdff4ec20e643ca35c7782c939ec6f65bb799ff"
+            "checksum": "73ed64900b8f234b583f06f050158c9b494da28e73f6443fc910fe0c816922f1"
         },
         "data/english/movies/AOTRCampaign_00.ini": {
-            "checksum": "cb76fea0fe588005592b105856d513047df15db60c949395c12c78568981c8b6"
+            "checksum": "3526b45b2503a015e52f099227da647ae7735eed34ba3cc9d8e1236e701d71d5"
         },
         "data/english/movies/AOTRCampaign_01.ini": {
             "checksum": "565b4080546859b7a6493205014d8f4870ea91998fd7822eb7c7795e4b05315a"
@@ -51,10 +51,10 @@
             "checksum": "2a3c5b04908b24cecd4b8b553e95bbca19406a4c6ff3fe263ce82cac91a01a1a"
         },
         "data/english/movies/AOTRCampaign_06.ini": {
-            "checksum": "276818ff89fa9d2cca5551bd9639e5bbb929e640ee30f4332f1a099fc6f5552a"
+            "checksum": "9d4a5f9b4ef44c29cfaa558e224276923272deba0627b83386fa64347ffe1e8b"
         },
         "data/english/movies/AOTRCampaign_10.ini": {
-            "checksum": "a8234f25013a7c52505cfa76522f92d42dd238fa53091f4bf2d15f033053334f"
+            "checksum": "9a384b9c828331583220723e77c54ccc178f4332dde8c16ae075c91b5a21e6fd"
         },
         "data/english/movies/AOTRCampaign_Credits.ini": {
             "checksum": "e7fc3a265d869e5dbcdd49c53de70abc301f68dced52f393b498ec2574cb6146"
@@ -63,7 +63,7 @@
             "checksum": "21c1f29f70734d24d926331d7775998b128410e8e86d043c340c6693ec5fee39"
         },
         "data/english/movies/AOTRCampaignTTT_01.ini": {
-            "checksum": "ed4a5616357299ab383efb1aadc928bb93d27c9317aa5c2890a115be1bc1a9e1"
+            "checksum": "c3bb335d45d88c2f24d9250e74983aca970ae2c780c1f81aa578b77b5e6bf262"
         },
         "data/english/movies/AOTRCampaignTTT_02b.ini": {
             "checksum": "9977a30818e17eede7491835efa083101ad9387b27efea0c92f489a6de25fa09"
@@ -72,7 +72,7 @@
             "checksum": "d3fdd46f2a65a2a5e3741482e9b0aaba925fdb15337b6a21cc1716522e8f471e"
         },
         "data/english/movies/AOTRCampaignTTT_04b.ini": {
-            "checksum": "6d081b5c20e164b369c2a3e801d4474d6cf2e739eaf09ee87c275148f37100c9"
+            "checksum": "3e94fffc9d46e2a1160a1f54b6c5344b82c21894e7033eccbc5d64b84e8bab3b"
         },
         "data/english/movies/AOTRCampaignTTT_05b.ini": {
             "checksum": "9ef487abd23666fbf175be3f5d22f93f013b8b12c13b846b9eed22b3ffa8ba0b"
@@ -84,7 +84,7 @@
             "checksum": "42b8162a0c4d28d6890b8f87b035a45e445d8ed18c5fbf369447c0420ca863a7"
         },
         "data/english/movies/AOTRCampaignTTT_09.ini": {
-            "checksum": "49f729103e40c00651bb8d5c653f033b5f4265a38da44af97ef7c2775ec7b97a"
+            "checksum": "5a9ff4271bac5c18e26562e22d45dbfbeee6194dce64e56d50f58ab7586b9c03"
         },
         "data/english/movies/AOTRCampaignTTT_09b.ini": {
             "checksum": "e8563a9aefa5692b9a1ea08388a2e2ca6cb18545c368a4f02a04941435a8b9f4"
@@ -93,10 +93,10 @@
             "checksum": "9e2f8c4cd4da278f394bd7978956a16fc1a174d4c688d930c73820ebafc4d908"
         },
         "data/english/movies/AOTRCampaignROTK_01a.ini": {
-            "checksum": "780409049a7f5eff1f084f14c830299e68a37a817d2fc95d1674e2d24c3f46a3"
+            "checksum": "af4ec7110781f2a5f187cdf1263a641913ff24af1210cf3747236c02a2986afa"
         },
         "data/english/movies/AOTRCampaignROTK_01b.ini": {
-            "checksum": "17408bc4b449b5aedefb3954cd46a33f491769ade403dc2b7e99fb49a01c31dd"
+            "checksum": "3b9dec6700f258b043808014db622a7c649f9bcae14bd9bda215d8e5601364ec"
         },
         "data/english/movies/AOTRCampaignROTK_02a.ini": {
             "checksum": "e1bf804b5bd214ab42580efc6681dfe960c6d9b76c2f7376eea8e20bfeafec2c"
@@ -111,7 +111,7 @@
             "checksum": "27c7f428e60ce6a9b8fd3d6f4da2667b3b75b0d1bbbb2abc3120cb3ff8d04377"
         },
         "data/english/movies/AOTRCampaignROTK_05b.ini": {
-            "checksum": "d9178e0401c11c94f3e9bb4135cacd9f1593c544fe51e544d360e20089fba229"
+            "checksum": "f900696de0f3d36d82d35cdb5e3c16ba4bde25040a7cea545abb88fa86089392"
         },
         "data/english/movies/AOTRCampaignROTK_06a.ini": {
             "checksum": "2daec2efe9a63027203feb990b13e18baaee0b6c84ba81cbd20ddb58e90e6fbe"
@@ -120,7 +120,7 @@
             "checksum": "8b82bcec25d62bfd34ca3dd2952aebeeab540b87a86a530eb9eb658ef8a99c2f"
         },
         "data/english/movies/AOTRCampaignROTK_07b.ini": {
-            "checksum": "420de396f8e3cf03b1c5834c8e1aeff283fb9680f1fa169e2fc23e153a75d9e9"
+            "checksum": "c1e1b038da6d25d5f656aa0359f996886ffc979d813c74f6282f576b0d7a11a8"
         },
         "data/english/movies/AOTRCampaignROTK_08a.ini": {
             "checksum": "793660b9dadd694d45e3bff9afb7a6bbed0c02b3311f31535eae394e76c3b1e7"

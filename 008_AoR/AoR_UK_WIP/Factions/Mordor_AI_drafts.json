@@ -192,7 +192,7 @@
   {
    "var": "CONTROLBAR:ToolTipSlaughterHouse",
    "en": "Provides meat as a resource based on available terrain\\n Allows allied orcs to be decommissioned for additional experience\\n Reduced cost of Trolls and Great Beasts of Gorgoroth \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДозволяє розпускати союзних орків заради додаткового досвіду\\nЗнижує вартість тролів і великих звірів Ґорґорота\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nДозволяє розпускати союзних орків заради додаткового досвіду\\nЗнижує вартість тролів і великих звірів Ґорґорота\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:MordorSlaughterHouse",
@@ -202,7 +202,7 @@
   {
    "var": "CONTROLBAR:MordorSlaughterHouseDescription",
    "en": "Provides food as a resource based on available terrain \\n Allows allied orcs to be decommissioned for additional experience\\n Food Bonus - Reduced cost of Trolls and Great Beasts of Gorgoroth \\n 2 Slave Farms: 5% \\n 3 Slave Farms: 10% \\n 4 Slave Farms: 15% \\n 5 Slave Farms: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДозволяє розпускати союзних орків заради додаткового досвіду\\nБонус їжі — знижує вартість тролів і великих звірів Ґорґорота\\n2 Ферми з рабами: 5%\\n3 Ферми з рабами: 10%\\n4 Ферми з рабами: 15%\\n5 Ферм з рабами: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nДозволяє розпускати союзних орків заради додаткового досвіду\\nБонус їжі — знижує вартість тролів і великих звірів Ґорґорота\\n2 Ферми з рабами: 5%\\n3 Ферми з рабами: 10%\\n4 Ферми з рабами: 15%\\n5 Ферм з рабами: 20%"
   },
   {
    "var": "CONTROLBAR:ConstructMordorLumberMill",
@@ -222,7 +222,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructMordorArmory",
    "en": "Manufactures and trades armour as a resource based on available terrain\\nResearches weapon and armour upgrades\\n Reduced cost of upgrades \\n Increases command point limit by 50\\n\\nThough crude in appearance, the weapons and armour that came from the great forges of fell Gorgoroth were potent, and rightly feared amongst the Gondorian ranks.",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nПокращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\n\\nХоч на вигляд і грубі, зброя й обладунки з великих кузень лихого Ґорґорота були грізні — і недарма їх боялися в лавах Ґондору."
+   "uk_ai": "• Видобуває ресурси •\\nПокращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\n\\nХоч на вигляд і грубі, зброя й обладунки з великих кузень лихого Ґорґорота були грізні — і недарма їх боялися в лавах Ґондору."
   },
   {
    "var": "OBJECT:MordorArmory",
@@ -232,7 +232,7 @@
   {
    "var": "OBJECT:MordorArmoryDescription",
    "en": "Generates resources based on available terrain\\n Surplus Bonus - Reduced cost of upgrades \\n 2 Foundries: 5% \\n 3 Foundries: 10% \\n 4 Foundries: 15% \\n 5+ Foundries: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус запасів — знижує вартість покращень\\n2 Ливарні: 5%\\n3 Ливарні: 10%\\n4 Ливарні: 15%\\n5 і більше: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nБонус запасів — знижує вартість покращень\\n2 Ливарні: 5%\\n3 Ливарні: 10%\\n4 Ливарні: 15%\\n5 і більше: 20%"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyMordorBasicTraining",
@@ -1103,6 +1103,21 @@
    "var": "CONTROLBAR:BlackDart",
    "en": "Black Dart (&T)",
    "uk_ai": "Чорна стріла (&T)"
+  },
+  {
+   "var": "CONTROLBAR:ConstructMordorPorter",
+   "en": "Будівельник (&W)",
+   "uk_ai": "Будівельник (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorPorter",
+   "en": "Будує споруди",
+   "uk_ai": "Будує споруди"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructMordorPorterWotR",
+   "en": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно",
+   "uk_ai": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно"
   }
  ]
 }

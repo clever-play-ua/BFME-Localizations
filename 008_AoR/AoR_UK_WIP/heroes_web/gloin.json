@@ -25,7 +25,7 @@
      "v": "CONTROLBAR:ToolTipSonofGroin",
      "t": "Tooltip",
      "en": "Modifier Type: Spell \\n Óin and Glóin gain +15% damage and +15% armour when near each other \\nPassive ability",
-     "uk": "Тип ефекту: Заклинання\\nПоряд одне з одним Оїн і Ґлоїн отримують бонус +15% до пошкоджень і +15% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "uk": "Тип ефекту: Заклинання\\nПоряд одне з одним Оїн і Ґлоїн отримують бонус +15% до пошкоджень і броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
      "st": "ok"
     },
     {
@@ -74,7 +74,7 @@
      "v": "CONTROLBAR:ToolTipGloinHeal",
      "t": "Tooltip",
      "en": "Heals nearby units\\n Left click to activate \\n\\n Requires Level 3 \\n Modifier Type: Leadership \\n Allies near Glóin gain +15% damage and +15% armour \\nPassive ability",
-     "uk": "Зцілює всі загони поблизу\\nКлікніть, щоб активувати\\n\\nНеобхідно: Рівень 3\\nТип ефекту: Лідерство\\nСоюзники поряд із Ґлоїном отримують бонус +15% до пошкоджень і +15% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "uk": "Зцілює всі загони поблизу\\nКлікніть, щоб активувати\\n\\nНеобхідно: Рівень 3\\nТип ефекту: Лідерство\\nСоюзники поряд із Ґлоїном отримують бонус +15% до пошкоджень та броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
      "st": "ok"
     },
     {
@@ -123,7 +123,7 @@
      "v": "CONTROLBAR:TooltipGloinSecretWays",
      "t": "Tooltip",
      "en": "Requires Level 9 \\n Glóin knows of routes younger dwarves do not\\nTeleports targeted units to targeted location\\nDoes not work on siege units\\n Left click icon, then left click on target units, then left click on pathable location",
-     "uk": "Необхідно: Рівень 9\\nҐлоїн знає шляхи, невідомі молодшим дворфам\\nТелепортує обрані загони на вказане місце\\nНе діє на облогові машини\\nКлікніть на іконку, потім оберіть потрібні загони, потім оберіть ділянку",
+     "uk": "Необхідно: Рівень 9\\nҐлоїн знає шляхи, невідомі молодшим дворфам\\nТелепортує обрані загони на вказане місце\\nНЕ діє на облогові машини\\nКлікніть на іконку, потім оберіть потрібні загони, потім оберіть ділянку",
      "st": "ok"
     }
    ]

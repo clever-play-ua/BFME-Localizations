@@ -1567,10 +1567,10 @@
   {
    "var": "CONTROLBAR:ToolTipMaggotsFarmSummon",
    "en": "Requires Level 2\nSummons Farmer Maggot's farm for 45 seconds\nGenerates a large amount of resources\nLeft click icon then left click on target area",
-   "uk": "Необхідно: Рівень 2\nПрикликає ферму фермера Меґота на 45 сек.\nДає багато ресурсів\nКлікніть на іконку, потім оберіть ділянку",
-   "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "uk": "Необхідно: Рівень 2\nПрикликає ферму фермера Меґота на 45 сек.\nФерма дає багато ресурсів\nКлікніть на іконку, потім оберіть ділянку",
+   "by": "FoLD",
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:ToolTipShireMaggotsFarmSummon",
@@ -1959,10 +1959,10 @@
   {
    "var": "CONTROLBAR:ToolTipIstariLightTiered",
    "en": "Requires Level 5\nBeam of light that damages enemies\nBonus vs. Balrogs and Nazgûl\nDeals increased damage at Level 7\nDeals damage in an increased radius and knocks back enemy units at Level 9\nLeft click icon then left click on target",
-   "uk": "Необхідно: Рівень 5\nПромінь світла, що завдає ворогам пошкоджень\nОсобливо дієвий проти балроґів і назґулів\nНа 7 рівні завдає більше пошкоджень\nНа 9 рівні б'є по більшому радіусу й відкидає ворожі загони\nКлікніть на іконку, потім оберіть ціль",
+   "uk": "Необхідно: Рівень 5\nПромінь світла, що завдає ворогам пошкоджень\nОсобливо дієвий проти балроґів та назґулів\nНа 7 рівні завдає більше пошкоджень\nНа 9 рівні б'є по більшому радіусу й відкидає ворожі загони\nКлікніть на іконку, потім оберіть ціль",
    "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:IstariLight",
@@ -1983,10 +1983,10 @@
   {
    "var": "CONTROLBAR:WordofPower",
    "en": "You Shall Not Pass (&V)",
-   "uk": "Ти не пройдеш (&V)",
+   "uk": "Ти не пройдеш! (&V)",
    "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:ToolTipWordofPower",
@@ -2199,10 +2199,10 @@
   {
    "var": "CONTROLBAR:ToolTipRadagastAiwendil",
    "en": "Modifier Type: Leadership\nNearby Woodmen and Beorning units gain +25% experience\nWoodmen additionally gain +33% damage and +33% armour\nPassive ability\n\nTargeted enemy units are beset by a flock of birds,\ncausing them to lose 50% vision and 25% armour\nand take damage over time for 15 seconds\nLeft click icon then left click on target",
-   "uk": "Тип ефекту: Лідерство\nЛісовики й беорнінги поблизу отримують бонус +25% до досвіду\nЛісовики також отримують бонус +33% до пошкоджень і +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nНа обрані ворожі загони налітає зграя птахів:\nвони втрачають 50% огляду й 25% броні\nта 15 сек. отримують періодичні пошкодження\nКлікніть на іконку, потім оберіть ціль",
-   "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "uk": "Тип ефекту: Лідерство\nЛісовики й беорнінґи поблизу отримують бонус +25% до досвіду\nЛісовики також отримують бонус +33% до пошкоджень і +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nНа обрані ворожі загони налітає зграя птахів:\nвони втрачають 50% огляду й 25% броні\nта протягом 15 сек. отримують періодичні пошкодження\nКлікніть на іконку, потім оберіть ціль",
+   "by": "FoLD",
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:RadagastGuardian",
@@ -2815,10 +2815,10 @@
   {
    "var": "CONTROLBAR:ToolTipCaptainofGondorBoromir",
    "en": "Requires Level 7\nGive targeted units superior experience\nLeft click icon then left click on target units\n\nModifier Type: Spell\nWhen Boromir reaches 25% health, he gains +200% armour for 15 seconds\nCannot be triggered again for 60 seconds\nPassive ability",
-   "uk": "Необхідно: Рівень 7\nМиттєво наділяє обрані загони значною кількістю досвіду\nКлікніть на іконку, потім оберіть потрібні загони\n\nТип ефекту: Заклинання\nКоли здоров'я Боромира падає до 25%, він на 15 сек. отримує бонус +200% броні\nПовторно спрацьовує не раніше ніж через 60 сек.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Необхідно: Рівень 7\nМиттєво наділяє обрані загони значною кількістю досвіду\nКлікніть на іконку, потім оберіть загони\n\nТип ефекту: Заклинання\nКоли здоров'я Боромира падає до 25%, він на 15 сек. отримує бонус +200% броні\nПовторно спрацьовує не раніше ніж через 60 сек.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:ToolTipHornofGondorIthilien",
@@ -2943,10 +2943,10 @@
   {
    "var": "CONTROLBAR:ToolTipFaramirSummonLeadership",
    "en": "Requires Level 3\nFaramir calls a group of Rangers and one of their lieutenants to defend targeted location. They are immobile, but remain stealthed and will attack any enemy that approaches.\nAt level 7, summons a larger group of Rangers\nLeft click icon then left click on pathable location\n\nModifier Type: Leadership\nIthilien Rangers near Faramir gain +15% armour and damage and earn experience 33% faster\nPassive ability",
-   "uk": "Необхідно: Рівень 3\nФарамір кличе загін слідопитів з їхнім лейтенантом захищати обране місце. Вони не рухаються, але лишаються невидимими й атакують ворогів, що наближаються.\n\nНа 7 рівні прикликає ще більший загін слідопитів\nКлікніть на іконку, потім оберіть ділянку\n\nТип ефекту: Лідерство\nСлідопити Ітілієну поряд із Фараміром отримують бонус +15% броні й пошкоджень і на 33% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Необхідно: Рівень 3\nФарамір прикликає загін слідопитів з їхнім лейтенантом захищати обране місце. Вони не рухаються, але лишаються невидимими й атакують ворогів.\n\nНа 7 рівні прикликає ще більший загін слідопитів\nКлікніть на іконку, потім оберіть ділянку\n\nТип ефекту: Лідерство\nСлідопити Ітілієну поряд із Фараміром отримують бонус +15% броні та пошкоджень і на 33% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:FaramirSummonLeadership",
@@ -2991,10 +2991,10 @@
   {
    "var": "CONTROLBAR:ToolTipWoundingArrow",
    "en": "Requires Level 6\nSingle ranged attack\nCauses target monster to flee\nCan only use with bow equipped\nLeft click icon then left click on target",
-   "uk": "Необхідно: Рівень 6\nОдиночний постріл\nОбрана істота тікає\nДоступно лише з луком\nКлікніть на іконку, потім оберіть ціль",
+   "uk": "Необхідно: Рівень 6\nОдиночний постріл\nУражена істота тікає\nДоступно лише з луком\nКлікніть на іконку, потім оберіть ціль",
    "by": "FoLD_MacOS",
-   "date": "2026-11-11",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-11-20-13.json"
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:FaramirKnightRanger",
@@ -5191,10 +5191,10 @@
   {
    "var": "CONTROLBAR:TooltipForlongLeadership",
    "en": "Modifier Type: Leadership\nFiefdom troops near Forlong earn experience 33% faster\nand become immune to Fear\nPassive ability",
-   "uk": "Тип ефекту: Лідерство\nЗагони ленів поряд із Форлонґом на 33% швидше набирають досвід\nй отримують імунітет до страху\n~ ПАСИВНА ЗДІБНІСТЬ ~",
-   "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "uk": "Тип ефекту: Лідерство\nЗагони ленів поряд із Форлонґом на 33% швидше набирають досвід й отримують імунітет до страху\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:ForlongVitality",
@@ -6383,10 +6383,10 @@
   {
    "var": "CONTROLBAR:ToolTipNoneMayEnter",
    "en": "Requires Level 4\nTargeted terrain becomes hostile to enemy units for 60 seconds\nWhen passed over, enemy units are slowed by -15% and take damage over time\nLeft click icon then left click on pathable location",
-   "uk": "Необхідно: Рівень 4\nОбрана місцевість на 60 сек. стає небезпечною для ворожих загонів\nПроходячи нею, ворожі загони сповільнюються на 15% і отримують періодичні пошкодження\nКлікніть на іконку, потім оберіть ділянку",
+   "uk": "Необхідно: Рівень 4\nОбрана місцевість на 60 сек. стає небезпечною для ворожих загонів\nПроходячи нею, вороги сповільнюються на 15% і отримують періодичні пошкодження\nКлікніть на іконку, потім оберіть ділянку",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:SpecialPowerRenownedWarrior",
@@ -6399,26 +6399,26 @@
   {
    "var": "CONTROLBAR:ToolTipSpecialPowerRenownedWarrior",
    "en": "Requires Level 5\nThranduil gains +10% speed and +50% armour for 30 seconds\nRank 6: +10% speed, +50% armour, +15% damage\nRank 7: +10% speed, +50% armour, +25% damage\nRank 8: +10% speed, +50% armour, +50% damage\nRank 9: +10% speed, +50% armour, +50% damage, -25% crush deceleration\nRank 10: +10% speed, +150% armour, +50% damage, -25% crush deceleration\nLeft click to activate",
-   "uk": "Необхідно: Рівень 5\nТрандуїл на 30 сек. отримує бонус +10% швидкості й +50% броні\n6 рівень: +10% швидкості, +50% броні, +15% до пошкоджень\n7 рівень: +10% швидкості, +50% броні, +25% до пошкоджень\n8 рівень: +10% швидкості, +50% броні, +50% до пошкоджень\n9 рівень: +10% швидкості, +50% броні, +50% до пошкоджень, на 25% менше сповільнення під час топтання\n10 рівень: +10% швидкості, +150% броні, +50% до пошкоджень, на 25% менше сповільнення під час топтання\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 5\nТрандуїл на 30 сек. отримує бонус +10% швидкості й +50% броні\n6 рівень: Також додатково +15% до пошкоджень\n7 рівень: Також додатково +25% до пошкоджень\n8 рівень: Також додатково +50% до пошкоджень\n9 рівень: Також додатково +50% до пошкоджень та на 25% менше сповільнення під час топтання\n10 рівень: +10% швидкості, +150% броні, +50% до пошкоджень, на 25% менше сповільнення під час топтання\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:ToolTipMemoryOfMordor",
    "en": "Requires Level 10\nThranduil is surrounded by memories of the Black Land for 30 seconds\nEnemy units are terrified, take damage,\nlose all leadership and deal -50% damage\nThranduil is invulnerable while the power is active but cannot attack and is slower by 75%\nLeft click to activate",
-   "uk": "Необхідно: Рівень 10\nТрандуїла на 30 сек. оточують спогади про Чорну землю\nУ цей час ворожі загони охоплює жах, вони отримують пошкодження,\nвтрачають усе лідерство й завдають -50% пошкоджень\nПоки діє здібність, Трандуїл невразливий, але не може атакувати й рухається на 75% повільніше\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 10\nТрандуїла на 30 сек. оточують спогади про Чорну землю\nУ цей час ворожі загони охоплює жах, вони отримують пошкодження,\nвтрачають усе лідерство й завдають на 50% менше пошкоджень\nПоки діє здібність, Трандуїл невразливий, але не може атакувати й рухається на 75% повільніше\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:MemoryOfMordor",
    "en": "Memory Of Mordor (&V)",
-   "uk": "Спогад про Мордор (&V)",
+   "uk": "Спогади про Мордор (&V)",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "OBJECT:MirkwoodTauriel",
@@ -6447,10 +6447,10 @@
   {
    "var": "CONTROLBAR:ToolTipTaurielSummon",
    "en": "Requires Level 3\nTauriel calls a group of stationary Silvan Rangers to defend targeted location\nThey are immobile, but remain stealthed when not attacking\nLeft click icon then left click on pathable location",
-   "uk": "Необхідно: Рівень 3\nТауріель прикликає загін сильванських слідопитів захищати обране місце\nВони не рухаються, але лишаються невидимими, поки не атакують\nКлікніть на іконку, потім оберіть ділянку",
+   "uk": "Необхідно: Рівень 3\nТауріель прикликає загін сильванських слідопитів захищати обране місце\nВони НЕ рухаються, але лишаються невидимими, поки не атакують\nКлікніть на іконку, потім оберіть ділянку",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:TaurielSummon",
@@ -6487,10 +6487,10 @@
   {
    "var": "CONTROLBAR:ToolTipTaurielDecisiveStrike",
    "en": "Requires Level 5\nTauriel uses her twin daggers for 30 seconds\nIncreases attack damage by +33% and deals splash damage\nLeft click to activate",
-   "uk": "Необхідно: Рівень 5\nТауріель на 30 сек. бере парні кинджали\nПошкодження від атак зростають на 33%, а удари б'ють по площі\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 5\nТауріель на 30 сек. бере свої 2 кинджали\nПошкодження від атак зростають на 33%, а удари б'ють по площі\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:TaurielEscape",
@@ -6543,10 +6543,10 @@
   {
    "var": "CONTROLBAR:ToolTipFerenCommander",
    "en": "Requires Level 3\nSummons a battalion of Silvan Rangers\nAt rank 5, includes an additional battalion of Greenwood Spearmen\nAt rank 8, includes an additional battalion of Silvan Rangers\nAt rank 10, two of both\nLeft click icon then left click on target location",
-   "uk": "Необхідно: Рівень 3\nПрикликає 1 загін сильванських слідопитів\nНа 5 рівні — додатково 1 загін списоносців Зеленолісся\nНа 8 рівні — додатково 1 загін сильванських слідопитів\nНа 10 рівні — по 2 загони кожного виду\nКлікніть на іконку, потім оберіть ділянку",
+   "uk": "Необхідно: Рівень 3\nПрикликає 1 загін сильванських слідопитів\nНа 5 рівні — додатково ще 1 загін списоносців Зеленолісся\nНа 8 рівні — додатково ще 1 загін сильванських слідопитів\nНа 10 рівні — по 2 загони кожного виду\nКлікніть на іконку, потім оберіть ділянку",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:FerenCommander",
@@ -6567,10 +6567,10 @@
   {
    "var": "CONTROLBAR:ToolTipFerenSoundAlarm",
    "en": "Requires Level 5\nFeren blows his horn\nCan be cast on a structure to decrease recruitment time by 75% for 90 seconds,\non friendly units to increase movement speed by 25% for 15 seconds,\nor on enemy units to decrease movement speed by 25% for 15 seconds\nCannot be cast on Beorning Lodge\nLeft click icon then left click on target",
-   "uk": "Необхідно: Рівень 5\nФерен сурмить у ріг\nПри застосуванні на СПОРУДУ — на 90 сек. тренує загони на 75% швидше,\nна СОЮЗНІ загони — на 15 сек. збільшує швидкість руху на 25%,\nна ВОРОЖІ загони — на 15 сек. знижує швидкість руху на 25%\nНе можна застосувати до Хатини беорнінгів\nКлікніть на іконку, потім оберіть ціль",
+   "uk": "Необхідно: Рівень 5\nФерен сурмить у ріг\nПри застосуванні на СПОРУДУ — вона 90 сек. тренує загони на 75% швидше,\nна СОЮЗНІ загони — їхня швидкість руху на 15 сек. ЗБІЛЬШУЄТЬСЯ на 25%,\nна ВОРОЖІ загони — їхня швидкість руху на 15 сек. ЗНИЖУЄТЬСЯ на 25%\nНе можна застосувати до Оселі беорнінґів\nКлікніть на іконку, потім оберіть ціль",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-29",
+   "file": "AoR_UA_FoLD_2026-11-29-10-52.json"
   },
   {
    "var": "CONTROLBAR:ToolTipFerenBanishment",
@@ -6607,7 +6607,7 @@
   {
    "var": "CONTROLBAR:ToolTipSonOfBeorn",
    "en": "Modifier Type: Leadership\nProvides +33% armour to nearby Beornings\nGrimbeorn deals +33% additional damage against Bolg\nPassive ability\n\nWhen activated, Grimbeorn instills terror into the hearts of all Orc and Warg units for 15 seconds\nLeft click to activate",
-   "uk": "Тип ефекту: Лідерство\nБеорнінги поблизу отримують бонус +33% броні\nҐрімбеорн завдає Болґу на 33% більше пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації Ґрімбеорн на 15 сек. жахає всі загони орків і варґів\nКлікніть, щоб активувати",
+   "uk": "Тип ефекту: Лідерство\nБеорнінґи поблизу отримують бонус +33% броні\nҐрімбеорн завдає Болґу на 33% більше пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nПісля активації Ґрімбеорн на 15 сек. жахає всі загони орків і варґів\nКлікніть, щоб активувати",
    "by": "FoLD",
    "date": "2026-11-13",
    "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
@@ -6647,7 +6647,7 @@
   {
    "var": "CONTROLBAR:GrimbeornBodyguard",
    "en": "Beorning Bodyguard (&C)",
-   "uk": "Охоронці-беорнінги (&C)",
+   "uk": "Охоронці-беорнінґи (&C)",
    "by": "FoLD",
    "date": "2026-11-13",
    "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
@@ -6655,7 +6655,7 @@
   {
    "var": "CONTROLBAR:ToolTipGrimbeornBodyguard",
    "en": "Requires Level 6\nGrimbeorn summons three Beornings to guard an allied hero or structure for 45 seconds\nLeft click icon then left click on target hero or structure",
-   "uk": "Необхідно: Рівень 6\nҐрімбеорн прикликає трьох беорнінгів, які 45 сек. охороняють союзного героя чи споруду\nКлікніть на іконку, потім оберіть героя чи споруду",
+   "uk": "Необхідно: Рівень 6\nҐрімбеорн прикликає трьох беорнінґів, які 45 сек. охороняють союзного героя чи споруду\nКлікніть на іконку, потім оберіть героя чи споруду",
    "by": "FoLD",
    "date": "2026-11-13",
    "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
@@ -7895,10 +7895,10 @@
   {
    "var": "CONTROLBAR:DefenderoftheWhiteCityB",
    "en": "Defender of the White City (Bow) (&R)",
-   "uk": "Захисник Білого Міста (лук) (&R)",
-   "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "uk": "Захисник Білого Міста (Лук) (&R)",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:ToolTipDefenderoftheWhiteCityB",
@@ -7975,10 +7975,10 @@
   {
    "var": "CONTROLBAR:ToolTipBeregondFierceLoyalty",
    "en": "Requires Level 7\nModifier Type: Leadership\nFaramir, Boromir, and Pippin gain +15% armour and +15% damage when near Beregond\nPassive ability",
-   "uk": "Необхідно: Рівень 7\nТип ефекту: Лідерство\nПоряд із Береґондом Фарамір, Боромир і Піпін отримують бонус +15% броні й +15% до пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
-   "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "uk": "Необхідно: Рівень 7\nТип ефекту: Лідерство\nПоряд із Береґондом Фарамір, Боромир і Піпін отримують бонус +15% до броні та пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "by": "FoLD_MacOS",
+   "date": "2026-11-20",
+   "file": "AoR_UA_FoLD_MacOS_2026-11-20-18-07.json"
   },
   {
    "var": "CONTROLBAR:ToolTipBeregondFierceLoyaltyIthilien",
@@ -8967,10 +8967,10 @@
   {
    "var": "CONTROLBAR:ToolTipSilverHost",
    "en": "Requires Level 2\nSummons a battalion of Sentinels of the Silver Tree\nAt rank 4, includes an additional battalion of sword-wielding Sentinels of the Silver Tree\nAt rank 7, includes an additional battalion of bow-wielding Sentinels of the Silver Tree\nAt rank 10, two of both\nLeft click to activate",
-   "uk": "Необхідно: Рівень 2\nПрикликає загін Вартових Срібного Дерева\nНа 4 рівні — ще й загін мечників-Вартових Срібного Дерева\nНа 7 рівні — ще й загін лучників-Вартових Срібного Дерева\nНа 10 рівні — по 2 загони кожного виду\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 2\nПрикликає 1 загін Вартових Срібного Дерева\nНа 4 рівні — ще й 1 загін мечників-Вартових Срібного Дерева\nНа 7 рівні — ще й 1 загін лучників-Вартових Срібного Дерева\nНа 10 рівні — по 2 загони кожного виду\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "CONTROLBAR:SpecialPowerCelebornCunning",
@@ -8983,10 +8983,10 @@
   {
    "var": "CONTROLBAR:ToolTipSpecialPowerCelebornCunning",
    "en": "Requires Level 4\nCeleborn gains +50% armour and deals splash damage for 30 seconds\nEnemy units around him lose 20% damage and 20% armour for the duration of the ability\nLeft click to activate",
-   "uk": "Необхідно: Рівень 4\nКелеборн на 30 сек. отримує бонус +50% броні й завдає пошкоджень по площі\nПоки діє здібність, ворожі загони навколо нього втрачають 20% пошкоджень і 20% броні\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 4\nКелеборн на 30 сек. отримує бонус +50% броні й завдає пошкоджень по площі\nПоки діє здібність, ворожі загони навколо нього втрачають 20% пошкоджень та броні\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "CONTROLBAR:CelebornArmor",
@@ -9015,10 +9015,10 @@
   {
    "var": "CONTROLBAR:ToolTipCelebornWise",
    "en": "Requires Level Rank 8\nCeleborn's words grant friendly units great experience\nleft click then left click on target",
-   "uk": "Необхідно: Рівень 8\nСлова Келеборна миттєво дають союзним загонам чималий досвід\nКлікніть на іконку, потім оберіть ціль",
+   "uk": "Необхідно: Рівень 8\nСлова Келеборна миттєво наділяють союзні загони досвідом\nКлікніть на іконку, потім оберіть ціль",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "OBJECT:ElvenHaldir",
@@ -9167,10 +9167,10 @@
   {
    "var": "CONTROLBAR:TooltipHaldirTeleport",
    "en": "Requires Level 8\nHaldir guides allied units from one location on the battlefield to anywhere on the map\nDoes not work on siege units\n\nLeft click icon, then left click on target units, then left click on pathable location",
-   "uk": "Необхідно: Рівень 8\nГалдір переводить союзні загони з одного місця поля бою в будь-яке місце на мапі\nНе діє на облогові машини\n\nКлікніть на іконку, потім оберіть потрібні загони, потім оберіть ділянку",
+   "uk": "Необхідно: Рівень 8\nГалдір миттєво переміщує союзні загони з одного місця поля бою в будь-яке місце на мапі\nНе діє на облогові машини\n\nКлікніть на іконку, потім оберіть потрібні загони, потім оберіть ділянку",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "OBJECT:ElvenRumil",
@@ -9287,10 +9287,10 @@
   {
    "var": "CONTROLBAR:TooltipOrophinBladeMasterGifts",
    "en": "Requires Level 2\nModifier Type: Buff\nOrophin gains +25% damage, +50% armour for 30 seconds\nOrophin deals knockback and splash damage in a wider radius for 30 seconds\nLeft click to activate",
-   "uk": "Необхідно: Рівень 2\nТип ефекту: Посилення\nОрофін на 30 сек. отримує бонус +25% до пошкоджень і +50% броні\nОрофін на 30 сек. відкидає ворогів своїми ударами й завдає пошкоджень по площі в ширшому радіусі\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 2\nТип ефекту: Посилення\nОрофін на 30 сек. отримує бонус +25% до пошкоджень і +50% броні\nТакож протягом 30 сек. відкидає ворогів своїми ударами й завдає пошкоджень по площі в ширшому радіусі\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "CONTROLBAR:OrophinLeadership",
@@ -9351,10 +9351,10 @@
   {
    "var": "CONTROLBAR:Fluidstrike",
    "en": "Fluid Strike (&W)",
-   "uk": "Плинний удар (&W)",
+   "uk": "Стрімкий удар (&W)",
    "by": "FoLD",
-   "date": "2026-11-13",
-   "file": "AoR_UA_FoLD_2026-11-13-10-32.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-09-45.json"
   },
   {
    "var": "CONTROLBAR:ToolTipFluidStrike",
@@ -9551,10 +9551,10 @@
   {
    "var": "CONTROLBAR:TooltipElrondRingOfAir",
    "en": "Requires Level 3\nModifier Type: Buff\nCreates a circular sanctuary around Elrond for 30 seconds\nAllied units gain +50% armour while in the area\nRank 5: Nearby enemy units suffer -25% damage, -20% armour and lose all leadership while nearby allies are immune to fear and terror\nRank 8: The sanctuary's radius increases and enemy units are knocked back each 7 seconds\nLeft click icon to activate",
-   "uk": "Необхідно: Рівень 3\nТип ефекту: Посилення\nНа 30 сек. створює навколо Елронда коло-прихисток\nСоюзні загони в ньому отримують бонус +50% броні\n5 рівень: ворожі загони поблизу отримують штраф -25% пошкоджень, -20% броні й втрачають усе лідерство, а союзники отримують імунітет до страху та жаху\n8 рівень: радіус дії здібностей збільшується, а ворожі загони відкидає кожні 7 сек.\nКлікніть на іконку, щоб активувати",
+   "uk": "Необхідно: Рівень 3\nТип ефекту: Посилення\nНа 30 сек. створює навколо Елронда коло-прихисток\nСоюзні загони в ньому отримують бонус +50% броні\n5 рівень: ворожі загони поблизу отримують штраф -25% пошкоджень, -20% броні й втрачають усе лідерство, а союзники отримують імунітет до страху та жаху\n8 рівень: Радіус дії здібностей збільшується, а ворожі загони відкидає кожні 7 сек.\nКлікніть на іконку, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:ElrondRingOfAir",
@@ -9727,10 +9727,10 @@
   {
    "var": "CONTROLBAR:ToolTipGildorLeadership",
    "en": "Modifier Type: Leadership\nHobbits and Breelanders near Gildor gain +25% damage, +25% armour and earn experience +25% faster\nPassive ability",
-   "uk": "Тип ефекту: Лідерство\nГобіти й мешканці Брі поряд із Ґілдором отримують бонус +25% до пошкоджень, +25% броні й на 25% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Тип ефекту: Лідерство\nГобіти й мешканці Брі поряд із Ґілдором отримують бонус +25% до пошкоджень та броні й на 25% швидше набирають досвід\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:GildorExiles",
@@ -9815,7 +9815,7 @@
   {
    "var": "CONTROLBAR:ToolTipDaughterElrond",
    "en": "Modifier Type: Leadership\nNearby friendly Rivendell Revelers gain +15% movement speed\n\nArwen can target enemy units\nAllies around the target gain 33% armour\nPassive ability",
-   "uk": "Тип ефекту: Лідерство\nСоюзні гуляльники Рівенделу поблизу отримують бонус +15% швидкості руху\n\nАрвен може атакувати ворожі загони\nСоюзники навколо цілі отримують бонус +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Тип ефекту: Лідерство\nСоюзні менестрелі Рівенделу поблизу отримують бонус +15% швидкості руху\n\nАрвен може атакувати ворожі загони\nСоюзники навколо цілі отримують бонус +33% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
@@ -9823,10 +9823,10 @@
   {
    "var": "CONTROLBAR:ToolTipSpecialPowerUndomiel",
    "en": "Allows Arwen to rank up.\nBecomes more expensive the higher Arwen ranks up.\nLeft click to purchase upgrade\n\nModifier Type: Leadership\nRank 1: Allied heroes near Arwen gain +33% experience gain.\nRank 3: The radius of Arwen's leadership is greatly increased.\nRank 10: Allied heroes near Arwen gain +33% armour for 40 seconds.\nAlso passively grants Arwen a high percentage of ranged damage avoidance and increased armour per level.\nPassive ability",
-   "uk": "Дає Арвен змогу підвищити рівень.\nЩо вищий рівень Арвен, то вартість вища.\nКлікніть, щоб придбати покращення\n\nТип ефекту: Лідерство\n1 рівень: союзні герої поряд з Арвен на 33% швидше набирають досвід.\n3 рівень: радіус лідерства Арвен значно збільшується.\n10 рівень: союзні герої поряд з Арвен на 40 сек. отримують бонус +33% броні.\nТакож пасивно дає Арвен високий шанс ухилитися від атак на відстані й більше броні з кожним рівнем.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Дає Арвен змогу підвищити рівень.\nЩо вищий рівень Арвен, то вартість вища.\nКлікніть, щоб придбати покращення\n\nТип ефекту: Лідерство\n1 рівень: Союзні герої поряд з Арвен на 33% швидше набирають досвід.\n3 рівень: Радіус лідерства Арвен значно збільшується.\n10 рівень: Союзні герої поряд з Арвен на 40 сек. отримують бонус +33% броні.\nТакож пасивно дає Арвен високий шанс ухилитися від атак на відстані й більше броні з кожним рівнем.\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:SpecialPowerUndomiel",
@@ -9895,10 +9895,10 @@
   {
    "var": "CONTROLBAR:ToolTipSpecialPowerUndomielFinal",
    "en": "Modifier Type: Leadership\nRank 1: Allied heroes near Arwen gain +33% experience gain.\nRank 3: The radius of Arwen's leadership is greatly increased.\nRank 10: Allied heroes near Arwen gain +33% armour for 40 seconds.\nAlso passively grants Arwen a high percentage of ranged damage avoidance and increased armour per level.\nLeft-click to activate",
-   "uk": "Тип ефекту: Лідерство\n1 рівень: союзні герої поряд з Арвен на 33% швидше набирають досвід.\n3 рівень: радіус лідерства Арвен значно збільшується.\n10 рівень: союзні герої поряд з Арвен на 40 сек. отримують бонус +33% броні.\nТакож пасивно дає Арвен високий шанс ухилитися від атак на відстані й більше броні з кожним рівнем.\nКлікніть, щоб активувати",
+   "uk": "Тип ефекту: Лідерство\n1 рівень: Союзні герої поряд з Арвен на 33% швидше набирають досвід.\n3 рівень: Радіус лідерства Арвен значно збільшується.\n10 рівень: Союзні герої поряд з Арвен на 40 сек. отримують бонус +33% броні.\nТакож ПАСИВНО дає Арвен високий шанс ухилитися від атак на відстані й більше броні з кожним рівнем.\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "OBJECT:CampaignAmdir",
@@ -10079,10 +10079,10 @@
   {
    "var": "CONTROLBAR:ToolTipElrohirLeadership",
    "en": "Modifier Type: Leadership\nWhen near his brother, Elrohir gains +50% damage and +50% armour\nIf Elladan dies while Elrohir is on the field,\nElrohir gains a temporary +100% damage increase but also loses -25% of his armour\nPassive ability",
-   "uk": "Тип ефекту: Лідерство\nПоряд із братом Елрохір отримує бонус +50% до пошкоджень і +50% броні\nЯкщо Елладан гине, поки Елрохір на полі бою,\nЕлрохір тимчасово отримує бонус +100% до пошкоджень, але втрачає 25% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Тип ефекту: Лідерство\nПоряд із братом Елрохір отримує бонус +50% до пошкоджень та броні\nЯкщо Елладан гине, поки Елрохір на полі бою,\nЕлрохір тимчасово отримує бонус +100% до пошкоджень, але втрачає 25% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:ToolTipTwinsHeroesLeadershipCampaignElrohir",
@@ -10247,10 +10247,10 @@
   {
    "var": "CONTROLBAR:GlorfindelNewMountTooltip",
    "en": "Modifier Type: Leadership\nRivendell Knights near Glorfindel gain +25% damage and armour\nPassive ability\n\nLeft click to switch between\nmounted on Asfaloth and on foot",
-   "uk": "Тип ефекту: Лідерство\nЛицарі Рівенделу поряд із Ґлорфінделом отримують бонус +25% до пошкоджень і броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nКлікніть, щоб перемкнутися між\nверхи на Асфалоті й пішки",
+   "uk": "Тип ефекту: Лідерство\nЛицарі Рівенделу поряд із Ґлорфінделом отримують бонус +25% до пошкоджень і броні\n~ ПАСИВНА ЗДІБНІСТЬ ~\n\nКлікніть, щоб перемкнутися між\nрежимом верхи на Асфалоті й пішки",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:GamlingMount",
@@ -10343,10 +10343,10 @@
   {
    "var": "CONTROLBAR:ToolTipHalbaradMuster",
    "en": "Requires Level 3\nThe recruit times of Rangers of the North and Dúnedain Outriders are decreased by 100% for 45 seconds\nLeft click to activate",
-   "uk": "Необхідно: Рівень 3\nСлідопити Півночі й вершники-дунедайн на 45 сек. тренуються миттєво.\nКлікніть, щоб активувати",
+   "uk": "Необхідно: Рівень 3\nСлідопити Півночі й вершники-дунедайн протягом 45 сек. тренуються миттєво.\nКлікніть, щоб активувати",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:ElrohirLeadership",
@@ -10383,10 +10383,10 @@
   {
    "var": "CONTROLBAR:ToolTipElladanLeadership",
    "en": "Modifier Type: Leadership\nWhen near his brother, Elladan gains +50% damage and +50% armour\nIf Elrohir dies while Elladan is on the field,\nElladan gains a temporary +100% damage increase but also loses -25% of his armour\nPassive ability",
-   "uk": "Тип ефекту: Лідерство\nПоряд із братом Елладан отримує бонус +50% до пошкоджень і +50% броні\nЯкщо Елрохір гине, поки Елладан на полі бою,\nЕлладан тимчасово отримує бонус +100% до пошкоджень, але втрачає 25% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+   "uk": "Тип ефекту: Лідерство\nПоряд із братом Елладан отримує бонус +50% до пошкоджень та броні\nЯкщо Елрохір гине, поки Елладан на полі бою,\nЕлладан тимчасово отримує бонус +100% до пошкоджень, але втрачає 25% броні\n~ ПАСИВНА ЗДІБНІСТЬ ~",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-27",
+   "file": "AoR_UA_FoLD_2026-11-27-20-13.json"
   },
   {
    "var": "CONTROLBAR:ToolTipTwinsHeroesLeadershipCampaignElladan",

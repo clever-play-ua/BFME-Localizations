@@ -115,6 +115,13 @@ def fix(var, en, ua):
 
 
 log = []
+# Lines where a later user decision overrides older rules (Gondor proofread 2026-11-22: «Солдати Мінас-Тіріта», «Майстерня»
+# for Gondor's Siege Works (Mordor keeps «Велика майстерня»), «вартових» for patrols, «Швидше лагодить облогові машини»).
+KEEP = {'CONTROLBAR:ConstructGondorFighterHorde', 'OBJECT:HordeGondorSoldier', 'CONTROLBAR:ConstructMenWorkshop', 'OBJECT:GondorWorkshop',
+        'CONTROLBAR:ToolTipBuildGondorWorkshopLevel3Upgrade', 'CONTROLBAR:ToolTipPurchaseTechnologyGondorForgedBlades',
+        'CONTROLBAR:ToolTipElvenHiddenSanctum', 'CONTROLBAR:ToolTipBeruthielCat'}  # Lothlorien proofread 11-27: «Максимум 1 святилище одночасно»
+_fix_rules = fix
+fix = lambda var, en, ua: ua if var in KEEP else _fix_rules(var, en, ua)
 def touch(src, var, en, old, new):
     if new != old:
         log.append((src, var, old, new))

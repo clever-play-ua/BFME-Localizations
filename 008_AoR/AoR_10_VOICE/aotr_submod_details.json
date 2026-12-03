@@ -1,0 +1,127 @@
+{
+ "slug": "aor-ukrainian-voice-over",
+ "display_name": "Українська озвучка для роликів",
+ "version": "0.1",
+ "description": "Український закадровий переклад для всіх роликів з кампанії",
+ "author": "Clever Play UA",
+ "aotr_version": "10.0.2",
+ "genre": "Submod",
+ "language": "",
+ "checksums": {
+  "data/audio/speech/AOTRCampaign00.mp3": {
+   "checksum": "e0b01e57506257a9d2385964077fdd7bdafe72976c859cc2a47dabd1d540866a"
+  },
+  "data/audio/speech/AOTRCampaign01.mp3": {
+   "checksum": "85671f9214c72e1df1d04fc6e834efbbaf30f31ef20967488d0c06b33ab9e3e9"
+  },
+  "data/audio/speech/AOTRCampaign01a.mp3": {
+   "checksum": "560906e834206f15dc12a04ca689b09a5b0cb2d6c2b86304465269d2d392c7d1"
+  },
+  "data/audio/speech/AOTRCampaign01b.mp3": {
+   "checksum": "e48ee749250ab79b082e4b9df62a16cb952203b1fe818acce28d9ee68a5ebbf9"
+  },
+  "data/audio/speech/AOTRCampaign02.mp3": {
+   "checksum": "80b4936b583ef036eedb436921910914b7a7c366e1208adf182117e7a89edf9b"
+  },
+  "data/audio/speech/AOTRCampaign03a.mp3": {
+   "checksum": "5b7d860a8811acbd6eb7f1a9acb1c0be76698b70c131268c59f9479f6dce77c4"
+  },
+  "data/audio/speech/AOTRCampaign03b.mp3": {
+   "checksum": "e02789888bf34f407559adaac282d490167fefd94c75e07c257d3d3c1691f181"
+  },
+  "data/audio/speech/AOTRCampaign03c.mp3": {
+   "checksum": "c2d2346153554c6b758791af1073ef8dfbc615a3b681a3d6bf2e7e7081730e94"
+  },
+  "data/audio/speech/AOTRCampaign05.mp3": {
+   "checksum": "3d68892229a833ecad85c8df0d5011d4ad5af5157dd777bb18ccd63c6391be95"
+  },
+  "data/audio/speech/AOTRCampaign06.mp3": {
+   "checksum": "beaf3a5bf5af8a6852b5ff37ebd63bcd1920ba69d6c20226cef31cab52ff8265"
+  },
+  "data/audio/speech/AOTRCampaign07.mp3": {
+   "checksum": "02e2feb352a99024f0f010f098dd6226410191a62118f21803a54f2f60eb5f4e"
+  },
+  "data/audio/speech/AOTRCampaign10.mp3": {
+   "checksum": "cdc83436dc66f7c7c3be186dc29eab9fde065d9020b2b34ad4fab3e77e72b722"
+  },
+  "data/audio/speech/AOTRCampaignCredits.mp3": {
+   "checksum": "c39179ad34ccbc643a9c3894dac63bc2a414612a43c476323e097d81021a6fc4"
+  },
+  "data/audio/speech/AOTRCampaignROTK01a.mp3": {
+   "checksum": "b8969b995ad5dd4f82e3a57d4cb8f95fb056d3c165b512770b96ecb3f1bb07c2"
+  },
+  "data/audio/speech/AOTRCampaignROTK01b.mp3": {
+   "checksum": "77fb1fdfa9ead694fe7bf86b30398ed6cce399b1367bf917cb3df7d5e223dab7"
+  },
+  "data/audio/speech/AOTRCampaignROTK02a.mp3": {
+   "checksum": "9e3718ad2e155f3f02dcddd1c85c1802c8aa59a7b2c18a2d56af81e3011a9bf3"
+  },
+  "data/audio/speech/AOTRCampaignROTK02b.mp3": {
+   "checksum": "5263d764a48e0ff5d19c9e188fcebe840eda2dee165f89ead9e50b98c5174f54"
+  },
+  "data/audio/speech/AOTRCampaignROTK03a.mp3": {
+   "checksum": "20303a1c288e31c886eabec1fa27f8f928b3fd7710acc72cef5d50b6b7f1d587"
+  },
+  "data/audio/speech/AOTRCampaignROTK05a.mp3": {
+   "checksum": "b59d312ad52a098c10a1e47128de380379ff150fa83465afbbeb241fb9c7e577"
+  },
+  "data/audio/speech/AOTRCampaignROTK05b.mp3": {
+   "checksum": "85cc2e03c154a406a45f9d1052511e7c477ee4f70dc18f3bad2a912c43438fbd"
+  },
+  "data/audio/speech/AOTRCampaignROTK06a.mp3": {
+   "checksum": "81451a71aaaf67f7db95ce364e6696c00c1b83c357b334a4b4cf56d1c17cc177"
+  },
+  "data/audio/speech/AOTRCampaignROTK06b.mp3": {
+   "checksum": "deaeecde7f762156dce1a9857ced157f17b48cd5b1147ec952dca0958051d933"
+  },
+  "data/audio/speech/AOTRCampaignROTK07b.mp3": {
+   "checksum": "2c53ff05466f47774988697e8df3e1534ad1f134f1d618388527be091a280e33"
+  },
+  "data/audio/speech/AOTRCampaignROTK08a.mp3": {
+   "checksum": "0008417a64272af7fd68da7236beda29f42ee0c7e83a844ce9ec270432508d96"
+  },
+  "data/audio/speech/AOTRCampaignROTK11a.mp3": {
+   "checksum": "f5b49f47dc9b36d318ed90910e4d9bbeb54346dcc52f54370f0fee0b8d6165a1"
+  },
+  "data/audio/speech/AOTRCampaignROTK11b.mp3": {
+   "checksum": "236e6c4483df243bd2e88a829f0a4842762f6b2723d6103f5beb662e4a296b02"
+  },
+  "data/audio/speech/AOTRCampaignROTK14a.mp3": {
+   "checksum": "0053fe6722516f84c462b5230b355f604c0d209a1c03670bd84247d00ac1ec01"
+  },
+  "data/audio/speech/AOTRCampaignROTK14b.mp3": {
+   "checksum": "92abd4927be9890c96d25bf286ef5fcceb042252f697f435df16eaa373c89e9e"
+  },
+  "data/audio/speech/AOTRCampaignTTT01.mp3": {
+   "checksum": "1a9f3be8242c813d55242ebef69a121a960d35509d8c764160d0d2f5b9f6356b"
+  },
+  "data/audio/speech/AOTRCampaignTTT02b.mp3": {
+   "checksum": "9e393de4439b823068f8a757d951ffc3de3cfd91a83045fc509d2c2c193407ac"
+  },
+  "data/audio/speech/AOTRCampaignTTT04.mp3": {
+   "checksum": "1249565863c189477fa6d398ce2747f055048a37011b18834e024d4d19fb79c4"
+  },
+  "data/audio/speech/AOTRCampaignTTT04b.mp3": {
+   "checksum": "5b63a81d22bdc97fe940aafdc3caeee9b5a64ee53465693d2e04fff6c62b0843"
+  },
+  "data/audio/speech/AOTRCampaignTTT05b.mp3": {
+   "checksum": "be0ead2841399ab01f35a332d4882c71891a89552e5184f4eaef1b478fe89c10"
+  },
+  "data/audio/speech/AOTRCampaignTTT06b.mp3": {
+   "checksum": "f45c05638d2f77f7226179cf841c414cf4c479716fb9c4c5f6230225ad82596e"
+  },
+  "data/audio/speech/AOTRCampaignTTT08.mp3": {
+   "checksum": "4babaf7bac62971bb3b40518b41f4bafb1ffff72cecaf71de8346495f3ec2b01"
+  },
+  "data/audio/speech/AOTRCampaignTTT09.mp3": {
+   "checksum": "25652686589c44e0871bfc1bb66cef0f259b429dae7cccf73acae7a1e6aae398"
+  },
+  "data/audio/speech/AOTRCampaignTTT09b.mp3": {
+   "checksum": "e0b8982b4f60ce81a5e7d3b4ac7617f90778d537d61ff60536f8b8cdf3f96a1c"
+  },
+  "data/audio/speech/AOTRCampaignTTT10b.mp3": {
+   "checksum": "3baa81f7c6a61a475d57ef09b3f1ae50b7e5cce6784ec5444087d41ca6daa2c7"
+  }
+ },
+ "extra_artifacts": []
+}

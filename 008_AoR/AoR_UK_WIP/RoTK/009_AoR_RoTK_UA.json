@@ -14,8 +14,8 @@
    "en": "Battle under the Trees",
    "ru": "",
    "uk_ai": "Битва під деревами",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Битва під деревами"
   },
   {
    "var": "SCRIPT:Hint_Waystone01",
@@ -24,8 +24,8 @@
    "en": "Use Waystones to teleport units between crossings, or bring reinforcements from the camp.",
    "ru": "",
    "uk_ai": "Шляхові камені дозволяють переміщати загони між переправами або приводити підкріплення з табору.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Шляхові камені дозволяють переміщати загони між переправами або відправляти підкріплення з табору."
   },
   {
    "var": "SCRIPT:ObjectiveHint02_ButT",
@@ -34,8 +34,8 @@
    "en": "The Enemy burns the Forest! Use the Woodmen to extinguish the flames!",
    "ru": "",
    "uk_ai": "Ворог палить Ліс! Гасіть полум'я за допомогою лісовиків!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог палить Ліс! Гасіть полум'я за допомогою лісовиків!"
   },
   {
    "var": "SCRIPT:ObjectiveHint03_ButT",
@@ -44,8 +44,8 @@
    "en": "Cross the River and destroy the Enemy!",
    "ru": "",
    "uk_ai": "Перейдіть Ріку й знищте Ворога!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Перейдіть ріку й знищте Ворога!"
   },
   {
    "var": "SCRIPT:Objective01_ButT",
@@ -54,8 +54,8 @@
    "en": "Secure new allies before the Enemy reaches the Forest River",
    "ru": "",
    "uk_ai": "Здобудьте нових союзників, перш ніж Ворог дійде до Лісової Ріки",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Здобудьте собі союзників до того, як ворог дістанеться Лісової Ріки."
   },
   {
    "var": "SCRIPT:Objective02_ButT",
@@ -64,8 +64,8 @@
    "en": "Organise the defence of the Forest River",
    "ru": "",
    "uk_ai": "Організуйте оборону Лісової Ріки",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Організуйте оборону Лісової Ріки"
   },
   {
    "var": "SCRIPT:Objective03_ButT",
@@ -74,8 +74,8 @@
    "en": "Destroy the Enemy",
    "ru": "",
    "uk_ai": "Знищте Ворога",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищте Ворога"
   },
   {
    "var": "SCRIPT:Objective04_ButT",
@@ -84,8 +84,8 @@
    "en": "Clear out Saenathra's Spawning Glade",
    "ru": "",
    "uk_ai": "Очистьте Розплідну галявину Саенатри",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Зачистіть місце, де Саенатра виводить потомство."
   },
   {
    "var": "SCRIPT:Objective05_ButT",
@@ -94,8 +94,8 @@
    "en": "Uproot the Enemy's camp and banish his Lieutenant",
    "ru": "",
    "uk_ai": "Знищте табір Ворога й проженіть його намісника",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищте табір Ворога й проженіть його намісника"
   },
   {
    "var": "SCRIPT:Objective06_ButT",
@@ -104,8 +104,8 @@
    "en": "Defeat the Gwanthaur",
    "ru": "",
    "uk_ai": "Здолайте Ґвантаура",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Здолайте Ґвантаура"
   },
   {
    "var": "SCRIPT:BonusObjective01_ButT",
@@ -114,8 +114,8 @@
    "en": "Find at least 10 groups of allies",
    "ru": "",
    "uk_ai": "Знайдіть щонайменше 10 груп союзників",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знайдіть щонайменше 10 загонів союзників"
   },
   {
    "var": "SCRIPT:BonusObjective03_ButT",
@@ -124,8 +124,8 @@
    "en": "Slay Krimpul using Grimbeorn",
    "ru": "",
    "uk_ai": "Вбийте Кримпула Ґрімбеорном",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вбийте Кримпула за допомогою Ґрімбеорна"
   },
   {
    "var": "SCRIPT:BonusObjective04_ButTHint",
@@ -134,8 +134,8 @@
    "en": "Toxic fumes linger in this glade. Destroy the mushrooms to lift the poision.",
    "ru": "",
    "uk_ai": "На цій галявині стоять отруйні випари. Знищте гриби, щоб розвіяти отруту.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "На цій галявині отруйні випари. Знищте гриби, щоб позбутися отрути."
   },
   {
    "var": "SCRIPT:BonusObjective03_ButTComplete",
@@ -144,8 +144,8 @@
    "en": "Slay Krimpul using Grimbeorn\n\nGrimbeorn will permanently deal 15% more damage",
    "ru": "",
    "uk_ai": "Вбийте Кримпула Ґрімбеорном\n\nҐрімбеорн назавжди завдаватиме на 15% більше шкоди",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вбийте Кримпула за допомогою Ґрімбеорна\\n\\nҐрімбеорн завжди завдаватиме на 15% більше шкоди"
   },
   {
    "var": "SCRIPT:BonusObjective04_ButTComplete02",
@@ -154,8 +154,8 @@
    "en": "All mushrooms are destroyed. Their poision is lifted, and the path is safe.",
    "ru": "",
    "uk_ai": "Усі гриби знищено. Отруту розвіяно, і шлях тепер безпечний.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Усі гриби знищено. Отруту розвіяно, шлях безпечний."
   },
   {
    "var": "SCRIPT:BonusObjective04_ButTComplete01",
@@ -164,8 +164,8 @@
    "en": "All mushrooms are destroyed. Their toxins are lifted, and there will be fewer spiders to oppose us now.",
    "ru": "",
    "uk_ai": "Усі гриби знищено. Отрута розвіялася, і павуків, що нам протистоять, тепер поменшає.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Усі гриби знищено. Отрута розвіялася, і павуків, що нам протистоять, тепер поменшає."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel038",
@@ -174,8 +174,8 @@
    "en": "We must stand fast!",
    "ru": "",
    "uk_ai": "Ми мусимо вистояти!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Мусимо вистояти!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel034",
@@ -184,8 +184,8 @@
    "en": "Feren! Be careful!",
    "ru": "",
    "uk_ai": "Ферене! Обережно!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ферене! Обережно!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel035",
@@ -194,8 +194,8 @@
    "en": "Watch out, my King!",
    "ru": "",
    "uk_ai": "Стережіться, мій королю!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Стережіться, мій королю!"
   },
   {
    "var": "SCRIPT:mgfotr_feren010",
@@ -204,8 +204,8 @@
    "en": "Do not yield your positions!",
    "ru": "",
    "uk_ai": "Не здавайте позицій!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тримати позиції!"
   },
   {
    "var": "SCRIPT:mgfotr_feren006",
@@ -214,8 +214,8 @@
    "en": "Tauriel needs our aid!",
    "ru": "",
    "uk_ai": "Тауріель потрібна наша допомога!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тауріель потрібна наша допомога!"
   },
   {
    "var": "SCRIPT:mgfotr_feren007",
@@ -224,8 +224,8 @@
    "en": "Defend the Elvenking!",
    "ru": "",
    "uk_ai": "Захищайте Ельфійського короля!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Захищайте Ельфійського короля!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn005",
@@ -234,8 +234,8 @@
    "en": "Beornings, with me!",
    "ru": "",
    "uk_ai": "Беорнінґи, за мною!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Беорнінґи, за мною!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel019",
@@ -244,8 +244,8 @@
    "en": "The Enemy has entered here!",
    "ru": "",
    "uk_ai": "Ворог проник сюди!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог проник сюди!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel029",
@@ -254,8 +254,8 @@
    "en": "We have gathered many, but our kin are still out there. We must find them!",
    "ru": "",
    "uk_ai": "Ми зібрали багатьох, але наші родичі ще десь там. Ми мусимо їх знайти!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми зібрали багатьох, але наші побратими ще десь там. Ми мусимо їх знайти!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel027",
@@ -264,8 +264,8 @@
    "en": "We are running out of time. We must find our allies soon!",
    "ru": "",
    "uk_ai": "Час спливає. Нам треба швидше знайти союзників!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Часу обмаль. Нам треба швидше відшукати союзників!"
   },
   {
    "var": "SCRIPT:mgfotr_feren004",
@@ -274,8 +274,8 @@
    "en": "The Enemy draws near and our defences are not ready! We must reinforce the crossings!",
    "ru": "",
    "uk_ai": "Ворог близько, а наша оборона не готова! Треба зміцнити переправи!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог вже близько, а наша оборона не готова! Треба посилити переправи!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel033",
@@ -284,8 +284,8 @@
    "en": "Archers take up ambush positions! We can strike at the orcs before they reach open grounds.",
    "ru": "",
    "uk_ai": "Лучники, займайте засідки! Ми вдаримо по орках, перш ніж вони вийдуть на відкрите місце.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Лучники, готуйте засідки! Ми вдаримо по орках, перш ніж вони вийдуть на відкрите місце."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel043",
@@ -294,8 +294,8 @@
    "en": "Take heart! We will not fall here!",
    "ru": "",
    "uk_ai": "Не падайте духом! Ми тут не впадемо!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тримайтеся! Ми вистоїмо!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil005",
@@ -304,8 +304,8 @@
    "en": "The fell horde approaches. Elves, stand firm and do not falter!",
    "ru": "",
    "uk_ai": "Наближається лиха орда. Ельфи, стійте твердо й не вагайтеся!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Орда наближається. Ельфи, стійте твердо й не вагайтеся!"
   },
   {
    "var": "SCRIPT:mgfotr_feren003",
@@ -314,8 +314,8 @@
    "en": "We will not allow a single orc to cross the river!",
    "ru": "",
    "uk_ai": "Ми не дозволимо жодному оркові перейти ріку!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми не дозволимо жодному оркові перейти ріку!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel042",
@@ -324,8 +324,8 @@
    "en": "You shall regret coming here!",
    "ru": "",
    "uk_ai": "Ви пошкодуєте, що прийшли сюди!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ви пошкодуєте, що прийшли сюди!"
   },
   {
    "var": "SCRIPT:mgfotr_feren008",
@@ -334,8 +334,8 @@
    "en": "They are crossing the River!",
    "ru": "",
    "uk_ai": "Вони переходять Ріку!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони переходять ріку!"
   },
   {
    "var": "SCRIPT:mgfotr_feren015",
@@ -344,8 +344,8 @@
    "en": "Look out! More are coming!",
    "ru": "",
    "uk_ai": "Обережно! Йдуть іще!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Обережно! Йдуть іще!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil006",
@@ -354,8 +354,8 @@
    "en": "Stand together, do not falter! For the Woodland Realm!",
    "ru": "",
    "uk_ai": "Тримаймося разом, не вагаймося! За Лісове Королівство!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тримаймося разом, не вагаймося! За Лісове Королівство!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil012",
@@ -364,8 +364,8 @@
    "en": "Follow your King!",
    "ru": "",
    "uk_ai": "За своїм Королем!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "За своїм Королем!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel041",
@@ -374,8 +374,8 @@
    "en": "Aim for the archers!",
    "ru": "",
    "uk_ai": "Цільтеся в лучників!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Цільтеся в лучників!"
   },
   {
    "var": "SCRIPT:mgfotr_feren012",
@@ -384,8 +384,8 @@
    "en": "Strike them down, one by one!",
    "ru": "",
    "uk_ai": "Валіть їх одного за одним!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищуйте одного за одним!"
   },
   {
    "var": "SCRIPT:mgfotr_feren013",
@@ -394,8 +394,8 @@
    "en": "They cannot be allowed to enter here!",
    "ru": "",
    "uk_ai": "Не можна дозволити їм увійти сюди!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Не можна дозволити їм увійти сюди!"
   },
   {
    "var": "SCRIPT:mgfotr_feren009",
@@ -404,8 +404,8 @@
    "en": "Throw them back across the water!",
    "ru": "",
    "uk_ai": "Скиньте їх назад за воду!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Відкиньте їх назад, туди за воду!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel039",
@@ -414,8 +414,8 @@
    "en": "Hold your positions!",
    "ru": "",
    "uk_ai": "Тримайте позиції!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тримати позиції!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil011",
@@ -424,8 +424,8 @@
    "en": "They have doomed themselves!",
    "ru": "",
    "uk_ai": "Вони самі себе прирекли!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони самі себе прирекли!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil024",
@@ -434,8 +434,8 @@
    "en": "Stand fast! Do not give in to fear!",
    "ru": "",
    "uk_ai": "Стійте твердо! Не піддавайтеся страху!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Стійте твердо! Не піддавайтеся страху!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel040",
@@ -444,8 +444,8 @@
    "en": "Put an end to these foul creatures!",
    "ru": "",
    "uk_ai": "Покладіть край цим мерзенним створінням!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Покладіть край цим мерзенним створінням!"
   },
   {
    "var": "SCRIPT:mgfotr_feren011",
@@ -454,8 +454,8 @@
    "en": "They threaten to overrun us!",
    "ru": "",
    "uk_ai": "Вони от-от нас розчавлять!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони от-от нас знищать!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil007",
@@ -464,8 +464,8 @@
    "en": "We deal with them here!",
    "ru": "",
    "uk_ai": "Ми розберемося з ними тут!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми розберемося з ними тут!"
   },
   {
    "var": "SCRIPT:mgfotr_feren020",
@@ -474,8 +474,8 @@
    "en": "Stand fast elves! Do not waver!",
    "ru": "",
    "uk_ai": "Стійте твердо, ельфи! Не хитайтеся!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тримайте стрій, ельфи! Не вагайтеся!"
   },
   {
    "var": "SCRIPT:mgfotr_feren018",
@@ -484,8 +484,8 @@
    "en": "For the Woodland Realm!",
    "ru": "",
    "uk_ai": "За Лісове Королівство!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "За Лісове Королівство!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel036",
@@ -494,8 +494,8 @@
    "en": "They are swarming!",
    "ru": "",
    "uk_ai": "Їх ціла хмара!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їх просто тьма!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel037",
@@ -504,8 +504,8 @@
    "en": "Do not let them surround us!",
    "ru": "",
    "uk_ai": "Не дайте їм нас оточити!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Не дайте їм нас оточити!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel013",
@@ -514,8 +514,8 @@
    "en": "Stand and fight!",
    "ru": "",
    "uk_ai": "Стійте й бийтеся!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Стійте й бийтеся!"
   },
   {
    "var": "SCRIPT:mgfotr_saenathra001",
@@ -524,8 +524,8 @@
    "en": "Squirm all you like... you cannot stop this infestation!",
    "ru": "",
    "uk_ai": "Борсайтеся скільки завгодно... цієї навали вам не зупинити!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Опирайтеся скільки завгодно... цю навалу вам не спинити!"
   },
   {
    "var": "SCRIPT:mgfotr_saenathra006",
@@ -534,8 +534,8 @@
    "en": "The nerve! Slay them, sisters!",
    "ru": "",
    "uk_ai": "Яке зухвальство! Вбийте їх, сестри!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Яке зухвальство! Вбийте їх, сестри!"
   },
   {
    "var": "SCRIPT:mgfotr_saenathra007",
@@ -544,8 +544,8 @@
    "en": "No... no... we were promised... so much more...",
    "ru": "",
    "uk_ai": "Ні... ні... нам обіцяли... набагато більше...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ні... ні... нам обіцяли... набагато більше..."
   },
   {
    "var": "SCRIPT:mgfotr_saenathra002",
@@ -554,8 +554,8 @@
    "en": "Come to my lair, little creatures... my sisters and I await you!",
    "ru": "",
    "uk_ai": "Ходіть до мого лігва, малі створіння... ми з сестрами на вас чекаємо!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ходіть до мого лігва, малі створіння... ми з сестрами на вас чекаємо!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast005",
@@ -564,8 +564,8 @@
    "en": "Be careful! These mists are a malevolent poison...",
    "ru": "",
    "uk_ai": "Обережно! Цей туман — підступна отрута...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Обережно! Цей туман — підступна отрута..."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel017",
@@ -574,8 +574,8 @@
    "en": "They skitter all around...",
    "ru": "",
    "uk_ai": "Вони шкрябочуть довкола...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони повсюди..."
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn008",
@@ -584,8 +584,8 @@
    "en": "They must be destroyed!",
    "ru": "",
    "uk_ai": "Їх треба знищити!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їх треба знищити!"
   },
   {
    "var": "SCRIPT:mgfotr_saenathra003",
@@ -594,8 +594,8 @@
    "en": "Foolish elflings, to disturb the home of Shelob's spawn...",
    "ru": "",
    "uk_ai": "Нерозумні ельфенята, як смієте ви турбувати дім нащадків Шелоб...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Дурні ельфійські створіння, як смієте ви турбувати дім нащадків Шелоб..."
   },
   {
    "var": "SCRIPT:mgfotr_saenathra005",
@@ -604,8 +604,8 @@
    "en": "We have had enough of your meddling. Come, my sisters! We feast on elfling tonight!",
    "ru": "",
    "uk_ai": "Досить уже вашого втручання. Ходімо, сестри! Сьогодні ласуємо ельфенятиною!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Досить уже вашого втручання. Ходімо, сестри! Сьогодні ласуємо ельфенятиною!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil017",
@@ -614,8 +614,8 @@
    "en": "That wretched spider is dead.",
    "ru": "",
    "uk_ai": "Той мерзенний павук здох.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Той мерзенний павук здох."
   },
   {
    "var": "SCRIPT:mgfotr_radagast012",
@@ -624,8 +624,8 @@
    "en": "We've made safe a path. Summon your forces, King Thranduil, and let us end this.",
    "ru": "",
    "uk_ai": "Ми розчистили шлях. Скликай свої війська, королю Трандуїле, і покладімо цьому край.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми розчистили шлях. Скликай свої війська, королю Трандуїле, і покладімо цьому край."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil022",
@@ -634,8 +634,8 @@
    "en": "Come, let us march upon their camp and root out this evil once and for all.",
    "ru": "",
    "uk_ai": "Ходімо, рушимо на їхній табір і викорінимо це зло раз і назавжди.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Рушаймо до їхнього табору й викорінимо це зло раз і назавжди."
   },
   {
    "var": "SCRIPT:mgfotr_radagast007",
@@ -644,8 +644,8 @@
    "en": "Our Enemy is well defended. We will need our full strength to break through.",
    "ru": "",
    "uk_ai": "Наш Ворог добре захищений. Щоб прорватися, знадобляться всі наші сили.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог добре захищений. Щоб прорватися, знадобляться всі наші сили."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil013",
@@ -654,8 +654,8 @@
    "en": "To battle, Elves of the Woodland Realm!",
    "ru": "",
    "uk_ai": "До бою, ельфи Лісового Королівства!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "До бою, ельфи Лісового Королівства!"
   },
   {
    "var": "SCRIPT:mgfotr_feren016",
@@ -664,8 +664,8 @@
    "en": "Forward elves!",
    "ru": "",
    "uk_ai": "Вперед, ельфи!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вперед, ельфи!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil009",
@@ -674,8 +674,8 @@
    "en": "Destroy their fortifications!",
    "ru": "",
    "uk_ai": "Знищте їхні укріплення!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищте їхні укріплення!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil010",
@@ -684,8 +684,8 @@
    "en": "Burn their wretched hovels!",
    "ru": "",
    "uk_ai": "Спаліть їхні жалюгідні халупи!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Спаліть їхні жалюгідні халупи!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel044",
@@ -694,8 +694,8 @@
    "en": "Return to the Shadow, foul creatures!",
    "ru": "",
    "uk_ai": "Повертайтеся в Тінь, мерзенні створіння!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Повертайтеся у пітьму, мерзенні створіння!"
   },
   {
    "var": "SCRIPT:mgfotr_feren017",
@@ -704,8 +704,8 @@
    "en": "Charge their positions!",
    "ru": "",
    "uk_ai": "В атаку на їхні позиції!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Штурмуйте їхні позиції!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast006",
@@ -714,8 +714,8 @@
    "en": "They have been twisted to the Dark Lord's will!",
    "ru": "",
    "uk_ai": "Їх викривили під волю Темного Володаря!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їх підкорено волі Темного Володаря!"
   },
   {
    "var": "SCRIPT:mgfotr_feren021",
@@ -724,8 +724,8 @@
    "en": "They are a twisted mockery! Cut them down!",
    "ru": "",
    "uk_ai": "Це викривлена наруга! Рубайте їх!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони — спотворені створіння! Знищіть їх!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast008",
@@ -734,8 +734,8 @@
    "en": "A foul mockery of life!",
    "ru": "",
    "uk_ai": "Мерзенна наруга над життям!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Гидка насмішка над життям!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn004",
@@ -744,8 +744,8 @@
    "en": "Destroy those towers!",
    "ru": "",
    "uk_ai": "Знищте ті вежі!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищте ті вежі!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn007",
@@ -754,8 +754,8 @@
    "en": "They can't hold us back!",
    "ru": "",
    "uk_ai": "Їм нас не стримати!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їм нас не стримати!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel046",
@@ -764,8 +764,8 @@
    "en": "It is a nightmare!",
    "ru": "",
    "uk_ai": "Це справжній жах!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Це справжній жах!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil027",
@@ -774,8 +774,8 @@
    "en": "We will not cower to this evil! Here we make our final stand!",
    "ru": "",
    "uk_ai": "Ми не зіщулимося перед цим злом! Тут ми стоїмо на смерть!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми не схилимося перед цим злом! Тут ми дамо останній бій!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn009",
@@ -784,8 +784,8 @@
    "en": "The beast's strength is waning!",
    "ru": "",
    "uk_ai": "Сила звіра слабне!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Сила звіра слабне!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil032",
@@ -794,8 +794,8 @@
    "en": "Thranduil: The horror of Mordor has left a shadow in my heart. Its memory dims the light of the sun. \n I have ever known that it would return.",
    "ru": "",
    "uk_ai": "Трандуїл: Жах Мордору залишив тінь у моєму серці. Пам'ять про нього затьмарює сонячне світло. \n Я завжди знав, що він повернеться.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Жах Мордору залишив тінь у моєму серці. Пам'ять про нього затьмарює сонячне світло. \\n Я завжди знав, що він повернеться."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil033",
@@ -804,8 +804,8 @@
    "en": "Thranduil: For such is the nature of evil. In time, all foul things crawl forth... But I will not idly await its coming.",
    "ru": "",
    "uk_ai": "Трандуїл: Бо така природа зла. З часом усе мерзенне виповзає назовні... Але я не чекатиму його склавши руки.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Бо така природа зла. З часом усе мерзенне виповзає назовні... Але я не чекатиму на це склавши руки."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil034",
@@ -814,8 +814,8 @@
    "en": "Thranduil: While the shadow gathers upon the marches of my Kingdom, we have come to meet it. \n We will beat back the forces of Mordor, and avert the fiery ruin they seek to inflict upon us!",
    "ru": "",
    "uk_ai": "Трандуїл: Тінь збирається на рубежах мого Королівства, і ми вийшли їй назустріч. \n Ми відкинемо війська Мордору й відвернемо вогняну руїну, яку вони хочуть на нас накликати!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Тінь збирається на підступах до мого Королівства, і ми вийшли їй назустріч. \\n Ми відкинемо війська Мордору й відвернемо ту вогняну руїну, яку вони хочуть на нас накликати!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil029",
@@ -824,8 +824,8 @@
    "en": "Thranduil: Our sentinels report the Enemy is preparing their assault.",
    "ru": "",
    "uk_ai": "Трандуїл: Наші вартові доповідають, що Ворог готує наступ.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Наші вартові доповідають, що ворог готує наступ."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil030",
@@ -834,8 +834,8 @@
    "en": "Thranduil: War rages to the South...",
    "ru": "",
    "uk_ai": "Трандуїл: На Півдні вирує війна...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: На півдні вирує війна..."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil031",
@@ -844,8 +844,8 @@
    "en": "Thranduil: ...and many of our wilder kin have taken refuge north of the River.",
    "ru": "",
    "uk_ai": "Трандуїл: ...і багато наших диких родичів знайшли притулок на північ від Ріки.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: ...і багато наших побратимів знайшли притулок на північ від Ріки."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil002",
@@ -854,8 +854,8 @@
    "en": "Thranduil: They are not alone. Bands of Woodmen have been sighted travelling in these woods, \n likely seeking our aid in the defence of their homes.",
    "ru": "",
    "uk_ai": "Трандуїл: Вони не самі. У цих лісах бачили загони лісовиків, \n що, певно, шукають нашої допомоги в обороні своїх домівок.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Вони не самі. У цих лісах бачили загони лісовиків, \\n що, певно, шукають нашої допомоги в обороні своїх домівок."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil003",
@@ -864,8 +864,8 @@
    "en": "Thranduil: We must gather them to bolster our defences.",
    "ru": "",
    "uk_ai": "Трандуїл: Ми мусимо зібрати їх, щоб зміцнити оборону.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Ми мусимо зібрати їх, щоб зміцнити оборону."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel001",
@@ -874,8 +874,8 @@
    "en": "Tauriel: I will go at once, my King.",
    "ru": "",
    "uk_ai": "Тауріель: Я вирушаю негайно, мій королю.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тауріель: Я вирушаю негайно, мій королю."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel002",
@@ -884,8 +884,8 @@
    "en": "Our allies are scattered in the forest. If we do not find them quickly they will be forever lost. We cannot tarry!",
    "ru": "",
    "uk_ai": "Наші союзники розкидані по лісі. Якщо не знайдемо їх швидко, вони загинуть назавжди. Не можна баритися!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Наші союзники розкидані по лісі. Якщо не знайдемо їх швидко, вони загинуть назавжди. Не можна зволікати!"
   },
   {
    "var": "SCRIPT:mgfotr_mountedscout000",
@@ -894,8 +894,8 @@
    "en": "Scout: My King! The Enemy is near! The forest burns!",
    "ru": "",
    "uk_ai": "Розвідник: Мій Королю! Ворог близько! Ліс палає!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Розвідник: Мій Королю! Ворог близько! Ліс палає!"
   },
   {
    "var": "SCRIPT:mgfotr_feren024",
@@ -904,8 +904,8 @@
    "en": "Feren: We shall make Mordor pay for this incursion!",
    "ru": "",
    "uk_ai": "Ферен: Ми змусимо Мордор заплатити за це вторгнення!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ферен: Ми змусимо Мордор заплатити за це вторгнення!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil004",
@@ -914,8 +914,8 @@
    "en": "Thranduil: Take up positions! We will not yield an inch of our Realm!",
    "ru": "",
    "uk_ai": "Трандуїл: Займайте позиції! Ми не віддамо ані п'яді нашого Королівства!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Займайте позиції! Ми не віддамо ані клаптика нашого Королівства!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil019",
@@ -924,8 +924,8 @@
    "en": "Thranduil: The broodmother has fled. But I fear this is not the last we will see of her.",
    "ru": "",
    "uk_ai": "Трандуїл: Мати виводку втекла. Але боюся, ми ще її побачимо.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Мати виводку втекла. Але боюся, ми ще її побачимо."
   },
   {
    "var": "SCRIPT:mgfotr_radagast002",
@@ -934,8 +934,8 @@
    "en": "Radagast: They will not stop coming unless we root them out at their source.",
    "ru": "",
    "uk_ai": "Радаґаст: Вони не перестануть сунути, доки ми не викорінимо їх у самому джерелі.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Вони не перестануть сунути, доки ми не викорінимо їх у лігві."
   },
   {
    "var": "SCRIPT:mgfotr_radagast003",
@@ -944,8 +944,8 @@
    "en": "Radagast: Saenathra makes her lair not far from here. Those fell warrens \n are narrow, and filled with her spawn. Her vile toxins drift all around.",
    "ru": "",
    "uk_ai": "Радаґаст: Саенатра має лігво неподалік. Ті лихі нори \n вузькі й кишать її виводком. Довкола ширяться її мерзенні отрути.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Саенатра має лігво неподалік. Ті лихі нори \\n вузькі й кишать її виводком. А її мерзенні отрути ширяться довкола."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil020",
@@ -954,8 +954,8 @@
    "en": "Thranduil: I will not risk what forces we have. We shall clear it out ere we march them through.",
    "ru": "",
    "uk_ai": "Трандуїл: Я не ризикуватиму тими силами, що маємо. Ми очистимо її, перш ніж вести їх туди.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Я не наражатиму на небезпеку тих, хто в нас залишився. Спершу очистимо ці землі, а тоді рушимо далі."
   },
   {
    "var": "SCRIPT:mgfotr_radagast004",
@@ -964,8 +964,8 @@
    "en": "Radagast: The Orcs come from further south, where the Lieutenant of Dol Guldur has set up his war camp.",
    "ru": "",
    "uk_ai": "Радаґаст: Орки йдуть із далекого півдня, де намісник Дол-Ґулдуру розбив свій бойовий табір.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Орки йдуть із далекого півдня, де намісник Дол-Ґулдуру розбив свій бойовий табір."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil016",
@@ -974,8 +974,8 @@
    "en": "Thranduil: Then let us strike while we have the advantage. We cannot allow the Enemy time to reorder his forces.",
    "ru": "",
    "uk_ai": "Трандуїл: Тоді вдармо, поки маємо перевагу. Не можна дати Ворогові часу перешикувати війська.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Тоді вдармо, поки маємо перевагу. Не можна дати ворогу час перегрупувати військо."
   },
   {
    "var": "SCRIPT:mgfotr_khamul002",
@@ -984,8 +984,8 @@
    "en": "Khamul: Your victory may seem near, but you have forgotten \n about the one who lurks in the dark places... among the blackness of the oldest boughs...",
    "ru": "",
    "uk_ai": "Хамул: Ваша перемога може здаватися близькою, але ви забули \n про того, хто чатує в темних місцях... серед чорноти найдавніших гілок...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Хамул: Ваша перемога може здаватися близькою, але ви забули \\n про того, хто причаївся в темних місцях... серед чорноти найдавніших гілок..."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil025",
@@ -994,8 +994,8 @@
    "en": "Thranduil: It cannot be...",
    "ru": "",
    "uk_ai": "Трандуїл: Не може бути...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Не може бути..."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel045",
@@ -1004,8 +1004,8 @@
    "en": "Tauriel: What is this creature!?",
    "ru": "",
    "uk_ai": "Тауріель: Що це за створіння!?",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тауріель: Що це за створіння!?"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel047",
@@ -1014,8 +1014,8 @@
    "en": "Tauriel: Twisted roots... a visage of death!",
    "ru": "",
    "uk_ai": "Тауріель: Покручене коріння... лик смерті!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тауріель: Покручене коріння... обличчя смерті!"
   },
   {
    "var": "SCRIPT:mgfotr_feren019",
@@ -1024,8 +1024,8 @@
    "en": "Feren: It is the Gwanthaur!",
    "ru": "",
    "uk_ai": "Ферен: Це Ґвантаур!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ферен: Це Ґвантаур!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil026",
@@ -1034,8 +1034,8 @@
    "en": "Thranduil: We cannot fall back. Elves ready yourselves, we kill it here!",
    "ru": "",
    "uk_ai": "Трандуїл: Відступати нам нікуди. Ельфи, готуйтеся, ми вб'ємо його тут!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Відступати нам нікуди. Ельфи, готуйтеся, ми вб'ємо його тут!"
   },
   {
    "var": "SCRIPT:mgfotr_feren022",
@@ -1044,8 +1044,8 @@
    "en": "Feren: It cannot be killed!",
    "ru": "",
    "uk_ai": "Ферен: Його неможливо вбити!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ферен: Його неможливо вбити!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast009",
@@ -1054,8 +1054,8 @@
    "en": "Radagast: Look! We are not alone!",
    "ru": "",
    "uk_ai": "Радаґаст: Дивіться! Ми не самі!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Дивіться! Ми не самі!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast010",
@@ -1064,8 +1064,8 @@
    "en": "Radagast: This is not the last of them. So long as the old fortress on the Hill of Sorcery remains, \n Greenwood the Great will not be cleansed, and you will not be free of the Dark Lord's memory.",
    "ru": "",
    "uk_ai": "Радаґаст: Це ще не останні з них. Доки стоїть стара фортеця на Пагорбі Чаклунства, \n Велике Зеленолісся не очиститься, і ви не звільнитеся від пам'яті про Темного Володаря.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Це ще не останні з них. Доки стоїть стара фортеця на Пагорбі Чаклунства, \\n Велике Зеленолісся не очиститься, і ви не звільнитеся від пам'яті про Темного Володаря."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil028",
@@ -1074,8 +1074,8 @@
    "en": "Thranduil: I do not possess the power to bring that place to ruin. Its evil is too great...",
    "ru": "",
    "uk_ai": "Трандуїл: Я не маю сили зруйнувати те місце. Його зло надто велике...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Трандуїл: Я не маю сили зруйнувати те місце. Його зло завелике..."
   },
   {
    "var": "SCRIPT:mgfotr_radagast011",
@@ -1084,8 +1084,8 @@
    "en": "Radagast: There is one who does. In time, she will make her way from the Golden Wood to here. \n Stay vigilant, King Thranduil! This war is not over...",
    "ru": "",
    "uk_ai": "Радаґаст: Є та, хто має. З часом вона прийде сюди із Золотого Лісу. \n Будь пильний, королю Трандуїле! Ця війна ще не скінчена...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Радаґаст: Є та, хто має таку силу. З часом вона прийде сюди із Золотого Лісу. \\n Будь пильний, королю Трандуїле! Ця війна ще не скінчена..."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel014",
@@ -1094,8 +1094,8 @@
    "en": "Begone fell creatures!",
    "ru": "",
    "uk_ai": "Геть, лихі створіння!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Геть, лихі створіння!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel012",
@@ -1104,8 +1104,8 @@
    "en": "They are surrounded!",
    "ru": "",
    "uk_ai": "Їх оточено!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їх оточено!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel006",
@@ -1114,8 +1114,8 @@
    "en": "You are far from home, Woodmen. The Elvenking will protect you.",
    "ru": "",
    "uk_ai": "Ви далеко від дому, лісовики. Ельфійський король вас захистить.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ви далеко від дому, лісовики. Ельфійський король вас захистить."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel003",
@@ -1124,8 +1124,8 @@
    "en": "My friends, the Enemy has come. We are in need of your aid!",
    "ru": "",
    "uk_ai": "Друзі, Ворог прийшов. Нам потрібна ваша допомога!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Друзі, Ворог прийшов. Нам потрібна ваша допомога!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel005",
@@ -1134,8 +1134,8 @@
    "en": "The Enemy burns all in his path. Join us, Ithilrim!",
    "ru": "",
    "uk_ai": "Ворог палить усе на своєму шляху. Приєднуйтеся до нас, ітільрим!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог палить усе на своєму шляху. Приєднуйтеся до нас, ітільрим!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel008",
@@ -1144,8 +1144,8 @@
    "en": "We will help you!",
    "ru": "",
    "uk_ai": "Ми вам допоможемо!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми вам допоможемо!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel025",
@@ -1154,8 +1154,8 @@
    "en": "With each casualty, our chances of victory grow slimmer.",
    "ru": "",
    "uk_ai": "З кожною втратою наші шанси на перемогу тануть.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "З кожною втратою наші шанси на перемогу тануть."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel028",
@@ -1164,8 +1164,8 @@
    "en": "The Enemy draws near. We cannot tarry here!",
    "ru": "",
    "uk_ai": "Ворог близько. Тут не можна баритися!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог близько. Тут не можна зволікати!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel015",
@@ -1174,8 +1174,8 @@
    "en": "It isn't safe here! Come with us!",
    "ru": "",
    "uk_ai": "Тут небезпечно! Ходіть з нами!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тут небезпечно! Ходіть з нами!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel010",
@@ -1184,8 +1184,8 @@
    "en": "There, the Enemy seeks to overwhelm them!",
    "ru": "",
    "uk_ai": "Он там, Ворог хоче їх розчавити!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Он там, Ворог хоче їх знищити!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel007",
@@ -1194,8 +1194,8 @@
    "en": "Elves and Men must stand together in the face of this threat!",
    "ru": "",
    "uk_ai": "Перед цією загрозою ельфи й люди мусять стояти разом!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Перед цією загрозою ельфи й люди мусять стояти разом!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel011",
@@ -1204,8 +1204,8 @@
    "en": "We must reach them, hurry!",
    "ru": "",
    "uk_ai": "Ми мусимо до них дістатися, швидше!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми мусимо до них дістатися, швидше!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel009",
@@ -1214,8 +1214,8 @@
    "en": "Look there! Our kin needs our aid!",
    "ru": "",
    "uk_ai": "Дивіться! Нашим родичам потрібна допомога!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Дивіться! Нашим побратимам потрібна допомога!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel004",
@@ -1224,8 +1224,8 @@
    "en": "Our lands are under assault. Will you aid us?",
    "ru": "",
    "uk_ai": "На наші землі напали. Ви допоможете нам?",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "На наші землі напали. Ви допоможете нам?"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel031",
@@ -1234,8 +1234,8 @@
    "en": "There is no time left. We must return to King Thranduil!",
    "ru": "",
    "uk_ai": "Часу більше немає. Ми мусимо повернутися до короля Трандуїла!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Часу більше немає. Ми мусимо повернутися до короля Трандуїла!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel030",
@@ -1244,8 +1244,8 @@
    "en": "Excellent! Our full strength is gathered!",
    "ru": "",
    "uk_ai": "Чудово! Усі наші сили зібрано!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Чудово! Усі наші сили зібрано!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel032",
@@ -1254,8 +1254,8 @@
    "en": "Come. We must return to King Thranduil!",
    "ru": "",
    "uk_ai": "Ходімо. Ми мусимо повернутися до короля Трандуїла!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ходімо. Ми мусимо повернутися до короля Трандуїла!"
   },
   {
    "var": "SCRIPT:ObjectiveHint01_ButT",
@@ -1264,8 +1264,8 @@
    "en": "We can use the Waystones to reposition our defences quickly.",
    "ru": "",
    "uk_ai": "Шляхові камені дозволяють швидко перекидати нашу оборону.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "За допомогою Шляхових каменів ми можемо швидко підсилити нашу оборону."
   },
   {
    "var": "SCRIPT:mgfotr_feren001",
@@ -1274,8 +1274,8 @@
    "en": "Elves, we must strike out now and establish our defences.",
    "ru": "",
    "uk_ai": "Ельфи, треба виступати негайно й зайняти оборону.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ельфи, треба виступати негайно й зайняти оборону."
   },
   {
    "var": "SCRIPT:mgfotr_feren023",
@@ -1284,8 +1284,8 @@
    "en": "We cannot hold them! We must retreat!",
    "ru": "",
    "uk_ai": "Нам їх не втримати! Відступаймо!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Нам їх не втримати! Треба відступати!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn001",
@@ -1294,8 +1294,8 @@
    "en": "Let none survive!",
    "ru": "",
    "uk_ai": "Щоб жоден не вижив!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Щоб жоден не вижив!"
   },
   {
    "var": "SCRIPT:mgfotr_radagast001",
@@ -1304,8 +1304,8 @@
    "en": "Forth, my friends! Let us be rid of this wickedness!",
    "ru": "",
    "uk_ai": "Вперед, друзі! Позбудьмося цієї мерзоти!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вперед, друзі! Позбудьмося цієї мерзоти!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil014",
@@ -1314,8 +1314,8 @@
    "en": "Aiwendil! Your aid is most welcome! Help us throw them back across the river!",
    "ru": "",
    "uk_ai": "Айвенділе! Твоя допомога вельми доречна! Допоможи нам скинути їх назад за ріку!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Айвенділе! Твоя допомога вельми доречна! Допоможи нам відкинути їх назад за ріку!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn002",
@@ -1324,8 +1324,8 @@
    "en": "I will crush this vile orc myself!",
    "ru": "",
    "uk_ai": "Я сам розчавлю цього мерзенного орка!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Я сам розчавлю цього мерзенного орка!"
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn003",
@@ -1334,8 +1334,8 @@
    "en": "Bring them to me!",
    "ru": "",
    "uk_ai": "Давайте їх сюди!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Давайте їх сюди!"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel022",
@@ -1344,8 +1344,8 @@
    "en": "Our allies... we were too late to save them.",
    "ru": "",
    "uk_ai": "Наші союзники... ми не встигли їх урятувати.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Наші союзники... ми не встигли їх урятувати."
   },
   {
    "var": "SCRIPT:mgfotr_thranduil008",
@@ -1354,8 +1354,8 @@
    "en": "Show them no mercy!",
    "ru": "",
    "uk_ai": "Жодної їм пощади!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Жодної пощади!"
   },
   {
    "var": "SCRIPT:mgfotr_feren005",
@@ -1364,8 +1364,8 @@
    "en": "It is done!",
    "ru": "",
    "uk_ai": "Зроблено!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Зроблено!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil015",
@@ -1374,8 +1374,8 @@
    "en": "Our enemies have fallen. Their assault has failed.",
    "ru": "",
    "uk_ai": "Наші вороги полягли. Їхній наступ провалився.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вороги полягли. Їхній наступ провалився."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel016",
@@ -1384,8 +1384,8 @@
    "en": "This place reeks of filth...",
    "ru": "",
    "uk_ai": "Тут смердить гниллю...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тут смердить гниллю..."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel018",
@@ -1394,8 +1394,8 @@
    "en": "We cannot allow them to fester...",
    "ru": "",
    "uk_ai": "Не можна дозволити їм розплоджуватися...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Не можна дозволити їм множитися..."
   },
   {
    "var": "SCRIPT:mgfotr_grimbeorn006",
@@ -1404,8 +1404,8 @@
    "en": "Stomp them into the earth!",
    "ru": "",
    "uk_ai": "Втопчіть їх у землю!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Втопчіть їх у землю!"
   },
   {
    "var": "SCRIPT:mgfotr_feren014",
@@ -1414,8 +1414,8 @@
    "en": "Cleanse the valley of this wicked brood!",
    "ru": "",
    "uk_ai": "Очистьте долину від цього лихого виводку!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Очистьте долину від цього лихого виводку!"
   },
   {
    "var": "SCRIPT:mgfotr_saenathra004",
@@ -1424,8 +1424,8 @@
    "en": "The eggs! Hah... hardly an inconvenience... we will make more!",
    "ru": "",
    "uk_ai": "Яйця! Ха... невелика втрата... ми відкладемо ще!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Яйця! Ха... невелика втрата... ми відкладемо ще!"
   },
   {
    "var": "SCRIPT:mgfotr_khamul001",
@@ -1434,8 +1434,8 @@
    "en": "A lesser Elf-lord, a mangy skinchanger, and a middling magician. \n You believe that mastery of this forest is yours? The Eye of Sauron is upon me! \n I am empowered by his Will!",
    "ru": "",
    "uk_ai": "Дрібний ельфійський володар, шолудивий перевертень і посередній чарівник. \n Ви вірите, що панування над цим лісом — ваше? Око Саурона дивиться на мене! \n Його Воля дає мені силу!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Нікчемний ельфійський володар, облізлий перевертень та посередній чарівник. \\n Гадаєте, цей ліс підвладний вам? Око Саурона дивиться на мене! \\n Його Воля дає мені силу!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil023",
@@ -1444,8 +1444,8 @@
    "en": "Your time has come, servant of darkness!",
    "ru": "",
    "uk_ai": "Твій час настав, слуго темряви!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Тобі настав кінець, прислужнику пітьми!"
   },
   {
    "var": "SCRIPT:BonusObjective02_ButT",
@@ -1454,8 +1454,8 @@
    "en": "Prevent the enemy from setting fire to the forest north of the River",
    "ru": "",
    "uk_ai": "Не дайте ворогові підпалити ліс на північ від Ріки",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Не дайте ворогові підпалити ліс на північ від Ріки"
   },
   {
    "var": "SCRIPT:BonusObjective04_ButT",
@@ -1464,8 +1464,8 @@
    "en": "Destroy all toxic mushrooms",
    "ru": "",
    "uk_ai": "Знищте всі отруйні гриби",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Знищте всі отруйні гриби"
   },
   {
    "var": "SCRIPT:mgfotr_tauriel020",
@@ -1474,8 +1474,8 @@
    "en": "We were too late to save them.",
    "ru": "",
    "uk_ai": "Ми не встигли їх урятувати.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми не встигли їх урятувати."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel021",
@@ -1484,8 +1484,8 @@
    "en": "They did not make it out alive.",
    "ru": "",
    "uk_ai": "Вони не вибралися живими.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Вони не вибралися живими."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel023",
@@ -1494,8 +1494,8 @@
    "en": "They're gone. our efforts were in vain.",
    "ru": "",
    "uk_ai": "Їх більше немає. Наші зусилля були марними.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Їх більше немає. Наші зусилля були марними."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel024",
@@ -1504,8 +1504,8 @@
    "en": "We have failed them...",
    "ru": "",
    "uk_ai": "Ми їх підвели...",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми їх підвели..."
   },
   {
    "var": "SCRIPT:mgfotr_tauriel026",
@@ -1514,8 +1514,8 @@
    "en": "The loss of our kin weakens our defences.",
    "ru": "",
    "uk_ai": "Втрата родичів послаблює нашу оборону.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Втрата побратимів послаблює нашу оборону."
   },
   {
    "var": "SCRIPT:mgfotr_feren002",
@@ -1524,8 +1524,8 @@
    "en": "The Enemy will seek to take control of the river fords. It is here that we must halt their advance.",
    "ru": "",
    "uk_ai": "Ворог спробує захопити броди. Саме тут ми мусимо зупинити його наступ.",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ворог прагнутиме захопити переправи через річку. Саме тут ми мусимо зупинити його наступ."
   },
   {
    "var": "SCRIPT:mgfotr_elf038",
@@ -1534,8 +1534,8 @@
    "en": "Our fallen allies!",
    "ru": "",
    "uk_ai": "Наші полеглі союзники!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Наші полеглі союзники!"
   },
   {
    "var": "SCRIPT:mgfotr_elf039",
@@ -1544,8 +1544,8 @@
    "en": "We could have saved them all... now they have risen against us!",
    "ru": "",
    "uk_ai": "Ми могли врятувати їх усіх... а тепер вони повстали проти нас!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми могли врятувати їх усіх... а тепер вони повстали проти нас!"
   },
   {
    "var": "SCRIPT:mgfotr_thranduil018",
@@ -1554,8 +1554,8 @@
    "en": "We must gather our forces and march upon their stronghold!",
    "ru": "",
    "uk_ai": "Ми мусимо зібрати війська й рушити на їхню твердиню!",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ми мусимо зібрати війська й рушити на їхню фортецю!"
   },
   {
    "var": "CONTROLBAR:EchoOfBeorn",
@@ -1564,8 +1564,8 @@
    "en": "Echo of Beorn (&T)",
    "ru": "",
    "uk_ai": "Відлуння Беорна (&T)",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Відлуння Беорна (&T)"
   },
   {
    "var": "CONTROLBAR:TooltipEchoOfBeorn",
@@ -1574,8 +1574,8 @@
    "en": "Requires Level 3\nThe Beorning Ursa remembers the might of Beorn\nFor a 30 seconds, each consecutive attack summons a temporary Spirit Bear, up to a maximum of 3, for 10 seconds\nLeft click to activate",
    "ru": "",
    "uk_ai": "Необхідно: Рівень 3\nБеорнінґ Урса згадує могуть Беорна\nПротягом 30 сек. кожна наступна атака закликає тимчасового ведмедя-духа (не більше 3) на 10 сек.\nКлікніть, щоб активувати",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Необхідно: Рівень 3\\nБеорнінґ Урса згадує могуть Беорна\\nПротягом 30 сек. кожна наступна атака закликає тимчасового ведмедя-духа (не більше 3) на 10 сек.\\nКлікніть, щоб активувати"
   },
   {
    "var": "CONTROLBAR:ToolTipUrsaLeaderOfThePack",
@@ -1584,8 +1584,8 @@
    "en": "The Beorning Ursa is always surrounded by 2 Vale-bears that can be individually controlled\nModifier Type: Leadership\nNearby Vale-bears gain +15 armour and +25 damage\nPassive ability",
    "ru": "",
    "uk_ai": "Беорнінґа Урсу завжди супроводжують 2 ведмеді з Долини, якими можна керувати окремо\nТип ефекту: Лідерство\nВедмеді з Долини поблизу отримують бонус +15 броні й +25 пошкоджень\n~ ПАСИВНА ЗДІБНІСТЬ ~",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Беорнінґа Урсу завжди супроводжують 2 ведмеді з Долини, якими можна командувати окремо\\nТип ефекту: Лідерство\\nВедмеді з Долини поблизу отримують бонус +15% броні й +25% до пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~"
   },
   {
    "var": "CONTROLBAR:ToolTipWrathOfTheUrsa",
@@ -1594,8 +1594,8 @@
    "en": "Requires Level 2\nThe Beorning Ursa lets out a blood-curdling roar\nNearby enemy units flee in terror\nLeft click to activate",
    "ru": "",
    "uk_ai": "Необхідно: Рівень 2\nБеорнінґ Урса видає моторошний рев\nВорожі загони поблизу тікають у жаху\nКлікніть, щоб активувати",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Необхідно: Рівень 2\\nБеорнінґ Урса видає моторошний рев\\nВорожі загони поблизу тікають у жаху\\nКлікніть, щоб активувати"
   },
   {
    "var": "CONTROLBAR:UrsaLeaderOfThePack",
@@ -1604,8 +1604,8 @@
    "en": "Leader of the Pack",
    "ru": "",
    "uk_ai": "Ватажок зграї",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Ватажок зграї"
   },
   {
    "var": "CONTROLBAR:WrathOfTheUrsa",
@@ -1614,8 +1614,8 @@
    "en": "Wrath of the Ursa (&R)",
    "ru": "",
    "uk_ai": "Гнів Урси (&R)",
-   "status": "чернетка AI",
-   "uk": ""
+   "status": "вичитано",
+   "uk": "Гнів Урси (&R)"
   }
  ]
 }

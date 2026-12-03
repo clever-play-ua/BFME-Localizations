@@ -39,7 +39,8 @@ for _k, _f in EMBLEM.items():
 # Animated emblem background on faction pages (test on /rohan, 2026-11-20, like war3-localizations /roa/): the emblem's
 # white lines become a mask tile (two emblems, staggered), painted in the faction colour and drifting slowly diagonally.
 FACTION_BG = {'gondor': ('default.png', '#6E86A8'), 'rohan': ('rohan.png', '#5B7D3A'), 'erebor': ('erebor.png', '#A8813A'),
-              'mordor': ('mordor.png', '#9A3324'), 'misty-mountains': ('mm.png', '#7D6B4E'), 'dol-guldur': ('guldur.png', '#6A5488')}
+              'mordor': ('mordor.png', '#9A3324'), 'misty-mountains': ('mm.png', '#7D6B4E'), 'dol-guldur': ('guldur.png', '#6A5488'),
+              'lothlorien': ('lorien.png', '#B59A3C'), 'rivendell': ('riv.png', '#4D86A0')}
 
 
 def _emblem_tile(src, dst, tile=180, size=70):
@@ -232,6 +233,9 @@ exec(open(os.path.join(HERE, 'site_tree.py'), encoding='utf-8').read())
 exec(open(os.path.join(HERE, 'site_overview.py'), encoding='utf-8').read())
 exec(open(os.path.join(HERE, 'site_cinematics.py'), encoding='utf-8').read())
 exec(open(os.path.join(HERE, 'site_review_rotk.py'), encoding='utf-8').read())
+exec(open(os.path.join(HERE, 'site_review_missed.py'), encoding='utf-8').read())  # 2026-11-29
+sys.path.insert(0, os.path.join(HERE, '..', '..'))  # 2026-11-29 guard: page texts must equal the game csf (COVERAGE.md)
+import check_site_vs_game; check_site_vs_game.main(os.path.join(HERE, '..', '..', '..', '..', 'AoR_10_UK', 'lotr.csf'))
 
 # ---------- 404 page, link-preview image, favicon ----------
 # Without 404.html Cloudflare Pages answers every unknown URL with the home page and status 200 ("soft 404" for search

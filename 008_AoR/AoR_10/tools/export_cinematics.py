@@ -21,7 +21,9 @@ OUT = os.path.join(os.path.dirname(B008), '009_CINEMATICS')
 REVIEW = os.path.join(B008, '.temp', 'movies_review')
 ES = os.path.join(B008, '.temp', 'subtitles_es')
 sys.path.insert(0, os.path.join(AOR10, 'movie_subtitles'))
-import final_en  # noqa: E402  (ORDER = story order of the 47 videos)
+import final_en  # noqa: E402
+sys.path.insert(0, HERE)
+import review_pack  # noqa: E402  (ORDER = story order of the 47 videos)
 
 CAMPAIGNS = [('intro', 'Вступ гри', 0, 0), ('fotr', '«Братство Персня»', 1, 15), ('ttt', '«Дві вежі»', 16, 26),
              ('rotk', '«Повернення Короля»', 27, 46)]
@@ -89,7 +91,7 @@ def main():
     for n, v in enumerate(final_en.ORDER):
         base = f'{n:03}_{v}'
         key, cname, k = campaign_of(n)
-        mp4 = os.path.join(REVIEW, base + '.mp4')
+        mp4 = review_pack.path(base + '.mp4')
         if not no_video:
             os.makedirs(os.path.join(OUT, 'video'), exist_ok=True)
             os.makedirs(os.path.join(OUT, 'audio'), exist_ok=True)
@@ -100,7 +102,7 @@ def main():
                     print(f'{base}: {os.path.getsize(mp4) / 1e6:.1f} MB -> {os.path.getsize(dst) / 1e6:.2f} MB ({kb} kbit/s video)', flush=True)
             elif not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(mp4):
                 shutil.copyfile(mp4, dst)
-            mp3 = os.path.join(REVIEW, base + '.mp3')  # the voice-over alone (DialogEvent mp3 of the game)
+            mp3 = review_pack.path(base + '.mp3')  # the voice-over alone (DialogEvent mp3 of the game)
             if os.path.exists(mp3):
                 shutil.copyfile(mp3, os.path.join(OUT, 'audio', base + '.mp3'))
         subs = {}

@@ -46,7 +46,7 @@
      "v": "CONTROLBAR:ToolTipSilverHost",
      "t": "Tooltip",
      "en": "Requires Level 2 \\n Summons a battalion of Sentinels of the Silver Tree \\nAt rank 4, includes an additional battalion of sword-wielding Sentinels of the Silver Tree \\nAt rank 7, includes an additional battalion of bow-wielding Sentinels of the Silver Tree\\nAt rank 10, two of both\\nLeft click to activate",
-     "uk": "Необхідно: Рівень 2\\nПрикликає загін Вартових Срібного Дерева\\nНа 4 рівні — ще й загін мечників-Вартових Срібного Дерева\\nНа 7 рівні — ще й загін лучників-Вартових Срібного Дерева\\nНа 10 рівні — по 2 загони кожного виду\\nКлікніть, щоб активувати",
+     "uk": "Необхідно: Рівень 2\\nПрикликає 1 загін Вартових Срібного Дерева\\nНа 4 рівні — ще й 1 загін мечників-Вартових Срібного Дерева\\nНа 7 рівні — ще й 1 загін лучників-Вартових Срібного Дерева\\nНа 10 рівні — по 2 загони кожного виду\\nКлікніть, щоб активувати",
      "st": "ok"
     },
     {
@@ -60,7 +60,7 @@
      "v": "CONTROLBAR:ToolTipSpecialPowerCelebornCunning",
      "t": "Tooltip",
      "en": "Requires Level 4 \\n Celeborn gains +50% armour and deals splash damage for 30 seconds\\n Enemy units around him lose 20% damage and 20% armour for the duration of the ability\\n Left click to activate",
-     "uk": "Необхідно: Рівень 4\\nКелеборн на 30 сек. отримує бонус +50% броні й завдає пошкоджень по площі\\nПоки діє здібність, ворожі загони навколо нього втрачають 20% пошкоджень і 20% броні\\nКлікніть, щоб активувати",
+     "uk": "Необхідно: Рівень 4\\nКелеборн на 30 сек. отримує бонус +50% броні й завдає пошкоджень по площі\\nПоки діє здібність, ворожі загони навколо нього втрачають 20% пошкоджень та броні\\nКлікніть, щоб активувати",
      "st": "ok"
     },
     {
@@ -88,7 +88,7 @@
      "v": "CONTROLBAR:ToolTipCelebornWise",
      "t": "Tooltip",
      "en": "Requires Level Rank 8 \\n Celeborn's words grant friendly units great experience \\n left click then left click on target",
-     "uk": "Необхідно: Рівень 8\\nСлова Келеборна миттєво дають союзним загонам чималий досвід\\nКлікніть на іконку, потім оберіть ціль",
+     "uk": "Необхідно: Рівень 8\\nСлова Келеборна миттєво наділяють союзні загони досвідом\\nКлікніть на іконку, потім оберіть ціль",
      "st": "ok"
     }
    ]

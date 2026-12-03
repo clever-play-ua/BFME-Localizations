@@ -2,10 +2,12 @@
 {video: [{start, end, start_frame, end_frame, uk|en}]}. Frames = seconds * that video's own fps (movie_subtitles/fps.json), the unit
 of the game's movie subtitle INIs. Timings, text, added or removed cues in the .srt are all taken as they are.
 usage: python import_movie_srt.py"""
-import glob, json, os, re
+import glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 MS = os.path.join(HERE, '..', 'movie_subtitles')
 SRC = os.path.join(HERE, '..', '..', '.temp', 'movies_review')
+sys.path.insert(0, HERE)
+import review_pack  # noqa: E402
 FPS = json.load(open(os.path.join(MS, 'fps.json')))
 
 
@@ -27,7 +29,7 @@ def read(path):
 
 def main():
     data = {}
-    for path in sorted(glob.glob(os.path.join(SRC, '*.srt'))):
+    for path in review_pack.files('*.srt'):
         name = os.path.basename(path)
         m = re.match(r'\d+_(.+)\.(uk|en)\.srt$', name)
         if not m:

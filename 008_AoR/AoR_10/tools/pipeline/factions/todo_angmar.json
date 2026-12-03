@@ -1,0 +1,1617 @@
+[
+{
+"var": "OBJECT:AngmarFortress",
+"type": "Назва",
+"en": "Fortress"
+},
+{
+"var": "CONTROLBAR:SpecialAbilitySummonOliphaunt",
+"type": "Кнопка",
+"en": "Summon Oliphaunt (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipSpecialAbilitySummonOliphaunt",
+"type": "Підказка",
+"en": "Requires the Subjugation: Mahûd upgrade\\n Temporarily summons an Oliphaunt\\n Left click on icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:SauronsReward",
+"type": "Кнопка",
+"en": "Sauron's Reward (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipSauronsReward",
+"type": "Підказка",
+"en": "Requires the Hegemony upgrade\\nPermanently empowers targeted hero with +25% armour and +25% damage \\n Does not work on the Golden King or Zigûr\\nDoes not stack\\nLeft click on icon, then left click on target hero"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHaradFortressBanners",
+"type": "Кнопка",
+"en": "Threat of Mordor (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressBanners",
+"type": "Підказка",
+"en": "Modifier Type: Passive Debuff\\nNearby enemies suffer -25% damage and -20% armour\\n\\nReduces Hero cost by 10%\\n Reduces Hero recruit time by 10%\\nReduces cost of builders by 20%"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHaradFortressNafarat",
+"type": "Кнопка",
+"en": "Subjugation: Nâfarat (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressNafarat",
+"type": "Підказка",
+"en": "Provides healing to nearby troops and replenishes fallen units"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressHarondor",
+"type": "Підказка",
+"en": "Permanently decreases build time of Harondor units by 20%\\nRequired for recruitment of Guards of the Serpent\\nAllows Tribal Camps to summon Harondor units \\n Adds fire damage to all attached towers"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHaradFortressMahud",
+"type": "Кнопка",
+"en": "Subjugation: Mahûd (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressMahud",
+"type": "Підказка",
+"en": "Prerequisite to the Hegemony upgrade\\nPermanently decreases cost and build time of Mûmakil units by 20% \\n Allows the Fortress to temporarily summon an Oliphaunt"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHaradFortressHegemony",
+"type": "Кнопка",
+"en": "Hegemony (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHaradFortressHegemony",
+"type": "Підказка",
+"en": "Requires the Subjugation: Mahûd upgrade\\nIncreases fortress armour by 65%\\nReduces recruitment cost of Corsairs and Black Númenórean units by 15%\\nUnlocks Sauron's Reward"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructHaradFortress",
+"type": "Підказка",
+"en": "Recruits Builders and Heroes \\n Can be upgraded with improvements and expansions \\n Increases command point limit by 100"
+},
+{
+"var": "CONTROLBAR:ConstructHaradSandstoneTowerExpansion",
+"type": "Кнопка",
+"en": "Domed Spire Expansion (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructHaradSandstoneTowerExpansion",
+"type": "Підказка",
+"en": "Short Range Defensive Tower"
+},
+{
+"var": "OBJECT:HaradSandstoneTowerExpansion",
+"type": "Назва",
+"en": "Domed Spire Expansion"
+},
+{
+"var": "CONTROLBAR:ConstructHaradScorpionPitExpansion",
+"type": "Кнопка",
+"en": "Den of Scorpions Expansion (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructHaradScorpionPitExpansion",
+"type": "Підказка",
+"en": "Guarded by scorpions that attack nearby enemies"
+},
+{
+"var": "OBJECT:HaradScorpionExpansion",
+"type": "Назва",
+"en": "Den of Scorpions Expansion"
+},
+{
+"var": "CONTROLBAR:ConstructHaradCatapultExpansion",
+"type": "Кнопка",
+"en": "Catapult Expansion (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructHaradCatapultExpansion",
+"type": "Підказка",
+"en": "Long range defensive weapon"
+},
+{
+"var": "OBJECT:HaradCatapultExpansion",
+"type": "Назва",
+"en": "Catapult Expansion"
+},
+{
+"var": "OBJECT:HaradPorter",
+"type": "Назва",
+"en": "Architect"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarMill",
+"type": "Кнопка",
+"en": "Build Bazaar (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructAngmarMill",
+"type": "Підказка",
+"en": "May recruit Trade Caravans and Âmazhir Caravans to support friendly units and provide unit upgrades \\n Increases command point limit by 50 \\n \\n Bustling Bazaars are a common sight in all settlements in the vast South-lands of Middle-earth."
+},
+{
+"var": "OBJECT:HaradBazaar",
+"type": "Назва",
+"en": "Bazaar"
+},
+{
+"var": "CONTROLBAR:ConstructTradeCaravan",
+"type": "Кнопка",
+"en": "Southron Trade Caravan (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildTradeCaravan",
+"type": "Підказка",
+"en": "Mobile economy structure\\nCan deploy to produce resources and gain experience\\n Can provide nearby units with upgrades\\nReduces cost of unit upgrades when deployed\\n\\n Many well-worn trade routes connect the often distant and disparate places of habitation of Haradwaith. Merchants and traders are of great import, bringing with them the means of survival and news of the wide world beyond."
+},
+{
+"var": "OBJECT:TradeCaravan",
+"type": "Назва",
+"en": "Southron Trade Caravan"
+},
+{
+"var": "OBJECT:TradeCaravanDescription",
+"type": "Опис",
+"en": "Capitalist Bonus - Reduces cost of upgrades when deployed \\n 2 Caravans: 5% \\n 3 Caravans: 10% \\n 4 Caravans: 15% \\n 5 Caravans: 20% \\n 6+ Caravans: 25%"
+},
+{
+"var": "CONTROLBAR:SpecialAbilityHaradCaravanDeploy",
+"type": "Кнопка",
+"en": "Deploy Caravan (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipSpecialAbilityHaradCaravanDeploy",
+"type": "Підказка",
+"en": "Caravan becomes immobile and produces resources\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:CaravanDebuff",
+"type": "Кнопка",
+"en": "Fierce Competition"
+},
+{
+"var": "CONTROLBAR:ToolTipCaravanDebuff",
+"type": "Підказка",
+"en": "Trade Caravans heal over time when near Bazaars \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:CaravanBanners",
+"type": "Кнопка",
+"en": "Trade: Silken Banners"
+},
+{
+"var": "CONTROLBAR:ToolTipCaravanBanners",
+"type": "Підказка",
+"en": "Units nearby the Caravan can be upgraded with Silken Banners\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:CaravanBlades",
+"type": "Кнопка",
+"en": "Trade: Steel-forged Blades"
+},
+{
+"var": "CONTROLBAR:ToolTipCaravanBlades",
+"type": "Підказка",
+"en": "Requires Level 2 \\n The Caravan trades with Khand for Steel-forged Blades. \\n Units nearby the Caravan can be upgraded with Steel-forged Blades \\n Once unlocked, all other caravans may trade this upgrade. \\n Also upgrades building patrols \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:CaravanArmor",
+"type": "Кнопка",
+"en": "Trade: Bronze Cuirasses"
+},
+{
+"var": "CONTROLBAR:ToolTipCaravanArmor",
+"type": "Підказка",
+"en": "Requires Level 2 \\n The Caravan trades with Rhûn for Bronze Cuirasses. \\n Units nearby the Caravan can be upgraded with Bronze Cuirasses \\n Once unlocked, all other caravans may trade this upgrade. \\n Also upgrades building patrols \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:CaravanArrows",
+"type": "Кнопка",
+"en": "Trade: Oil-tipped Arrows"
+},
+{
+"var": "CONTROLBAR:ToolTipCaravanArrows",
+"type": "Підказка",
+"en": "Requires Level 3 \\n The Caravan trades with Umbar for Oil-tipped Arrows. \\n Units nearby the Caravan can be upgraded with Oil-tipped Arrows \\n Once unlocked, all other caravans may trade this upgrade. \\n Also upgrades building patrols \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:ConstructHaradNomad",
+"type": "Кнопка",
+"en": "Âmazhir Caravan (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradNomad",
+"type": "Підказка",
+"en": "Mobile support structure \\n Can deploy to grant nearby friendly units additional armour, damage and experience gain\\n\\n The Âmazhir are an ancient tribe of nomads. None are more intimately familiar with the vast South-lands of Middle-earth, or more privy to its many secrets."
+},
+{
+"var": "OBJECT:HaradNomad",
+"type": "Назва",
+"en": "Âmazhir Caravan"
+},
+{
+"var": "CONTROLBAR:SpecialAbilityHaradNomadDeploy",
+"type": "Кнопка",
+"en": "Make Camp (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipSpecialAbilityHaradNomadDeploy",
+"type": "Підказка",
+"en": "Âmazhir Caravan deploys to become Âmazhir Camp \\n Âmazhir Camp passively grants various buffs and can replenish units with Blackest of Teas \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:SpecialAbilityNomadHeal",
+"type": "Кнопка",
+"en": "Blackest of Teas (&R)"
+},
+{
+"var": "CONTROLBAR:TooltipSpecialAbilityNomadHeal",
+"type": "Підказка",
+"en": "Caravan must be deployed \\n Replenishes one fallen unit in nearby battalions \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:NomadArmor",
+"type": "Кнопка",
+"en": "Blessing of Mâhan"
+},
+{
+"var": "CONTROLBAR:ToolTipNomadArmor",
+"type": "Підказка",
+"en": "Caravan must be deployed \\n Modifier Type: Leadership \\n Allies near the Camp gain +33% armour\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:NomadDamage",
+"type": "Кнопка",
+"en": "Blessing of Shâhad"
+},
+{
+"var": "CONTROLBAR:ToolTipNomadDamage",
+"type": "Підказка",
+"en": "Caravan must be deployed \\n Modifier Type: Leadership \\n Allies near the Camp gain +33% damage\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:NomadFear",
+"type": "Кнопка",
+"en": "Wind Demon's Favour"
+},
+{
+"var": "CONTROLBAR:ToolTipNomadFear",
+"type": "Підказка",
+"en": "Caravan must be deployed \\n Modifier Type: Leadership \\n Allies near the Camp earn experience 50% faster\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarBarracks",
+"type": "Кнопка",
+"en": "Build Harondor Outpost (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructAngmarBarracks",
+"type": "Підказка",
+"en": "Trains units from Harondor and Near Harad \\n \\n Stoney desert outposts dot the dry, war-torn lands of Harondor, built by Sûladan's warriors and used to ward off Gondorian invaders."
+},
+{
+"var": "OBJECT:AngmarBarracks",
+"type": "Назва",
+"en": "Harondor Outpost"
+},
+{
+"var": "OBJECT:AngmarBarracksDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:PurchaseHaradLiesandThreats",
+"type": "Кнопка",
+"en": "Research Lies and Threats (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseHaradLiesandThreats",
+"type": "Підказка",
+"en": "Increases Harondor Warlords' armour\\n Unlocks the \"Submit!\" ability for tribal hordes"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarBarracks2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Harondor Outpost to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildAngmarBarracksLevel2Upgrade",
+"type": "Підказка",
+"en": "Allows training of Harondor Raiders and Harondor Spearmen \\n+10% faster build speed"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyAngmarBasicTraining",
+"type": "Підказка",
+"en": "Allows hordes to purchase the Banner Carrier upgrade \\n Increases a horde to Level 2"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarBarracksLevel3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Harondor Outpost to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildAngmarBarracksLevel3Upgrade",
+"type": "Підказка",
+"en": "Allows training of Harondor Archers and Guards of the Serpent \\n +25% faster build speed \\n Adds defensive arrow tower"
+},
+{
+"var": "CONTROLBAR:ConstructHaradWarlord",
+"type": "Кнопка",
+"en": "Harondor Warlord (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradWarlord",
+"type": "Підказка",
+"en": "Capable of summoning a variety of Tribesmen units to serve him \\n \\n Messengers from Mordor stirred up great unrest in the vast tribal lands of Haradwaith. Those chiefs that bowed the deepest were elevated to powerful warlords, subjugating tribes and driving them to their doom in the northern wars."
+},
+{
+"var": "OBJECT:HaradWarlord",
+"type": "Назва",
+"en": "Harondor Warlord"
+},
+{
+"var": "CONTROLBAR:LiesandThreatsFake",
+"type": "Кнопка",
+"en": "Lies and Threats"
+},
+{
+"var": "CONTROLBAR:ToolTipLiesandThreatsFake",
+"type": "Підказка",
+"en": "Requires Lies and Threats upgrade \\n Harondor Warlords have increased armour \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:ThrallMasterUpgradeOrcWarriors",
+"type": "Кнопка",
+"en": "Tribal Axemen (&R)"
+},
+{
+"var": "CONTROLBAR:TooltipThrallMasterUpgradeHaradAxemen",
+"type": "Підказка",
+"en": "Cost: FREE \\n Summon Tribal Axemen to serve you \\nStrong vs. Pikemen"
+},
+{
+"var": "CONTROLBAR:ThrallMasterUpgradeRhudaurSlingers",
+"type": "Кнопка",
+"en": "Tribal Bowmen (&T)"
+},
+{
+"var": "CONTROLBAR:TooltipThrallMasterUpgradeRhudaurSlingers",
+"type": "Підказка",
+"en": "Summon Tribal Bowmen to serve you \\nStrong vs. Archers and Swordsmen"
+},
+{
+"var": "CONTROLBAR:ThrallMasterUpgradeRhudaurSpearmen",
+"type": "Кнопка",
+"en": "Tribal Spearmen (&C)"
+},
+{
+"var": "CONTROLBAR:TooltipThrallMasterUpgradeRhudaurSpearmen",
+"type": "Підказка",
+"en": "Summon Tribal Spearmen to serve you \\nStrong vs. Cavalry"
+},
+{
+"var": "CONTROLBAR:TooltipThrallMasterUpgradeOrcWarriors",
+"type": "Підказка",
+"en": "Summon Gundabad Orcs to serve you \\nStrong vs. Pikemen \\n\\n Horde Bonus \\n Modifier Type: Spell \\n All Gundabad Orcs gain +50% damage when gathered in numbers of 100 or more"
+},
+{
+"var": "CONTROLBAR:ThrallMasterUpgradeWolfRiders",
+"type": "Кнопка",
+"en": "&Wolf Riders"
+},
+{
+"var": "CONTROLBAR:TooltipThrallMasterUpgradeWolfRiders",
+"type": "Підказка",
+"en": "Summon Wolf Riders to serve you \\nStrong vs. Swordsmen and Archers\\nAdds 20 additional CP"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithHarondorRaidersHorde",
+"type": "Кнопка",
+"en": "Harondor Raiders (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithHarondorRaidersHorde",
+"type": "Підказка",
+"en": "Requires Level 2 Harondor Outpost \\n Strong vs. Archers and Swordsmen \\n\\n These raiders were known in Gondor for striking hard and fast, then retreating ere any retaliation could be organised."
+},
+{
+"var": "OBJECT:HaradwaithHarondorRaiderHorde",
+"type": "Назва",
+"en": "Harondor Raiders"
+},
+{
+"var": "OBJECT:HaradwaithHarondorRaider",
+"type": "Назва (воїн загону)",
+"en": "Harondor Raider"
+},
+{
+"var": "CONTROLBAR:ToggleHarondorWedgeFormation",
+"type": "Кнопка",
+"en": "Serpent's Lunge Formation (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleHaradrimRiderWeapons",
+"type": "Підказка",
+"en": "Requires Level 3 \\n Left click to switch weapons"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeAngmarIceArrows",
+"type": "Кнопка",
+"en": "Purchase Oil-tipped Arrows (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarIceArrows",
+"type": "Підказка",
+"en": "Upgrades this horde with Oil-tipped Arrows \\n Significantly increases the damage done by arrows"
+},
+{
+"var": "CONTROLBAR:ConstructHaradHarondorSpearmenHorde",
+"type": "Кнопка",
+"en": "Harondor Spearmen (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildaradHaradrimSpearmenHorde",
+"type": "Підказка",
+"en": "Requires Level 2 Harondor Outpost \\n Strong vs. Cavalry and Heroes \\n \\n The brunt of Sûladan's forces was made up of spear-warriors capable of marching across vast distances at great speed."
+},
+{
+"var": "OBJECT:HaradHarondorSpearmenHorde",
+"type": "Назва",
+"en": "Harondor Spearmen"
+},
+{
+"var": "OBJECT:HaradHarondorSpearmen",
+"type": "Назва (воїн загону)",
+"en": "Harondor Spearman"
+},
+{
+"var": "CONTROLBAR:ToggleSerpentBiteFormation",
+"type": "Кнопка",
+"en": "Serpent's Coil Formation (&W)"
+},
+{
+"var": "CONTROLBAR:ConstructHarondorArcherHorde",
+"type": "Кнопка",
+"en": "Harondor Archers (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHarondorArcherHorde",
+"type": "Підказка",
+"en": "Requires Level 3 Harondor Outpost \\n Strong vs. Infantry \\n\\n The archers in Sûladan's ranks were well-trained and plentifully equipped, raining down great barrages of arrows upon their unsuspecting foes"
+},
+{
+"var": "OBJECT:HarondorArcherHorde",
+"type": "Назва",
+"en": "Harondor Archers"
+},
+{
+"var": "OBJECT:HarondorArcher",
+"type": "Назва (воїн загону)",
+"en": "Harondor Archer"
+},
+{
+"var": "CONTROLBAR:ToggleVolleyFormation",
+"type": "Кнопка",
+"en": "Serpent's Bite Formation (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleHarondorArcherVolley",
+"type": "Підказка",
+"en": "+15% damage, +20% range, -15% armour, -33% speed"
+},
+{
+"var": "CONTROLBAR:ConstructGuardoftheSerpentHorde",
+"type": "Кнопка",
+"en": "Guards of the Serpent (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildGuardoftheSerpentHorde",
+"type": "Підказка",
+"en": "Requires Level 3 Harondor Outpost, Subjugation: Near Harad and Sûladan has been recruited\\n Hero Unit. Limited to 1 \\n Strong vs. Infantry and Cavalry\\n Able to switch between mounted and on foot\\n\\n Sûladan surrounds himself with a cadre of veteran warriors. Fiercely loyal and with martial prowess matched by few, the Guards of the Serpent are righteously feared by the northern oppressor."
+},
+{
+"var": "OBJECT:GuardsoftheSerpentHorde",
+"type": "Назва",
+"en": "Guards of the Serpent"
+},
+{
+"var": "OBJECT:GuardoftheSerpent",
+"type": "Назва (воїн загону)",
+"en": "Guard of the Serpent"
+},
+{
+"var": "CONTROLBAR:SerpentsSting",
+"type": "Кнопка",
+"en": "Serpent's Sting (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipSerpentsSting",
+"type": "Підказка",
+"en": "Requires Level 3 \\n Poisons targeted enemies causing damage over time for 15 seconds \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:BlackSerpentBanner",
+"type": "Кнопка",
+"en": "Unbending Charge (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBlackSerpentBanner",
+"type": "Підказка",
+"en": "Requires Level 5 \\n Nearby Harondor Raiders, Black Númenórean Vanguard, and Sûladan all gain +100% armour against specialist damage for 20 seconds\\nCan only be cast when mounted\\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarDen",
+"type": "Кнопка",
+"en": "Build Mahûd Outpost (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipAngmarDen",
+"type": "Підказка",
+"en": "Trains Mahûd units and Mûmakil \\n \\n Mahûddin settlements are erected amongst the bones of their fallen animals, signifying the great bond shared between them."
+},
+{
+"var": "OBJECT:MahudOutpost",
+"type": "Назва",
+"en": "Mahûd Gathering"
+},
+{
+"var": "OBJECT:MahudOutpostDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarDen2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Mahûd Gathering to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:TooltipUpgradeAngmarDenLevel2",
+"type": "Підказка",
+"en": "Allows training of Mahûd Chieftains and War Mûmakil \\n +10% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarDen3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Mahûd Gathering to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:TooltipUpgradeAngmarDenLevel3",
+"type": "Підказка",
+"en": "Allows training of Siege Mûmakil\\nAllows Mûmakil to be upgraded with Armoured Tusks and War Paint\\n+25% faster build speed\\n Heals nearby Mûmakil"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithMahudWarriorHorde",
+"type": "Кнопка",
+"en": "Mahûd Warriors (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithMahudWarriorHorde",
+"type": "Підказка",
+"en": "Strong vs. Pikemen\\n Can stealth near trees \\n\\n The warriors of the Mahûd are said to be fearless in battle, knowing that the moment of their glorious demise is pre-ordained by the many gods of death."
+},
+{
+"var": "OBJECT:HaradwaithMahudWarriorHorde",
+"type": "Назва",
+"en": "Mahûd Warriors"
+},
+{
+"var": "OBJECT:HaradwaithMahudWarrior",
+"type": "Назва (воїн загону)",
+"en": "Mahûd Warrior"
+},
+{
+"var": "CONTROLBAR:MahudWarchant",
+"type": "Кнопка",
+"en": "Warchant (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipMahudWarchant",
+"type": "Підказка",
+"en": "Requires Level 3\\n Modifier Type: Weapon \\n Mahûd Warriors gain +25% damage for 20 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeAngmarBasicTrainingMahud",
+"type": "Кнопка",
+"en": "Purchase Indunâ (&V)"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithMahudHeadhunterHorde",
+"type": "Кнопка",
+"en": "Mahûd Headhunters (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithMahudHeadhunterHorde",
+"type": "Підказка",
+"en": "Strong vs. Infantry\\n Can stealth near trees\\n\\n Amongst the Mahûddin tribes, manhood must be earned through various trials, one of which is to capture an enemy using darts tipped with a debilitating poison."
+},
+{
+"var": "OBJECT:HaradwaithMahudHeadhunterHorde",
+"type": "Назва",
+"en": "Mahûd Headhunters"
+},
+{
+"var": "CONTROLBAR:MahudHeadhuntersTwilightsMistress",
+"type": "Кнопка",
+"en": "Twilight's Mistress (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipMahudHeadhuntersTwilightsMistress",
+"type": "Підказка",
+"en": "Requires Level 2\\n The Headhunters dip their darts in the poison of the Twilight's Mistress, causing poison damage to enemy units for 20 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:MahudHeadhuntersRedSerpentsVenom",
+"type": "Кнопка",
+"en": "Red Serpent's Venom (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipMahudHeadhuntersRedSerpentsVenom",
+"type": "Підказка",
+"en": "Requires Level 5\\n The Headhunters dip their darts in the Red Serpent's venom\\nFor 20 seconds, their attacks stun targeted infantry units for 5 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithMahudChief",
+"type": "Кнопка",
+"en": "Mahûd Chieftain (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithMahudChief",
+"type": "Підказка",
+"en": "Requires Level 2 Mahûd Gathering \\n Supports Mahûd units and Mûmak\\n\\n Mahûd warchiefs form exceptional bonds of loyalty with their Mûmak, caring for them for many years until they can drive and command them as if they were an extension of their own body."
+},
+{
+"var": "OBJECT:MahudChief",
+"type": "Назва",
+"en": "Mahûd Chieftain"
+},
+{
+"var": "CONTROLBAR:MahudChiefLeadership",
+"type": "Кнопка",
+"en": "Chieftain's Banner"
+},
+{
+"var": "CONTROLBAR:ToolTipMahudChiefLeadership",
+"type": "Підказка",
+"en": "Each Mahûd Chieftain on the field decreases the cost of War and Siege Mûmakil by 5%, up to a maximum of 20%\\n\\n Modifier Type: Spell \\nWhenever the Chieftain attacks,\\n Mahûd troops gain +33% armour for 6 seconds \\nAt rank 3, Mahûd troops also receive +33% damage\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:PurchaseChiefTametheBeast",
+"type": "Кнопка",
+"en": "Purchase Tame the Beast (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseChiefTametheBeast",
+"type": "Підказка",
+"en": "Once purchased, can be cast on a creep lair to convert it to the player's side"
+},
+{
+"var": "CONTROLBAR:ChiefTametheBeast",
+"type": "Кнопка",
+"en": "Tame the Beast (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipChiefTametheBeast",
+"type": "Підказка",
+"en": "Can be cast on a creep lair to convert it to the player's side\\n Left click, then left click on target"
+},
+{
+"var": "CONTROLBAR:ConstructHaradMumakil",
+"type": "Кнопка",
+"en": "War Mûmak (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradMumakil",
+"type": "Підказка",
+"en": "Requires Level 2 Mahûd Gathering \\n Strong vs. Structures and Cavalry \\n \\n The Mûmakil of Harad were tamed and used as beasts of war by the Haradrim, who employed them to devastating effect during the Battle of the Pelennor."
+},
+{
+"var": "OBJECT:MordorMumakil",
+"type": "Назва",
+"en": "Mûmak"
+},
+{
+"var": "CONTROLBAR:ChargeAttackHaradwaith",
+"type": "Кнопка",
+"en": "Warbeast of the South (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipSpecialAbilityChargeAttackHarad",
+"type": "Підказка",
+"en": "When activated, the Mûmak gains +40% movement speed for 5 seconds\\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:MumakUpgrades",
+"type": "Кнопка",
+"en": "Mahûddin Warcraft (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipMumakUpgrades",
+"type": "Підказка",
+"en": "Purchase upgrades for the War Mûmak"
+},
+{
+"var": "CONTROLBAR:MumakBigAsHouse",
+"type": "Кнопка",
+"en": "Big as a House"
+},
+{
+"var": "CONTROLBAR:ToolTipMumakBigAsHouse",
+"type": "Підказка",
+"en": "Modifier Type: Leadership \\n Nearby friendly units gain +15% armour against ranged attacks \\n Nearby structures gain +15% armour \\nPassive ability"
+},
+{
+"var": "CONTROLBAR:MumakUpgradesBack",
+"type": "Кнопка",
+"en": "Back (&W)"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeMahudDriver",
+"type": "Кнопка",
+"en": "Mahûd Mastery (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeMahudDriver",
+"type": "Підказка",
+"en": "Upgrades this Mûmak with Mahûd Mastery \\n The Mûmak and nearby Mûmakil permanently gain +35% damage"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeWarPaint",
+"type": "Кнопка",
+"en": "Purchase War Paint (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeWarPaint",
+"type": "Підказка",
+"en": "Upgrades this Mûmak with War Paint \\n Significantly increases resistance to ranged damage"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeArmoredTusks",
+"type": "Кнопка",
+"en": "Purchase Armoured Tusks (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArmoredTusks",
+"type": "Підказка",
+"en": "Upgrades this Mûmak with Armoured Tusks \\n Significantly increases resistance to damage from pikemen"
+},
+{
+"var": "CONTROLBAR:ConstructHaradSiegeMumakil",
+"type": "Кнопка",
+"en": "Siege Mûmak (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradSiegeMumakil",
+"type": "Підказка",
+"en": "Requires Level 3 Mahûd Gathering \\n Strong vs. Structures and Cavalry \\n \\n When the Black Vizier came to power over the tribes of the Mahûd, he instructed them in the building of siege engines, to be placed out of the enemy's reach, upon the backs of the giant Mûmakil."
+},
+{
+"var": "OBJECT:SiegeMumak",
+"type": "Назва",
+"en": "Siege Mûmak"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeWarPaintSiege",
+"type": "Кнопка",
+"en": "Purchase War Paint (&T)"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeArmoredTusksSiege",
+"type": "Кнопка",
+"en": "Purchase Armoured Tusks (&C)"
+},
+{
+"var": "CONTROLBAR:ConstructSanctumofZigur",
+"type": "Кнопка",
+"en": "Build Sanctum of Zigûr (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructSanctumofZigur",
+"type": "Підказка",
+"en": "Trains Zigûr Cultists and Hasharin Blades\\nLimited to 1\\n\\n Zigûr-worship is an ancient practice among those initiated few that remember it. Under the Golden King's terrible reign, it has once again risen to prominence."
+},
+{
+"var": "OBJECT:SanctumofZigur",
+"type": "Назва",
+"en": "Sanctum of Zigûr"
+},
+{
+"var": "OBJECT:SanctumofZigurDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyCultistsZealotry",
+"type": "Кнопка",
+"en": "Dark Worship: Zealotry (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsZealotry",
+"type": "Підказка",
+"en": "Allows Cultists to specialize in the Zealotry power\\n \\n Modifier Type: Spell\\n Targeted enemy units are terrified for 3 seconds \\n Allies near them are healed and gain 25% armour for 20 seconds \\nLeft click icon then left click on target units"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyCultistsHeartsofFire",
+"type": "Кнопка",
+"en": "Dark Worship: Hearts of Fire (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsHeartsofFire",
+"type": "Підказка",
+"en": "Allows Cultists to specialize in the Hearts of Fire power\\n \\n Targeted friendly units permanently deal added fire damage \\n with their attacks and to enemies that attack them \\n Grants 50% armour against fire as well \\n Can only be used in non heroic, non monstrous melee infantry"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyCultistsSpiritOfZigur",
+"type": "Кнопка",
+"en": "Dark Worship: Spirit of Zigûr (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyCultistsSpiritOfZigur",
+"type": "Підказка",
+"en": "Requires Level 2 Sanctum of Zigûr \\n\\n Allows Cultists to specialize in the Spirit of Zigûr power\\n \\n Zigûr Cultists summon the flames of Zigûr which burn everything in their wake"
+},
+{
+"var": "CONTROLBAR:SanctumMelkorRuin",
+"type": "Кнопка",
+"en": "Blessing of Belegûr (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipSanctumMelkorRuin",
+"type": "Підказка",
+"en": "Requires Level 3 Sanctum of Zigûr and three full battalions of Zigûr Cultists \\n Sacrifice all cultists on the battlefield to summon the wrath of Melkor\\n Left click icon and then left click on target location"
+},
+{
+"var": "CONTROLBAR:ConstructSanctumofZigur2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Sanctum of Zigûr to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildSanctumofZigurLevel2Upgrade",
+"type": "Підказка",
+"en": "Allows training of Hasharin Blades and researching Spirit of Zigûr\\n+10% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructSanctumofZigurLevel3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Sanctum of Zigûr to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:TooltipBuildAngmarHallofTwilightLevel3Upgrade",
+"type": "Підказка",
+"en": "Unlocks the Blessing of Belegûr ability \\n +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructZigurCultistsHorde",
+"type": "Кнопка",
+"en": "Zigûr Cultists (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipBuildZigurCultistsHorde",
+"type": "Підказка",
+"en": "Battlefield Support Unit \\n \\n Learned in the ancient rites and customs of the Cult of Zigûr, these fanatical cultists seek to gain the Dark Lord's favor and wield some of his power through the sacrifice of living Men."
+},
+{
+"var": "OBJECT:HordeZigurCultists",
+"type": "Назва",
+"en": "Zigûr Cultists"
+},
+{
+"var": "OBJECT:ZigurCultistAcolyte",
+"type": "Назва (воїн загону)",
+"en": "Acolyte"
+},
+{
+"var": "CONTROLBAR:CultistsDesolation",
+"type": "Кнопка",
+"en": "Desolation (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipCultistsDesolation",
+"type": "Підказка",
+"en": "Target area is covered in blistering heat for 30 seconds \\nEnemy units that enter the area lose -33% movement speed \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:CultistsMorgothsPillar",
+"type": "Кнопка",
+"en": "Fist of the Underworld (&R)"
+},
+{
+"var": "CONTROLBAR:TooltipCultistsMorgothsPillar",
+"type": "Підказка",
+"en": "Morgoth, though locked in the Void, still influences the world through his seeping corruption \\nSummons Morgoth's Wrath from the ground \\n Enemies in targeted area are knocked back and suffer moderate damage \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:CultistsZealotry",
+"type": "Кнопка",
+"en": "Zealotry (&T)"
+},
+{
+"var": "CONTROLBAR:TooltipCultistsZealotry",
+"type": "Підказка",
+"en": "Modifier Type: Spell\\n Targeted enemy units are terrified for 3 seconds \\n Allies near them are healed and gain 25% armour for 20 seconds \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:CultistsHeartsofFire",
+"type": "Кнопка",
+"en": "Hearts of Fire (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipCultistsHeartsofFire",
+"type": "Підказка",
+"en": "Targeted friendly units permanently deal added fire damage with their attacks and to enemies that attack them \\n Grants 50% armour against fire as well \\nCan only be used on Haradwaith melee units\\nDoes not affect heroic units or monsters\\nLeft click icon then left click on target units"
+},
+{
+"var": "CONTROLBAR:CultistsSpiritOfZigur",
+"type": "Кнопка",
+"en": "Spirit of Zigûr (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipCultistsSpiritOfZigur",
+"type": "Підказка",
+"en": "Summons the flames of Zigûr which burn everything in their wake \\n Left click and then left click on target enemy"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeCultistsZealotry",
+"type": "Кнопка",
+"en": "Specialisation: Zealotry (&T)"
+},
+{
+"var": "CONTROLBAR:TooltipPurchaseUpgradeCultistsZealotry",
+"type": "Підказка",
+"en": "Allows Specialisation in the Zealotry power \\n Modifier Type: Spell\\n Targeted enemy units are terrified for 3 seconds \\n Allies near them are healed and gain 25% armour for 20 seconds \\nThe Cultists can specialize in one power only"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHeartsofFire",
+"type": "Кнопка",
+"en": "Specialisation: Hearts of Fire (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeHeartsofFire",
+"type": "Підказка",
+"en": "Allows Specialisation in the Hearts of Fire power \\n Targeted friendly units permanently deal added fire damage \\n with their attacks and to enemies that attack them \\n Grants 50% armour against fire as well \\n Can only be used in non heroic, non monstrous melee infantry \\n The Cultists can specialize in one power only"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeSpiritOfZigur",
+"type": "Кнопка",
+"en": "Specialisation: Spirit of Zigûr (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeSpiritOfZigur",
+"type": "Підказка",
+"en": "Allows Specialisation in the Spirit of Zigûr power \\n Zigûr Cultists summon the flames of Zigûr which burn everything in their wake\\n The Cultists can specialize in one power only"
+},
+{
+"var": "CONTROLBAR:NecroSoulFreeze",
+"type": "Кнопка",
+"en": "Soul Freeze (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipNecroSoulFreeze",
+"type": "Підказка",
+"en": "Affected Units are frozen and cannot move, attack or receive upgrades \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:NecroWellOfSouls",
+"type": "Кнопка",
+"en": "Well of Souls (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipNecroWellOfSouls",
+"type": "Підказка",
+"en": "Enemy units in target area suffer medium damage over time and become Wights upon death. \\nHeals nearby friendly units. \\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:NecroCorpseRain",
+"type": "Кнопка",
+"en": "Corpse Rain (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipNecroCorpseRain",
+"type": "Підказка",
+"en": "Units in target area receive heavy damage and become badly poisoned \\n Left click icon then left click on target area"
+},
+{
+"var": "OBJECT:HaradwaithHasharinBlade",
+"type": "Назва",
+"en": "Hasharin Blade"
+},
+{
+"var": "CONTROLBAR:ToggleStanceHoldGroundHasharin",
+"type": "Кнопка",
+"en": "Stance: Assassination"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleStanceHoldGroundHasharin",
+"type": "Підказка",
+"en": "Shortcut: G \\n The Hasharin no longer auto-acquires enemies. \\n Gains +25% damage, but loses -25% armour"
+},
+{
+"var": "CONTROLBAR:EyesofSyarRhul",
+"type": "Кнопка",
+"en": "Eyes of Syâr-Rhul (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipEyesofSyarRhul",
+"type": "Підказка",
+"en": "When damaging enemy heroes, the enemy hero becomes Marked by Syâr-Rhul, allowing the player to track the hero's movements for 60 seconds\\nPassive ability\\n\\n When activated, can be cast on enemy unit to take on its appearance\\n While disguised, the Hasharin cannot attack or be attacked, but can use certain powers \\n \\n Left click icon to activate  \\n Hasharin autoheal at rank 2 \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:HasharinSubtlety",
+"type": "Кнопка",
+"en": "Blades of Syâr-Rhul (&R)"
+},
+{
+"var": "CONTROLBAR:TooltipHasharinSubtlety",
+"type": "Підказка",
+"en": "Hasharin Blades deal strong damage vs enemy heroes and heroic units\\nPassive ability\\n\\n When activated, Hasharin Blades become stealthed for 35 seconds\\nDuring this time, their attacks deal damage over time to enemy heroes and heroic units\\n\\n Left click icon to activate"
+},
+{
+"var": "CONTROLBAR:WickedMirage",
+"type": "Кнопка",
+"en": "Wicked Mirage (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipWickedMirage",
+"type": "Підказка",
+"en": "Summons two mirages identical to the Hasharin \\n Mirages deal no damage\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:CorrosiveVial",
+"type": "Кнопка",
+"en": "Poisoned Well (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipCorrosiveVial",
+"type": "Підказка",
+"en": "Disables an enemy structure\\n Deals damage over time to enemies nearby the structure in a wide radius\\nEffect lasts 40 seconds\\nLeft click icon then left click on target"
+},
+{
+"var": "CONTROLBAR:SmokeBomb",
+"type": "Кнопка",
+"en": "Smoke Bomb (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipSmokeBomb",
+"type": "Підказка",
+"en": "Requires Level 2 \\n Disables defensive structures within the radius\\nEnemies caught within the smoke suffer -90% vision range\\n Lasts 30 seconds \\n Left click icon then left click on target"
+},
+{
+"var": "CONTROLBAR:HasharinFanOfKnives",
+"type": "Кнопка",
+"en": "Fan of Knives (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipHasharinFanOfKnives",
+"type": "Підказка",
+"en": "Hasharin teleports to targeted enemy unit, dealing area of effect damage upon impact\\nLeft click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:HasharinMarkedForDeath",
+"type": "Кнопка",
+"en": "Marked For Death (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipHasharinMarkedForDeath",
+"type": "Підказка",
+"en": "Requires Level 2\\n Hasharin throws a poisoned knife at an enemy unit, dealing strong damage over time and slowing the target by 50%\\nEffect lasts for 10 seconds\\nLeft click icon then left click on target enemy unit"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarHallofTwilight",
+"type": "Кнопка",
+"en": "Build Umbarian Citadel (&N)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructAngmarHallofTwilight",
+"type": "Підказка",
+"en": "Trains Black Númenórean units and Watchers of Kârna\\n \\n The great stone towers of Umbar stand as a solemn reminder of a shared ancestry, attainted by centuries of conflict."
+},
+{
+"var": "OBJECT:UmbarianCitadel",
+"type": "Назва",
+"en": "Umbarian Citadel"
+},
+{
+"var": "OBJECT:UmbarianCitadelDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructUmbarianCitadel2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Umbarian Citadel to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildUmbarianCitadelLevel2Upgrade",
+"type": "Підказка",
+"en": "Allows training of Black Númenórean Warriors\\n +10% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructUmbarianCitadel3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Umbarian Citadel to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:TooltipBuildUmbarianCitadelLevel3Upgrade",
+"type": "Підказка",
+"en": "Allows training of Watchers of Kârna and Black Númenórean Vanguard \\n +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildCorsairsOfUmbarHorde",
+"type": "Підказка",
+"en": "Strong vs. Pikemen and Structures \\n\\nPlunderer Bonus\\nModifier Type: Spell\\nCorsairs of Umbar gain +5% damage for every nearby Corsair horde, up to a maximum of +35% damage\\n \\n \"There is a great fleet drawing near to the mouths of Anduin, manned by the corsairs of Umbar in the South. They have long ceased to fear the might of Gondor, and they have allied them with the Enemy, and now make a heavy stroke in his cause...\""
+},
+{
+"var": "OBJECT:HordeCorsairsOfUmbar",
+"type": "Назва",
+"en": "Corsairs Of Umbar"
+},
+{
+"var": "OBJECT:MordorCorsairsOfUmbar",
+"type": "Назва (воїн загону)",
+"en": "Corsairs of Umbar"
+},
+{
+"var": "CONTROLBAR:CorsairChargeHarad",
+"type": "Кнопка",
+"en": "Coastal Raiders"
+},
+{
+"var": "CONTROLBAR:TooltipCorsairChargeHarad",
+"type": "Підказка",
+"en": "Modifier Type: Spell\\nCorsairs of Umbar gain +5% damage for every nearby Corsair horde, up to a maximum of +35% damage\\n\\nCorsairs steal resources from enemy structures with knives equipped\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeAngmarBasicTrainingCorsairs",
+"type": "Кнопка",
+"en": "Purchase Oathsworn (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeAngmarBasicTrainingCorsairs",
+"type": "Підказка",
+"en": "Increases this battalion to Level 2 \\n Requires Burôdapân to have been recruited\\n Can only be equipped at Level 1"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarDarkDunedainHorde",
+"type": "Кнопка",
+"en": "Black Númenórean Warriors (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildAngmarDarkDunedainHorde",
+"type": "Підказка",
+"en": "Requires Level 2 Umbarian Citadel \\nStrong vs. Pikemen \\n \\n Those few Umbarians that still claim to be of noble Númenórean heritage come to battle armed with pride and the best arms and armour that gold can buy."
+},
+{
+"var": "OBJECT:HordeHaradBlackNumenoreans",
+"type": "Назва",
+"en": "Black Númenórean Warriors"
+},
+{
+"var": "OBJECT:HordeHaradBlackNumenorean",
+"type": "Назва (воїн загону)",
+"en": "Black Númenórean Warrior"
+},
+{
+"var": "CONTROLBAR:DreadMask",
+"type": "Кнопка",
+"en": "Stern Gaze"
+},
+{
+"var": "CONTROLBAR:TooltipDreadMask",
+"type": "Підказка",
+"en": "Modifier Type: Passive Debuff \\n Nearby enemy units suffer -10% armour \\nPassive ability"
+},
+{
+"var": "CONTROLBAR:SpecialAbilityWarriorsReach",
+"type": "Кнопка",
+"en": "Quaking Hearts (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipSpecialAbilityWarriorsReach",
+"type": "Підказка",
+"en": "Requires Level 3 \\n Modifier type: Debuff \\n For 20 seconds, struck enemies inflict -25% damage \\n Left click to activate"
+},
+{
+"var": "OBJECT:HaradwaithNumenoreanVanguard",
+"type": "Назва",
+"en": "Black Númenórean Vanguard"
+},
+{
+"var": "CONTROLBAR:ArmouredCharge",
+"type": "Кнопка",
+"en": "Armoured Charge (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipArmouredCharge",
+"type": "Підказка",
+"en": "Requires Level 2 \\n For 15 seconds, the Vanguard deals -25% melee damage but gains +15% armour and has a -50% reduction in crush deceleration\\nLeft click to activate"
+},
+{
+"var": "OBJECT:HaradwaithWatchersofKarnaHorde",
+"type": "Назва",
+"en": "Watchers of Kârna"
+},
+{
+"var": "OBJECT:HaradwaithWatcherofKarna",
+"type": "Назва (воїн загону)",
+"en": "Watcher of Kârna"
+},
+{
+"var": "CONTROLBAR:ToggleCrescentFormation",
+"type": "Кнопка",
+"en": "Crescent Formation (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleKarnaLineToCrescentFormation",
+"type": "Підказка",
+"en": "The units form a Crescent\\n Level 1: Watchers of Kârna gain +25% armour but lose 25% speed\\nLevel 3: +25% armour, +25% damage, -25% speed\\nLevel 5: +25% armour, +25% damage, resistance to knockback and decelerate crush, -25% speed\\nLevel 7: +25% armour, +50% damage, resistance to knockback and decelerate crush, -25% speed\\nLevel 10: +50% armour, +50% damage, resistance to knockback and decelerate crush, -25% speed"
+},
+{
+"var": "CONTROLBAR:RitualofSacrifice",
+"type": "Кнопка",
+"en": "Ritual of Sacrifice (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipRitualofSacrifice",
+"type": "Підказка",
+"en": "Modifier Type: Spell\\nWatchers of Kârna can select enemy battalion or hero for a sacrifice to appease the ancient evil that lies within the temples of Nâfarat\\n For 30 seconds Watchers of Kârna gain +100% experience and +33% damage when near chosen enemy\\n\\n Left click then left click target enemy unit"
+},
+{
+"var": "CONTROLBAR:AncientGuardians",
+"type": "Кнопка",
+"en": "Ancient Guardians"
+},
+{
+"var": "CONTROLBAR:TooltipAncientGuardians",
+"type": "Підказка",
+"en": "Requires Level 4\\nWatchers of Kârna grant nearby friendly structures +50% armour\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:Predictable",
+"type": "Кнопка",
+"en": "Chant of the Deeps (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipPredictable",
+"type": "Підказка",
+"en": "Requires Level 7\\nModifier Type: Buff and Active Debuff\\nNearby friendly units gain knockback resistance and +15% movement speed for 20 seconds\\nNearby enemy units lose -50% armour for 20 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructAngmarForgeWorks",
+"type": "Кнопка",
+"en": "Build Pavilion of the Golden King (&M)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructAngmarForgeWorks",
+"type": "Підказка",
+"en": "Trains various beasts and Nâfarati tribesmen\\n\\n The Pavilion of the Golden King is a dark menagerie, filled with Men and fell beasts captured and corrupted to bolster the Golden King's war effort."
+},
+{
+"var": "OBJECT:GoldenKingPavillion",
+"type": "Назва",
+"en": "Pavilion of the Golden King"
+},
+{
+"var": "OBJECT:GoldenKingPavillionDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:UpgradeAngmarForgeWorksLevel2",
+"type": "Кнопка",
+"en": "Upgrade Pavilion of the Golden King to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:TooltipUpgradeAngmarForgeWorksLevel2",
+"type": "Підказка",
+"en": "Allows training of Nâfarati Beastmasters and Kâradd Patriarchs\\n +10% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructHaradVulture",
+"type": "Кнопка",
+"en": "Carrion Feeder (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradVulture",
+"type": "Підказка",
+"en": "Strong vs. Infantry and Cavalry\\nLimited to 5\\n\\n \"Great and black they are, and black is the shadow cast by their wide wings, as they circle the cloudless sky like wraiths... both patient and eager to tear the flesh from your bones.\""
+},
+{
+"var": "OBJECT:HaradVulture",
+"type": "Назва",
+"en": "Carrion Feeder"
+},
+{
+"var": "CONTROLBAR:HarbingersofDeath",
+"type": "Кнопка",
+"en": "Harbingers of Death"
+},
+{
+"var": "CONTROLBAR:ToolTipHarbingersofDeath",
+"type": "Підказка",
+"en": "Modifier Type: Debuff\\nNearby enemy units lose -10% armour, -10% damage and -15% movement speed\\nPassive Ability"
+},
+{
+"var": "CONTROLBAR:PutridTalons",
+"type": "Кнопка",
+"en": "Putrid Talons (&R)"
+},
+{
+"var": "CONTROLBAR:TooltipPutridTalons",
+"type": "Підказка",
+"en": "When activated, Carrion Feeders' attacks poison target enemies, dealing damage over time for 15 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithGiantScorpion",
+"type": "Підказка",
+"en": "Strong vs. Structures and Heroes \\n \\n The Southern Reaches of Middle-earth are a desolate place, full of mystery and danger. Great Scorpions slither through its treacherous sands, preying on all those foolish enough to find themselves there."
+},
+{
+"var": "CONTROLBAR:GiantScorpionPoisonedStinger",
+"type": "Кнопка",
+"en": "Engorged Stinger"
+},
+{
+"var": "CONTROLBAR:ToolTipGiantScorpionPoisonedStinger",
+"type": "Підказка",
+"en": "The Great Scorpion will periodically attack heroes with its stinger, dealing heavy initial damage, then poisoning its target for 10 seconds\\n Passive ability"
+},
+{
+"var": "CONTROLBAR:ScorpionCamouflage",
+"type": "Кнопка",
+"en": "Camouflage (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipScorpionCamouflage",
+"type": "Підказка",
+"en": "Requires Level 2 \\n Becomes stealthed when standing still for 20 seconds \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:VenomSpray",
+"type": "Кнопка",
+"en": "Venom Spray (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipVenomSpray",
+"type": "Підказка",
+"en": "Requires Level 3 \\n Target enemy structure is sprayed by the Great Scorpion's corrosive venom, causing it to take strong damage over time and lose -20% armour for 30 seconds\\nLeft click icon then left click on target structure"
+},
+{
+"var": "CONTROLBAR:HardenedCarapace",
+"type": "Кнопка",
+"en": "Hardened Carapace"
+},
+{
+"var": "CONTROLBAR:ToolTipHardenedCarapace",
+"type": "Підказка",
+"en": "Requires Level 5 \\nArmour is permanently increased by 25%\\nArmour against structural damage is permanently increased by 50%\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithKaradd",
+"type": "Кнопка",
+"en": "Kâradd Patriarch (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithKaradd",
+"type": "Підказка",
+"en": "Requires Level 2 Pavilion of the Golden King\\nStrong vs. Infantry\\n \\n The Kâradd live in small troops, hidden away deep within the vast unknown of Haradwaith's southern jungles. The Golden King has stolen away scores of their offspring, hoping to twist them into malicious beasts of war to smash through the ranks of Zigûr's enemies."
+},
+{
+"var": "OBJECT:HaradwaithKaradd",
+"type": "Назва",
+"en": "Kâradd Patriarch"
+},
+{
+"var": "CONTROLBAR:KaraddHowl",
+"type": "Кнопка",
+"en": "Blood-crazed Howl (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipKaraddHowl",
+"type": "Підказка",
+"en": "Requires Level 2\\nThe Kâradd Patriarch howls, causing enemy units to flee in terror\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:KaraddLeap",
+"type": "Кнопка",
+"en": "Thundering Leap (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipKaraddLeap",
+"type": "Підказка",
+"en": "Requires Level 3\\nThe Kâradd jumps to a location causing area-effect damage\\n Left click icon then left click on target area"
+},
+{
+"var": "CONTROLBAR:ConstructHaradBeastmaster",
+"type": "Кнопка",
+"en": "Nâfarati Beastmaster (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradBeastmaster",
+"type": "Підказка",
+"en": "Requires Level 2 Pavilion of the Golden King\\nSingle ranged unit guarded by Jungle Wargs\\n Strong at range \\n Limited to 5 \\n \\n Amongst tribes of the Nâfarati there are those that have learned to command the creatures of the dark jungle. Wargs follow in their train, and no predator dares cross them."
+},
+{
+"var": "OBJECT:HaradBeastmaster",
+"type": "Назва",
+"en": "Nâfarati Beastmaster"
+},
+{
+"var": "CONTROLBAR:BeastmasterLeadership",
+"type": "Кнопка",
+"en": "Beastmaster"
+},
+{
+"var": "CONTROLBAR:ToolTipBeastmasterLeadership",
+"type": "Підказка",
+"en": "Modifier Type: Leadership\\nNearby Pavilion Beasts gain +33% armour\\nPassive Ability"
+},
+{
+"var": "CONTROLBAR:BeastmasterKillCommand",
+"type": "Кнопка",
+"en": "Kill Command (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBeastmasterKillCommand",
+"type": "Підказка",
+"en": "The Beastmaster shoots a fell arrow at an enemy\\nAffected enemy units are knocked back and\\n take +50% damage from all Pavilion Beasts for 30 seconds\\nLeft click then left click on target"
+},
+{
+"var": "CONTROLBAR:BeastmasterWargTamer",
+"type": "Кнопка",
+"en": "Warg Tamer (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBeastmasterWargTamer",
+"type": "Підказка",
+"en": "Requires Level 3\\nThe Beastmaster temporarily summons a pack of Jungle Wargs to protect him\\nJungle Wargs partially ignore enemy armour and are resistant to fear and terror effects\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithNafaratiMarauderHorde",
+"type": "Кнопка",
+"en": "Nâfarati Marauders (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildHaradwaithNafaratiMarauderHorde",
+"type": "Підказка",
+"en": "Requires Level 3 Pavilion of the Golden King \\n Strong vs. Infantry, Cavalry and Structures \\n Limited to 3 \\n \\n Once the brave companions of Caran-Lambar, their noble chief, these Men were ensnared along with him. Tortured and mutilated and of broken mind, they now serve the Golden King without question."
+},
+{
+"var": "OBJECT:HaradwaithNafaratiMarauderHorde",
+"type": "Назва",
+"en": "Nâfarati Marauders"
+},
+{
+"var": "OBJECT:HaradwaithNafaratiMarauder",
+"type": "Назва (воїн загону)",
+"en": "Nâfarati Marauder"
+},
+{
+"var": "CONTROLBAR:BlackenedBlood",
+"type": "Кнопка",
+"en": "Blackened Blood"
+},
+{
+"var": "CONTROLBAR:ToolTipBlackenedBlood",
+"type": "Підказка",
+"en": "Marauders heal quickly once out of combat, are immune to knockback and trample\\n Passive ability"
+},
+{
+"var": "CONTROLBAR:AnaemicEmbrace",
+"type": "Кнопка",
+"en": "Anaemic Embrace (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipAnaemicEmbrace",
+"type": "Підказка",
+"en": "Requires Level 3\\nWhen activated, Marauders' attacks drain health from enemy units for 20 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:AccursedBastion",
+"type": "Кнопка",
+"en": "Accursed Bastion (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipAccursedBastion",
+"type": "Підказка",
+"en": "Requires Rank 5 \\n For 15 seconds, Nâfarati Marauders gain +50% armour and +50% damage, but lose -33% speed\\n When Accursed Bastion ends, all nearby enemies are moderately knocked back\\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructHaradwaithSentryTower",
+"type": "Кнопка",
+"en": "Build Desert Lookout (&Y)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructHaradSentryTower",
+"type": "Підказка",
+"en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output"
+},
+{
+"var": "OBJECT:HaradTower",
+"type": "Назва",
+"en": "Desert Lookout"
+},
+{
+"var": "CONTROLBAR:HaradBattleTowerGarrison",
+"type": "Кнопка",
+"en": "Sentry (&W)"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeHaradSentryTowerFireArrows",
+"type": "Кнопка",
+"en": "Fire Arrows (&E)"
+},
+{
+"var": "CONTROLBAR:HaradBeruthielRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Black Queen of Umbar \\n \\n Concubine to both Câssimir and Burôdapân, the Black Queen stole her name from an ancient Black Númenórean Queen. Berúthiel's spies are many, and her influence runs deep."
+},
+{
+"var": "CONTROLBAR:HaradBeruthielRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Berúthiel"
+},
+{
+"var": "CONTROLBAR:HaradSyarRhulRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Black Vizier \\n \\n The chief advisor to the Golden King in all matters, but particularly those related to the subjugation of the Haradrim and their enslavement to Sauron's will."
+},
+{
+"var": "CONTROLBAR:HaradSyarRhulRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Syâr-Rhul"
+},
+{
+"var": "CONTROLBAR:HaradBurodapanRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Corsair-lord of Umbar \\n \\n One of the two rivaling sons of Kathuphazgân, the last Black Lord of Umbar. Burôdapân is a fierce corsair-lord, demanding tribute and taxes from a vast majority of Umbar's raiding fleet."
+},
+{
+"var": "CONTROLBAR:HaradBurodapanRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Burôdapân"
+},
+{
+"var": "CONTROLBAR:HaradSuladanRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Serpent Lord \\n \\n A powerful warlord from the wartorn lands of Harondor, Sûladan has won renown throughout his many skirmishes with the Gondorian oppressors, clearing them out of Harondor to claim it for his own people."
+},
+{
+"var": "CONTROLBAR:HaradSuladanRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Sûladan"
+},
+{
+"var": "CONTROLBAR:HaradCassimirRecruit",
+"type": "Текст вербування",
+"en": "Recruit the leader of the Black Númenóreans of Umbar \\n \\n One of the two rivaling sons of Kathuphazgân, the last Black Lord of Umbar. Câssimir is a harsh, cruel man that commands the loyalty of the Black Númenórean nobility that still live in Umbar."
+},
+{
+"var": "CONTROLBAR:HaradCassimirRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Câssimir"
+},
+{
+"var": "CONTROLBAR:HaradCaranLambarRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Chieftain of the Nâfarati \\n \\n Once a respected chief of a prominent Nâfarati tribe, Caran-Lambar was ensnared by the Golden King, and through dark magic has been transformed into a brutal champion to his cause."
+},
+{
+"var": "CONTROLBAR:HaradCaranLambarRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Caran-Lambar"
+},
+{
+"var": "CONTROLBAR:HaradGoldenKingRecruit",
+"type": "Текст вербування",
+"en": "Recruit the mysterious Sorcerer-king \\n \\n The ancient, immensely cruel king of legendary Abrakhân. Recently returned, he has rebuilt his former might and seeks to subjugate all of Haradwaith beneath his black banner."
+},
+{
+"var": "CONTROLBAR:HaradGoldenKingRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, the Golden King of Abrakhân"
+}
+]

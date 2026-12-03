@@ -1,0 +1,1082 @@
+[
+{
+"var": "Object:ArnorFortress",
+"type": "Назва",
+"en": "Conservatory"
+},
+{
+"var": "CONTROLBAR:SarumanThunderBoltFort",
+"type": "Кнопка",
+"en": "Lightning Strike (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipSarumanThunderBoltFort",
+"type": "Підказка",
+"en": "Requires the White Council Observatory upgrade\\n\\n Before his fall, Saruman the White employed his considerable skill at magic to the benefit of the Free Peoples of Middle-earth.\\n\\nStrikes a powerful lightning bolt against targeted enemies\\nLeft click icon then left click on target"
+},
+{
+"var": "CONTROLBAR:LordOfHavens",
+"type": "Кнопка",
+"en": "Lord of the Havens (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipLordOfHavens",
+"type": "Підказка",
+"en": "Requires the White Council Observatory upgrade\\n\\nPermanently summons Círdan the Shipwright\\n Círdan is unable to attack and will remain nearby the Conservatory unless ordered otherwise\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRivendellFortEagle",
+"type": "Кнопка",
+"en": "Aiwendil, Bird-Friend (&F)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortEagle",
+"type": "Підказка",
+"en": "Requires the White Council Observatory upgrade\\n\\nRadagast the Brown, also known as Aiwendil, 'lover of birds', maintained great friendship with Gwaihir's folk.\\n\\n Allows the Conservatory to summon a Giant Eagle"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRivendellFortressBanners",
+"type": "Кнопка",
+"en": "Banners of Gil-galad (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressBanners",
+"type": "Підказка",
+"en": "Modifier Type: Leadership \\n Allies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\\n\\n Reduces Hero cost by 10% \\n Reduces Hero recruit time by 10% \\n Reduces cost of builders by 20% \\n Only applies to heroes recruited at the Conservatory"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRivendellFortressFlamingMunitions",
+"type": "Кнопка",
+"en": "Wardens of Imladris (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressFlamingMunitions",
+"type": "Підказка",
+"en": "Adds magic damage to the fortress and to all attached towers"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRivendellFortressMoat",
+"type": "Кнопка",
+"en": "Girdle of Imladris (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressMoat",
+"type": "Підказка",
+"en": "Increases Conservatory's armour by 65% \\n Nearby units are healed and fallen units are replenished"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeRivendellFortressObservatory",
+"type": "Кнопка",
+"en": "White Council Observatory (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeRivendellFortressObservatory",
+"type": "Підказка",
+"en": "Unlocks three spells that can be cast from the Conservatory \\nLord of the Havens: Permanently summons Círdan the Shipwright to patrol the Conservatory\\nLightning Strike: Saruman's magic deals high damage to units within its radius\\n Aiwendil, Bird-Friend: Radagast's friendship with Gwaihir's folk allows the fortress to temporarily summon a Giant Eagle"
+},
+{
+"var": "CONTROLBAR:ConstructArnorFortress",
+"type": "Кнопка",
+"en": "Rivendell Conservatory (Fortress) (&I)"
+},
+{
+"var": "CONTROLBAR:ConstructRivendellWatchtowerExpansion",
+"type": "Кнопка",
+"en": "Tower Expansion (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructRivendellWatchtowerExpansion",
+"type": "Підказка",
+"en": "Defensive tower that fires at nearby enemy units"
+},
+{
+"var": "CONTROLBAR:ConstructElvenFloodgateExpansion",
+"type": "Кнопка",
+"en": "Flood Gate Expansion (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructElvenFloodgateExpansion",
+"type": "Підказка",
+"en": "Releases a small flood damaging nearby enemies"
+},
+{
+"var": "OBJECT:ElvenFloodgateExpansion",
+"type": "Назва",
+"en": "Floodgate Expansion"
+},
+{
+"var": "CONTROLBAR:Command_ConstructElvenWallHubExpansionCastle",
+"type": "Кнопка",
+"en": "Wall Hub Expansion (&T)"
+},
+{
+"var": "OBJECT:ElvenCastleWallHubExpansion",
+"type": "Назва",
+"en": "Wall Hub Expansion"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorArrowTowerExpansion",
+"type": "Підказка",
+"en": "Short range defensive tower"
+},
+{
+"var": "Object:ArnorArrowTowerExpansion",
+"type": "Назва",
+"en": "Arrow Tower Expansion"
+},
+{
+"var": "CONTROLBAR:ConstructArnorDormitory",
+"type": "Кнопка",
+"en": "&Dormitory Expansion"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorDormitory",
+"type": "Підказка",
+"en": "Garrisonable defensive structure \\n Increases decommission value of units"
+},
+{
+"var": "OBJECT:DormitoryExpansion",
+"type": "Назва",
+"en": "Dormitory Expansion"
+},
+{
+"var": "OBJECT:ArnorPorter",
+"type": "Назва",
+"en": "Rivendell Builder"
+},
+{
+"var": "OBJECT:HordeRivendellReveler",
+"type": "Назва",
+"en": "Quentaroli"
+},
+{
+"var": "OBJECT:RivendellReveler",
+"type": "Назва (воїн загону)",
+"en": "Quentaro"
+},
+{
+"var": "CONTROLBAR:StoryTeller",
+"type": "Кнопка",
+"en": "Story-teller"
+},
+{
+"var": "CONTROLBAR:ToolTipStoryTeller",
+"type": "Підказка",
+"en": "Increases experience gain of friendly units by 10% \\n Passively decreases the cooldown of the Hall of Fire's \\n vivid retellings by 10% \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:StayAWhileAndListen",
+"type": "Кнопка",
+"en": "Stay Awhile and Listen"
+},
+{
+"var": "CONTROLBAR:ToolTipStayAWhileAndListen",
+"type": "Підказка",
+"en": "Passively decreases the speed and attack damage of enemy units in a wide radius by 15% \\n Passive ability"
+},
+{
+"var": "CONTROLBAR:RevelersAkallabeth",
+"type": "Кнопка",
+"en": "Akallabêth (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipRevelersAkallabeth",
+"type": "Підказка",
+"en": "Revelers can target units to decrease their speed by 10% and buildings to decrease their armour by 33% for 7 seconds\\n Passive ability \\n\\nDeals significant damage over time to structures for 15 seconds\\n Can be cast from a large distance \\n Left click icon then left click on target"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenHealRivendellRevelers",
+"type": "Підказка",
+"en": "Elven units regain health while outside of combat\\nPassive ability"
+},
+{
+"var": "CONTROLBAR:ConstructArnorFarm",
+"type": "Кнопка",
+"en": "Build Rivendell Orchard (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorFarm",
+"type": "Підказка",
+"en": "Generates resources based on available terrain \\n Increases command point limit by 50 \\n Fruit Bonus - Reduced cost of cavalry \\n 2 Orchards: 5% \\n 3 Orchards: 10% \\n 4 Orchards: 15% \\n 5 Orchards: 20% \\n 6+ Orchards: 25%"
+},
+{
+"var": "OBJECT:ArnorFarm",
+"type": "Назва",
+"en": "Rivendell Orchard"
+},
+{
+"var": "CONTROLBAR:ToolTipDescriptionArnorFarm",
+"type": "Опис",
+"en": "Generates resources based on available terrain\\n Fruit Bonus - Reduced cost of cavalry \\n 2 Orchards: 5% \\n 3 Orchards: 10% \\n 4 Orchards: 15% \\n 5 Orchards: 20% \\n 6+ Orchards: 25%"
+},
+{
+"var": "CONTROLBAR:ConstructRivendellBlacksmith",
+"type": "Кнопка",
+"en": "Build Rivendell Forge (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructRivendellBlacksmith",
+"type": "Підказка",
+"en": "Researches weapons and armour upgrades \\n Generates resources based on available terrain \\n Increases command point limit by 50 \\n Steel Bonus - Reduces cost of upgrades \\n 2 Forges: 5% \\n 3 Forges: 10% \\n 4 Forges: 15% \\n 5 Forges: 20% \\n 6+ Forges: 25%"
+},
+{
+"var": "OBJECT:RivendellBlacksmith",
+"type": "Назва",
+"en": "Rivendell Forge"
+},
+{
+"var": "OBJECT:RivendellBlacksmithDescription",
+"type": "Опис",
+"en": "Researches weapons and armour upgrades \\n Generates resources based on available terrain \\n Steel Bonus - Reduced cost of upgrades \\n 2 Forges: 5% \\n 3 Forges: 10% \\n 4 Forges: 15% \\n 5 Forges: 20% \\n 6+ Forges: 25%"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyArnorBasicTraining",
+"type": "Кнопка",
+"en": "Research Banners of the Noldorin (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorBasicTraining",
+"type": "Підказка",
+"en": "Allows hordes to purchase the Banners of the Noldorin upgrade \\n Increases a battalion to Level 2"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyArnorForgedBlades",
+"type": "Кнопка",
+"en": "Research Tengwar-Inscribed Blades (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorForgedBlades",
+"type": "Підказка",
+"en": "Purchase Tengwar-Inscribed Blade Upgrade \\n Increases damage done by melee weapons \\n When equipped, increases the damage done by melee weapons\\n Will upgrade all patrols instantly once upgrade is purchased"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyArnorHeavyArmor",
+"type": "Кнопка",
+"en": "Research Noldorin Armour (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorHeavyArmor",
+"type": "Підказка",
+"en": "Purchase Noldorin Armour Upgrade \\n When equipped, significantly reduces the amount of damage taken\\n Will upgrade all patrols instantly once upgrade is purchased"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyArnorFireArrows",
+"type": "Кнопка",
+"en": "Research Swan-Feathered Arrows (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyArnorFireArrows",
+"type": "Підказка",
+"en": "Purchase Swan-Feathered Arrows Upgrade \\n Increases base damage and adds magic damage to arrows\\n\\n Will upgrade all patrols instantly once upgrade is purchased"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellAnduril",
+"type": "Кнопка",
+"en": "Andúril, the Flame of the West (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellAnduril",
+"type": "Підказка",
+"en": "Reforge the Sword of Elendil \\n\\n Aragorn takes up his claim to the throne of Gondor \\n Aragorn gains +40% magic damage and +50% damage vs Heroes"
+},
+{
+"var": "CONTROLBAR:ConstructArnorArcheryRange",
+"type": "Кнопка",
+"en": "Build Bree-land Encampment (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipArnorArcheryRange",
+"type": "Підказка",
+"en": "Recruits Bree-landers and Halflings from Eriador"
+},
+{
+"var": "OBJECT:ArnorArcherRange",
+"type": "Назва",
+"en": "Bree-land Encampment"
+},
+{
+"var": "OBJECT:ArnorArcheryRangeDescription",
+"type": "Опис",
+"en": "Trains Hobbits and Men from Bree \\n Level 2: +10% faster build speed \\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:DancingHobbits",
+"type": "Кнопка",
+"en": "Unexpected Party"
+},
+{
+"var": "CONTROLBAR:ToolTipDancingHobbits",
+"type": "Підказка",
+"en": "\\nHo! Ho! Ho! To the bottle I go\\nTo heal my heart and drown my woe\\nRain may fall and wind may blow\\nAnd many miles be still to go\\nBut under a tall tree I will lie\\nAnd let the clouds go sailing by"
+},
+{
+"var": "CONTROLBAR:ArnorFattyBolgerHotkey",
+"type": "Кнопка",
+"en": "Fatty Bolger (&S)"
+},
+{
+"var": "CONTROLBAR:ArnorFarmerMaggotHotkey",
+"type": "Кнопка",
+"en": "Farmer Maggot (&D)"
+},
+{
+"var": "CONTROLBAR:ConstructArnorArcheryRangeLevel2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Bree-land Encampment to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorArcheryRangeLevel2Upgrade",
+"type": "Підказка",
+"en": "Level 2: +10% faster build speed \\n Allows recruitment of Fatty Bolger and Battering Rams"
+},
+{
+"var": "CONTROLBAR:ConstructArnorArcheryRangeLevel3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Bree-land Encampment to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorArcheryRangeLevel3Upgrade",
+"type": "Підказка",
+"en": "Level 3: +25% faster build speed \\n Allows recruitment of Farmer Maggot\\n Heals nearby damaged siege engines"
+},
+{
+"var": "CONTROLBAR:ConstructRivendellHobbitShirrif",
+"type": "Кнопка",
+"en": "Bounders (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipRivendellHobbitShirrif",
+"type": "Підказка",
+"en": "Strong vs. Infantry \\n Can stealth near trees \\n\\nThe Bounders are peace-keepers, patrolling the roads, paths, and borders of the Shire, settling disputes and keeping an eye out for wicked things and foreigners alike. During the last days of the Third Age, their numbers were greatly increased by Mayor Whitfoot, who could feel trouble brewing in the wild lands beyond."
+},
+{
+"var": "OBJECT:HordeRivendellHobbits",
+"type": "Назва",
+"en": "Bounders"
+},
+{
+"var": "OBJECT:RivendellHobbit",
+"type": "Назва (воїн загону)",
+"en": "Bounder"
+},
+{
+"var": "CONTROLBAR:ToolTipThrowRocksRank3",
+"type": "Підказка",
+"en": "Requires Rank 2 \\n Switch to rock throwing mode"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeShireBasicTraining",
+"type": "Кнопка",
+"en": "Purchase Shirriff (&V)"
+},
+{
+"var": "CONTROLBAR:ConstructTookArcherHorde",
+"type": "Кнопка",
+"en": "Took Archers (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildTookArcherHorde",
+"type": "Підказка",
+"en": "Strong vs. Infantry \\n Can stealth near trees \\n \\n Like all Hobbits, these archers are blessed with keen eyes and steady hands, with an added dose of courage native to the Took family."
+},
+{
+"var": "OBJECT:HordeTookArchers",
+"type": "Назва",
+"en": "Took Archers"
+},
+{
+"var": "OBJECT:TookArcher",
+"type": "Назва (воїн загону)",
+"en": "Took Archer"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorFireArrowsHobbits",
+"type": "Підказка",
+"en": "Increases base damage and adds additional piercing damage to arrows \\n Left click to upgrade this unit"
+},
+{
+"var": "CONTROLBAR:ConstructBreeTownsguardHorde",
+"type": "Кнопка",
+"en": "Bree-land Townsguard (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildBreeTownsguardHorde",
+"type": "Підказка",
+"en": "Strong vs. Cavalry and Heroes \\n Able to switch formation for improved defensive capabilities \\n \\n Though the Dúnedain Rangers silently protected the denizens of the Breeland from the darkness that sought to overtake them, the villages still maintained a small, voluntary militia, to take care of problems occuring from within."
+},
+{
+"var": "OBJECT:HordeBreeTownsguard",
+"type": "Назва",
+"en": "Bree-land Townsguard"
+},
+{
+"var": "OBJECT:BreeTownsguard",
+"type": "Назва (воїн загону)",
+"en": "Bree-land Townsguard"
+},
+{
+"var": "CONTROLBAR:BreeArmor",
+"type": "Кнопка",
+"en": "Armour from the Barrows"
+},
+{
+"var": "CONTROLBAR:ToolTipBreeArmor",
+"type": "Підказка",
+"en": "Requires Level 3\\n Modifier Type: Level\\n Units permanently gain 33% armour"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDunedainCaptainforBree",
+"type": "Кнопка",
+"en": "Dúnedain Captain Upgrade (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforBree",
+"type": "Підказка",
+"en": "Increases a unit to Level 2 \\n Can only be equipped at Level 1"
+},
+{
+"var": "CONTROLBAR:ConstructArnorBatteringRam",
+"type": "Кнопка",
+"en": "Battering Ram (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildImladrisBatteringRam",
+"type": "Підказка",
+"en": "Requires Level 2 Encampment \\nBreaks down castle gates and enemy structures \\n \\n A battering ram is a basic tool for siege warfare. Easy to make, and simple in use. Straight-forward, like the Men of Bree."
+},
+{
+"var": "CONTROLBAR:ConstructArnorStable",
+"type": "Кнопка",
+"en": "Build Dúnedain Gathering (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorStable",
+"type": "Підказка",
+"en": "Calls upon the Dúnedain of the North"
+},
+{
+"var": "OBJECT:ArnorStable",
+"type": "Назва",
+"en": "Dúnedain Gathering"
+},
+{
+"var": "OBJECT:ArnorStablesDescription",
+"type": "Опис",
+"en": "Trains Rangers of the Dúnedain"
+},
+{
+"var": "CONTROLBAR:ImladrisDunedainGarrison",
+"type": "Кнопка",
+"en": "Dúnedain Sentries (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipImladrisDunedainGarrison",
+"type": "Підказка",
+"en": "Stations permanent Dúnedain sentries inside the tower. \\n Left click to purchase"
+},
+{
+"var": "OBJECT:HordeArnorRanger",
+"type": "Назва",
+"en": "Rangers of the North"
+},
+{
+"var": "OBJECT:ArnorRanger",
+"type": "Назва (воїн загону)",
+"en": "Ranger"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDunedainSwords",
+"type": "Кнопка",
+"en": "Equip Swords (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainSwords",
+"type": "Підказка",
+"en": "Permanently equips rangers with swords \\n Increases damage towards infantry and slightly increases armour\\n Only one upgrade may be purchased at a time\\n Left click to upgrade this unit"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDunedainSpears",
+"type": "Кнопка",
+"en": "Equip Spears (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainSpears",
+"type": "Підказка",
+"en": "Permanently equips rangers with spears \\n Increases the damage done towards cavalry and heroes\\n Only one upgrade may be purchased at a time\\n Left click to upgrade this unit"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainArrows",
+"type": "Підказка",
+"en": "Permanently equips rangers with bows\\n Increases base damage and adds additional piercing damage to arrows\\n Only one upgrade may be purchased at a time\\n Left click to upgrade this unit"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeDunedainCaptain",
+"type": "Кнопка",
+"en": "Dúnedain Captain Upgrade (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforDunedainProtectors",
+"type": "Підказка",
+"en": "Increases unit to Level 2 and unlocks Protectors of the Small-folk special power \\n Can only be equipped at Level 1"
+},
+{
+"var": "CONTROLBAR:ElvenRangerCloakProtectors",
+"type": "Кнопка",
+"en": "Protectors of the Small-folk (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenRangerCloak",
+"type": "Підказка",
+"en": "Requires Level 2\\nModifier Type: Leadership\\nRangers of the North grant nearby Hobbits +15% armour\\n Passive ability\\n\\nThe battalion becomes invisible when standing still\\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:UpgradeDunedainSpears",
+"type": "Кнопка",
+"en": "Spears Equipped"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeDunedainSpears",
+"type": "Підказка",
+"en": "Increases the damage done towards cavalry and heroes\\n Passive Ability"
+},
+{
+"var": "CONTROLBAR:UpgradeDunedainSwords",
+"type": "Кнопка",
+"en": "Swords Equipped"
+},
+{
+"var": "CONTROLBAR:ToolTipUpgradeDunedainSwords",
+"type": "Підказка",
+"en": "Increases damage towards infantry and slightly increases armour\\n Passive Ability"
+},
+{
+"var": "CONTROLBAR:ConstructDunedainOutriderHorde",
+"type": "Кнопка",
+"en": "Dúnedain Outriders (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildDunedainOutriderHorde",
+"type": "Підказка",
+"en": "Strong vs. Archers\\nCan stealth near trees\\n \\n The wilds of Eriador stretch far and wide, and cannot all be protected by Men wandering on foot."
+},
+{
+"var": "OBJECT:HordeDunedainOutrider",
+"type": "Назва",
+"en": "Dúnedain Outriders"
+},
+{
+"var": "OBJECT:DunedainOutrider",
+"type": "Назва (воїн загону)",
+"en": "Dúnedain Outrider"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeDunedainCaptainforDunedain",
+"type": "Підказка",
+"en": "Increases unit to Level 2 and unlocks Woodscraft special power \\n Can only be equipped at Level 1"
+},
+{
+"var": "CONTROLBAR:ToolTipElvenRangerCloakOutriders",
+"type": "Підказка",
+"en": "Requires Level 2 \\nBecomes stealthed when standing still for 20 seconds \\n Left click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructRivendellGreyCompanyHorde",
+"type": "Кнопка",
+"en": "Grey Company (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildRivendellGreyCompanyHorde",
+"type": "Підказка",
+"en": "Strong vs. All Normal Troops and Heroes \\nRequires the Lay of Leithian from the Library\\nCan stealth near trees\\nHero Unit\\nOnly 1 unit of Grey Company are allowed at any time.\\n\\n Gathered by Halbarad, captain of the Dúnedain, these grim-faced warriors rode South to aid Aragorn, their chieftain."
+},
+{
+"var": "OBJECT:HordeRivendellGreyCompany",
+"type": "Назва",
+"en": "Grey Company"
+},
+{
+"var": "OBJECT:ArnorGreyCompany",
+"type": "Назва (воїн загону)",
+"en": "Grey Company Ranger"
+},
+{
+"var": "CONTROLBAR:GreyCompanyGrimResolve",
+"type": "Кнопка",
+"en": "Grim Resolve"
+},
+{
+"var": "CONTROLBAR:ToolTipGreyCompanyGrimResolve",
+"type": "Підказка",
+"en": "Nearby enemies lose -10% armour and -10% damage\\nEach time a member of the Grey Company falls, the other members of the battalion gain +10% damage and armour boost for 3 seconds\\nDoes not stack with itself\\nPassive power"
+},
+{
+"var": "CONTROLBAR:GreyCompanySilentDefenders",
+"type": "Кнопка",
+"en": "Silent Defenders (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipGreyCompanySilentDefenders",
+"type": "Підказка",
+"en": "Requires Level 3\\nAragorn, Halbarad and the Sons of Elrond passively gain +25% damage when around the Grey Company\\n\\n When activated, nearby Hobbits, Bree-landers and Hobbit heroes recruited from the Encampment gain +25% armour while Dúnedain units gain +25% damage for 30 seconds"
+},
+{
+"var": "CONTROLBAR:GreyCompanyHunt",
+"type": "Кнопка",
+"en": "Skilled Hunters (&C)"
+},
+{
+"var": "CONTROLBAR:ConstructArnorBarracks",
+"type": "Кнопка",
+"en": "Build Rivendell Dormitory (&V)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorBarracks",
+"type": "Підказка",
+"en": "Gathers the Elves of Rivendell"
+},
+{
+"var": "OBJECT:ArnorBarracks",
+"type": "Назва",
+"en": "Rivendell Dormitory"
+},
+{
+"var": "OBJECT:ArnorBarracksDescription",
+"type": "Опис",
+"en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed"
+},
+{
+"var": "CONTROLBAR:ConstructArnorBarracks2Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Dormitory to Level 2 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorBarracksLevel2Upgrade",
+"type": "Підказка",
+"en": "Level 2: +10% faster build speed  \\n Allows recruitment of Rivendell Archers"
+},
+{
+"var": "CONTROLBAR:ConstructArnorBarracksLevel3Upgrade",
+"type": "Кнопка",
+"en": "Upgrade Dormitory to Level 3 (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorBarracksLevel3Upgrade",
+"type": "Підказка",
+"en": "Level 3: +25% faster build speed \\n Allows recruitment of Veterans of the Last Alliance and Knights of Rivendell\\nStations a defensive Rivendell Archer"
+},
+{
+"var": "CONTROLBAR:ConstructElvenImladrisWarriorHordeS",
+"type": "Кнопка",
+"en": "Macari (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildElvenImladrisWarriorHordeWithNoPrerequisitesS",
+"type": "Підказка",
+"en": "Rivendell Guardsmen \\n Strong vs. Pikemen and Siege \\n\\nThere is no Elf in Rivendell that has not been trained, at one point or another, to masterfully wield a longsword."
+},
+{
+"var": "OBJECT:HordeElvenRivendellWarrior",
+"type": "Назва",
+"en": "Macari"
+},
+{
+"var": "OBJECT:ElvenRivendellWarrior",
+"type": "Назва (воїн загону)",
+"en": "Macar"
+},
+{
+"var": "CONTROLBAR:SongForVictory",
+"type": "Кнопка",
+"en": "Song of Finwë (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipSongForVictoryGuards",
+"type": "Підказка",
+"en": "The seasoned warriors sing a song of past victories\\nRivendell Guardsmen gain +33% damage for 15 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:PurchaseUpgradeArnorHeavyArmor",
+"type": "Кнопка",
+"en": "Purchase Noldorin Armour (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseUpgradeArnorHeavyArmor",
+"type": "Підказка",
+"en": "Upgrades this battalion with Noldorin Armour \\n Significantly reduces the amount of damage taken"
+},
+{
+"var": "CONTROLBAR:ConstructArnorShieldGuardHorde",
+"type": "Кнопка",
+"en": "Ehtyari (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildArnorShieldGuardHorde",
+"type": "Підказка",
+"en": "Rivendell Glaivesmen \\n Strong vs. Cavalry, Siege and Heroes \\n Able to switch formation for improved defensive capabilities \\n \\n The elegant art of fighting with a long glaive is a time-honored and battle-tested Noldorin tradition."
+},
+{
+"var": "OBJECT:HordeArnorTowerGuard",
+"type": "Назва",
+"en": "Ehtyari"
+},
+{
+"var": "OBJECT:ArnorTowerShieldGuard",
+"type": "Назва (воїн загону)",
+"en": "Ehtyar"
+},
+{
+"var": "CONTROLBAR:ToolTipSongForVictoryGlaivesmen",
+"type": "Підказка",
+"en": "The seasoned warriors sing a song of past victories\\nRivendell Glaivesmen gain +33% armour for 15 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructElvenImladrisWarriorHorde",
+"type": "Кнопка",
+"en": "Quingar (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildElvenImladrisWarriorHordeWithNoPrerequisites",
+"type": "Підказка",
+"en": "Rivendell Archers \\n Requires Level 2 Dormitory \\n Strong vs. Infantry, Monsters, and Siege \\n\\nThe Valley of Imladris is hidden largely thanks to Elrond's Ring, and in part thanks to these archers making sure no encroaching enemy lives to tell of its location."
+},
+{
+"var": "OBJECT:HordeElvenRivendellArcher",
+"type": "Назва",
+"en": "Quingar"
+},
+{
+"var": "OBJECT:ElvenRivendellArcher",
+"type": "Назва (воїн загону)",
+"en": "Quinga"
+},
+{
+"var": "CONTROLBAR:ToolTipSongForVictoryArchers",
+"type": "Підказка",
+"en": "The seasoned warriors sing a song of past victories\\nRivendell Archers gain +20% attack range and vision for 15 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:BuildElvenRivendellLancers",
+"type": "Кнопка",
+"en": "Roquentari (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildElvenRivendellLancers",
+"type": "Підказка",
+"en": "Knights of Rivendell \\n Requires Level 3 Dormitory \\n Can switch between Bow and Glaive \\n Strong vs. Infantry, Archers, and Siege\\n\\nWhen the lands beyond the Valley are in danger, these Knights will ride out to vanquish any orcish warband they encounter."
+},
+{
+"var": "OBJECT:HordeElvenRivendellLancer",
+"type": "Назва",
+"en": "Roquentari"
+},
+{
+"var": "OBJECT:ElvenRivendellLancer",
+"type": "Назва (воїн загону)",
+"en": "Roquentar"
+},
+{
+"var": "CONTROLBAR:ToggleRivendellKnightWeapons",
+"type": "Кнопка",
+"en": "Alternate Weapon (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipSongForVictoryKnights",
+"type": "Підказка",
+"en": "The seasoned warriors sing a song of past victories\\nKnights of Rivendell gain -25% reduced trample deceleration for 15 seconds\\nLeft click to activate"
+},
+{
+"var": "CONTROLBAR:ConstructNoldorVeteransHorde",
+"type": "Кнопка",
+"en": "Laurëthelyn (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipBuildNoldorVeteransHorde",
+"type": "Підказка",
+"en": "Veterans of the Last Alliance \\n Requires Level 3 Dormitory \\nHero Unit. Limited to 1 \\nStrong vs. All Unit Types \\n Can switch between Bow and Sword \\n \\n Sauron's fall came at great cost. With Gil-galad slain, many Elven veterans chose to linger in Rivendell, house of their late King's herald."
+},
+{
+"var": "OBJECT:HordeNoldorVeterans",
+"type": "Назва",
+"en": "Laurëthelyn"
+},
+{
+"var": "OBJECT:NoldorVeterans",
+"type": "Назва (воїн загону)",
+"en": "Laurëthalion"
+},
+{
+"var": "CONTROLBAR:ToggleVeteranLAWeapons",
+"type": "Кнопка",
+"en": "Veterans of Many Wars (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipToggleVeteranLAWeapons",
+"type": "Підказка",
+"en": "Left click to switch weapons \\n \\n The Veterans have fought many battles and witnessed great triumphs and tragic defeats,\\nand are learned in the art of war."
+},
+{
+"var": "CONTROLBAR:LAVeteranEregion",
+"type": "Кнопка",
+"en": "Siege of Eregion (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipLAVeteranEregion",
+"type": "Підказка",
+"en": "The Veterans were there during Sauron's attack on the Noldorin realm of Eregion.\\n\\nThe battalion gains +33% armour and is immune to knockback, trample and fear for 30 seconds\\n Left click to activate.\\n\\nOnly one ability may be active at a time."
+},
+{
+"var": "CONTROLBAR:LAVeteranLastAlliance",
+"type": "Кнопка",
+"en": "War of the Last Alliance (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipLAVeteranLastAlliance",
+"type": "Підказка",
+"en": "Requires Level 4\\nThe Veterans were there during the Battle of Dagorlad and the final siege of Barad-dûr.\\n\\nNearby Dúnedain and Bree-landers gain +50% armour for 30 seconds\\nwhile nearby Elven units gain +50% damage for 30 seconds\\nLeft click to activate.\\n\\nOnly one ability may be active at a time."
+},
+{
+"var": "CONTROLBAR:LAVeteranFallOfAngmar",
+"type": "Кнопка",
+"en": "Fall of Angmar (&C)"
+},
+{
+"var": "CONTROLBAR:ToolTipLAVeteranFallOfAngmar",
+"type": "Підказка",
+"en": "Requires Level 7\\nThe Veterans were there alongside Glorfindel in the decisive battle against the Lord of Angmar.\\n\\nMelee attacks deal area-of-effect damage and +50% damage versus structures. Ranged attack speed is doubled.\\n Veterans can't switch weapons for the duration of the ability.\\n Lasts for 30 seconds\\n Left click to activate.\\n\\nOnly one ability may be active at a time."
+},
+{
+"var": "CONTROLBAR:ToolTipBuildNoldorVeteransGilGaladHorde",
+"type": "Підказка",
+"en": "Veterans of the Last Alliance \\n Requires Level 3 Dormitory \\nHero Unit. Limit increased to 2 \\nStrong vs. All Unit Types \\n \\n Sauron's fall came at great cost. With Gil-galad slain, many Elven veterans chose to linger in Rivendell, house of their late King's herald."
+},
+{
+"var": "CONTROLBAR:ConstructArnorMarketPlace",
+"type": "Кнопка",
+"en": "Build Elrond's Library (&M)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorMarketPlace",
+"type": "Підказка",
+"en": "Elrond's Library holds many ancient books that can be accessed for unique upgrades and effects \\n Limited to 1"
+},
+{
+"var": "OBJECT:ArnorMarket",
+"type": "Назва",
+"en": "Elrond's Library"
+},
+{
+"var": "OBJECT:ArnorMarketPlaceDescription",
+"type": "Опис",
+"en": "Holds many ancient tomes that can be accessed for unique upgrades and effects"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellMedicine",
+"type": "Кнопка",
+"en": "Elvish Medicine: A Compendium (&W)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellMedicine",
+"type": "Підказка",
+"en": "Authored by Elrond himself, this book is essential material for those wishing to learn the secrets of healing.\\n\\n Allows Bree-land, Dúnedain, and Hobbit units to heal when outside of combat"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellLeithian",
+"type": "Кнопка",
+"en": "The Lay of Leithian (&E)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellLeithian",
+"type": "Підказка",
+"en": "The classic story of love between an Elf maiden and a mortal man. Translated into the common tongue by Bilbo Baggins.\\n\\n Allows the Grey Company to be purchased from the Dúnedain \\n Gathering, and Anduril from the Rivendell Forge"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellYavanna",
+"type": "Кнопка",
+"en": "Reverence of Yavanna (&R)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellYavanna",
+"type": "Підказка",
+"en": "Documentation of various rites and songs concerning the Vala Yavanna, collected and edited by the lady Celebrian.\\n\\n Increases Orchard production by 15%"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellFeanorSmithing",
+"type": "Кнопка",
+"en": "Practical Application of Fëanorian Smithing (&T)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellFeanorSmithing",
+"type": "Підказка",
+"en": "This exhaustive treatise on Noldorin smithing techniques was authored by Celebrimbor. \\n\\n Permanently reduces cost of unit upgrades by 20%"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellDagorlad",
+"type": "Кнопка",
+"en": "Reflections Upon the Battle of Dagorlad (&S)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellDagorlad",
+"type": "Підказка",
+"en": "A collection of writings on the Battle of Dagorlad. Timelines, battleplans and poetry, gathered by Valandil, son of Isildur.\\n\\n Allows for an additional battalion of Veterans of the Last Alliance to be recruited from the Dormitory"
+},
+{
+"var": "CONTROLBAR:PurchaseTechnologyRivendellMalice",
+"type": "Кнопка",
+"en": "A Sleepless Malice:\\nReflections on the Nature of Evil (&D)"
+},
+{
+"var": "CONTROLBAR:ToolTipPurchaseTechnologyRivendellMalice",
+"type": "Підказка",
+"en": "A passionate appeal to watchfulness and warning against inertia in times of apparent peace, written by King Thranduil. \\n\\n Permanently stations Laurëthalion at Orchards and Forges"
+},
+{
+"var": "CONTROLBAR:ConstructArnorSentryTower",
+"type": "Кнопка",
+"en": "Build Rivendell Battle Tower (&Y)"
+},
+{
+"var": "OBJECT:ElvenBattleTower",
+"type": "Назва",
+"en": "Battle Tower"
+},
+{
+"var": "CONTROLBAR:UpgradeArnorFireArrowsBattleTower",
+"type": "Кнопка",
+"en": "Swan-Feathered Arrows (&W)"
+},
+{
+"var": "CONTROLBAR:TooltipPurchaseUpgradeArnorFireArrowsBattleTower",
+"type": "Підказка",
+"en": "Upgrade this Battle Tower's Archer with Swan-Feathered Arrows \\n Increases damage done by arrows"
+},
+{
+"var": "CONTROLBAR:ConstructArnorWell",
+"type": "Кнопка",
+"en": "Build Well of Celebrian (&G)"
+},
+{
+"var": "OBJECT:ArnorWell",
+"type": "Назва",
+"en": "Well of Celebrian"
+},
+{
+"var": "CONTROLBAR:ConstructArnorStatue",
+"type": "Кнопка",
+"en": "Build Statue of Gil-galad (&U)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructArnorStatue",
+"type": "Підказка",
+"en": "Leadership bonus to nearby troops \\n Reduces cost of infantry"
+},
+{
+"var": "OBJECT:RivendellStatue",
+"type": "Назва",
+"en": "Statue of Gil-galad"
+},
+{
+"var": "CONTROLBAR:ConstructElvenWallHub",
+"type": "Кнопка",
+"en": "Build Wall Hub (&A)"
+},
+{
+"var": "CONTROLBAR:ToolTipConstructElvenWallHub",
+"type": "Підказка",
+"en": "Allows the construction of walls"
+},
+{
+"var": "OBJECT:ElvenCastleWallHub",
+"type": "Назва",
+"en": "Wall Hub"
+},
+{
+"var": "CONTROLBAR:ArwenRecruit",
+"type": "Текст вербування",
+"en": "Recruit the daughter of Elrond, Arwen Undómiel. \\n \\n 'Mine is the choice of Lúthien, and as she so I have chosen, both the sweet and the bitter.'"
+},
+{
+"var": "CONTROLBAR:ArwenRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Arwen"
+},
+{
+"var": "CONTROLBAR:GildorRecruit",
+"type": "Текст вербування",
+"en": "Recruit the wandering Noldor, Gildor. \\n \\n 'Elves seldom give unguarded advice, for advice is a dangerous gift, even from the wise to the wise, and all courses may run ill.'"
+},
+{
+"var": "CONTROLBAR:GildorRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen warrior, Gildor"
+},
+{
+"var": "CONTROLBAR:ElladanRecruit",
+"type": "Текст вербування",
+"en": "Requires The Sons of Elrond spellbook power \\n Recruit the Son of Elrond, Elladan \\n \\n Son of Elrond and brother to Elrohir, Elladan was wise like his father, and a valuable companion to the Grey Company and Aragorn."
+},
+{
+"var": "CONTROLBAR:ElladanRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Elladan"
+},
+{
+"var": "CONTROLBAR:ElrohirRecruit",
+"type": "Текст вербування",
+"en": "Requires The Sons of Elrond spellbook power \\n Recruit the Son of Elrond, Elrohir \\n \\n Son of Elrond and brother to Elladan, Elrohir was a fearless warrior, fighting alongside his companions throughout the War of the Ring."
+},
+{
+"var": "CONTROLBAR:ElrohirRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Elrohir"
+},
+{
+"var": "CONTROLBAR:RivendellAragornRecruit",
+"type": "Текст вербування",
+"en": "Recruit Aragorn, the Chieftain of the Dúnedain. \\n \\n 'All that is gold does not glitter, Not all those who wander are lost; The old that is strong does not wither, Deep roots are not reached by the frost. From the ashes a fire shall be woken, A light from the shadows shall spring; Renewed shall be blade that was broken, The crownless again shall be king.'"
+},
+{
+"var": "CONTROLBAR:RivendellAragornRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Aragorn"
+},
+{
+"var": "CONTROLBAR:ElvenGlorfindelRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Lord of the House of the Golden Flower \\n \\n 'Glorfindel was tall and straight; his hair was of shining gold,\\n his face fair and young and fearless and full of joy;\\n his eyes were bright and keen, and his voice like music;\\n on his brow sat wisdom, and in his hand was strength.'"
+},
+{
+"var": "CONTROLBAR:ElvenGlorfindelRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Glorfindel"
+},
+{
+"var": "CONTROLBAR:ElrondRecruit",
+"type": "Текст вербування",
+"en": "Recruit the Lord of Rivendell. \\n \\n 'It is perilous to study too deeply the arts of the Enemy, for good or for ill. But such falls and betrayals, alas, have happened before.'"
+},
+{
+"var": "CONTROLBAR:ElrondRevive",
+"type": "Текст відродження",
+"en": "Revive the fallen Hero, Elrond"
+},
+{
+"var": "CONTROLBAR:ArnorFattyBolgerRecruit",
+"type": "Текст вербування",
+"en": "Requires Level 2 Encampment \\n Recruit the friendly Hobbit, Fredegar Bolger \\n \\n 'Run, Fatty. Run.'"
+},
+{
+"var": "CONTROLBAR:ArnorFattyBolgerRevive",
+"type": "Текст відродження",
+"en": "Requires Level 2 Encampment \\n \\n 'Run, Fatty. Run.'"
+},
+{
+"var": "CONTROLBAR:ArnorFarmerMaggotRecruit",
+"type": "Текст вербування",
+"en": "Requires Level 3 Encampment \\n Recruit the brave Hobbit farmer \\n \\n 'Get out of my field!'"
+},
+{
+"var": "CONTROLBAR:ArnorFarmerMaggotRevive",
+"type": "Текст відродження",
+"en": "Requires Level 3 Encampment \\n \\n 'Get out of my field!'"
+}
+]

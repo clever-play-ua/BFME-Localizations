@@ -951,7 +951,7 @@
   {
    "var": "CONTROLBAR:ToolTipPurchaseUpgradeDwarvenFortressBanners",
    "en": "Modifier Type: Leadership\nAllies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\n\nReduces Hero cost by 10%\nReduces Hero recruit time by 10%\nReduced cost of builders by 20%",
-   "uk": "Тип ефекту: Лідерство\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\n\nСкорочує час та вартість вербування героїв на 10%\nЗнижує вартість будівельників на 20%",
+   "uk": "Тип ефекту: Лідерство\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\n\nЗнижує вартість та скорочує час вербування героїв на 10%\nЗнижує вартість будівельників на 20%",
    "by": "FoLD_MacOS",
    "date": "2026-11-19",
    "file": "AoR_UA_FoLD_MacOS_2026-11-19-20-07.json"
@@ -1055,7 +1055,7 @@
   {
    "var": "CONTROLBAR:TooltipConstructDwarvenMineShaft",
    "en": "Generates resources based on available terrain\nProvides access to the tunnel network\nProvides leadership to nearby Vault-wardens\nIncreases command point limit by 50",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nДає доступ до мережі тунелів\nДає лідерство вартовим сховищ поблизу\nЗбільшує ліміт очок командування на 50 од.",
+   "uk": "• Видобуває ресурси •\nДає доступ до мережі тунелів\nДає лідерство вартовим сховищ поблизу\nЗбільшує ліміт очок командування на 50 од.",
    "by": "FoLD_MacOS",
    "date": "2026-11-19",
    "file": "AoR_UA_FoLD_MacOS_2026-11-19-20-07.json"
@@ -1415,7 +1415,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructDwarvenForgeWorks",
    "en": "Provides worked metals as a resource based on available terrain\nResearches weapons and armour upgrades\nReduces cost of upgrades\nIncreases command point limit by 50",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nДосліджує покращення зброї та обладунків\nЗнижує вартість покращень\nЗбільшує ліміт очок командування на 50 од.",
+   "uk": "• Видобуває ресурси •\nДосліджує покращення зброї та обладунків\nЗнижує вартість покращень\nЗбільшує ліміт очок командування на 50 од.",
    "by": "FoLD_MacOS",
    "date": "2026-11-19",
    "file": "AoR_UA_FoLD_MacOS_2026-11-19-20-07.json"
@@ -1431,7 +1431,7 @@
   {
    "var": "OBJECT:EreborForgeDescription",
    "en": "Provides worked metals as a resource based on available terrain\nResearches weapons and armour upgrades\nSteel Bonus - Reduces cost of upgrades\n2 Forges: 5%\n3 Forges: 10%\n4 Forges: 15%\n5 Forges: 20%\n6+ Forges: 25%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nДосліджує покращення зброї та обладунків\nБонус сталі — знижена вартість покращень\n2 кузні: 5%\n3 кузні: 10%\n4 кузні: 15%\n5 кузень: 20%\n6+ кузень: 25%",
+   "uk": "• Видобуває ресурси •\nДосліджує покращення зброї та обладунків\nБонус сталі — знижена вартість покращень\n2 кузні: 5%\n3 кузні: 10%\n4 кузні: 15%\n5 кузень: 20%\n6+ кузень: 25%",
    "by": "FoLD_MacOS",
    "date": "2026-11-19",
    "file": "AoR_UA_FoLD_MacOS_2026-11-19-20-07.json"

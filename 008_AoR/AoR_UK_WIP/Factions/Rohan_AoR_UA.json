@@ -532,7 +532,7 @@
      "type": "Підказка",
      "en": "Provides field as a resource based on available terrain \\nReduced cost of cavalry\\n Grants nearby Peasants +15% damage and armour \\n Increases command point limit by 50",
      "ru": "Производит ресурсы на доступной местности\\nСнижает стоимость кавалерии\\nКрестьяне рядом с фермами наносят +10% урона и получают +10% брони\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\n\\nЗнижує вартість кавалерії\\n\\nСеляни поблизу отримують бонус +15% до пошкоджень та броні\\nЗбільшує ліміт очок командування на 50 од.",
+     "uk_ai": "• Видобуває ресурси •\\n\\nЗнижує вартість кавалерії\\n\\nСеляни поблизу отримують бонус +15% до пошкоджень та броні\\nЗбільшує ліміт очок командування на 50 од.",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": "",
@@ -559,7 +559,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\n Field Bonus - Reduced cost of cavalry \\n 2 Farms: 5% \\n 3 Farms: 10% \\n 4 Farms: 15% \\n 5+ Farms: 20% \\n \\n Modifier Type: Spell\\n Nearby Peasants gain +15% damage and armour",
      "ru": "Производит ресурсы на доступной местности\\nОбширные поля - снижение стоимости кавалерии\\n2 фермы: 5%\\n3 фермы: 10%\\n4 фермы: 15%\\n5 ферм: 20%\\n6 и более: 25%\\n\\nТип модификатора: Заклинание\\nКрестьяне рядом с фермами наносят +10% урона и получают +10% брони",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\n\\nЗнижує вартість кавалерії\\n2 ферми: 5%\\n3 ферми: 10%\\n4 ферми: 15%\\n5 і більше: 20%\\n\\nТип ефекту: Заклинання\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні",
+     "uk_ai": "• Видобуває ресурси •\\n\\nЗнижує вартість кавалерії\\n2 ферми: 5%\\n3 ферми: 10%\\n4 ферми: 15%\\n5 і більше: 20%\\n\\nТип ефекту: Заклинання\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": ""
@@ -711,6 +711,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmorPeasants",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -724,6 +725,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanForgedBladesPeasants",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -737,6 +739,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -812,6 +815,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmor",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -825,6 +829,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -834,6 +839,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -917,6 +923,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmorPeasants",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -926,6 +933,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanForgedBladesPeasants",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -935,6 +943,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -969,7 +978,7 @@
      "type": "Підказка",
      "en": "Provides bread as a resource based on available terrain \\nReduced cost of infantry \\n Grants nearby Peasants +15% damage and armour\\n Increases command point limit by 50",
      "ru": "Производит ресурсы на доступной местности\\nСнижает стоимость пехоты\\nКрестьяне рядом с фермами наносят +10% урона и получают +10% брони\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nЗнижує вартість піхоти\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні\\nЗбільшує ліміт очок командування на 50 од.",
+     "uk_ai": "• Видобуває ресурси •\\nЗнижує вартість піхоти\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні\\nЗбільшує ліміт очок командування на 50 од.",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": "",
@@ -996,7 +1005,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\n Bread Bonus - Reduced cost of infantry \\n 2 Windmills: 5% \\n 4 Windmills: 10% \\n 6 Windmills: 15% \\n 8+ Windmills: 20% \\n \\n Modifier Type: Spell\\n Nearby Peasants gain +15% damage and armour",
      "ru": "Производит ресурсы на доступной местности\\nОбширные поля - снижение стоимости кавалерии\\n2 фермы: 5%\\n4 фермы: 10%\\n6 фермы: 15%\\n8 и более: 20%\\n\\nТип модификатора: Заклинание\\nКрестьяне рядом с фермами наносят +10% урона и получают +10% брони",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nЗнижує вартість піхоти\\n2 млини: 5%\\n4 млини: 10%\\n6 млинів: 15%\\n8 і більше: 20%\\n\\nТип ефекту: Заклинання\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні",
+     "uk_ai": "• Видобуває ресурси •\\nЗнижує вартість піхоти\\n2 млини: 5%\\n4 млини: 10%\\n6 млинів: 15%\\n8 і більше: 20%\\n\\nТип ефекту: Заклинання\\nСеляни поблизу отримують бонус +15% до пошкоджень і броні",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": ""
@@ -1356,6 +1365,7 @@
        "uk": "",
        "btn": "Command_ToggleFormationRohanWestfolder",
        "btn_en": "Shield Wall Formation (&W)",
+       "btn_ua": "Стрій «Стіна щитів» (&W)",
        "icon": "UCFormation_ShieldWall"
       },
       {
@@ -1393,6 +1403,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmor",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -1402,6 +1413,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -1411,6 +1423,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -1486,6 +1499,7 @@
        "uk": "",
        "btn": "Command_RohanDoorWardenPorcupineFormation",
        "btn_en": "Schiltron Formation (&W)",
+       "btn_ua": "Стрій «Шилтрон» (&W)",
        "icon": "UCFormation_ShieldWall"
       },
       {
@@ -1551,6 +1565,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -1560,6 +1575,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       },
       {
@@ -2021,6 +2037,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmor",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -2034,6 +2051,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeRohanFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "uirohanfirearrowunits"
       },
       {
@@ -2043,6 +2061,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -2170,6 +2189,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -2437,6 +2457,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -2446,6 +2467,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -2586,6 +2608,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmor",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -2595,6 +2618,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -2604,6 +2628,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       },
       {
@@ -2613,6 +2638,7 @@
        "див": "Будівлі › Archery Range › Yeomen Archers",
        "btn": "Command_PurchaseUpgradeRohanFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "uirohanfirearrowunits"
       }
      ]
@@ -2714,6 +2740,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanHeavyArmor",
        "btn_en": "Mundburg Steel Armour (&T)",
+       "btn_ua": "Обладунки із мундбурзької сталі (&T)",
        "icon": "UIRohanHeavyArmor"
       },
       {
@@ -2723,6 +2750,7 @@
        "див": "Будівлі › Archery Range › Yeomen Archers",
        "btn": "Command_PurchaseUpgradeRohanFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "uirohanfirearrowunits"
       },
       {
@@ -2732,6 +2760,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       }
      ]
@@ -2893,6 +2922,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -2902,6 +2932,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       },
       {
@@ -3057,6 +3088,7 @@
        "див": "Будівлі › Farm › Yeoman Spearmen",
        "btn": "Command_PurchaseUpgradeRohanForgedBlades",
        "btn_en": "Purchase Mundburg Steel Blades (&C)",
+       "btn_ua": "Придбати для загону «Зброя із мундбурзької сталі» (&C)",
        "icon": "UIRohanForgedBlades"
       },
       {
@@ -3066,6 +3098,7 @@
        "див": "Будівлі › Farm › Peasants",
        "btn": "Command_PurchaseUpgradeRohanBasicTraining",
        "btn_en": "Purchase Heraldry of the Riddermark (&V)",
+       "btn_ua": "Придбати для загону «Стяг Ріддермарку» (&V)",
        "icon": "UIRohanBanners"
       },
       {
@@ -3075,6 +3108,7 @@
        "див": "Будівлі › Archery Range › Yeomen Archers",
        "btn": "Command_PurchaseUpgradeRohanFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "uirohanfirearrowunits"
       }
      ]
@@ -3417,7 +3451,7 @@
      "type": "Опис",
      "en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output",
      "ru": "Оборонительное сооружение, атакующее ближайших врагов стрелами\\nДля увеличения наносимого урона в башне может быть размещен отряд лучников",
-     "uk_ai": "Оборонна вежа, що стріляє по ворогах, які наближаються\\n Можна розмістити лучників для збільшення пошкоджень",
+     "uk_ai": "Оборонна вежа, що атакує ворогів поблизу\\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": ""
@@ -3441,7 +3475,7 @@
      "type": "Підказка",
      "en": "Stations a permanent sentry inside the tower. \\n Left click to purchase",
      "ru": "Постоянная стража внутри башни\\nЩелкните левой кнопкой мыши, чтобы приобрести",
-     "uk_ai": "Розміщення варти, що чергує у вежі.\\n Клікніть, щоб придбати",
+     "uk_ai": "Розміщення варти, що чергує у вежі.\\nКлікніть, щоб придбати",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": "",
@@ -3919,7 +3953,7 @@
      "type": "Підказка",
      "en": "Requires Level 3 \\n Passively deals +200% damage against Nazgûl",
      "ru": "Требуется уровень 3\\nПиппин наносит +200% дополнительного урона всем назгул",
-     "uk_ai": "Необхідно: Рівень 3\\n +200% до пошкоджень назґулам\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "uk_ai": "Необхідно: Рівень 3\\n+200% до пошкоджень по назґулам\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
      "status": "вичитано",
      "джерело": "Factions/Rohan_reviewed.json",
      "uk": "",
@@ -5172,7 +5206,7 @@
     "type": "Підказка",
     "en": "Repairs a structure \\n Left click icon then left click on target structure",
     "ru": "Ремонт построек\\nЩелкните левой кнопкой мыши на значок, затем на целевое строение",
-    "uk_ai": "Ремонтує обрану споруду\\nКлікніть на іконку, потім оберіть споруду",
+    "uk_ai": "Лагодить обрану споруду\\nКлікніть на іконку, потім оберіть споруду",
     "status": "вичитано",
     "джерело": "Factions/Rohan_reviewed.json",
     "uk": "",

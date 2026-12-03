@@ -14,7 +14,8 @@ try:
 except ImportError:
     U = None
 AOR = 'F:/BFME-AgeoftheRing/aotr/data/'
-OUT = os.path.join(HERE, '..', '..', '.temp', 'movies_review')
+import review_pack  # noqa: E402  (campaign sub-folders of the pack)
+OUT = review_pack.ROOT
 FPS = json.load(open(os.path.join(MS, 'fps.json')))
 ES = json.load(open(os.path.join(HERE, '..', '..', '.temp', 'subtitles_es', 'es_reference.json'), encoding='utf-8'))['movies']
 
@@ -69,7 +70,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     final = {}
     for n, v in enumerate(F.ORDER):
-        base = os.path.join(OUT, f'{n:03}_{v}')
+        base = review_pack.path(f'{n:03}_{v}')  # campaign sub-folder
         cs = cues(v); fps = FPS.get(v, 24.0)
         uk = getattr(U, 'UK', {}).get(v) if U else None
         final[v] = {'order': n, 'fps': fps, 'file': video_file(v), 'cues': [

@@ -297,7 +297,7 @@
   {
    "var": "CONTROLBAR:TooltipConstructGuldurSlaveMill",
    "en": "Provides misery as a resource based on available terrain \\n Can spawn hordes of Broken Rabble \\n Reduces cost of basic orcs \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nМоже прикликати загони Зломленої наволочі\\nЗнижує вартість звичайних орків\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nМоже прикликати загони Зломленої наволочі\\nЗнижує вартість звичайних орків\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:GuldurSlaveMill",
@@ -307,7 +307,7 @@
   {
    "var": "OBJECT:GuldurSlaveMillDescription",
    "en": "Provides misery as a resource based on available terrain \\n Can spawn hordes of Broken Rabble \\n Misery Bonus - Reduced cost of basic orcs \\n 2 Slave Mills: 5% \\n 3 Slave Mills: 10% \\n 4 Slave Mills: 15% \\n 5+ Slave Mills: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nМоже прикликати загони Зломленої наволочі\\nБонус злиднів — знижена вартість звичайних орків\\n2 млини рабів: 5%\\n3 млини рабів: 10%\\n4 млини рабів: 15%\\n5+ млинів рабів: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nМоже прикликати загони Зломленої наволочі\\nБонус злиднів — знижена вартість звичайних орків\\n2 млини рабів: 5%\\n3 млини рабів: 10%\\n4 млини рабів: 15%\\n5+ млинів рабів: 20%"
   },
   {
    "var": "CONTROLBAR:GuldurInfestation",
@@ -342,7 +342,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructGuldurFountOfCorruption",
    "en": "Provides corruption as a resource based on available terrain \\n Trains Blighted Trappers and Corrupted Entwives \\n Reduces cost of spiders \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nТренує заражених звіроловів і осквернених ентиць\\nЗнижує вартість павуків\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nТренує заражених звіроловів і осквернених ентиць\\nЗнижує вартість павуків\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:GuldurFountOfCorruption",
@@ -352,7 +352,7 @@
   {
    "var": "OBJECT:GuldurFountOfCorruptionDescription",
    "en": "Provides corruption as a resource based on available terrain \\n Trains Blighted Trappers and Corrupted Entwives \\n Corruption Bonus - Reduced cost of spiders \\n 2 Founts: 5% \\n 3 Founts: 10% \\n 4 Founts: 15% \\n 5 Founts: 20% \\n 6+ Founts: 25%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nТренує заражених звіроловів і осквернених ентиць\\nБонус скверни — знижена вартість павуків\\n2 джерела: 5%\\n3 джерела: 10%\\n4 джерела: 15%\\n5 джерел: 20%\\n6+ джерел: 25%"
+   "uk_ai": "• Видобуває ресурси •\\nТренує заражених звіроловів і осквернених ентиць\\nБонус скверни — знижена вартість павуків\\n2 джерела: 5%\\n3 джерела: 10%\\n4 джерела: 15%\\n5 джерел: 20%\\n6+ джерел: 25%"
   },
   {
    "var": "CONTROLBAR:PurchaseUpgradeFountofCorruptionLevel2",
@@ -1273,6 +1273,26 @@
    "var": "CONTROLBAR:NecromancerRevive",
    "en": "Revive the fallen Necromancer",
    "uk_ai": "Відродити полеглого в бою Некроманта"
+  },
+  {
+   "var": "CONTROLBAR:ConstructGuldurPorter",
+   "en": "Прикута тінь (&W)",
+   "uk_ai": "Прикута тінь (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructGuldurPorter",
+   "en": "Цей безтілесний ельфійський дух може звести споруду, перш ніж зникне\nМаксимум 5 одночасно",
+   "uk_ai": "Цей безтілесний ельфійський дух може звести споруду, перш ніж зникне\nМаксимум 5 одночасно"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructGuldurPorterWotR",
+   "en": "Цей безтілесний ельфійський дух може звести споруду, перш ніж зникне\nЄ джерелом Темної присутності\nМаксимум 3 одночасно",
+   "uk_ai": "Цей безтілесний ельфійський дух може звести споруду, перш ніж зникне\nЄ джерелом Темної присутності\nМаксимум 3 одночасно"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructGuldurPorter_Angmar",
+   "en": "Цей безтілесний дух дунадана може звести споруду, перш ніж зникне\nМаксимум 5 одночасно",
+   "uk_ai": "Цей безтілесний дух дунадана може звести споруду, перш ніж зникне\nМаксимум 5 одночасно"
   }
  ]
 }

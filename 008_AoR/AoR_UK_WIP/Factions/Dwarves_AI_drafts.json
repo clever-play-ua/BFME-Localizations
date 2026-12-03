@@ -197,7 +197,7 @@
   {
    "var": "CONTROLBAR:TooltipConstructDwarvenMineShaft",
    "en": "Generates resources based on available terrain\\nProvides access to the tunnel network \\n Provides leadership to nearby Vault-wardens \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДає доступ до мережі тунелів\\nДає лідерство вартовим сховищ поблизу\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nДає доступ до мережі тунелів\\nДає лідерство вартовим сховищ поблизу\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:DwarvenMineShaft",
@@ -207,7 +207,7 @@
   {
    "var": "OBJECT:WildMineShaftDescription",
    "en": "Generates resources based on available terrain\\nProvides access to the tunnel network",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДає доступ до мережі тунелів"
+   "uk_ai": "• Видобуває ресурси •\\nДає доступ до мережі тунелів"
   },
   {
    "var": "CONTROLBAR:TunnelCollaspe",
@@ -247,7 +247,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructDwarvenForgeWorks",
    "en": "Provides worked metals as a resource based on available terrain\\nResearches weapons and armour upgrades\\n Reduces cost of upgrades \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДосліджує покращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nДосліджує покращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:EreborForge",
@@ -257,7 +257,7 @@
   {
    "var": "OBJECT:EreborForgeDescription",
    "en": "Provides worked metals as a resource based on available terrain\\nResearches weapons and armour upgrades\\n Steel Bonus - Reduces cost of upgrades \\n 2 Forges: 5% \\n 3 Forges: 10% \\n 4 Forges: 15% \\n 5 Forges: 20% \\n 6+ Forges: 25% ",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДосліджує покращення зброї та обладунків\\nБонус сталі — знижена вартість покращень\\n2 кузні: 5%\\n3 кузні: 10%\\n4 кузні: 15%\\n5 кузень: 20%\\n6+ кузень: 25%"
+   "uk_ai": "• Видобуває ресурси •\\nДосліджує покращення зброї та обладунків\\nБонус сталі — знижена вартість покращень\\n2 кузні: 5%\\n3 кузні: 10%\\n4 кузні: 15%\\n5 кузень: 20%\\n6+ кузень: 25%"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyDwarvenBasicTraining",
@@ -1663,6 +1663,21 @@
    "var": "CONTROLBAR:DwarvenOinRevive",
    "en": "Revive the fallen companion, Óin",
    "uk_ai": "Відродити полеглого в бою Оїна"
+  },
+  {
+   "var": "CONTROLBAR:ConstructDwarvenPorter",
+   "en": "Будівельник (&W)",
+   "uk_ai": "Будівельник (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructDwarvenPorter",
+   "en": "Будує споруди",
+   "uk_ai": "Будує споруди"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructDwarvenPorterWotR",
+   "en": "Будує споруди\nМаксимум 1 одночасно",
+   "uk_ai": "Будує споруди\nМаксимум 1 одночасно"
   }
  ]
 }

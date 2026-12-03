@@ -27,6 +27,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument('zip'); ap.add_argument('version')
 ap.add_argument('--date'); ap.add_argument('--branch', default='main'); ap.add_argument('--dry', action='store_true')
 ap.add_argument('--notes', help='what changed in this version (added under the description)')
+ap.add_argument('--extra', action='store_true', help='only add <zip> as an extra asset of the same release (e.g. the voice-over '
+                'submod aor-ukrainian-voice-over_<v>.zip): replaces older assets with the same name prefix, keeps title, tag, body')
 a = ap.parse_args()
 if a.notes:
     BODY = f'{BODY}\n\n**v{a.version}**\n{a.notes}'
@@ -56,6 +58,23 @@ def api(method, url, body=None, data=None, ctype='application/json'):
             print('network error, retrying:', e.reason)
             time.sleep(3 * (attempt + 1))
 
+
+if a.extra:
+    name = os.path.basename(a.zip)
+    prefix = name.rsplit('_', 1)[0]
+    print(f'release {TAG}: extra asset {name} ({os.path.getsize(a.zip)} bytes)')
+    if a.dry:
+        sys.exit('dry run: nothing sent')
+    st, rel = api('GET', f'/releases/tags/{TAG}')
+    if st != 200:
+        sys.exit(f'release: {st} {rel}')
+    for asset in rel.get('assets', []):
+        if asset['name'].rsplit('_', 1)[0] == prefix:
+            print('delete old asset', asset['name'], api('DELETE', f'/releases/assets/{asset["id"]}')[0])
+    st, asset = api('POST', rel['upload_url'].split('{')[0] + f'?name={name}', data=open(a.zip, 'rb').read(), ctype='application/zip')
+    if st != 201:
+        sys.exit(f'upload: {st} {asset}')
+    sys.exit('uploaded ' + asset['browser_download_url'])
 
 print(f'release {TAG}: "{TITLE}", asset {ASSET} <- {os.path.basename(a.zip)} ({os.path.getsize(a.zip)} bytes)')
 if a.dry:

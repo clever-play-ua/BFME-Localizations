@@ -414,6 +414,7 @@
       "uk": "",
       "btn": "Command_PurchaseUpgradeMordorForgedBlades",
       "btn_en": "Purchase Cruel Blades (&C)",
+      "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
       "icon": "BIMordorForgedBlades",
       "cost": {
        "gold": 250
@@ -430,6 +431,7 @@
       "uk": "",
       "btn": "Command_PurchaseUpgradeMordorBasicTraining",
       "btn_en": "Purchase Banners of the Red Eye (&V)",
+      "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
       "icon": "BIMordorBanners",
       "cost": {
        "gold": 100
@@ -446,6 +448,7 @@
       "uk": "",
       "btn": "Command_PurchaseUpgradeMordorBasicTraining",
       "btn_en": "Purchase Banners of the Red Eye (&V)",
+      "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
       "icon": "BIMordorBanners",
       "cost": {
        "gold": 100
@@ -796,7 +799,7 @@
      "type": "Підказка",
      "en": "Provides meat as a resource based on available terrain\\n Allows allied orcs to be decommissioned for additional experience\\n Reduced cost of Trolls and Great Beasts of Gorgoroth \\n Increases command point limit by 50",
      "ru": "Производит ресуры\\nПозволяет выводить союзных орков из строя, чтобы увеличивать ресурсы\\nСнижает стоимость троллей и великих зверей Горгорота\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДозволяє розпускати союзні орочі загони додаткового досвіду\\nЗнижує вартість тролів і великих звірів Ґорґорота\\nЗбільшує ліміт очок командування на 50 од.",
+     "uk_ai": "• Видобуває ресурси •\\nДозволяє розпускати союзні орочі загони додаткового досвіду\\nЗнижує вартість тролів і великих звірів Ґорґорота\\nЗбільшує ліміт очок командування на 50 од.",
      "status": "вичитано",
      "джерело": "Factions/Mordor_reviewed.json",
      "uk": "",
@@ -823,7 +826,7 @@
      "type": "Опис",
      "en": "Provides food as a resource based on available terrain \\n Allows allied orcs to be decommissioned for additional experience\\n Food Bonus - Reduced cost of Trolls and Great Beasts of Gorgoroth \\n 2 Slave Farms: 5% \\n 3 Slave Farms: 10% \\n 4 Slave Farms: 15% \\n 5 Slave Farms: 20%",
      "ru": "Производит ресуры\\nПозволяет выводить союзных орков из строя, чтобы увеличивать ресурсы\\nСнижает стоимость троллей и великих зверей Горгорота\\n2 рабские фермы: 5%\\n3 рабские фермы: 10%\\n4 рабские фермы: 15%\\n5 и более: 20%",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДозволяє розпускати союзні орочі загони додаткового досвіду\\nБонус їжі — знижує вартість тролів і великих звірів Ґорґорота\\n2 ферми: 5%\\n3 ферми: 10%\\n4 ферми: 15%\\n5 ферм: 20%",
+     "uk_ai": "• Видобуває ресурси •\\nДозволяє розпускати союзні орочі загони додаткового досвіду\\nБонус їжі — знижує вартість тролів і великих звірів Ґорґорота\\n2 ферми: 5%\\n3 ферми: 10%\\n4 ферми: 15%\\n5 ферм: 20%",
      "status": "вичитано",
      "джерело": "Factions/Mordor_reviewed.json",
      "uk": ""
@@ -960,7 +963,7 @@
      "type": "Підказка",
      "en": "Manufactures and trades armour as a resource based on available terrain\\nResearches weapon and armour upgrades\\n Reduced cost of upgrades \\n Increases command point limit by 50\\n\\nThough crude in appearance, the weapons and armour that came from the great forges of fell Gorgoroth were potent, and rightly feared amongst the Gondorian ranks.",
      "ru": "Производит ресуры\\nПозволяет исследовать улучшения оружия и брони\\nСнижает стоимость улучшений\\nУвеличивает очки командования на 50\\n\\nХотя оружие и доспехи, выходившие из великих кузниц павшего Горгорота, были грубыми на вид, все же оно было грозным, и их не без основания боялись гондорцы.",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nПокращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\n\\nХоч на вигляд вони і грубі, зброя та обладунки з великих кузень Ґорґорота були ефективними — і недарма їх боялися в Ґондорі.",
+     "uk_ai": "• Видобуває ресурси •\\nПокращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\n\\nХоч на вигляд вони і грубі, зброя та обладунки з великих кузень Ґорґорота були ефективними — і недарма їх боялися в Ґондорі.",
      "status": "вичитано",
      "джерело": "Factions/Mordor_reviewed.json",
      "uk": "",
@@ -987,7 +990,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\n Surplus Bonus - Reduced cost of upgrades \\n 2 Foundries: 5% \\n 3 Foundries: 10% \\n 4 Foundries: 15% \\n 5+ Foundries: 20%",
      "ru": "Производит ресурсы\\nСнижает стоимость улучшений\\n2 оружейни: 5%\\n3 оружейни: 10%\\n4 оружейни: 15%\\n5 и более: 20%",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус запасів — знижує вартість покращень\\n2 Ливарні: 5%\\n3 Ливарні: 10%\\n4 Ливарні: 15%\\n5 і більше: 20%",
+     "uk_ai": "• Видобуває ресурси •\\nБонус запасів — знижує вартість покращень\\n2 Ливарні: 5%\\n3 Ливарні: 10%\\n4 Ливарні: 15%\\n5 і більше: 20%",
      "status": "вичитано",
      "джерело": "Factions/Mordor_reviewed.json",
      "uk": ""
@@ -1385,6 +1388,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1397,6 +1401,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1471,6 +1476,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1483,6 +1489,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1561,6 +1568,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeMordorFireArrows",
        "btn_en": "Fire Arrows (&C)",
+       "btn_ua": "Вогняні стріли (&C)",
        "icon": "BIMordorFlamingArrows",
        "cost": {
         "gold": 250
@@ -1573,6 +1581,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1585,6 +1594,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1663,6 +1673,7 @@
        "uk": "",
        "btn": "Command_BlackOrcBloodThirstyFerocity",
        "btn_en": "Mark of the Red Eye",
+       "btn_ua": "Знак Червоного Ока",
        "icon": "UIMordorEyeMark"
       },
       {
@@ -1728,6 +1739,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorForgedBlades",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "BIMordorForgedBlades",
        "cost": {
         "gold": 250
@@ -1740,6 +1752,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -1752,6 +1765,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTraining",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "BIMordorBanners",
        "cost": {
         "gold": 100
@@ -2069,6 +2083,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeMordorHeavyArmorEasterling",
        "btn_en": "Purchase Jagged Steel Armour (&T)",
+       "btn_ua": "Придбати для загону «Броня із зазубреної сталі» (&T)",
        "icon": "UIMordorEasterlingArmor",
        "cost": {
         "gold": 250
@@ -2081,6 +2096,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorForgedBladesEasterling",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "UIEasterlingFB",
        "cost": {
         "gold": 250
@@ -2093,6 +2109,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterlingVariag",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "uivariagbanner",
        "cost": {
         "gold": 100
@@ -2105,6 +2122,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterlingVariag",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "uivariagbanner",
        "cost": {
         "gold": 100
@@ -2179,6 +2197,7 @@
        "див": "Будівлі › Easterling Garrison › Variags of Khand",
        "btn": "Command_PurchaseUpgradeMordorHeavyArmorEasterling",
        "btn_en": "Purchase Jagged Steel Armour (&T)",
+       "btn_ua": "Придбати для загону «Броня із зазубреної сталі» (&T)",
        "icon": "UIMordorEasterlingArmor",
        "cost": {
         "gold": 250
@@ -2191,6 +2210,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorForgedBladesEasterling",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "UIEasterlingFB",
        "cost": {
         "gold": 250
@@ -2203,6 +2223,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2215,6 +2236,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2289,6 +2311,7 @@
        "див": "Будівлі › Easterling Garrison › Variags of Khand",
        "btn": "Command_PurchaseUpgradeMordorHeavyArmorEasterling",
        "btn_en": "Purchase Jagged Steel Armour (&T)",
+       "btn_ua": "Придбати для загону «Броня із зазубреної сталі» (&T)",
        "icon": "UIMordorEasterlingArmor",
        "cost": {
         "gold": 250
@@ -2352,6 +2375,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2364,6 +2388,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2438,6 +2463,7 @@
        "див": "Будівлі › Easterling Garrison › Variags of Khand",
        "btn": "Command_PurchaseUpgradeMordorHeavyArmorEasterling",
        "btn_en": "Purchase Jagged Steel Armour (&T)",
+       "btn_ua": "Придбати для загону «Броня із зазубреної сталі» (&T)",
        "icon": "UIMordorEasterlingArmor",
        "cost": {
         "gold": 250
@@ -2450,6 +2476,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorForgedBladesEasterling",
        "btn_en": "Purchase Cruel Blades (&C)",
+       "btn_ua": "Придбати для загону «Нещадні клинки» (&C)",
        "icon": "UIEasterlingFB",
        "cost": {
         "gold": 250
@@ -2462,6 +2489,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2474,6 +2502,7 @@
        "див": "Фортеця › Fortress › Legion of Morgul",
        "btn": "Command_PurchaseUpgradeMordorBasicTrainingEasterling",
        "btn_en": "Purchase Banners of the Red Eye (&V)",
+       "btn_ua": "Придбати для загону «Стяги Червоного Ока» (&V)",
        "icon": "UIEasterlingBC",
        "cost": {
         "gold": 100
@@ -2580,6 +2609,7 @@
        "uk": "",
        "btn": "Command_SpecialAbilitySerratedArmorAxemen",
        "btn_en": "Serrated Armour",
+       "btn_ua": "Зазубрена броня",
        "icon": "UISerratedArmor"
       },
       {
@@ -4096,7 +4126,7 @@
     {
      "var": "CONTROLBAR:ToolTipGothmogSiegeMaster",
      "type": "Підказка",
-     "en": "Requires Level 6\\nPermanently  upgrades targeted Catapult into a Troll Catapult\\nLeft click icon then left click on target",
+     "en": "Requires Level 6\\nPermanently upgrades targeted Catapult into a Troll Catapult\\nLeft click icon then left click on target",
      "ru": "Требуется уровень 6\\nТип модификатора: Заклинание\\nЦелевая катапульта навсегда получает увеличение урона на +15% и +25% скорости перезарядки\\nЩелкните левой кнопкой мыши на значок, затем на целевую катапульту",
      "uk_ai": "Необхідно: Рівень 6\\nНазавжди перетворює обрану катапульту на тролячу катапульту\\nКлікніть на іконку, потім оберіть ціль",
      "status": "вичитано",

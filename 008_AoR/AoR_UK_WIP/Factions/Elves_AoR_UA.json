@@ -1,0 +1,3620 @@
+{
+ "meta": {
+  "faction": "Elves",
+  "uk_name": "Лотлоріен",
+  "режим": "Битва",
+  "note": "Усе, що бачить гравець фракції в режимі «Битва»: Фортеця (покращення, прибудови, будівельник) → Будівлі (юніти та їхні здібності, покращення) → Герої (вербування, здібності) → Книга сил. Кожен рядок трапляється у файлі лише ОДИН раз — там, де його видно вперше; далі стоїть коротке посилання «див»: правте рядок там, куди воно веде. Кнопки, спільні для багатьох фракцій (стійки, продати, назад…), — у розділі «Загальні кнопки» наприкінці. status: вичитано / чернетка AI / переклад Сергія / немає перекладу; джерело — звідки текст зараз потрапляє в гру. Правте прямо в uk_ai. \\n — перенос рядка, кількість як в EN; гарячі клавіші (&W) латиницею; %d/%s не чіпати."
+ },
+ "Фортеця": {
+  "назва": "Fortress",
+  "uk_назва": "Фортеця",
+  "об'єкт": "ElvenCitadel",
+  "icon": "BPLorienFortress",
+  "рядки": [
+   {
+    "var": "OBJECT:ElvenFortress",
+    "type": "Назва",
+    "en": "Fortress",
+    "ru": "Крепость",
+    "uk_ai": "Фортеця",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": ""
+   },
+   {
+    "var": "OBJECT:ElvenFortressDescription",
+    "type": "Опис",
+    "en": "Recruits Builders and Heroes \\n Can be upgraded with improvements and expansions",
+    "ru": "Позволяет обучать строителей и призывать героев\\nПоддается разнообразным улучшениям",
+    "uk_ai": "Призив лорілінде та вербування героїв\\nПридбання покращень та прибудова додаткових споруд",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": ""
+   },
+   {
+    "var": "CONTROLBAR:BorderPatrol",
+    "type": "Кнопка",
+    "en": "Border Patrol (&T)",
+    "ru": "Разведчики галадрим (&T)",
+    "uk_ai": "Прикордонний патруль (&T)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_SpecialAbilityBorderPatrol",
+    "btn_en": "Border Patrol (&T)",
+    "btn_ua": "Прикордонний патруль (&T)",
+    "icon": "uiBorderPatrol"
+   },
+   {
+    "var": "CONTROLBAR:ToolTipBorderPatrol",
+    "type": "Підказка",
+    "en": "Requires Veteran Marchwardens upgrade \\n Summons a trio of individual Marchwardens anywhere on the map to reveal the area, detect stealth, and fire on nearby enemies\\nLeft click icon then left click on target area",
+    "ru": "Требуется улучшение Стражи рубежей\\nПризывает трех отдельных стражей рубежей в любую область карты\\nСтражи исследуют местность, обнаруживают скрытых врагов, а также атакуют противников в дальнем бою\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Потребує покращення «Досвідчені прикордонники»\\nПрикликає трійку прикордонників у будь-яке місце мапи: вони відкривають ділянку, виявляють невидимі загони й стріляють по ворогах поблизу\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_SpecialAbilityBorderPatrol",
+    "btn_en": "Border Patrol (&T)",
+    "btn_ua": "Прикордонний патруль (&T)",
+    "icon": "uiBorderPatrol"
+   },
+   {
+    "var": "CONTROLBAR:EarendilVision",
+    "type": "Кнопка",
+    "en": "Eärendil's Guidance (&S)",
+    "ru": "Наставления Эарендила (&S)",
+    "uk_ai": "Світло Еаренділа (&S)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_SpecialAbilityEarendilVisionLorien",
+    "btn_en": "Eärendil's Guidance (&S)",
+    "btn_ua": "Світло Еаренділа (&S)",
+    "icon": "BILorienFortEarendil"
+   },
+   {
+    "var": "CONTROLBAR:TooltipEarendilVision",
+    "type": "Підказка",
+    "en": "Requires Eärendil's Guidance upgrade \\n Covers the area around the fortress in light for 30 seconds, healing nearby friendly units and causing nearby enemy units to flee in fear \\n Left click to activate",
+    "ru": "Требуется улучшение Наставления Эарендила\\nОзаряет светом территорию вокруг крепости, исцеляя ближайших союзников и заставляя врагов бежать в ужасе\\nЩелкните левой кнопкой мыши на значок для активации",
+    "uk_ai": "Потребує покращення «Світло Еаренділа»\\nНа 30 сек. заливає світлом місцевість довкола фортеці: зцілює союзні загони поблизу, а ворожі загони тікають у страху\\nКлікніть, щоб активувати",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_SpecialAbilityEarendilVisionLorien",
+    "btn_en": "Eärendil's Guidance (&S)",
+    "btn_ua": "Світло Еаренділа (&S)",
+    "icon": "BILorienFortEarendil"
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeLothlorienFortressBanners",
+    "type": "Кнопка",
+    "en": "Banners of the Golden Wood (&W)",
+    "ru": "Знамена Золотого леса (&W)",
+    "uk_ai": "Стяги Золотого лісу (&W)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressBannersLorien",
+    "btn_en": "Banners of the Golden Wood (&W)",
+    "btn_ua": "Стяги Золотого лісу (&W)",
+    "icon": "BILorienFortBanners",
+    "cost": {
+     "gold": 500
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeMenFortressBanners",
+    "type": "Підказка",
+    "en": "Modifier Type: Leadership \\n Allies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\\n\\nReduces Hero cost by 10% \\n Reduces Hero recruit time by 10% \\n Reduces the cost of builders by 20%",
+    "ru": "Тип модификатора: Лидерство\\nСоюзники рядом с крепостью наносят +33% урона, получают +33% брони и набирают опыт на +50% быстрее\\n\\nСнижение стоимости призыва героя на 10%\\nСнижение времени воскрешения героя на 10%\\nСнижение стоимости обучения строителей на 20%",
+    "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\\n\\nЗнижує вартість та скорочує час вербування героїв на 10%\\nЗнижує вартість будівельників на 20%",
+    "status": "вичитано",
+    "джерело": "Factions/Men_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressBannersLorien",
+    "btn_en": "Banners of the Golden Wood (&W)",
+    "btn_ua": "Стяги Золотого лісу (&W)",
+    "icon": "BILorienFortBanners",
+    "cost": {
+     "gold": 500
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressBlessedMist",
+    "type": "Кнопка",
+    "en": "Mists of the Anduin (&E)",
+    "ru": "Туманы Андуина (&E)",
+    "uk_ai": "Тумани Андуїну (&E)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressBlessedMistLorien",
+    "btn_en": "Mists of the Anduin (&E)",
+    "btn_ua": "Тумани Андуїну (&E)",
+    "icon": "BILorienFortMist",
+    "cost": {
+     "gold": 600
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressBlessedMist",
+    "type": "Підказка",
+    "en": "Nearby allies become camouflaged \\n Modifier Type: Passive Debuff \\n Nearby enemy units suffer -25% damage and -20% armour",
+    "ru": "Ближайшие союзники замаскированы\\nТип модификатора: Пассивное ослабление\\nБлижайшие вражеские отряды теряют -25% урона и -20% брони",
+    "uk_ai": "Союзники поблизу маскуються\\nТип ефекту: Пасивне ослаблення\\nВорожі загони поблизу отримують штраф -25% пошкоджень і -20% броні",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressBlessedMistLorien",
+    "btn_en": "Mists of the Anduin (&E)",
+    "btn_ua": "Тумани Андуїну (&E)",
+    "icon": "BILorienFortMist",
+    "cost": {
+     "gold": 600
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressMysticFountains",
+    "type": "Кнопка",
+    "en": "Waters of the Celebrant (&R)",
+    "ru": "Воды Келебранта (&R)",
+    "uk_ai": "Води Келебранту (&R)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressMysticFountainsLorien",
+    "btn_en": "Waters of the Celebrant (&R)",
+    "btn_ua": "Води Келебранту (&R)",
+    "icon": "BILorienFortFountains",
+    "cost": {
+     "gold": 1000
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressMysticFountains",
+    "type": "Підказка",
+    "en": "Provides healing to nearby troops and replenishes fallen units\\n Heroes revive 25% faster at this Fortress",
+    "ru": "Исцеляет ближайших союзников\\nГерои возвращаются на 25% быстрее в этой крепости",
+    "uk_ai": "Зцілює війська поблизу й поновлює полеглих у загонах\\nВідродження героїв у цій фортеці відбувається на 25% швидше",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressMysticFountainsLorien",
+    "btn_en": "Waters of the Celebrant (&R)",
+    "btn_ua": "Води Келебранту (&R)",
+    "icon": "BILorienFortFountains",
+    "cost": {
+     "gold": 1000
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressCrystalMoat",
+    "type": "Кнопка",
+    "en": "Protection of Nenya (&T)",
+    "ru": "Покровительство Нэньи (&T)",
+    "uk_ai": "Захист Неньї (&T)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressCrystalMoatLorien",
+    "btn_en": "Protection of Nenya (&T)",
+    "btn_ua": "Захист Неньї (&T)",
+    "icon": "BILorienFortCanal",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressCrystalMoat",
+    "type": "Підказка",
+    "en": "Increases Fortress armour by 65%",
+    "ru": "Увеличение брони крепости на 65%",
+    "uk_ai": "Збільшує броню фортеці на 65%",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressCrystalMoatLorien",
+    "btn_en": "Protection of Nenya (&T)",
+    "btn_ua": "Захист Неньї (&T)",
+    "icon": "BILorienFortCanal",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressFlamingMunitions",
+    "type": "Кнопка",
+    "en": "Veteran Marchwardens (&S)",
+    "ru": "Стражи рубежей (&S)",
+    "uk_ai": "Досвідчені прикордонники (&S)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressFlamingMunitionsLorien",
+    "btn_en": "Veteran Marchwardens (&S)",
+    "btn_ua": "Досвідчені прикордонники (&S)",
+    "icon": "BILorienFortMarchwardens",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressFlamingMunitions",
+    "type": "Підказка",
+    "en": "Places Silvan Scouts upgraded with Mallorn Bows onto Fortress\\n Adds magic damage to the Fortress\\n Unlocks 'Border Patrol', which allows the player to summon a trio of individual Marchwardens anywhere on the map to reveal the area, detect stealth, and fire on nearby enemies",
+    "ru": "Размещает в крепости следопытов сильван, усиленных луками из маллорна\\nДобавляет крепости магический урон\\nРазблокирует способность Разведчики Галадрим, которая позволяет призвать трех отдельных стражей рубежей в любой точке карты\\nСтражи исследуют местность, обнаруживают скрытых врагов, а также атакуют противников в дальнем бою",
+    "uk_ai": "Розміщує на фортеці сильванських розвідників із луками з маллорна\\nДодає фортеці пошкодження магією\\nВідкриває «Прикордонний патруль», що дає змогу прикликати трійку прикордонників у будь-яке місце мапи: вони відкривають ділянку, виявляють невидимі загони й стріляють по ворогах поблизу",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressFlamingMunitionsLorien",
+    "btn_en": "Veteran Marchwardens (&S)",
+    "btn_ua": "Досвідчені прикордонники (&S)",
+    "icon": "BILorienFortMarchwardens",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressEncasingVines",
+    "type": "Кнопка",
+    "en": "Blessed Lanterns (&D)",
+    "ru": "Благословенные огни (&D)",
+    "uk_ai": "Благословенні ліхтарі (&D)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressEncasingVinesLorien",
+    "btn_en": "Blessed Lanterns (&D)",
+    "btn_ua": "Благословенні ліхтарі (&D)",
+    "icon": "BILorienFortMallorn",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressEncasingVines",
+    "type": "Підказка",
+    "en": "Enemy units near the fortress are slowed more the closer they come to it, with a maximum of -33% \\n Prerequisite to Eärendil's Guidance",
+    "ru": "Вражеские войска приблизившиеся к крепости, замедляются тем сильнее, чем они ближе, до максимума в -33%\\nНеобходимое условие для улучшения Наставления Эарендила",
+    "uk_ai": "Що ближче ворожі загони підходять до фортеці, то сильніше вони сповільнюються, максимум на 33%\\nПотрібне для покращення «Світло Еаренділа»",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressEncasingVinesLorien",
+    "btn_en": "Blessed Lanterns (&D)",
+    "btn_ua": "Благословенні ліхтарі (&D)",
+    "icon": "BILorienFortMallorn",
+    "cost": {
+     "gold": 1500
+    }
+   },
+   {
+    "var": "CONTROLBAR:PurchaseUpgradeElvenFortressEarendilLorien",
+    "type": "Кнопка",
+    "en": "Eärendil's Guidance (&F)",
+    "ru": "Наставления Эарендила (&F)",
+    "uk_ai": "Світло Еаренділа (&F)",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressEarendilLorien",
+    "btn_en": "Eärendil's Guidance (&F)",
+    "btn_ua": "Світло Еаренділа (&F)",
+    "icon": "BILorienFortEarendil",
+    "cost": {
+     "gold": 1000
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipPurchaseUpgradeElvenFortressEarendilLorien",
+    "type": "Підказка",
+    "en": "Unlocks Eärendil's Guidance power \\n Increases Fortress vision range",
+    "ru": "Предоставляет способность Наставления Эарендила\\nУвеличивает обзор крепости",
+    "uk_ai": "Відкриває силу «Світло Еаренділа»\\nЗбільшує дальність огляду фортеці",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressEarendilLorien",
+    "btn_en": "Eärendil's Guidance (&F)",
+    "btn_ua": "Світло Еаренділа (&F)",
+    "icon": "BILorienFortEarendil",
+    "cost": {
+     "gold": 1000
+    }
+   },
+   {
+    "var": "TOOLTIP:LackEarendil",
+    "type": "Вимога",
+    "en": "Requires Blessed Lanterns upgrade \\n Provides Eärendil's Guidance power \\n Increases Fortress vision range",
+    "ru": "Требуется улучшение Благословенные огни\\nОткрывает силу Наставления Эарендила\\nУвеличивает обзор крепости",
+    "uk_ai": "Потребує покращення «Благословенні ліхтарі»\\nДає здібність «Світло Еаренділа»\\nЗбільшує огляд фортеці",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseUpgradeElvenFortressEarendilLorien",
+    "btn_en": "Eärendil's Guidance (&F)",
+    "btn_ua": "Світло Еаренділа (&F)",
+    "icon": "BILorienFortEarendil",
+    "cost": {
+     "gold": 1000
+    }
+   }
+  ],
+  "юніти": [
+   {
+    "назва": "Lórilinde",
+    "uk_назва": "Лорілінде",
+    "об'єкт": "ElvenPorter",
+    "icon": "uiLorienBuilder",
+    "рядки": [
+     {
+      "var": "OBJECT:Lorilinde",
+      "type": "Назва",
+      "en": "Lórilinde",
+      "ru": "Лорилиндэ",
+      "uk_ai": "Лорілінде",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": ""
+     }
+    ]
+   }
+  ],
+  "прибудови": [
+   {
+    "назва": "Talan Expansion",
+    "uk_назва": "Талан",
+    "об'єкт": "ElvenWatchtowerExpansion",
+    "icon": "BILorienFlet",
+    "рядки": [
+     {
+      "var": "CONTROLBAR:ConstructElvenWatchtowerExpansion",
+      "type": "Кнопка",
+      "en": "Talan Expansion (&W)",
+      "ru": "Талан (&W)",
+      "uk_ai": "Талан (&W)",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_ConstructElvenWatchtowerExpansion",
+      "btn_en": "Talan Expansion (&W)",
+      "btn_ua": "Талан (&W)",
+      "icon": "BILorienFlet",
+      "cost": {
+       "gold": 400
+      }
+     },
+     {
+      "var": "CONTROLBAR:ToolTipConstructElvenWatchtowerExpansion",
+      "type": "Підказка",
+      "en": "Defensive Talan that fires at nearby enemy units",
+      "ru": "Оборонительный талан, атакующий ближайших врагов стрелами",
+      "uk_ai": "Дерево з платформою, з якої вартові стріляють по ворогах",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_ConstructElvenWatchtowerExpansion",
+      "btn_en": "Talan Expansion (&W)",
+      "btn_ua": "Талан (&W)",
+      "icon": "BILorienFlet",
+      "cost": {
+       "gold": 400
+      }
+     },
+     {
+      "var": "OBJECT:ElvenWatchtowerExpansion",
+      "type": "Назва",
+      "en": "Talan Expansion",
+      "ru": "Возвести талан",
+      "uk_ai": "Талан",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": ""
+     }
+    ]
+   },
+   {
+    "назва": "Axe-elf Garrison Expansion",
+    "uk_назва": "Гарнізон ельфів-сокирників",
+    "об'єкт": "ElvenAxeElfGarrisonExpansion",
+    "icon": "UIAxeElfGarrison",
+    "рядки": [
+     {
+      "var": "CONTROLBAR:ConstructElvenAxeElfGarrisonExpansion",
+      "type": "Кнопка",
+      "en": "Axe-elf Garrison Expansion (&E)",
+      "ru": "Гарнизон синдар (&E)",
+      "uk_ai": "Гарнізон ельфів-сокирників (&E)",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_ConstructElvenAxeElfGarrisonExpansion",
+      "btn_en": "Axe-elf Garrison Expansion (&E)",
+      "btn_ua": "Гарнізон ельфів-сокирників (&E)",
+      "icon": "UIAxeElfGarrison",
+      "cost": {
+       "gold": 500
+      }
+     },
+     {
+      "var": "CONTROLBAR:ToolTipConstructElvenAxeElfGarrisonExpansion",
+      "type": "Підказка",
+      "en": "Axe-elves will defend the garrison and attack nearby enemy units \\n May purchase Forth, Axe-elves! upgrade, which allows the Axe-elf Garrison to summon a horde of warriors onto enemy battalions and siege engines",
+      "ru": "Топорщики синдар будут защищать гарнизон и атаковать приблизившихся врагов\\nВозможно приобрести улучшение \"Вперед, топорщики синдар!\", которое позволит гарнизону синдар вызывать отряд воинов на вражеские войска и осадные орудия",
+      "uk_ai": "Ельфи-сокирники захищають гарнізон і атакують ворожі загони поблизу\\nМожна придбати покращення «Вперед, ельфи-сокирники!», що дає гарнізону змогу прикликати загін воїнів на ворожі загони й облогові машини",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_ConstructElvenAxeElfGarrisonExpansion",
+      "btn_en": "Axe-elf Garrison Expansion (&E)",
+      "btn_ua": "Гарнізон ельфів-сокирників (&E)",
+      "icon": "UIAxeElfGarrison",
+      "cost": {
+       "gold": 500
+      }
+     },
+     {
+      "var": "OBJECT:ElvenAxeElfGarrisonExpansion",
+      "type": "Назва",
+      "en": "Axe-elf Garrison Expansion",
+      "ru": "Гарнизон синдар",
+      "uk_ai": "Гарнізон ельфів-сокирників",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": ""
+     },
+     {
+      "var": "CONTROLBAR:PurchaseForthAxeElves",
+      "type": "Кнопка",
+      "en": "Purchase Forth, Axe-elves! Upgrade (&W)",
+      "ru": "Вперед, топорщики синдар! (&W)",
+      "uk_ai": "Вперед, ельфи-сокирники! (&W)",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_PurchaseForthAxeElves",
+      "btn_en": "Purchase Forth, Axe-elves! Upgrade (&W)",
+      "btn_ua": "Вперед, ельфи-сокирники! (&W)",
+      "icon": "UIForthAxeElvesUnlock"
+     },
+     {
+      "var": "CONTROLBAR:ToolTipPurchaseForthAxeElves",
+      "type": "Підказка",
+      "en": "Allows the Axe-elf Garrison to summon a horde\\nof Axe-elves",
+      "ru": "Позволяет гарнизону синдар призывать эльфов-топорщиков",
+      "uk_ai": "Дає гарнізону ельфів-сокирників змогу прикликати\\nзагін ельфів-сокирників",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_PurchaseForthAxeElves",
+      "btn_en": "Purchase Forth, Axe-elves! Upgrade (&W)",
+      "btn_ua": "Вперед, ельфи-сокирники! (&W)",
+      "icon": "UIForthAxeElvesUnlock"
+     },
+     {
+      "var": "CONTROLBAR:ForthAxeElves",
+      "type": "Кнопка",
+      "en": "Forth, Axe-elves! (&W)",
+      "ru": "Вперед, топорщики синдар! (&W)",
+      "uk_ai": "Вперед, ельфи-сокирники! (&W)",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_SpecialAbilityForthAxeElves",
+      "btn_en": "Forth, Axe-elves! (&W)",
+      "btn_ua": "Вперед, ельфи-сокирники! (&W)",
+      "icon": "UIForthAxeElves"
+     },
+     {
+      "var": "CONTROLBAR:ToolTipForthAxeElves",
+      "type": "Підказка",
+      "en": "Summons a horde of Axe-elves to fight for 40 seconds \\nLeft click icon then left click on target",
+      "ru": "Призывается небольшой отряд топорщиков синдар на 40 секунд\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+      "uk_ai": "Прикликає загін ельфів-сокирників, що б'ється на вашому боці 40 сек.\\nКлікніть на іконку, потім оберіть ціль",
+      "status": "вичитано",
+      "джерело": "Factions/Elves_reviewed.json",
+      "uk": "",
+      "btn": "Command_SpecialAbilityForthAxeElves",
+      "btn_en": "Forth, Axe-elves! (&W)",
+      "btn_ua": "Вперед, ельфи-сокирники! (&W)",
+      "icon": "UIForthAxeElves"
+     }
+    ]
+   }
+  ]
+ },
+ "Будівлі": [
+  {
+   "назва": "Mallorn Tree",
+   "uk_назва": "Дерево маллорн",
+   "об'єкт": "ElvenMallornTree",
+   "icon": "BILorienMallornTree",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructElvenMallornTree",
+     "type": "Кнопка",
+     "en": "Build Mallorn Tree (&W)",
+     "ru": "Маллорн (&W)",
+     "uk_ai": "Дерево маллорн (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenMallornTree",
+     "btn_en": "Build Mallorn Tree (&W)",
+     "btn_ua": "Дерево маллорн (&W)",
+     "icon": "BILorienMallornTree",
+     "cost": {
+      "gold": 200
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipMallornTree",
+     "type": "Підказка",
+     "en": "Provides Mallorn Wood as a resource based on available terrain \\n Can be specialised to become a Galadhrim Garrison,\\n Green Pasture or Storehouse",
+     "ru": "Производит ресурсы\\nМожет быть превращен в Казарму галадрим,\\nКонюшню или Сокровищницу Золотого леса",
+     "uk_ai": "• Видобуває ресурси •\\nМожна перетворити на гарнізон ґаладримів,\\nзелене пасовисько або сховище",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenMallornTree",
+     "btn_en": "Build Mallorn Tree (&W)",
+     "btn_ua": "Дерево маллорн (&W)",
+     "icon": "BILorienMallornTree",
+     "cost": {
+      "gold": 200
+     }
+    },
+    {
+     "var": "OBJECT:ElvenMallornTree",
+     "type": "Назва",
+     "en": "Mallorn Tree",
+     "ru": "Маллорн",
+     "uk_ai": "Дерево маллорн",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "OBJECT:MallornTreeDescription",
+     "type": "Опис",
+     "en": "Generates resources based on available terrain\\n Can be specialised to become a Galadhrim Garrison,\\n Green Pasture or Storehouse",
+     "ru": "Производит ресурсы\\nМожет быть превращен в Казарму галадрим,\\nконюшню или сокровищницу Золотого леса",
+     "uk_ai": "• Видобуває ресурси •\\nМожна перетворити на гарнізон ґаладримів,\\nзелене пасовисько або сховище",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:UpgradeMallornNiphredilBloom",
+     "type": "Кнопка",
+     "en": "Primary Upgrade: Niphredil Bloom (&W)",
+     "ru": "Первичное улучшение: Цветение Нифредиля (&W)",
+     "uk_ai": "Основне покращення: Цвіт ніфредилу (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornNiphredilBloom",
+     "btn_en": "Primary Upgrade: Niphredil Bloom (&W)",
+     "btn_ua": "Основне покращення: Цвіт ніфредилу (&W)",
+     "icon": "uiniphredilbloom"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeMallornNiphredilBloom",
+     "type": "Підказка",
+     "en": "Increases resource production of the Mallorn Tree \\n Increases command point limit by 50",
+     "ru": "Увеличивает производство ресурсов маллорна\\nУвеличивает очки командования на 50",
+     "uk_ai": "Збільшує видобуток ресурсів дерева маллорн\\nЗбільшує ліміт очок командування на 50 од.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornNiphredilBloom",
+     "btn_en": "Primary Upgrade: Niphredil Bloom (&W)",
+     "btn_ua": "Основне покращення: Цвіт ніфредилу (&W)",
+     "icon": "uiniphredilbloom"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeMallornGaladhrimGarrison",
+     "type": "Кнопка",
+     "en": "Primary Upgrade: Galadhrim Garrison (&E)",
+     "ru": "Первичное улучшение: Гарнизон галадрим (&E)",
+     "uk_ai": "Основне покращення: Гарнізон ґаладримів (&E)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreeBarracks",
+     "btn_en": "Primary Upgrade: Galadhrim Garrison (&E)",
+     "btn_ua": "Основне покращення: Гарнізон ґаладримів (&E)",
+     "icon": "BILorienBarracks"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeMallornGaladhrimGarrison",
+     "type": "Підказка",
+     "en": "Turns the Mallorn Tree into a Galadhrim Garrison \\n Allows the recruitment of Lothlórien's infantry units \\n Increases armour of the Mallorn Tree by 33% \\n Increases command point limit by 25",
+     "ru": "Превратить маллорн в Гарнизон галадрим\\nПозволяет набирать отряды пехоты Лотлориэна\\nУвеличивает броню маллорна на +33%\\nУвеличивает очки командования на 25",
+     "uk_ai": "Перетворює дерево маллорн на гарнізон ґаладримів\\nДозволяє вербувати піхоту Лотлоріену\\nЗбільшує броню дерева маллорн на 33%\\nЗбільшує ліміт очок командування на 25 од.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreeBarracks",
+     "btn_en": "Primary Upgrade: Galadhrim Garrison (&E)",
+     "btn_ua": "Основне покращення: Гарнізон ґаладримів (&E)",
+     "icon": "BILorienBarracks"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeMallornGreenPasture",
+     "type": "Кнопка",
+     "en": "Primary Upgrade: Green Pasture (&R)",
+     "ru": "Первичное улучшение: Конюшня Золотого леса (&R)",
+     "uk_ai": "Основне покращення: Зелене пасовисько (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreePasture",
+     "btn_en": "Primary Upgrade: Green Pasture (&R)",
+     "btn_ua": "Основне покращення: Зелене пасовисько (&R)",
+     "icon": "BILorienPasture"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeMallornGreenPasture",
+     "type": "Підказка",
+     "en": "Turns the Mallorn Tree into a Green Pasture \\n Allows the recruitment of Riders of the Naith \\n Increases armour of the Mallorn Tree by 33% \\n Increases command point limit by 25",
+     "ru": "Превратить маллорн в Конюшню Золотого леса\\nПозволяет набирать Всадников Наит\\nУвеличивает броню маллорна на +33%\\nУвеличивает очки командования на 25",
+     "uk_ai": "Перетворює дерево маллорн на зелене пасовисько\\nДозволяє вербувати вершників Наїту\\nЗбільшує броню дерева маллорн на 33%\\nЗбільшує ліміт очок командування на 25 од.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreePasture",
+     "btn_en": "Primary Upgrade: Green Pasture (&R)",
+     "btn_ua": "Основне покращення: Зелене пасовисько (&R)",
+     "icon": "BILorienPasture"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeMallornStorehouse",
+     "type": "Кнопка",
+     "en": "Primary Upgrade: Storehouse (&T)",
+     "ru": "Первичное улучшение: Сокровищница (&T)",
+     "uk_ai": "Основне покращення: Сховище (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreeStorage",
+     "btn_en": "Primary Upgrade: Storehouse (&T)",
+     "btn_ua": "Основне покращення: Сховище (&T)",
+     "icon": "BILorienStoreHouse"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeMallornStorehouse",
+     "type": "Підказка",
+     "en": "Turns the Mallorn Tree into a Storehouse \\n Increases resource production of the Mallorn Tree \\n Allows the purchase of various upgrades \\n  Reduces cost of upgrades \\n Increases command point limit by 50",
+     "ru": "Превратить маллорн в Сокровищницу\\nУвеличивает производство ресурсов маллорнами\\nПозволяет исследовать различные улучшения\\nСнижает стоимость улучшений\\nУвеличивает очки командования на 50",
+     "uk_ai": "Перетворює дерево маллорн на сховище\\nЗбільшує видобуток ресурсів дерева маллорн\\nДозволяє придбати різні покращення\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMallornTreeStorage",
+     "btn_en": "Primary Upgrade: Storehouse (&T)",
+     "btn_ua": "Основне покращення: Сховище (&T)",
+     "icon": "BILorienStoreHouse"
+    }
+   ]
+  },
+  {
+   "назва": "Hidden Sanctum",
+   "uk_назва": "Таємне святилище",
+   "об'єкт": "ElvenHiddenSanctum",
+   "icon": "UIHiddenSanctum",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructElvenHiddenSanctum",
+     "type": "Кнопка",
+     "en": "Build Hidden Sanctum (&R)",
+     "ru": "Построить Тайное святилище (&R)",
+     "uk_ai": "Таємне святилище (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenHiddenSanctum",
+     "btn_en": "Build Hidden Sanctum (&R)",
+     "btn_ua": "Таємне святилище (&R)",
+     "icon": "UIHiddenSanctum",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipElvenHiddenSanctum",
+     "type": "Підказка",
+     "en": "Trains Radiant-maidens, Knights of Amroth Amdírion and Nandor Hîr-Hathol \\n Limited to 1",
+     "ru": "Позволяет призывать сияющих дев, рыцарей Амрота Амдириона и Nandor Hоr-Hathol\\nОграничение - 1",
+     "uk_ai": "Тренування сяйних дів, лицарів Амрота Амдіріон і Нандор Гір-Гатол\\nМаксимум 1 святилище одночасно",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenHiddenSanctum",
+     "btn_en": "Build Hidden Sanctum (&R)",
+     "btn_ua": "Таємне святилище (&R)",
+     "icon": "UIHiddenSanctum",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "OBJECT:HiddenSanctum",
+     "type": "Назва",
+     "en": "Hidden Sanctum",
+     "ru": "Тайное святилище",
+     "uk_ai": "Таємне святилище",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "OBJECT:HiddenSanctumDescription",
+     "type": "Опис",
+     "en": "Level 2: +10% faster build speed\\n Level 3: +25% faster build speed",
+     "ru": "Уровень 2: +10% скорости работы\\nУровень 3: +25% скорости работы",
+     "uk_ai": "Рівень 2: +10% до швидкості тренування\\nРівень 3: +25% до швидкості тренування",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:LongMemory",
+     "type": "Кнопка",
+     "en": "Long Memory (&W)",
+     "ru": "Долгая память (&W)",
+     "uk_ai": "Довга пам'ять (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SanctumLongMemory",
+     "btn_en": "Long Memory (&W)",
+     "btn_ua": "Довга пам'ять (&W)",
+     "icon": "UISanctumLongMemory"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipLongMemory",
+     "type": "Підказка",
+     "en": "Targeted units are permanently upgraded with +15% attack range, +25% vision and immunity to terror but gain -33% experience  \\n  Left click icon then left click on target units",
+     "ru": "Союзные отряды в радиусе действия навсегда получают +15% дальности атаки, +25% обзора и становятся невосприимчивыми к ужасу, но набирают опыт на -33% медленнее\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды",
+     "uk_ai": "Вказані загони назавжди отримують +15% дальності атаки, +25% дальності огляду й імунітет до жаху, але на 33% повільніше набирають досвід\\nКлікніть на іконку, потім оберіть потрібні загони",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SanctumLongMemory",
+     "btn_en": "Long Memory (&W)",
+     "btn_ua": "Довга пам'ять (&W)",
+     "icon": "UISanctumLongMemory"
+    },
+    {
+     "var": "CONTROLBAR:ArmorofDoriath",
+     "type": "Кнопка",
+     "en": "Armour of Doriath (&E)",
+     "ru": "Доспехи Дориата (&E)",
+     "uk_ai": "Обладунки Доріату (&E)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SanctumArmorDoriath",
+     "btn_en": "Armour of Doriath (&E)",
+     "btn_ua": "Обладунки Доріату (&E)",
+     "icon": "UISanctumArmor"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipArmorofDoriath",
+     "type": "Підказка",
+     "en": "Requires Level 2 Hidden Sanctum\\nTargeted units are permanently upgraded with time-worn armour\\n Targeted units autoheal +50% better, gain +60 health and reflect damage taken but lose -10% movement speed \\n Left click icon then left click on target units",
+     "ru": "Требуется Тайное святилище 2 уровня\\nСоюзные отряды в радиусе действия получают зачарованные доспехи\\nУсиленные отряды автоисцеляются на +50% быстрее, получают +60 здоровья и отражают полученный урон, теряя -10% скорости передвижения\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды",
+     "uk_ai": "Необхідно: Таємне святилище 2 рівня\\nОбрані загони назавжди отримують старовинні обладунки\\nОбрані загони на 50% краще самозцілюються, отримують +60 од. здоров'я й відбивають частину отриманих пошкоджень, але втрачають 10% швидкості руху\\nКлікніть на іконку, потім оберіть потрібні загони",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SanctumArmorDoriath",
+     "btn_en": "Armour of Doriath (&E)",
+     "btn_ua": "Обладунки Доріату (&E)",
+     "icon": "UISanctumArmor"
+    },
+    {
+     "var": "CONTROLBAR:StatueOfAmroth",
+     "type": "Кнопка",
+     "en": "Statue of Amroth (&D)",
+     "ru": "Статуя Амрота (&D)",
+     "uk_ai": "Статуя Амрота (&D)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_StatueOfAmroth",
+     "btn_en": "Statue of Amroth (&D)",
+     "btn_ua": "Статуя Амрота (&D)",
+     "icon": "BILorienStatue"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipStatueofAmroth",
+     "type": "Підказка",
+     "en": "Modifier Type: Spell\\n +50% recharge speed for Hidden Sanctum spells and -15% crush deceleration for Knights of Amroth Amdírion\\n Recharges Hidden Sanctum spells upon purchase \\nPassive ability",
+     "ru": "Тип модификатора: Заклинание\\n+50% скорости перезарядки заклинаний Тайного святилища и -15% замедления при растаптывании для Рыцарей Амрота Амдириона\\nПерезаряжает заклинания Тайного святилища после исследования\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Заклинання\\nЗаклинання Таємного святилища відновлюються на 50% швидше, а лицарі Амрота Амдіріон на 15% менше сповільнюються під час топтання\\nПісля придбання миттєво відновлює заклинання Таємного святилища\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_StatueOfAmroth",
+     "btn_en": "Statue of Amroth (&D)",
+     "btn_ua": "Статуя Амрота (&D)",
+     "icon": "BILorienStatue"
+    },
+    {
+     "var": "CONTROLBAR:PurchaseUpgradeHiddenSenctumLevel2",
+     "type": "Кнопка",
+     "en": "Upgrade Hidden Sanctum to Level 2 (&A)",
+     "ru": "Улучшить Тайное святилище до уровня 2 (&A)",
+     "uk_ai": "Покращити Таємне святилище до 2-го рівня (&A)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeHiddenSanctumLevel2",
+     "btn_en": "Upgrade Hidden Sanctum to Level 2 (&A)",
+     "btn_ua": "Покращити Таємне святилище до 2-го рівня (&A)",
+     "icon": "UIUpgradeLorien",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildHiddenSenctumLevel2",
+     "type": "Підказка",
+     "en": "Allows training of Knights of Amroth Amdírion\\nUnlocks Armour of Doriath ability\\n+10% faster build speed",
+     "ru": "Позволяет призывать рыцарей Амрота Амдириона\\nРазблокирует способность Доспехи Дориата\\n+10% скорости работы",
+     "uk_ai": "Дозволяє тренувати лицарів Амрота Амдіріон\\nВідкриває здібність «Обладунки Доріату»\\n+10% до швидкості тренування",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeHiddenSanctumLevel2",
+     "btn_en": "Upgrade Hidden Sanctum to Level 2 (&A)",
+     "btn_ua": "Покращити Таємне святилище до 2-го рівня (&A)",
+     "icon": "UIUpgradeLorien",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "CONTROLBAR:PurchaseUpgradeHiddenSenctumLevel3",
+     "type": "Кнопка",
+     "en": "Upgrade Hidden Sanctum to Level 3 (&A)",
+     "ru": "Улучшить Тайное святилище до уровня 3 (&A)",
+     "uk_ai": "Покращити Таємне святилище до 3-го рівня (&A)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeHiddenSanctumLevel3",
+     "btn_en": "Upgrade Hidden Sanctum to Level 3 (&A)",
+     "btn_ua": "Покращити Таємне святилище до 3-го рівня (&A)",
+     "icon": "UIUpgradeLorien",
+     "cost": {
+      "gold": 300
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildHiddenSenctumLevel3",
+     "type": "Підказка",
+     "en": "Allows training of Nandor Hîr-Hathol\\n+25% faster build speed \\n Adds defensive arrow tower",
+     "ru": "Позволяет призывать Нандор Хир-Хатол\\n+25% скорости работы\\nДобавляет защитную башню со стрелками",
+     "uk_ai": "Дозволяє тренувати Нандор Гір-Гатол\\n+25% до швидкості тренування\\nДодає захисну вежу",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeHiddenSanctumLevel3",
+     "btn_en": "Upgrade Hidden Sanctum to Level 3 (&A)",
+     "btn_ua": "Покращити Таємне святилище до 3-го рівня (&A)",
+     "icon": "UIUpgradeLorien",
+     "cost": {
+      "gold": 300
+     }
+    }
+   ],
+   "юніти": [
+    {
+     "назва": "Alcarwen",
+     "uk_назва": "Алкарвен",
+     "об'єкт": "ElvenHandmaiden",
+     "icon": "UIHandmaiden",
+     "рядки": [
+      {
+       "var": "CONTROLBAR:ConstructHandmaidenHorde",
+       "type": "Кнопка",
+       "en": "Alcarwen (&R)",
+       "ru": "Alcarwen (&R)",
+       "uk_ai": "Алкарвен (&R)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructHandmaidens",
+       "btn_en": "Alcarwen (&R)",
+       "btn_ua": "Алкарвен (&R)",
+       "icon": "UIHandmaiden",
+       "cost": {
+        "gold": 425
+       }
+      },
+      {
+       "var": "CONTROLBAR:ToolTipBuildHandmaidenHorde",
+       "type": "Підказка",
+       "en": "Radiant-maiden\\nStrong unit that provides buffs to friendly units \\n\\n These elf-maidens were part of the Lady's innermost circle. Learned in the subtle magic of the Eldar, their abilities have been infused with the splendour of Nenya.",
+       "ru": "Сияющая дева\\nОдиночная воительница, усиливающая дружественные отряды на поле боя\\n\\nЭти эльфийские девы были частью самого близкого круга Владычицы. Обученные тонкой магии эльдар, их способности пропитаны великолепием Нэньи.",
+       "uk_ai": "Сяйні діви\\nПосилюють союзні загони\\n\\nЦі ельфійські діви належали до найближчого оточення Володарки. Вони обізнані в тонкій магії елдарів, а їхні здібності сповнені сяйвом Неньї.",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructHandmaidens",
+       "btn_en": "Alcarwen (&R)",
+       "btn_ua": "Алкарвен (&R)",
+       "icon": "UIHandmaiden",
+       "cost": {
+        "gold": 425
+       }
+      },
+      {
+       "var": "OBJECT:ElvenHandmaiden",
+       "type": "Назва",
+       "en": "Alcarwen",
+       "ru": "Alcarwen",
+       "uk_ai": "Алкарвен",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": ""
+      },
+      {
+       "var": "CONTROLBAR:HandmaidenFaithfulService",
+       "type": "Кнопка",
+       "en": "Faithful Service",
+       "ru": "Верное служение",
+       "uk_ai": "Вірне служіння",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_FaithfulService",
+       "btn_en": "Faithful Service",
+       "btn_ua": "Вірне служіння",
+       "icon": "UIBlessedEarth"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipHandmaidenFaithfulService",
+       "type": "Підказка",
+       "en": "Modifier Type: Spell \\n Handmaiden grants +15% armour to Galadriel when she is nearby \\nPassive ability",
+       "ru": "Тип модификатора: Заклинание\\nСияющая дева дарует +15% брони Галадриэль, находясь рядом с ней\\nПассивная способность",
+       "uk_ai": "Тип ефекту: Заклинання\\nПоруч зі служницею броня Ґаладріель зростає на 15%.\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_FaithfulService",
+       "btn_en": "Faithful Service",
+       "btn_ua": "Вірне служіння",
+       "icon": "UIBlessedEarth"
+      },
+      {
+       "var": "CONTROLBAR:HandmaidenGoldenWoodGlaive",
+       "type": "Кнопка",
+       "en": "Golden Wood Glaive (&R)",
+       "ru": "Глефа Золотого леса (&R)",
+       "uk_ai": "Глефа Золотого лісу (&R)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_PurchaseGoldenWoodGlaive",
+       "btn_en": "Golden Wood Glaive (&R)",
+       "btn_ua": "Глефа Золотого лісу (&R)",
+       "icon": "UIHandmaidenRank"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipHandmaidenGoldenWoodGlaive",
+       "type": "Підказка",
+       "en": "Upgrades the Handmaiden with a Golden Wood Glaive \\n When equipped, adds minor splash damage to the Handmaiden's attacks",
+       "ru": "Вооружить сияющую деву глефой Золотого леса\\nПри использовании добавляет урон по площади атакам сияющей девы",
+       "uk_ai": "Озброює служницю списом Золотого лісу\\nПісля оснащення атаки служниці завдають незначних пошкоджень по площі",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_PurchaseGoldenWoodGlaive",
+       "btn_en": "Golden Wood Glaive (&R)",
+       "btn_ua": "Глефа Золотого лісу (&R)",
+       "icon": "UIHandmaidenRank"
+      },
+      {
+       "var": "CONTROLBAR:HandmaidenRadiance",
+       "type": "Кнопка",
+       "en": "Radiance",
+       "ru": "Сияние",
+       "uk_ai": "Сяйво",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_HandmaidenRadiance",
+       "btn_en": "Radiance",
+       "btn_ua": "Сяйво",
+       "icon": "UIMaidenRadiance"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipHandmaidenRadiance",
+       "type": "Підказка",
+       "en": "Modifier Type: Spell \\n Each consecutive attack grants nearby Lorien melee units +5% attack damage up to a maximum of 20% for 8 seconds \\nPassive ability",
+       "ru": "Тип модификатора: Заклинание\\nПоследовательные атаки Сияющей девы, увеличивают урон ближайших лориэнских отрядов ближнего боя на +5% до максимума в +20% в течение 8 секунд\\nПассивная способность",
+       "uk_ai": "Тип ефекту: Заклинання\\nКожна наступна атака дає загонам ближнього бою Лоріену поблизу +5% до пошкоджень (максимум 20%) на 8 сек.\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_HandmaidenRadiance",
+       "btn_en": "Radiance",
+       "btn_ua": "Сяйво",
+       "icon": "UIMaidenRadiance"
+      },
+      {
+       "var": "CONTROLBAR:GleamOfNenya",
+       "type": "Кнопка",
+       "en": "Gleam of Nenya (&C)",
+       "ru": "Отблеск Нэньи (&C)",
+       "uk_ai": "Відблиск Неньї (&C)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityGleamOfNenya",
+       "btn_en": "Gleam of Nenya (&C)",
+       "btn_ua": "Відблиск Неньї (&C)",
+       "icon": "UIMaidenGleam"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipGleamOfNenya",
+       "type": "Підказка",
+       "en": "Requires Level 3 \\n Wielding a fragment of Nenya's power allows the Handmaiden to cleanse the land before her, knocking back and dealing minor damage to enemy units in a straight line\\n Left click icon then left click on target",
+       "ru": "Требуется уровень 3\\nВладея частицей силы Нэньи, Сияющая дева способна очистить землю перед собой, нанося урон и отбрасывая врагов по прямой линии\\nЩелкните левой кнопкой мыши на значок, затем на цель",
+       "uk_ai": "Необхідно: Рівень 3\\nЧастка сили Неньї дає служниці змогу очистити землю перед собою: вороги на прямій лінії відкидаються й отримують незначні пошкодження\\nКлікніть на іконку, потім оберіть ціль",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityGleamOfNenya",
+       "btn_en": "Gleam of Nenya (&C)",
+       "btn_ua": "Відблиск Неньї (&C)",
+       "icon": "UIMaidenGleam"
+      },
+      {
+       "var": "CONTROLBAR:ElvenHealLorien",
+       "type": "Кнопка",
+       "en": "Lembas",
+       "ru": "Лембас",
+       "uk_ai": "Лембас",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityElvenHeal_Lorien",
+       "btn_en": "Lembas",
+       "btn_ua": "Лембас",
+       "icon": "UIElvenHealLorien"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipElvenHealLorien",
+       "type": "Підказка",
+       "en": "Requires Level 2\\nElven units regain health while outside of combat\\nPassive ability",
+       "ru": "Требуется уровень 2\\nЭльфийские войска восстанавливают здоровье вне боя\\nПассивная способность",
+       "uk_ai": "Необхідно: Рівень 2\\nЕльфійські загони відновлюють здоров'я поза боєм\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityElvenHeal_Lorien",
+       "btn_en": "Lembas",
+       "btn_ua": "Лембас",
+       "icon": "UIElvenHealLorien"
+      }
+     ]
+    },
+    {
+     "назва": "Amroth-na-Erphin",
+     "uk_назва": "Амрот-на-Ерфін",
+     "об'єкт": "ElvenAmrothKnightHorde",
+     "icon": "UILorienAmrothKnightNew",
+     "рядки": [
+      {
+       "var": "CONTROLBAR:ConstructElvenAmrothKnightHorde",
+       "type": "Кнопка",
+       "en": "Amroth-na-Erphin (&T)",
+       "ru": "Amroth-na-Erphin (&T)",
+       "uk_ai": "Амрот-на-Ерфін (&T)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructElvenAmrothKnightHorde",
+       "btn_en": "Amroth-na-Erphin (&T)",
+       "btn_ua": "Амрот-на-Ерфін (&T)",
+       "icon": "UILorienAmrothKnightNew",
+       "cost": {
+        "gold": 1000
+       }
+      },
+      {
+       "var": "CONTROLBAR:ToolTipBuildElvenAmrothKnightHorde",
+       "type": "Підказка",
+       "en": "Knights of Amroth Amdírion\\n Requires Level 2 Hidden Sanctum \\nElite Cavalry \\nStrong vs. Archers \\n \\n Though their King has long disappeared, these Sindarin nobles continue to hold their oaths and ride forth to defend Lórien as Amroth's household guard.",
+       "ru": "Рыцари Амрота Амдириона\\nТребуется Тайное святилище 2 уровня\\nТип: Элитная кавалерия\\nСильны против лучников\\n\\nХотя их король давно исчез, эти дворяне синдарин продолжают держать свою клятву и отправляются защищать Лориэн в качестве cтражей Дол Амрота.",
+       "uk_ai": "Лицарі Амрота Амдіріон\\nНеобхідно: Таємне святилище 2 рівня\\nЕлітна кавалерія\\nЕфективні проти лучників\\n\\nХоча їхній король давно зник, ці синдарські вельможі й досі тримають свої присяги й виїжджають боронити Лоріен як особиста варта Амрота.",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructElvenAmrothKnightHorde",
+       "btn_en": "Amroth-na-Erphin (&T)",
+       "btn_ua": "Амрот-на-Ерфін (&T)",
+       "icon": "UILorienAmrothKnightNew",
+       "cost": {
+        "gold": 1000
+       }
+      },
+      {
+       "var": "OBJECT:HordeElvenAmrothKnight",
+       "type": "Назва",
+       "en": "Amroth-na-Erphin",
+       "ru": "Рыцари Амрота",
+       "uk_ai": "Амрот-на-Ерфін",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": ""
+      },
+      {
+       "var": "OBJECT:ElvenAmrothKnight",
+       "type": "Назва (воїн загону)",
+       "en": "Amroth-na-Arphen",
+       "ru": "Рыцарь Амрота",
+       "uk_ai": "Амрот-на-Арфен",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": ""
+      },
+      {
+       "var": "TOOLTIP:LackAngmarSpikedCollars",
+       "type": "Вимога",
+       "en": "Requires Amroth's Knights",
+       "ru": "Требуется Рыцари Амрота",
+       "uk_ai": "Необхідно: «Лицарі Амрота»",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_PurchaseUpgradeAngmarSpikedCollar",
+       "btn_en": "Purchase Shields (&T)",
+       "btn_ua": "Придбати для загону «Щити» (&T)",
+       "icon": "UIAmrothShield",
+       "cost": {
+        "gold": 250
+       }
+      },
+      {
+       "var": "ToolTip:LackElvenForgedBlades",
+       "type": "Вимога",
+       "en": "Research upgrade at Golden Wood Storehouse to enable this equipment \\n When equipped, increases the damage done by melee weapons",
+       "ru": "Исследуется в Сокровищнице Золотого леса\\nУвеличивает урон, наносимый оружием ближнего боя",
+       "uk_ai": "Придбайте покращення в «Сховищі Золотого лісу», щоб відкрити це спорядження\\nПісля оснащення збільшує пошкодження в ближньому бою",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_PurchaseUpgradeElvenForgedBlades",
+       "btn_en": "Purchase Tempered Blades (&C)",
+       "btn_ua": "Придбати для загону «Загартовані клинки» (&C)",
+       "icon": "UILothlorienBladesUpgrade",
+       "cost": {
+        "gold": 300
+       }
+      },
+      {
+       "var": "TOOLTIP:LackLorienBasicTrainingForElves",
+       "type": "Вимога",
+       "en": "Research upgrade at Golden Wood Storehouse to enable this equipment \\n When equipped, increases this battalion to Level 2\\nand allows to regain health outside of combat",
+       "ru": "Исследуется в Сокровищнице Золотого леса\\nОтряд получает уровень 2 и может восстанавливать здоровье вне боя",
+       "uk_ai": "Придбайте покращення в «Сховищі Золотого лісу», щоб відкрити це спорядження\\nПісля оснащення підвищує рівень загону до 2\\nі дає змогу відновлювати здоров'я поза боєм",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_PurchaseUpgradeElvenBasicTrainingForElves",
+       "btn_en": "Purchase Banners of the Golden Wood (&V)",
+       "btn_ua": "Придбати для загону «Стяги Золотого лісу» (&V)",
+       "icon": "UILothlorienBannerUpgrade",
+       "cost": {
+        "gold": 100
+       }
+      },
+      {
+       "var": "CONTROLBAR:ElvenHealLorien",
+       "type": "Кнопка",
+       "en": "Lembas",
+       "див": "Будівлі › Hidden Sanctum › Alcarwen",
+       "btn": "Command_SpecialAbilityElvenHeal_Lorien",
+       "btn_en": "Lembas",
+       "btn_ua": "Лембас",
+       "icon": "UIElvenHealLorien"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipElvenHealLorien",
+       "type": "Підказка",
+       "en": "Requires Level 2\\nElven units regain health while outside of combat\\nPassive ability",
+       "див": "Будівлі › Hidden Sanctum › Alcarwen",
+       "btn": "Command_SpecialAbilityElvenHeal_Lorien",
+       "btn_en": "Lembas",
+       "btn_ua": "Лембас",
+       "icon": "UIElvenHealLorien"
+      }
+     ]
+    },
+    {
+     "назва": "Nandor Hîr-Hathol",
+     "uk_назва": "Нандор Гір-Гатол",
+     "об'єкт": "NandorBlademasterHorde",
+     "icon": "UILorienNandorNew",
+     "рядки": [
+      {
+       "var": "CONTROLBAR:ConstructNandorBlademasterHorde",
+       "type": "Кнопка",
+       "en": "Nandor Hîr-Hathol (&S)",
+       "ru": "Nandor Hоr-Hathol (&S)",
+       "uk_ai": "Нандор Гір-Гатол (&S)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructNandorBlademasterHorde",
+       "btn_en": "Nandor Hîr-Hathol (&S)",
+       "btn_ua": "Нандор Гір-Гатол (&S)",
+       "icon": "UILorienNandorNew",
+       "cost": {
+        "gold": 1600
+       }
+      },
+      {
+       "var": "CONTROLBAR:ToolTipBuildNandorBlademasterHorde",
+       "type": "Підказка",
+       "en": "Requires Level 3 Hidden Sanctum \\nHero Unit. Limited to 2 \\nStrong vs. All Units \\n \\n Before the Galadhrim arrived, these Telerin elves had already lived in Lórien for millenia. They carry with them great wisdom and strength, and are counted amongst the greatest warriors in all of Elvendom.",
+       "ru": "Требуется Тайное святилище 3 уровня\\nТип: Героический отряд\\nСильны против всех\\nОграничение - 2\\n\\nДо прибытия галадрим, эти эльфы-тэлерин уже тысячелетиями жили в Лориэне. Они несли с собой Великую Мудрость и Силу и считаются одними из величайших воинов всего Эльвенда.",
+       "uk_ai": "Необхідно: Таємне святилище 3 рівня\\nГероїчний загін. Максимум 2 одночасно\\nЕфективні проти всіх загонів\\n\\nЩе до приходу ґаладримів ці ельфи-телери тисячоліттями жили в Лоріені. Вони несуть із собою велику мудрість і силу й належать до найвеличніших воїнів серед усіх ельфів.",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ConstructNandorBlademasterHorde",
+       "btn_en": "Nandor Hîr-Hathol (&S)",
+       "btn_ua": "Нандор Гір-Гатол (&S)",
+       "icon": "UILorienNandorNew",
+       "cost": {
+        "gold": 1600
+       }
+      },
+      {
+       "var": "OBJECT:HordeNandorBlademaster",
+       "type": "Назва",
+       "en": "Nandor Hîr-Hathol",
+       "ru": "Nandor Hоr-Hathol",
+       "uk_ai": "Нандор Гір-Гатол",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": ""
+      },
+      {
+       "var": "OBJECT:NandorBlademaster",
+       "type": "Назва (воїн загону)",
+       "en": "Nandor Hîr-Hathol",
+       "ru": "Nandor Hоr-Hathol",
+       "uk_ai": "Нандор Гір-Гатол",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": ""
+      },
+      {
+       "var": "CONTROLBAR:ToggleNandorWeaponsAxe",
+       "type": "Кнопка",
+       "en": "Switch to Axe (&W)",
+       "ru": "Переключиться на топоры (&W)",
+       "uk_ai": "Взяти сокиру (&W)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ToggleNandorAxeWeapon",
+       "btn_en": "Switch to Axe (&W)",
+       "btn_ua": "Взяти сокиру (&W)",
+       "icon": "UINandorAxeToggle"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipToggleNandorWeapons",
+       "type": "Підказка",
+       "en": "Left click to switch weapons\\n\\n Swords strong vs. infantry and heroes \\n Axes strong vs. buildings, cavalry, monsters, and siege machines",
+       "ru": "ЛКМ для переключения оружия\\n\\nМечи эффективны против обычной пехоты и героев\\nТопоры эффективны против кавалерии, монстров, осадных орудий и строений",
+       "uk_ai": "Клікніть, щоб змінити зброю\\n\\nМечі ефективні проти піхоти й героїв\\nСокири ефективні проти споруд, кавалерії, істот і облогових машин",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ToggleNandorAxeWeapon",
+       "btn_en": "Switch to Axe (&W)",
+       "btn_ua": "Взяти сокиру (&W)",
+       "icon": "UINandorAxeToggle"
+      },
+      {
+       "var": "CONTROLBAR:NandorPassive",
+       "type": "Кнопка",
+       "en": "Laegrim",
+       "ru": "Laegrim",
+       "uk_ai": "Лаеґрім",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_NandorPassive",
+       "btn_en": "Laegrim",
+       "btn_ua": "Лаеґрім",
+       "icon": "uinandornewpower"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipNandorPassive",
+       "type": "Підказка",
+       "en": "Modifier Type: Spell\\n Nandor Hîr-Hathol are immune to fear, terror and knockback\\n Passive ability",
+       "ru": "Тип модификатора: Заклинание\\nNandor Hor-Hathol невосприимчивы к страху, ужасу и отбрасыванию\\nПассивная способность",
+       "uk_ai": "Тип ефекту: Заклинання\\nНандор Гір-Гатол мають імунітет до страху, жаху й відкидання\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_NandorPassive",
+       "btn_en": "Laegrim",
+       "btn_ua": "Лаеґрім",
+       "icon": "uinandornewpower"
+      },
+      {
+       "var": "CONTROLBAR:NandorUnscathed",
+       "type": "Кнопка",
+       "en": "For Lórinand! (&T)",
+       "ru": "За Лоринанд! (&T)",
+       "uk_ai": "За Лоринанд! (&T)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityNandorUnscathed",
+       "btn_en": "For Lórinand! (&T)",
+       "btn_ua": "За Лоринанд! (&T)",
+       "icon": "UINandorUnscathed"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipNandorUnscathed",
+       "type": "Підказка",
+       "en": "Required: Rank 3\\n Nandor Hîr-Hathol temporarily deal additional magic damage and will reflect damage to attacking enemies for 30 seconds \\n Left click to activate",
+       "ru": "Требуется уровень 3\\nNandor Hor-Hathol наносят дополнительный урон магией и отражают полученный урон в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+       "uk_ai": "Необхідно: Рівень 3\\nНа 30 сек. Нандор Гір-Гатол завдають додаткових пошкоджень магією й відбивають пошкодження на ворогів, що їх атакують\\nКлікніть, щоб активувати",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityNandorUnscathed",
+       "btn_en": "For Lórinand! (&T)",
+       "btn_ua": "За Лоринанд! (&T)",
+       "icon": "UINandorUnscathed"
+      },
+      {
+       "var": "CONTROLBAR:NandorTreasure",
+       "type": "Кнопка",
+       "en": "Treasures of Ossiriand (&C)",
+       "ru": "Сокровища Оссирианда (&C)",
+       "uk_ai": "Скарби Оссіріанду (&C)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityNandorTreasure",
+       "btn_en": "Treasures of Ossiriand (&C)",
+       "btn_ua": "Скарби Оссіріанду (&C)",
+       "icon": "UINandorTreasure"
+      },
+      {
+       "var": "CONTROLBAR:ToolTipNandorTreasure",
+       "type": "Підказка",
+       "en": "Required: Rank 6\\nGrants Tempered Blades, Elven Armour, and Mallorn Bows to units in radius\\n Left click on icon then left click on target units",
+       "ru": "Требуется уровень 6\\nПозволяет даровать кованые клинки, эльфийские доспехи и луки из маллорна союзным отрядам в радиусе действия\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды",
+       "uk_ai": "Необхідно: Рівень 6\\nДає загонам у радіусі дії загартовані клинки, ельфійську броню й луки з маллорна\\nКлікніть на іконку, потім оберіть потрібні загони",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_SpecialAbilityNandorTreasure",
+       "btn_en": "Treasures of Ossiriand (&C)",
+       "btn_ua": "Скарби Оссіріанду (&C)",
+       "icon": "UINandorTreasure"
+      },
+      {
+       "var": "CONTROLBAR:ToggleNandorWeaponsSword",
+       "type": "Кнопка",
+       "en": "Switch to Sword (&W)",
+       "ru": "Переключиться на мечи (&W)",
+       "uk_ai": "Взяти меч (&W)",
+       "status": "вичитано",
+       "джерело": "Factions/Elves_reviewed.json",
+       "uk": "",
+       "btn": "Command_ToggleNandorSwordWeapon",
+       "btn_en": "Switch to Sword (&W)",
+       "btn_ua": "Взяти меч (&W)",
+       "icon": "UINandorSwordToggle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "назва": "Ent Moot",
+   "uk_назва": "Рада ентів",
+   "об'єкт": "ElvenEntMoot",
+   "icon": "BILorienEntmoot",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructEntMoot",
+     "type": "Кнопка",
+     "en": "Build Ent Moot (&N)",
+     "ru": "Энтомолвище (&N)",
+     "uk_ai": "Рада ентів (&N)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenEntMoot",
+     "btn_en": "Build Ent Moot (&N)",
+     "btn_ua": "Рада ентів (&N)",
+     "icon": "BILorienEntmoot",
+     "cost": {
+      "gold": 800
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipElvenEntMoot",
+     "type": "Підказка",
+     "en": "Recruits Ents",
+     "ru": "Позволяет призывать энтов",
+     "uk_ai": "Дозволяє прикликати ентів",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenEntMoot",
+     "btn_en": "Build Ent Moot (&N)",
+     "btn_ua": "Рада ентів (&N)",
+     "icon": "BILorienEntmoot",
+     "cost": {
+      "gold": 800
+     }
+    },
+    {
+     "var": "OBJECT:ElvenEntsMoot",
+     "type": "Назва",
+     "en": "Ent Moot",
+     "ru": "Энтомолвище",
+     "uk_ai": "Рада ентів",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "OBJECT:ElvenEntMootDescription",
+     "type": "Опис",
+     "en": "Recruits Ents",
+     "ru": "Позволяет призывать энтов",
+     "uk_ai": "Дозволяє прикликати ентів",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ConstructEnt",
+     "type": "Кнопка",
+     "en": "Ent (&W)",
+     "ru": "Энт (&W)",
+     "uk_ai": "Ент (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructEntGeneric",
+     "btn_en": "Ent (&W)",
+     "btn_ua": "Ент (&W)",
+     "icon": "UIEntGeneral",
+     "cost": {
+      "gold": 700
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildEnt",
+     "type": "Підказка",
+     "en": "Strong vs. Structures, Swordsmen and Archers\\n Limited to 8 \\n \\n The Elves began it: waking up the trees, teaching them to speak.",
+     "ru": "Сильны против мечников, лучников и строений\\nОграничение - 8\\n\\nЭльфы начали это: пробудили деревья, научили их говорить.",
+     "uk_ai": "Ефективні проти споруд, мечників і лучників\\nМаксимум 8 одночасно\\n\\nЦе ельфи почали: будили дерева, вчили їх говорити.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructEntGeneric",
+     "btn_en": "Ent (&W)",
+     "btn_ua": "Ент (&W)",
+     "icon": "UIEntGeneral",
+     "cost": {
+      "gold": 700
+     }
+    }
+   ]
+  },
+  {
+   "назва": "Talan",
+   "uk_назва": "Талан",
+   "об'єкт": "ElvenBattleTower",
+   "icon": "BILorienFlet",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructElvenBattleTower",
+     "type": "Кнопка",
+     "en": "Build Lórien Talan (&Y)",
+     "ru": "Возвести талан Лориэна (&Y)",
+     "uk_ai": "Талан Лоріену (&Y)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenWatchTower",
+     "btn_en": "Build Lórien Talan (&Y)",
+     "btn_ua": "Талан Лоріену (&Y)",
+     "icon": "BILorienFlet",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipConstructTalan",
+     "type": "Підказка",
+     "en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output \\n Passively increases production of nearby Mallorn Trees by 10%",
+     "ru": "Оборонительная башня, атакующая ближайших врагов стрелами\\nДля увеличения наносимого урона в башне может быть размещен отряд лучников\\nПассивно увеличивает производство ресурсов ближайшими маллорнами на +10%",
+     "uk_ai": "Дерево з платформою, з якої вартові стріляють по ворогах\\nМожна додатково розмістити лучників, щоб збільшити пошкодження\\nПостійно збільшує видобуток маллорнів, що поблизу, на 10%",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenWatchTower",
+     "btn_en": "Build Lórien Talan (&Y)",
+     "btn_ua": "Талан Лоріену (&Y)",
+     "icon": "BILorienFlet",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "OBJECT:LothlorienFlet",
+     "type": "Назва",
+     "en": "Talan",
+     "ru": "Талан",
+     "uk_ai": "Талан",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "OBJECT:GenericSentryTowerDescription",
+     "type": "Опис",
+     "en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output",
+     "ru": "Оборонительное сооружение, атакующее ближайших врагов стрелами\\nДля увеличения наносимого урона в башне может быть размещен отряд лучников",
+     "uk_ai": "Оборонна вежа, що атакує ворогів поблизу\\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
+     "status": "вичитано",
+     "джерело": "Factions/Isengard_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:TalanPassiveEco",
+     "type": "Кнопка",
+     "en": "Radiant Presence",
+     "ru": "Сияющее присутствие",
+     "uk_ai": "Сяйна присутність",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_TalanPassive",
+     "btn_en": "Radiant Presence",
+     "btn_ua": "Сяйна присутність",
+     "icon": "uitalanpassive"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipTalanPassiveEco",
+     "type": "Підказка",
+     "en": "The Talan passively increases production of nearby mallorn trees by +10% \\n Passive Ability",
+     "ru": "Талан пассивно увеличивает производство ресурсов ближайшими маллорнами на +10%\\nПассивная способность",
+     "uk_ai": "Талан постійно збільшує видобуток маллорнів поблизу на 10%\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_TalanPassive",
+     "btn_en": "Radiant Presence",
+     "btn_ua": "Сяйна присутність",
+     "icon": "uitalanpassive"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeTalanHiddenVolley",
+     "type": "Кнопка",
+     "en": "Research Hidden Volley (&W)",
+     "ru": "Скрытый залп (&W)",
+     "uk_ai": "Прихований залп (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeHiddenVolley",
+     "btn_en": "Research Hidden Volley (&W)",
+     "btn_ua": "Прихований залп (&W)",
+     "icon": "uiresearchtalanvolley"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeTalanHiddenVolley",
+     "type": "Підказка",
+     "en": "Unlocks the Hidden Volley ability",
+     "ru": "Позволяет талану использовать залп стрел",
+     "uk_ai": "Відкриває здібність «Прихований залп»",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeHiddenVolley",
+     "btn_en": "Research Hidden Volley (&W)",
+     "btn_ua": "Прихований залп (&W)",
+     "icon": "uiresearchtalanvolley"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeTalanTenebrousBoughs",
+     "type": "Кнопка",
+     "en": "Research Tenebrous Boughs (&E)",
+     "ru": "Тенебрусовые ветви (&E)",
+     "uk_ai": "Тінисте гілля (&E)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeTenebrousBoughs",
+     "btn_en": "Research Tenebrous Boughs (&E)",
+     "btn_ua": "Тінисте гілля (&E)",
+     "icon": "uitenebrousboughs"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeTalanTenebrousBoughs",
+     "type": "Підказка",
+     "en": "Unlocks Tenebrous Boughs, which hides the Talan from sight",
+     "ru": "Талан становится скрытым",
+     "uk_ai": "Відкриває «Тінисте гілля», що ховає талан від очей ворога",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeTenebrousBoughs",
+     "btn_en": "Research Tenebrous Boughs (&E)",
+     "btn_ua": "Тінисте гілля (&E)",
+     "icon": "uitenebrousboughs"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeTalanMarchwardenGarrison",
+     "type": "Кнопка",
+     "en": "Research Marchwarden Garrison (&R)",
+     "ru": "Гарнизон стражей рубежей (&R)",
+     "uk_ai": "Гарнізон прикордонників (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMarchwardenGarrison",
+     "btn_en": "Research Marchwarden Garrison (&R)",
+     "btn_ua": "Гарнізон прикордонників (&R)",
+     "icon": "uimarchwadengarrison"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeTalanMarchwardenGarrison",
+     "type": "Підказка",
+     "en": "Unlocks Marchwarden Garrison, allows Talan to temporarily summon a small battalion of bow-wielding Marchwardens for 40 seconds",
+     "ru": "Разблокирует Гарнизон стражей рубежей, позволяя талану вызывать небольшой отряд стражей рубежей, вооруженных луками, на 40 секунд",
+     "uk_ai": "Відкриває «Гарнізон прикордонників»: талан може на 40 сек. прикликати невеликий загін прикордонників із луками",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeMarchwardenGarrison",
+     "btn_en": "Research Marchwarden Garrison (&R)",
+     "btn_ua": "Гарнізон прикордонників (&R)",
+     "icon": "uimarchwadengarrison"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeTalanNiphredilBloom",
+     "type": "Кнопка",
+     "en": "Research Niphredil Bloom (&T)",
+     "ru": "Цветение Нифредиля (&T)",
+     "uk_ai": "Цвіт ніфредилу (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeTalanNiphredilBloom",
+     "btn_en": "Research Niphredil Bloom (&T)",
+     "btn_ua": "Цвіт ніфредилу (&T)",
+     "icon": "uiniphredilbloom"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeTalanNiphredilBloom",
+     "type": "Підказка",
+     "en": "The Talan grants additional +10% production to nearby Mallorn Trees",
+     "ru": "Талан дополнительно увеличивает производство ресурсов ближайшими маллорнами на +10%",
+     "uk_ai": "Талан додатково збільшує видобуток маллорнів поблизу на 10%",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_UpgradeTalanNiphredilBloom",
+     "btn_en": "Research Niphredil Bloom (&T)",
+     "btn_ua": "Цвіт ніфредилу (&T)",
+     "icon": "uiniphredilbloom"
+    },
+    {
+     "var": "CONTROLBAR:UpgradeTalanStatue",
+     "type": "Кнопка",
+     "en": "Research Border Fences (&S)",
+     "ru": "Пограничные заграждения (&S)",
+     "uk_ai": "Прикордонні огорожі (&S)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgrade_TalanStatue",
+     "btn_en": "Research Border Fences (&S)",
+     "btn_ua": "Прикордонні огорожі (&S)",
+     "icon": "uitalanfence"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipUpgradeTalanStatue",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Allies near the Talan gain \\n +25% damage, +25% armour, \\nearn experience +33% faster,\\nand become immune to fear and terror",
+     "ru": "Союзники рядом с таланом наносят\\n+25% урона, получают +25% брони,\\nнабирают опыт на +33% быстрее\\nи становятся невосприимчивыми к страху и ужасу",
+     "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поряд із таланом отримують\\nбонус +25% до пошкоджень та броні,\\nна 33% швидше набирають досвід\\nй отримують імунітет до страху та жаху",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgrade_TalanStatue",
+     "btn_en": "Research Border Fences (&S)",
+     "btn_ua": "Прикордонні огорожі (&S)",
+     "icon": "uitalanfence"
+    },
+    {
+     "var": "CONTROLBAR:TalanHiddenVolley",
+     "type": "Кнопка",
+     "en": "Hidden Volley (&W)",
+     "ru": "Скрытый залп (&W)",
+     "uk_ai": "Прихований залп (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_TalanHiddenVolleyAbility",
+     "btn_en": "Hidden Volley (&W)",
+     "btn_ua": "Прихований залп (&W)",
+     "icon": "uitalanvolley"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipTalanHiddenVolley",
+     "type": "Підказка",
+     "en": "A volley of arrows deals damage to attacking enemies \\n Left click icon then left click on target area",
+     "ru": "Залп стрел, наносящий урон врагам в радиусе действия\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+     "uk_ai": "Залп стріл завдає пошкоджень ворогам, що атакують\\nКлікніть на іконку, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_TalanHiddenVolleyAbility",
+     "btn_en": "Hidden Volley (&W)",
+     "btn_ua": "Прихований залп (&W)",
+     "icon": "uitalanvolley"
+    },
+    {
+     "var": "CONTROLBAR:TalanSummonMarchwardenGarrison",
+     "type": "Кнопка",
+     "en": "Marchwarden Garrison (&R)",
+     "ru": "Гарнизон стражей рубежей (&R)",
+     "uk_ai": "Гарнізон прикордонників (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialPowerTalanMarchwardens",
+     "btn_en": "Marchwarden Garrison (&R)",
+     "btn_ua": "Гарнізон прикордонників (&R)",
+     "icon": "uimarchwadengarrisonpower"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipSummonTalanMarchwardenGarrison",
+     "type": "Підказка",
+     "en": "Summons a small battalion of bow-wielding Marchwardens for 40 seconds\\nLeft click to activate",
+     "ru": "Призывается небольшой отряд стражей рубежей, вооруженных луками, на 40 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "На 40 сек. прикликає невеликий загін прикордонників із луками\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialPowerTalanMarchwardens",
+     "btn_en": "Marchwarden Garrison (&R)",
+     "btn_ua": "Гарнізон прикордонників (&R)",
+     "icon": "uimarchwadengarrisonpower"
+    }
+   ]
+  },
+  {
+   "назва": "Mirror of Galadriel",
+   "uk_назва": "Дзеркало Ґаладріель",
+   "об'єкт": "ElvenMirrorOfGaladriel",
+   "icon": "BILorienWell",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructGaladrielsWell",
+     "type": "Кнопка",
+     "en": "Build Mirror of Galadriel (&M)",
+     "ru": "Зеркало Галадриэли (&M)",
+     "uk_ai": "Дзеркало Ґаладріель (&M)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenMirrorOfGaladriel",
+     "btn_en": "Build Mirror of Galadriel (&M)",
+     "btn_ua": "Дзеркало Ґаладріель (&M)",
+     "icon": "BILorienWell",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "OBJECT:GMirrorDescription",
+     "type": "Підказка",
+     "en": "Researches special faction upgrades \\n Detects stealth \\n Limited to 1",
+     "ru": "Исследует специальные улучшения\\nОбнаруживает скрытых врагов\\nОграничение - 1",
+     "uk_ai": "Дозволяє досліджувати особливі покращення Лотлоріену\\nВиявляє невидимі загони\\nМаксимум 1 одночасно",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructElvenMirrorOfGaladriel",
+     "btn_en": "Build Mirror of Galadriel (&M)",
+     "btn_ua": "Дзеркало Ґаладріель (&M)",
+     "icon": "BILorienWell",
+     "cost": {
+      "gold": 600
+     }
+    },
+    {
+     "var": "OBJECT:ElvenMirrorofGaladriel",
+     "type": "Назва",
+     "en": "Mirror of Galadriel",
+     "ru": "Зеркало Галадриэли",
+     "uk_ai": "Дзеркало Ґаладріель",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ThingsthatAre",
+     "type": "Кнопка",
+     "en": "Things That Are (&W)",
+     "ru": "То, что было (&W)",
+     "uk_ai": "Те, що Є (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ThingsthatAre",
+     "btn_en": "Things That Are (&W)",
+     "btn_ua": "Те, що Є (&W)",
+     "icon": "BILorThing3"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildThingsthatAre",
+     "type": "Підказка",
+     "en": "Increases production speed of Silvan Levy, Silvan Sentries, Silvan Scouts, Sindar Pathstalkers, Sentinels of Cerin Amroth, and Marchwardens by 100% for 55 seconds",
+     "ru": "Сокращает время подготовки ополченцев-сильван, копейщиков-сильван, следопытов-сильван, следопытов-синдар, часовых Керин Амрота и стражей рубежей на 100% в течение 55 секунд",
+     "uk_ai": "На 55 сек. удвічі прискорює підготовку сильванського ополчення, сильванських вартових, сильванських розвідників, синдарських слідопитів, стражів Керін-Амроту й прикордонників",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ThingsthatAre",
+     "btn_en": "Things That Are (&W)",
+     "btn_ua": "Те, що Є (&W)",
+     "icon": "BILorThing3"
+    },
+    {
+     "var": "CONTROLBAR:ThingsthatWere",
+     "type": "Кнопка",
+     "en": "Things That Were (&E)",
+     "ru": "То, что будет (&E)",
+     "uk_ai": "Те, що БУЛО (&E)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeThingsThatWere",
+     "btn_en": "Things That Were (&E)",
+     "btn_ua": "Те, що БУЛО (&E)",
+     "icon": "BILorThing2"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildThingsthatWere",
+     "type": "Підказка",
+     "en": "Decreases cost of Knights of Amroth Amdírion and the Nandor Hîr-Hathol by 20% \\n Player must maintain a Mirror to benefit from this upgrade",
+     "ru": "Уменьшает стоимость рыцарей Амрота и Нандор Хор-Хатол на 20%\\nИгрок должен иметь Зеркало, чтобы воспользоваться этим улучшением",
+     "uk_ai": "Знижує вартість лицарів Амрота Амдіріон і Нандор Гір-Гатол на 20%\\nПокращення діє, лише поки гравець має побудоване Дзеркало Ґаладріель",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeThingsThatWere",
+     "btn_en": "Things That Were (&E)",
+     "btn_ua": "Те, що БУЛО (&E)",
+     "icon": "BILorThing2"
+    },
+    {
+     "var": "CONTROLBAR:ConstructGrandHarvestUpgradeLorien",
+     "type": "Кнопка",
+     "en": "Things That Will Be (&R)",
+     "ru": "То, чему еще не дано свершится (&R)",
+     "uk_ai": "Те, що БУДЕ (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeGrandHarvestLorien",
+     "btn_en": "Things That Will Be (&R)",
+     "btn_ua": "Те, що БУДЕ (&R)",
+     "icon": "BILorThing1"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipBuildGrandHarvestUpgradeLorien",
+     "type": "Підказка",
+     "en": "Grants +25% armour to unupgraded Mallorn Trees, \\n Niphredil Bloom Trees and Storehouses \\n Player must maintain a Mirror to benefit from this upgrade",
+     "ru": "Дает +25% брони неулучшенным маллорнам, цветущим маллорнам и сокровищницам\\nИгрок должен иметь Зеркало, чтобы воспользоваться этим улучшением",
+     "uk_ai": "Дає +25% броні непокращеним маллорнам,\\nмаллорнам із цвітом ніфредилу та сховищам\\nПокращення діє, лише поки гравець має побудоване Дзеркало Ґаладріель",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_PurchaseUpgradeGrandHarvestLorien",
+     "btn_en": "Things That Will Be (&R)",
+     "btn_ua": "Те, що БУДЕ (&R)",
+     "icon": "BILorThing1"
+    }
+   ]
+  },
+  {
+   "назва": "Wall Hub",
+   "uk_назва": "Стінна вежа",
+   "об'єкт": "LorienHedgeWallHub",
+   "icon": "UILorWallHub",
+   "рядки": [
+    {
+     "var": "CONTROLBAR:ConstructElvenWallHub",
+     "type": "Кнопка",
+     "en": "Build Wall Hub (&A)",
+     "ru": "Построить башенку (&A)",
+     "uk_ai": "Стінна вежа (&A)",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructLorienHedgeHub",
+     "btn_en": "Build Wall Hub (&A)",
+     "btn_ua": "Стінна вежа (&A)",
+     "icon": "UILorWallHub",
+     "cost": {
+      "gold": 300
+     }
+    },
+    {
+     "var": "CONTROLBAR:ToolTipConstructElvenWallHub",
+     "type": "Підказка",
+     "en": "Allows the construction of walls",
+     "ru": "Позволяет строить стены",
+     "uk_ai": "Дозволяє будувати стіни",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": "",
+     "btn": "Command_ConstructLorienHedgeHub",
+     "btn_en": "Build Wall Hub (&A)",
+     "btn_ua": "Стінна вежа (&A)",
+     "icon": "UILorWallHub",
+     "cost": {
+      "gold": 300
+     }
+    },
+    {
+     "var": "OBJECT:ElvenCastleWallHub",
+     "type": "Назва",
+     "en": "Wall Hub",
+     "ru": "Башенка",
+     "uk_ai": "Стінна вежа",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    }
+   ]
+  }
+ ],
+ "Герої": [
+  {
+   "назва": "Orophin",
+   "uk_назва": "Орофін",
+   "об'єкт": "ElvenOrophin",
+   "icon": "HIOrophinNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenOrophin",
+     "type": "Назва",
+     "en": "Orophin",
+     "ru": "Орофин",
+     "uk_ai": "Орофін",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenOrophinRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit the strong-armed Marchwarden of Lothlórien, Orophin. \\n \\n A swift and silent guardian of the Golden Wood, Orophin commands a force of Marchwardens to keep safe the southern border of Lothlórien.",
+     "ru": "Призвать опытного стража рубежей, Орофина\\n\\nБыстрый и бесшумный хранитель Золотого леса, Орофин командует силами стражей рубежей, которые охраняют южную границу Лотлориэна.",
+     "uk_ai": "Завербувати вправного прикордонника Лотлоріену Орофіна\\n\\nШвидкий і безшумний вартовий Золотого лісу, Орофін веде загін прикордонників, що охороняють південний кордон Лотлоріену.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenOrophinRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen warrior, Orophin",
+     "ru": "Воскресить павшего героя, Орофина",
+     "uk_ai": "Відродити полеглого в бою Орофіна",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:GwedhanarLeadership",
+     "type": "Кнопка",
+     "en": "Gwedhanar",
+     "ru": "Gwedhanar",
+     "uk_ai": "Брати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GwedhanarFakeLeadershipButtonOrophin",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipGwedhanarLeadershipOrophin",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Haldir and Rumil gain +10% damage and +5% experience gain\\nDoes not stack\\nPassive ability",
+     "ru": "Тип модификатора: Лидерство\\nХалдир и Румиль наносят +10% урона и набирают опыт на +5% быстрее, находясь рядом с Орофином\\nНе сочетается\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Лідерство\\nГалдір і Руміл отримують бонус +10% до пошкоджень і на 5% швидше набирають досвід\\nНе поєднується\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GwedhanarFakeLeadershipButtonOrophin",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:OrophinBladeMaster",
+     "type": "Кнопка",
+     "en": "Megilherdir (&R)",
+     "ru": "Megilherdir (&R)",
+     "uk_ai": "Володар меча (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinBladeMaster",
+     "btn_en": "Megilherdir (&R)",
+     "btn_ua": "Володар меча (&R)",
+     "icon": "HIOrophinSilvanRageNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipOrophinBladeMaster",
+     "type": "Підказка",
+     "en": "Requires Level 2 \\n Modifier Type: Buff \\n Orophin gains\\n+25% damage, +50% armour for 30 seconds\\nOrophin deals splash damage\\n Left click to activate",
+     "ru": "Требуется уровень 3\\nТип модификатора: Лидерство\\nОрофин наносит +25% урона и получает +50% брони на 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 2\\nТип ефекту: Посилення\\nОрофін на 30 сек. отримує бонус\\n+25% до пошкоджень і +50% броні\\nОрофін завдає пошкоджень по площі\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinBladeMaster",
+     "btn_en": "Megilherdir (&R)",
+     "btn_ua": "Володар меча (&R)",
+     "icon": "HIOrophinSilvanRageNew"
+    },
+    {
+     "var": "CONTROLBAR:OrophinLeadership",
+     "type": "Кнопка",
+     "en": "Warden of the Naith",
+     "ru": "Страж Наит",
+     "uk_ai": "Вартовий Наїту",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinLeadership",
+     "btn_en": "Warden of the Naith",
+     "btn_ua": "Вартовий Наїту",
+     "icon": "HIBrothersLeadership"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipOrophinLeadership",
+     "type": "Підказка",
+     "en": "Requires Level 4 \\nModifier Type: Leadership\\nNearby friendly units gain +15% damage\\nPassive ability",
+     "ru": "Требуется уровень 5\\nТип модификатора: Лидерство\\nБлижайшие союзные отряды наносят +15% урона\\nПассивная способность",
+     "uk_ai": "Необхідно: Рівень 4\\nТип ефекту: Лідерство\\nСоюзні загони поблизу отримують бонус +15% до пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinLeadership",
+     "btn_en": "Warden of the Naith",
+     "btn_ua": "Вартовий Наїту",
+     "icon": "HIBrothersLeadership"
+    },
+    {
+     "var": "CONTROLBAR:OrophinGloriousCharge",
+     "type": "Кнопка",
+     "en": "Warden's Defence (&C)",
+     "ru": "Защита стража (&C)",
+     "uk_ai": "Захист вартового (&C)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinGloriousCharge",
+     "btn_en": "Warden's Defence (&C)",
+     "btn_ua": "Захист вартового (&C)",
+     "icon": "uiorophindefence"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipOrophinGloriousCharge",
+     "type": "Підказка",
+     "en": "Requires Level 6\\nModifier Type: Spell \\n Orophin and nearby units gain +50% armour for 30 seconds\\nLeft click to activate",
+     "ru": "Требуется уровень 7\\nТип модификатора: Заклинание\\nОрофин и ближайшие союзные отряды получают +50% брони в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 6\\nТип ефекту: Заклинання\\nОрофін і загони поблизу на 30 сек. отримують бонус +50% броні\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinGloriousCharge",
+     "btn_en": "Warden's Defence (&C)",
+     "btn_ua": "Захист вартового (&C)",
+     "icon": "uiorophindefence"
+    },
+    {
+     "var": "CONTROLBAR:OrophinBorderGuardsJudgement",
+     "type": "Кнопка",
+     "en": "Border Guard's Judgement (&V)",
+     "ru": "Приговор стража границ (&V)",
+     "uk_ai": "Вирок вартового (&V)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_BorderGuardsJudgement",
+     "btn_en": "Border Guard's Judgement (&V)",
+     "btn_ua": "Вирок вартового (&V)",
+     "icon": "uiBorderGuardsJudgement"
+    },
+    {
+     "var": "CONTROLBAR:TooltipOrophinBorderGuardsJudgement",
+     "type": "Підказка",
+     "en": "Requires Level 8 \\n Targeted enemy hero's ability timers are set to just used \\n Left click icon then left click on target",
+     "ru": "Требуется уровень 9\\nВсе активные умения вражеского героя уходят на перезарядку\\nЩелкните левой кнопкой мыши на значок, затем на целевого героя",
+     "uk_ai": "Необхідно: Рівень 8\\nУсі здібності обраного ворожого героя скидаються, ніби їх щойно застосували\\nКлікніть на іконку, потім оберіть ціль",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_BorderGuardsJudgement",
+     "btn_en": "Border Guard's Judgement (&V)",
+     "btn_ua": "Вирок вартового (&V)",
+     "icon": "uiBorderGuardsJudgement"
+    },
+    {
+     "var": "CONTROLBAR:TooltipOrophinBladeMasterGifts",
+     "type": "Підказка",
+     "en": "Requires Level 2 \\n Modifier Type: Buff \\n Orophin gains +25% damage, +50% armour for 30 seconds\\nOrophin deals knockback and splash damage in a wider radius for 30 seconds\\nLeft click to activate",
+     "ru": "Требуется уровень 3\\nТип модификатора: Усиление\\nОрофин наносит +25% урона и получает +50% брони на 30 секунд\\nОрофин атакует по площади и отбрасывает врагов в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 2\\nТип ефекту: Посилення\\nОрофін на 30 сек. отримує бонус +25% до пошкоджень і +50% броні\\nТакож протягом 30 сек. відкидає ворогів своїми ударами й завдає пошкоджень по площі в ширшому радіусі\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityOrophinBladeMasterGifts",
+     "btn_en": "Megilherdir (&R)",
+     "btn_ua": "Володар меча (&R)",
+     "icon": "HIOrophinSilvanRageNew"
+    }
+   ]
+  },
+  {
+   "назва": "Rumil",
+   "uk_назва": "Руміл",
+   "об'єкт": "ElvenRumil",
+   "icon": "HIRumilNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenRumil",
+     "type": "Назва",
+     "en": "Rumil",
+     "ru": "Румиль",
+     "uk_ai": "Руміл",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenRumilRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit the keen-eyed Marchwarden of Lothlórien, Rumil. \\n \\n Rumil is a skilled Elven archer, tasked with leading a group of Marchwardens to watch over the banks of the Nimrodel, where orc incursions have increased of late.",
+     "ru": "Призвать зоркого стража рубежей, Румиля\\n\\nРумиль - опытный эльфийский лучник, которому было поручено руководить группой стражей рубежей, чтобы следить за берегами Нимродэли, где в последнее время участились набеги орков.",
+     "uk_ai": "Завербувати зіркого прикордонника Лотлоріену Руміла\\n\\nРуміл — вправний ельфійський лучник, якому доручено вести загін прикордонників, що стереже береги Німроделі, де останнім часом почастішали набіги орків.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenRumilRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen warrior, Rumil",
+     "ru": "Воскресить павшего героя, Румиля",
+     "uk_ai": "Відродити полеглого в бою Руміла",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:GwedhanarLeadership",
+     "type": "Кнопка",
+     "en": "Gwedhanar",
+     "див": "Герої › Orophin",
+     "btn": "Command_GwedhanarFakeLeadershipButtonRumil",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipGwedhanarLeadershipRumil",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Haldir and Orophin gain +10% damage and +5% experience gain\\nDoes not stack\\nPassive ability",
+     "ru": "Тип модификатора: Лидерство\\nХалдир и Орофин наносят +10% урона и набирают опыт на +5% быстрее, находясь рядом с Румилем\\nНе сочетается\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Лідерство\\nГалдір і Орофін отримують бонус +10% до пошкоджень і на 5% швидше набирають досвід\\nНе поєднується\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GwedhanarFakeLeadershipButtonRumil",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:RumilWoundingArrow",
+     "type": "Кнопка",
+     "en": "Cúthalion (&R)",
+     "ru": "Cûthalion (&R)",
+     "uk_ai": "Тугий лук (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityRumilWoundArrow",
+     "btn_en": "Cúthalion (&R)",
+     "btn_ua": "Тугий лук (&R)",
+     "icon": "HIRumilMallornShaftNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipRumilWoundingArrow",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Single ranged attack\\nCauses target monster to flee\\nLeft click icon then left click on target",
+     "ru": "Требуется уровень 3\\nОдиночная дальняя атака\\nОбращает монстров в бегство\\nЩелкните левой кнопкой мыши на значок, затем на цель",
+     "uk_ai": "Необхідно: Рівень 3\\nОдиночний постріл\\nОбрана істота тікає\\nКлікніть на іконку, потім оберіть ціль",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityRumilWoundArrow",
+     "btn_en": "Cúthalion (&R)",
+     "btn_ua": "Тугий лук (&R)",
+     "icon": "HIRumilMallornShaftNew"
+    },
+    {
+     "var": "CONTROLBAR:RumilLeadership",
+     "type": "Кнопка",
+     "en": "Sentinel of the Naith",
+     "ru": "Хранитель Наит",
+     "uk_ai": "Страж Наїту",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_RumilFakeLeadershipButton",
+     "btn_en": "Sentinel of the Naith",
+     "btn_ua": "Страж Наїту",
+     "icon": "HIBrothersLeadership"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipRumilLeadership",
+     "type": "Підказка",
+     "en": "Requires Level 6 \\n Modifier Type: Leadership \\n Nearby Silvan Scouts, Silvan Levy, Silvan Sentries and Marchwardens gain +50% vision range and archers gain +15% attack range\\n Passive ability",
+     "ru": "Требуется уровень 6\\nТип модификатора: Лидерство\\nБлижайшие следопыты сильван, ополченцы-сильван, стражи сильван и стражи рубежей получают +50% обзора, а лучники Лориэна получают +15% дальности атаки\\nПассивная способность",
+     "uk_ai": "Необхідно: Рівень 6\\nТип ефекту: Лідерство\\nСильванські розвідники, сильванське ополчення, сильванські вартові й прикордонні вартові поблизу отримують бонус +50% дальності огляду, а лучники — +15% дальності атаки\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_RumilFakeLeadershipButton",
+     "btn_en": "Sentinel of the Naith",
+     "btn_ua": "Страж Наїту",
+     "icon": "HIBrothersLeadership"
+    },
+    {
+     "var": "CONTROLBAR:RumilSummon",
+     "type": "Кнопка",
+     "en": "Feigned Voices (&C)",
+     "ru": "Мнимые голоса (&C)",
+     "uk_ai": "Обманливі голоси (&C)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityRumilSummon",
+     "btn_en": "Feigned Voices (&C)",
+     "btn_ua": "Обманливі голоси (&C)",
+     "icon": "uiFeignedVoices"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipRumilSummon",
+     "type": "Підказка",
+     "en": "Requires Level 8 \\nSummons an illusion of Silvan Scouts at the target location \\n Illusion archers' arrows deal no damage but debuff enemy units' speed and damage by 33% for 3 seconds\\nDoes not affect heroic units or heroes\\nLeft click icon then left click on pathable location",
+     "ru": "Требуется уровень 8\\nПризыв иллюзий сильван-лучников в область действия\\nИллюзорные лучники не наносят урона своими атаками, а вместо этого снижают скорость и урон врагов на -33% в течение 3 секунд\\nНе могут ослабить героев и героические отряды\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+     "uk_ai": "Необхідно: Рівень 8\\nСтворює в обраному місці примару сильванських розвідників\\nСтріли примарних лучників не завдають пошкоджень, але на 3 сек. знижують швидкість і пошкодження ворожих загонів на 33%\\nНе діє на героїчні загони й героїв\\nКлікніть на іконку, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityRumilSummon",
+     "btn_en": "Feigned Voices (&C)",
+     "btn_ua": "Обманливі голоси (&C)",
+     "icon": "uiFeignedVoices"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipRumilWoundingArrowGifts",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Single ranged attack\\nTarget enemy hero is slowed down by -75% for 10 seconds\\nCauses target monster to flee\\nLeft click icon then left click on target",
+     "ru": "Требуется уровень 3\\nОдиночная атака дальнего боя\\nВражеский герой замедляется на -75% в течение 10 секунд\\nОбращает монстров в бегство\\nЩелкните левой кнопкой мыши на значок, затем на цель",
+     "uk_ai": "Необхідно: Рівень 3\\nОдиночний постріл\\nОбраний ворожий герой на 10 сек. сповільнюється на 75%\\nОбрана істота тікає\\nКлікніть на іконку, потім оберіть ціль",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityRumilWoundArrowGifts",
+     "btn_en": "Cúthalion (&R)",
+     "btn_ua": "Тугий лук (&R)",
+     "icon": "HIRumilMallornShaftNew"
+    }
+   ]
+  },
+  {
+   "назва": "Idrial",
+   "uk_назва": "Ідріал",
+   "об'єкт": "ElvenIdrial",
+   "icon": "HIIdrialNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenIdrial",
+     "type": "Назва",
+     "en": "Idrial",
+     "ru": "Идриаль",
+     "uk_ai": "Ідріал",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:IdrialRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit Idrial, handmaiden to Galadriel. \\n \\n Idrial is one of Galadriel's most trusted handmaidens and was sent by her to aid Berethor in his quest to Rivendell.",
+     "ru": "Призвать Идриаль, воительницу Галадриэли\\n\\nИдриаль - одна из самых доверенных воительниц Галадриэль, она была послана на помощь Беретору в его поисках в Ривенделле.",
+     "uk_ai": "Завербувати Ідріал, служницю Ґаладріель\\n\\nІдріал — одна з найдовіреніших служниць Ґаладріель. Володарка послала її допомогти Береторові в його поході до Рівенделу.",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:IdrialRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen Hero, Idrial",
+     "ru": "Воскресить павшую Идриаль",
+     "uk_ai": "Відродити полеглу в бою Ідріал",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:Fluidstrike",
+     "type": "Кнопка",
+     "en": "Fluid Strike (&W)",
+     "ru": "Текучий удар (&W)",
+     "uk_ai": "Стрімкий удар (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityFluidStrike",
+     "btn_en": "Fluid Strike (&W)",
+     "btn_ua": "Стрімкий удар (&W)",
+     "icon": "HIIdrialFluidStrikeNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipFluidStrike",
+     "type": "Підказка",
+     "en": "Powerful attack that causes meta impact\\n Damage increases as Idrial levels \\n Left click icon then left click on target",
+     "ru": "Мощная атака магией воды, наносящая урон по площади\\nУрон увеличивается по мере повышения уровня Идриаль\\nЩелкните левой кнопкой мыши на значок, затем на цель",
+     "uk_ai": "Потужна атака, що розкидає ворогів\\nПошкодження зростають із рівнем Ідріал\\nКлікніть на іконку, потім оберіть ціль",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityFluidStrike",
+     "btn_en": "Fluid Strike (&W)",
+     "btn_ua": "Стрімкий удар (&W)",
+     "icon": "HIIdrialFluidStrikeNew"
+    },
+    {
+     "var": "CONTROLBAR:CleanseShadow",
+     "type": "Кнопка",
+     "en": "Cleanse Shadow (&R)",
+     "ru": "Очищение тени (&R)",
+     "uk_ai": "Очищення від тіні (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CleanseShadow",
+     "btn_en": "Cleanse Shadow (&R)",
+     "btn_ua": "Очищення від тіні (&R)",
+     "icon": "HIIdrialCleanseShadowNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipCleanseShadow",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Modifier Type: Leadership \\n Nearby Sindar Pathstalkers and Handmaidens gain +25% damage and +25% armour\\nPassive ability \\n\\n Left click to moderately heal and grant allied units immunity to fear and terror for 30 seconds",
+     "ru": "Требуется уровень 3\\nТип модификатора: Лидерство\\nБлижайшие следопыты синдар и сияющие девы наносят +25% урона и получают +25% брони\\nПассивная способность\\n\\nПосле активации, союзники отряды рядом с Идриаль умеренно исцеляются и становятся невосприимчивыми к страху и ужасу в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 3\\nТип ефекту: Лідерство\\nСиндарські слідопити й служниці поблизу отримують бонус +25% до пошкоджень і +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nКлікніть, щоб зцілити союзні загони й дати їм на 30 сек. імунітет до страху та жаху",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CleanseShadow",
+     "btn_en": "Cleanse Shadow (&R)",
+     "btn_ua": "Очищення від тіні (&R)",
+     "icon": "HIIdrialCleanseShadowNew"
+    },
+    {
+     "var": "CONTROLBAR:GiftofGaladriel",
+     "type": "Кнопка",
+     "en": "Gift of Galadriel (&T)",
+     "ru": "Дар Галадриэль (&T)",
+     "uk_ai": "Дар Ґаладріель (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialPowerGiftofGaladriel",
+     "btn_en": "Gift of Galadriel (&T)",
+     "btn_ua": "Дар Ґаладріель (&T)",
+     "icon": "HIIdrialGiftofGaladrielNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipGiftofGaladriel",
+     "type": "Підказка",
+     "en": "Requires Level 7 \\n Summons a golden tree that is surrounded by Elven mists onto the battlefield \\n Friendly units within the mist become stealthed \\n Modifier Type: Active Debuff \\n Nearby enemy units suffer -25% damage and -20% armour\\nNullifies enemy leadership \\n Left click icon then left click on target area",
+     "ru": "Требуется уровень 7\\nПризывает на поле битвы Золотое древо, окруженное эльфийскими туманами\\nСоюзные отряды в тумане становятся скрытыми\\nТип модификатора: Ослабление\\nБлижайшие вражеские войска теряют -25% урона и -20% брони\\nОтменяет вражеское лидерство\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+     "uk_ai": "Необхідно: Рівень 7\\nВирощує на полі бою золоте дерево, окутане ельфійським туманом\\nСоюзні загони в тумані стають невидимими\\nТип ефекту: Активне ослаблення\\nВорожі загони поблизу отримують штраф -25% пошкоджень і -20% броні\\nСкасовує вороже лідерство\\nКлікніть на іконку, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialPowerGiftofGaladriel",
+     "btn_en": "Gift of Galadriel (&T)",
+     "btn_ua": "Дар Ґаладріель (&T)",
+     "icon": "HIIdrialGiftofGaladrielNew"
+    },
+    {
+     "var": "CONTROLBAR:HasteoftheElves",
+     "type": "Кнопка",
+     "en": "Haste of the Elves",
+     "ru": "Эльфийская поспешность",
+     "uk_ai": "Ельфійська спритність",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_HasteoftheElvesButton",
+     "btn_en": "Haste of the Elves",
+     "btn_ua": "Ельфійська спритність",
+     "icon": "HIIdrialHasteofElvesNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipHasteoftheElves",
+     "type": "Підказка",
+     "en": "Requires Level 10 \\n Modifier Type: Spell \\n Idrial's power cooldowns are reduced by 20% permanently\\n Passive ability",
+     "ru": "Требуется уровень 10\\nТип модификатора: Заклинание\\nПерезарядка способностей Идриаль навсегда снижена на 20%\\nПассивная способность",
+     "uk_ai": "Необхідно: Рівень 10\\nТип ефекту: Заклинання\\nЗдібності Ідріал відновлюються на 20% швидше\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_HasteoftheElvesButton",
+     "btn_en": "Haste of the Elves",
+     "btn_ua": "Ельфійська спритність",
+     "icon": "HIIdrialHasteofElvesNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipCleanseShadowGifts",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Modifier Type: Leadership \\n Nearby Sindar Pathstalkers and Handmaidens gain +25% damage and +25% armour\\nPassive ability \\n\\n Left click to moderately heal, replenish and grant allied units immunity to fear and terror for 30 seconds in a wider radius",
+     "ru": "Требуется уровень 3\\nТип модификатора: Лидерство\\nБлижайшие следопыты синдар и сияющие девы наносят +25% урона и получают +25% брони\\nПассивная способность\\n\\nПосле активации, союзные отряды рядом с Идриаль в широком радиусе умеренно исцеляются и пополняют свои ряды, а также становятся невосприимчивыми к страху и ужасу в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 3\\nТип ефекту: Лідерство\\nСиндарські слідопити й служниці поблизу отримують бонус +25% до пошкоджень і +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nКлікніть, щоб у ширшому радіусі зцілити союзні загони, поновити їхніх полеглих і дати їм на 30 сек. імунітет до страху та жаху",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CleanseShadowGifts",
+     "btn_en": "Cleanse Shadow (&R)",
+     "btn_ua": "Очищення від тіні (&R)",
+     "icon": "HIIdrialCleanseShadowNew"
+    }
+   ]
+  },
+  {
+   "назва": "Haldir",
+   "uk_назва": "Галдир",
+   "об'єкт": "ElvenHaldir",
+   "icon": "HIHaldirNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenHaldir",
+     "type": "Назва",
+     "en": "Haldir",
+     "ru": "Халдир",
+     "uk_ai": "Галдир",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:HaldirRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit the captain of the Marchwardens. \\n \\n 'The world is indeed full of peril, and in it there are many dark places; but still there is much that is fair, and though in all lands love is now mingled with grief, it grows perhaps the greater.'",
+     "ru": "Призвать капитана стражей рубежей\\n\\n\"Мир действительно полон опасностей, и в нем много темных мест, но есть в нем и много прекрасного. И хотя любовь повсюду перемешана теперь с горем, она становится еще сильнее.\"",
+     "uk_ai": "Завербувати капітана прикордонників\\n\\n«Світ і справді сповнений небезпек, і в ньому багато темних місць; та все ж є в ньому ще багато прекрасного, і хоч у всіх краях любов тепер змішана з горем, вона, може, від того лише більшає».",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:HaldirRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen Hero, Haldir",
+     "ru": "Воскресить павшего героя, Халдира",
+     "uk_ai": "Відродити полеглого в бою Галдіра",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:GwedhanarLeadership",
+     "type": "Кнопка",
+     "en": "Gwedhanar",
+     "див": "Герої › Orophin",
+     "btn": "Command_GwedhanarFakeLeadershipButtonHaldir",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipGwedhanarLeadershipHaldir",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Orophin and Rumil gain +10% damage and +5% experience gain\\nDoes not stack\\nPassive ability",
+     "ru": "Тип модификатора: Лидерство\\nОрофин и Румиль наносят +10% урона и набирают опыт на +5% быстрее, находясь рядом с Халдиром\\nНе сочетается\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Лідерство\\nОрофін і Руміл отримують бонус +10% до пошкоджень і на 5% швидше набирають досвід\\nНе поєднується\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GwedhanarFakeLeadershipButtonHaldir",
+     "btn_en": "Gwedhanar",
+     "btn_ua": "Брати",
+     "icon": "HIGwedhanarNew"
+    },
+    {
+     "var": "CONTROLBAR:HaldirLeadership",
+     "type": "Кнопка",
+     "en": "Captain of the Galadhrim (&R)",
+     "ru": "Капитан галадрим (&R)",
+     "uk_ai": "Капітан ґаладримів (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityHaldirGloriousChargePassive",
+     "btn_en": "Captain of the Galadhrim (&R)",
+     "btn_ua": "Капітан ґаладримів (&R)",
+     "icon": "HIHaldirArmornew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipHaldirLeadership",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Nearby allies gain +15% damage and +15% armour\\nAt Level 4, +25% damage and +25% armour\\nPassive ability \\n\\n Modifier Type: Level \\n At Level 5, Haldir dons his heavy armour and gains 25% armour increase\\n Passive ability \\n\\n Requires Level 5\\nModifier Type: Spell \\n Nearby units gain +33% damage and +15% speed for 30 seconds \\nLeft click to activate",
+     "ru": "Тип модификатора: Лидерство\\nБлижайшие союзные отряды наносят +15% урона и получают +15% брони\\nНа уровне 4, +25% урона и +25% брони\\nПассивная способность\\n\\nТип модификатора: Уровень\\nНа уровне 5, Халдир облачается в тяжелые доспехи, получая +25% брони\\nПассивная способность\\n\\nТребуется уровень 5\\nТип модификатора: Заклинание\\nПосле активации, ближайшие союзные отряды наносят +33% урона и получают +15% скорости в течение 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поблизу отримують бонус +15% до пошкоджень і +15% броні\\nНа 4 рівні — +25% до пошкоджень і +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nТип ефекту: Рівень\\nНа 5 рівні Галдір вдягає важкі обладунки й отримує +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nНеобхідно: Рівень 5\\nТип ефекту: Заклинання\\nЗагони поблизу на 30 сек. отримують бонус +33% до пошкоджень і +15% швидкості\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityHaldirGloriousChargePassive",
+     "btn_en": "Captain of the Galadhrim (&R)",
+     "btn_ua": "Капітан ґаладримів (&R)",
+     "icon": "HIHaldirArmornew"
+    },
+    {
+     "var": "CONTROLBAR:ToggleHaldirWeaponsLorien",
+     "type": "Кнопка",
+     "en": "Alternate Weapon (&T)",
+     "ru": "Вспомогательное оружие (&T)",
+     "uk_ai": "Змінити зброю (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_ToggleHaldirWeapon",
+     "btn_en": "Alternate Weapon (&T)",
+     "btn_ua": "Змінити зброю (&T)",
+     "icon": "HIHaldirBowNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipToggleHaldirWeapons",
+     "type": "Підказка",
+     "en": "Requires Level 3\\nLeft click to switch weapons",
+     "ru": "Требуется уровень 3\\nЩелкните левой кнопкой мыши, чтобы переключаться между луком и мечом",
+     "uk_ai": "Необхідно: Рівень 3\\nКлікніть, щоб змінити зброю",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_ToggleHaldirWeapon",
+     "btn_en": "Alternate Weapon (&T)",
+     "btn_ua": "Змінити зброю (&T)",
+     "icon": "HIHaldirBowNew"
+    },
+    {
+     "var": "CONTROLBAR:HaldirTeleport",
+     "type": "Кнопка",
+     "en": "Marchwarden of Lothlórien (&C)",
+     "ru": "Страж Лориэна (&C)",
+     "uk_ai": "Прикордонний вартовий Лотлоріену (&C)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_Haldir_SpecialAbilityTeleportLevel2",
+     "btn_en": "Marchwarden of Lothlórien (&C)",
+     "btn_ua": "Прикордонний вартовий Лотлоріену (&C)",
+     "icon": "HIHaldirMarchwardenNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipHaldirTeleport",
+     "type": "Підказка",
+     "en": "Requires Level 8 \\n Haldir guides allied units from one location on the battlefield to anywhere on the map \\n Does not work on siege units\\n\\n Left click icon, then left click on target units, then left click on pathable location",
+     "ru": "Требуется уровень 8\\nХалдир перемещает союзников из одного места неподалеку от себя в любое место на карте\\nНе действует на осадные орудия\\n\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды, после чего на доступное местоположение",
+     "uk_ai": "Необхідно: Рівень 8\\nГалдір миттєво переміщує союзні загони з одного місця поля бою в будь-яке місце на мапі\\nНе діє на облогові машини\\n\\nКлікніть на іконку, потім оберіть потрібні загони, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_Haldir_SpecialAbilityTeleportLevel2",
+     "btn_en": "Marchwarden of Lothlórien (&C)",
+     "btn_ua": "Прикордонний вартовий Лотлоріену (&C)",
+     "icon": "HIHaldirMarchwardenNew"
+    },
+    {
+     "var": "CONTROLBAR:HaldirLastStand",
+     "type": "Кнопка",
+     "en": "Last Stand (&V)",
+     "ru": "Последний бой (&V)",
+     "uk_ai": "Останній бій (&V)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityHaldirLastStand",
+     "btn_en": "Last Stand (&V)",
+     "btn_ua": "Останній бій (&V)",
+     "icon": "HIHaldirLastStandNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipHaldirLastStand",
+     "type": "Підказка",
+     "en": "Requires Level 10 \\n Haldir regains half of his health \\n Bow: Haldir gains +100% damage, but loses -50% armour for 20 seconds\\n Sword: Haldir gains +100% armour, loses -25% damage for 20 seconds\\nHaldir cannot toggle weapon for the duration of the power\\nLeft click to activate",
+     "ru": "Требуется уровень 10\\nХалдир восстанавливает половину своего здоровья\\nЛук: Халдир наносит +100% урона, теряя -50% брони в течение 20 секунд\\nМеч: Халдир получает +100% брони, теряя -25% урона на 20 секунд\\nХалдир не может переключать оружие в течение всего времени действия способности\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 10\\nГалдір відновлює половину здоров'я\\nЛук: Галдір на 20 сек. отримує бонус +100% до пошкоджень, але втрачає 50% броні\\nМеч: Галдір на 20 сек. отримує бонус +100% броні, але втрачає 25% пошкоджень\\nПоки діє здібність, Галдір НЕ може змінити зброю\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityHaldirLastStand",
+     "btn_en": "Last Stand (&V)",
+     "btn_ua": "Останній бій (&V)",
+     "icon": "HIHaldirLastStandNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipHaldirLeadershipGifts",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n Nearby allies gain +15% damage and armour\\nAt Level 4, +25% damage and armour\\nPassive ability \\n\\n Modifier Type: Level \\n At Level 5, Haldir dons his heavy armour and gains 25% armour increase\\n Passive ability \\n\\n Requires Level 5\\nModifier Type: Spell \\n Nearby units gain +33% damage, +15% speed and resistance to knockback and trample for 30 seconds \\nLeft click to activate",
+     "ru": "Тип модификатора: Лидерство\\nБлижайшие союзные отряды наносят +15% урона и получают +15% брони\\nНа уровне 4, +25% урона и +25% брони\\nПассивная способность\\n\\nТип модификатора: Уровень\\nНа уровне 5, Халдир облачается в тяжелые доспехи, получая +25% брони\\nПассивная способность\\n\\nТребуется уровень 5\\nТип модификатора: Заклинание\\nПосле активации, ближайшие союзные отряды наносят +33% урона, получают +15% скорости передвижения, а также сопротивление отбрасыванию и растаптыванию на 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поблизу отримують бонус +15% до пошкоджень і броні\\nНа 4 рівні — +25% до пошкоджень і броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nТип ефекту: Рівень\\nНа 5 рівні Галдір вдягає важкі обладунки й отримує +25% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nНеобхідно: Рівень 5\\nТип ефекту: Заклинання\\nЗагони поблизу на 30 сек. отримують бонус +33% до пошкоджень, +15% швидкості й стійкість до відкидання та топтання\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityHaldirGloriousChargeGifts",
+     "btn_en": "Captain of the Galadhrim (&R)",
+     "btn_ua": "Капітан ґаладримів (&R)",
+     "icon": "HIHaldirArmornew"
+    }
+   ]
+  },
+  {
+   "назва": "Celeborn",
+   "uk_назва": "Келеборн",
+   "об'єкт": "ElvenCeleborn",
+   "icon": "HICelebornNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenLorienCeleborn",
+     "type": "Назва",
+     "en": "Celeborn",
+     "ru": "Келеборн",
+     "uk_ai": "Келеборн",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenLorienCelebornRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit the Lord of the Galadhrim, Celeborn \\n \\n 'Do not despise the lore that has come down from distant years; for oft it may chance that old wives keep in memory word of things that once were needful for the wise to know.'",
+     "ru": "Призвать владыку галадрим, Келеборна\\n\\n\"Не пренебрегайте сказаниями, дошедшими до нас из отдаленных лет, часто случается, что и в старых легендах есть то, что нужно знать мудрецам.\"",
+     "uk_ai": "Завербувати Володаря ґаладримів Келеборна\\n\\n«Не зневажайте знань, що дійшли до нас із минулих років; бо часто буває, що старі зберігають у пам'яті те, що колись мудрим змолоду необхідно було знати».",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenLorienCelebornRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen Hero, Celeborn",
+     "ru": "Воскресить павшего героя, Келеборна",
+     "uk_ai": "Відродити полеглого в бою Келеборна",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:CelebornLeadership",
+     "type": "Кнопка",
+     "en": "Lord of the Galadhrim (&W)",
+     "ru": "Владыка галадрим (&W)",
+     "uk_ai": "Володар ґаладримів (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CelebornFakeLeadership",
+     "btn_en": "Lord of the Galadhrim (&W)",
+     "btn_ua": "Володар ґаладримів (&W)",
+     "icon": "HICelebornLordNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipCelebornLeadership",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n All nearby friendly units gain +10% speed, +50% experience gain and fear resistance\\n Celeborn also causes fear to nearby enemies \\nPassive ability",
+     "ru": "Тип модификатора: Лидерство\\nВсе ближайшие союзные отряды получают +10% скорости передвижения, набирают опыт на +50% быстрее и становятся невосприимчивыми к страху\\nКелеборн также вызывает страх у ближайших врагов\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Лідерство\\nУсі союзні загони поблизу отримують бонус +10% швидкості, стійкість до страху й на 50% швидше набирають досвід\\nКелеборн також лякає ворогів поблизу\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CelebornFakeLeadership",
+     "btn_en": "Lord of the Galadhrim (&W)",
+     "btn_ua": "Володар ґаладримів (&W)",
+     "icon": "HICelebornLordNew"
+    },
+    {
+     "var": "CONTROLBAR:SilverHost",
+     "type": "Кнопка",
+     "en": "The Silver Host (&R)",
+     "ru": "Серебряное воинство (&R)",
+     "uk_ai": "Срібне воїнство (&R)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilitySilverHostSummon",
+     "btn_en": "The Silver Host (&R)",
+     "btn_ua": "Срібне воїнство (&R)",
+     "icon": "HICelebornWordsofHealingNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipSilverHost",
+     "type": "Підказка",
+     "en": "Requires Level 2 \\n Summons a battalion of Sentinels of the Silver Tree \\nAt rank 4, includes an additional battalion of sword-wielding Sentinels of the Silver Tree \\nAt rank 7, includes an additional battalion of bow-wielding Sentinels of the Silver Tree\\nAt rank 10, two of both\\nLeft click to activate",
+     "ru": "Требуется уровень 2\\nПризывается отряд стражей Серебряного древа\\nНа уровене 4, включает дополнительный отряд стражей Серебряного древа с мечами\\nНа уровне 7, включает дополнительный отряд лучников Серебряного древа\\nНа уровне 10, по два отряда и тех и других\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 2\\nПрикликає 1 загін Вартових Срібного Дерева\\nНа 4 рівні — ще й 1 загін мечників-Вартових Срібного Дерева\\nНа 7 рівні — ще й 1 загін лучників-Вартових Срібного Дерева\\nНа 10 рівні — по 2 загони кожного виду\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilitySilverHostSummon",
+     "btn_en": "The Silver Host (&R)",
+     "btn_ua": "Срібне воїнство (&R)",
+     "icon": "HICelebornWordsofHealingNew"
+    },
+    {
+     "var": "CONTROLBAR:SpecialPowerCelebornCunning",
+     "type": "Кнопка",
+     "en": "Cunning Warrior (&T)",
+     "ru": "Искусный воин (&T)",
+     "uk_ai": "Вправний воїн (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityCelebornCunningWarrior",
+     "btn_en": "Cunning Warrior (&T)",
+     "btn_ua": "Вправний воїн (&T)",
+     "icon": "HICelebornCunningWarriorNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipSpecialPowerCelebornCunning",
+     "type": "Підказка",
+     "en": "Requires Level 4 \\n Celeborn gains +50% armour and deals splash damage for 30 seconds\\n Enemy units around him lose 20% damage and 20% armour for the duration of the ability\\n Left click to activate",
+     "ru": "Требуется уровень 4\\nКелеборн получает +50% брони и наносит урон по площади в течение 30 секунд\\nБлижайшие вражеские отряды теряют -20% урона и -20% брони на время действия способности\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 4\\nКелеборн на 30 сек. отримує бонус +50% броні й завдає пошкоджень по площі\\nПоки діє здібність, ворожі загони навколо нього втрачають 20% пошкоджень та броні\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityCelebornCunningWarrior",
+     "btn_en": "Cunning Warrior (&T)",
+     "btn_ua": "Вправний воїн (&T)",
+     "icon": "HICelebornCunningWarriorNew"
+    },
+    {
+     "var": "CONTROLBAR:CelebornArmor",
+     "type": "Кнопка",
+     "en": "Armaments of Doriath",
+     "ru": "Вооружение Дориата",
+     "uk_ai": "Обладунки Доріату",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CelebornFakeArmorButton",
+     "btn_en": "Armaments of Doriath",
+     "btn_ua": "Обладунки Доріату",
+     "icon": "HICelebornDoriathNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipCelebornArmor",
+     "type": "Підказка",
+     "en": "Requires Level 6 \\n Celeborn wields his ancient armaments from Doriath gaining a 33% armour increase\\n Celeborn's attacks now deal magic damage \\n Passive ability",
+     "ru": "Требуется уровень 6\\nКелеборн надевает доспехи Дориата, получая +33% брони\\nАтаки Келеборна наносят магический урон\\nПассивная способность",
+     "uk_ai": "Необхідно: Рівень 6\\nКелеборн вдягає давні обладунки з Доріату й отримує бонус +33% броні\\nАтаки Келеборна тепер завдають пошкоджень магією\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CelebornFakeArmorButton",
+     "btn_en": "Armaments of Doriath",
+     "btn_ua": "Обладунки Доріату",
+     "icon": "HICelebornDoriathNew"
+    },
+    {
+     "var": "CONTROLBAR:CelebornWise",
+     "type": "Кнопка",
+     "en": "Wise Beyond Measure (&V)",
+     "ru": "За пределами мудрости (&V)",
+     "uk_ai": "Безмірна мудрість (&V)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityCelebornFavor",
+     "btn_en": "Wise Beyond Measure (&V)",
+     "btn_ua": "Безмірна мудрість (&V)",
+     "icon": "HICelebornWiseNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipCelebornWise",
+     "type": "Підказка",
+     "en": "Requires Level Rank 8 \\n Celeborn's words grant friendly units great experience \\n left click then left click on target",
+     "ru": "Требуется уровень 8\\nСлова Келеборна дают дружественным отрядам большое количество опыта\\nЩелкните левой кнопкой мыши, затем щелкните левой кнопкой мыши на цели",
+     "uk_ai": "Необхідно: Рівень 8\\nСлова Келеборна миттєво наділяють союзні загони досвідом\\nКлікніть на іконку, потім оберіть ціль",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityCelebornFavor",
+     "btn_en": "Wise Beyond Measure (&V)",
+     "btn_ua": "Безмірна мудрість (&V)",
+     "icon": "HICelebornWiseNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipCelebornLeadershipGifts",
+     "type": "Підказка",
+     "en": "Modifier Type: Leadership \\n All nearby friendly units gain +33% armour, +10% speed, +50% experience gain and fear resistance\\n Celeborn causes fear to nearby enemies \\nPassive ability",
+     "ru": "Тип модификатора: Лидерство\\nВсе ближайшие союзные отряды получают получают +33% брони, +10% скорости передвижения, набирают опыт на +50% быстрее и становятся невосприимчивыми к страху\\nКелеборн также вызывает страх у ближайших врагов\\nПассивная способность",
+     "uk_ai": "Тип ефекту: Лідерство\\nУсі союзні загони поблизу отримують бонус +33% броні, +10% швидкості, стійкість до страху й на 50% швидше набирають досвід\\nКелеборн лякає ворогів поблизу\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_CelebornFakeLeadershipGifts",
+     "btn_en": "Lord of the Galadhrim (&W)",
+     "btn_ua": "Володар ґаладримів (&W)",
+     "icon": "HICelebornLordNew"
+    }
+   ]
+  },
+  {
+   "назва": "Galadriel",
+   "uk_назва": "Ґаладріель",
+   "об'єкт": "ElvenGaladrielLorien",
+   "icon": "HIGaladrielNew",
+   "рядки": [
+    {
+     "var": "OBJECT:ElvenGaladriel",
+     "type": "Назва",
+     "en": "Galadriel",
+     "ru": "Галадриэль",
+     "uk_ai": "Ґаладріель",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenGaladrielRecruit",
+     "type": "Текст вербування",
+     "en": "Recruit the Lady of the Galadhrim, Galadriel \\n \\n 'Even the smallest person can change the course of the future.'",
+     "ru": "Призвать госпожу галадрим\\n\\n\"Даже самый маленький человек способен изменить ход будущего.\"\\n",
+     "uk_ai": "Завербувати Володарку ґаладримів Ґаладріель\\n\\n«Навіть найменша особа може змінити хід майбутнього».",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:ElvenGaladrielRevive",
+     "type": "Текст відродження",
+     "en": "Revive the fallen Hero, Galadriel",
+     "ru": "Воскресить павшую Галадриэль",
+     "uk_ai": "Відродити полеглу в бою Ґаладріель",
+     "status": "вичитано",
+     "джерело": "Factions/Elves_reviewed.json",
+     "uk": ""
+    },
+    {
+     "var": "CONTROLBAR:GaladrielForesight",
+     "type": "Кнопка",
+     "en": "Foresight (&W)",
+     "ru": "Предвидение (&W)",
+     "uk_ai": "Передбачення (&W)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielForesight",
+     "btn_en": "Foresight (&W)",
+     "btn_ua": "Передбачення (&W)",
+     "icon": "HIGaladrielForesightNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipGaladrielForesight",
+     "type": "Підказка",
+     "en": "Reveals shroud in target area for 60 seconds\\n \\n Modifier Type: Active Debuff \\n Targeted enemy units lose all leadership and cannot earn experience for 30 seconds\\n \\n Left click on icon then left click on target area",
+     "ru": "Рассеивает туман войны в указаной области\\nТип модификатора: Активное ослабление\\nВражеские отряды в радиусе действия теряют все лидерство и не могут набирать опыт в течение 30 секунд\\n\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+     "uk_ai": "Розвіює туман війни на обраній ділянці на 60 сек.\\n\\nТип ефекту: Активне ослаблення\\nОбрані ворожі загони на 30 сек. втрачають усе лідерство й не можуть набирати досвід\\n\\nКлікніть на іконку, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielForesight",
+     "btn_en": "Foresight (&W)",
+     "btn_ua": "Передбачення (&W)",
+     "icon": "HIGaladrielForesightNew"
+    },
+    {
+     "var": "CONTROLBAR:GaladrielLeadership",
+     "type": "Кнопка",
+     "en": "The Lady of Lothlórien",
+     "ru": "Леди Лотлориэна",
+     "uk_ai": "Леді Лотлоріену",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GaladrielFakeLeadershipButton",
+     "btn_en": "The Lady of Lothlórien",
+     "btn_ua": "Леді Лотлоріену",
+     "icon": "HIGaladrielLadyNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipGaladrielLeadership",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Modifier Type: Leadership \\n All nearby friendly Heroes gain +33% experience gain and their recharge timers are decreased by 20%\\nPassive ability\\n\\n Modifier Type: Passive Debuff \\n Nearby enemy Heroes and Heroic units suffer -15% damage\\nPassive ability",
+     "ru": "Требуется уровень 3\\nТип модификатора: Лидерство\\nВсе ближайшие дружественные герои набирают опыт на +33% быстрее, а время перезарядки их способностей уменьшается на 20%\\nПассивная способность\\n\\nТип модификатора: Пассивное ослабление\\nБлижайшие вражеские герои и героические отряды теряют -15% урона\\nПассивная способность",
+     "uk_ai": "Необхідно: Рівень 3\\nТип ефекту: Лідерство\\nУсі союзні герої поблизу на 33% швидше набирають досвід, а їхні здібності відновлюються на 20% швидше\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nТип ефекту: Пасивне ослаблення\\nВорожі герої й героїчні загони поблизу отримують штраф -15% пошкоджень\\n~ ПАСИВНА ЗДІБНІСТЬ ~",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GaladrielFakeLeadershipButton",
+     "btn_en": "The Lady of Lothlórien",
+     "btn_ua": "Леді Лотлоріену",
+     "icon": "HIGaladrielLadyNew"
+    },
+    {
+     "var": "CONTROLBAR:GaladrielFear",
+     "type": "Кнопка",
+     "en": "Light of Valinor (&T)",
+     "ru": "Свет Валинора (&T)",
+     "uk_ai": "Світло Валінору (&T)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielValinor",
+     "btn_en": "Light of Valinor (&T)",
+     "btn_ua": "Світло Валінору (&T)",
+     "icon": "HIGaladrielValinorNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipGaladrielFear",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Galadriel is revealed in white light\\nNearby enemy units flee in terror\\n\\nLeft click to activate",
+     "ru": "Требуется уровень 3\\nГаладриэль появляется в белом свете\\nБлижайшие вражеские отряды разбегаются в ужасе\\n\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 3\\nҐаладріель постає осяяна білим світлом\\nВорожі загони поблизу тікають у жаху\\n\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielValinor",
+     "btn_en": "Light of Valinor (&T)",
+     "btn_ua": "Світло Валінору (&T)",
+     "icon": "HIGaladrielValinorNew"
+    },
+    {
+     "var": "CONTROLBAR:SpecialPowerGaladrielNenya",
+     "type": "Кнопка",
+     "en": "Bearer of Nenya (&C)",
+     "ru": "Кольцо Нэнья (&C)",
+     "uk_ai": "Хранителька Неньї (&C)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GaladrielNenyaBind",
+     "btn_en": "Bearer of Nenya (&C)",
+     "btn_ua": "Хранителька Неньї (&C)",
+     "icon": "HIGaladrielNenyaNew"
+    },
+    {
+     "var": "CONTROLBAR:ToolTipSpecialPowerGaladrielNenya",
+     "type": "Підказка",
+     "en": "Requires Level 6\\nModifier Type: Leadership \\n All nearby friendly structures gain +50% armour\\nPassive ability\\n\\nTarget allied or enemy structures within the area of effect cannot produce, but are immune to damage for 30 seconds\\nAllied units within the area of effect are fully healed and temporarily gain +200% armour for 30 seconds\\n\\nLeft click icon then left click on target area",
+     "ru": "Требуется уровень 6\\nТип модификатора: Лидерство\\nВсе ближайшие дружественные строения получают +50% брони\\nПассивная способность\\n\\nДружественные или вражеские строения в области действия эффекта становятся невосприимчивыми к урону и не могут производить ресурсы в течение 30 секунд\\nСоюзники в области действия эффекта полностью исцеляются и получают +150% брони на 30 секунд\\n\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+     "uk_ai": "Необхідно: Рівень 6\\nТип ефекту: Лідерство\\nУсі союзні споруди поблизу отримують бонус +50% броні\\n~ ПАСИВНА ЗДІБНІСТЬ ~\\n\\nСоюзні чи ворожі споруди в зоні дії на 30 сек. не можуть нічого виробляти, проте стають невразливими\\nСоюзні загони в зоні дії повністю зцілюються й на 30 сек. отримують бонус +200% броні\\n\\nКлікніть на іконку, потім оберіть ділянку",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_GaladrielNenyaBind",
+     "btn_en": "Bearer of Nenya (&C)",
+     "btn_ua": "Хранителька Неньї (&C)",
+     "icon": "HIGaladrielNenyaNew"
+    },
+    {
+     "var": "CONTROLBAR:GaladrielStormQueen",
+     "type": "Кнопка",
+     "en": "The Storm Queen (&V)",
+     "ru": "Темная королева (&V)",
+     "uk_ai": "Королева бурі (&V)",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielStormQueen",
+     "btn_en": "The Storm Queen (&V)",
+     "btn_ua": "Королева бурі (&V)",
+     "icon": "HIGaladrielStormQueenNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipGaladrielStormQueen",
+     "type": "Підказка",
+     "en": "Requires Level 9 \\n Galadriel takes on the form of the Storm Queen and temporarily gains +50% armour, +300% damage to Structures, \\n and her attacks become ranged, area of effect attacks\\nEffect lasts 30 seconds\\n\\nLeft click to activate",
+     "ru": "Требуется уровень 9\\nГаладриэль перевоплощается в Темную королеву, нанося\\n+300% урона по строениям и получая +50% брони, а ее атаки становятся дальними\\nЭффект длится 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 9\\nҐаладріель набуває вигляду Королеви бурі й тимчасово отримує бонус +50% броні та +300% до пошкоджень спорудам,\\nа її атаки б'ють на відстані й по площі\\nЕфект діє 30 сек.\\n\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielStormQueen",
+     "btn_en": "The Storm Queen (&V)",
+     "btn_ua": "Королева бурі (&V)",
+     "icon": "HIGaladrielStormQueenNew"
+    },
+    {
+     "var": "CONTROLBAR:TooltipGaladrielFearGifts",
+     "type": "Підказка",
+     "en": "Requires Level 3 \\n Galadriel is revealed in white light\\nNearby enemy units flee in terror and suffer damage over time\\n\\nLeft click to activate",
+     "ru": "Требуется уровень 3\\nГаладриэль появляется в белом свете и отражает часть нанесенного ей урона в течение 20 секунд\\nБлижайшие вражеские отряды разбегаются в ужасе и получают постепенный урон\\n\\nЩелкните левой кнопкой мыши, чтобы активировать",
+     "uk_ai": "Необхідно: Рівень 3\\nҐаладріель постає осяяна білим світлом\\nВорожі загони поблизу тікають у жаху й отримують періодичні пошкодження\\n\\nКлікніть, щоб активувати",
+     "status": "вичитано",
+     "джерело": "Factions/Heroes_reviewed.json",
+     "uk": "",
+     "btn": "Command_SpecialAbilityGaladrielValinorGifts",
+     "btn_en": "Light of Valinor (&T)",
+     "btn_ua": "Світло Валінору (&T)",
+     "icon": "HIGaladrielValinorNew"
+    }
+   ]
+  }
+ ],
+ "Книга сил": {
+  "назва": "Книга сил",
+  "рядки": [
+   {
+    "var": "CONTROLBAR:RallyingCallElves",
+    "type": "Кнопка",
+    "en": "Elven Horn",
+    "ru": "Эльфийский рог",
+    "uk_ai": "Ельфійський ріг",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellRallyingCallElves",
+    "btn_en": "Elven Horn",
+    "btn_ua": "Ельфійський ріг",
+    "icon": "SBLorienHorn",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:TooltipRallyingCallElves",
+    "type": "Підказка",
+    "en": "Modifier Type: Buff \\n Targeted allies gain +25% damage and +25% armour for 60 seconds\\nLeft click icon then left click on target units",
+    "ru": "Тип модификатора: Усиление\\nСоюзные отряды в радиусе действия наносят +25% урона и получают +25% брони\\nЩелкните левой кнопкой мыши на значок, затем на целевые отряды",
+    "uk_ai": "Тип ефекту: Посилення\\nОбрані союзники отримують бонус +25% до пошкоджень та броні на 60 сек.\\nКлікніть на іконку, потім оберіть потрібні загони",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellRallyingCallElves",
+    "btn_en": "Elven Horn",
+    "btn_ua": "Ельфійський ріг",
+    "icon": "SBLorienHorn",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:LorienTrap",
+    "type": "Кнопка",
+    "en": "You Can Go No Further",
+    "ru": "Никто не пройдет",
+    "uk_ai": "Далі вам не пройти",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienTrap",
+    "btn_en": "You Can Go No Further",
+    "btn_ua": "Далі вам не пройти",
+    "icon": "SBLorienGoNoFurther",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipLorienTrap",
+    "type": "Підказка",
+    "en": "Stuns every enemy unit in a small area for 4 seconds \\n Left click icon then left click on target",
+    "ru": "Оглушает врагов в небольшой области на 4 секунды\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Приголомшує всі ворожі загони на невеликій ділянці на 4 сек.\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienTrap",
+    "btn_en": "You Can Go No Further",
+    "btn_ua": "Далі вам не пройти",
+    "icon": "SBLorienGoNoFurther",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:ArrowVolleyLorien",
+    "type": "Кнопка",
+    "en": "Leithio I Philinn",
+    "ru": "Leithio I Philinn!",
+    "uk_ai": "Пустити стріли",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellArrowVolleyLorien",
+    "btn_en": "Leithio I Philinn",
+    "btn_ua": "Пустити стріли",
+    "icon": "SBLorienVolley",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:TooltipArrowVolleyLorien",
+    "type": "Підказка",
+    "en": "Launches a small volley of arrows anywhere on the map \\n Damaged enemy units suffer -25% armour for 30 seconds \\n Left click icon then left click on target area",
+    "ru": "Обстрел выбранного участка местности залпом эльфийских стрел\\nПопавшие под обстрел враги теряют -25% брони на 30 секунд\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Невеликий залп стріл по будь-якій ділянці на мапі\\nУражені ворожі загони отримують -25% броні на 30 сек.\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellArrowVolleyLorien",
+    "btn_en": "Leithio I Philinn",
+    "btn_ua": "Пустити стріли",
+    "icon": "SBLorienVolley",
+    "cost": {
+     "points": 5
+    }
+   },
+   {
+    "var": "CONTROLBAR:AmrothKnights",
+    "type": "Кнопка",
+    "en": "Gifts of Lórien",
+    "ru": "Дары Лориэна",
+    "uk_ai": "Дари Лоріену",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellGitsofLorien",
+    "btn_en": "Gifts of Lórien",
+    "btn_ua": "Дари Лоріену",
+    "icon": "SBLorienAmroth",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipAmrothKnights",
+    "type": "Підказка",
+    "en": "Targeted Lothlórien heroes gain bonuses to one of their abilities:\\n Galadriel: Light of Valinor deals damage to enemies\\n Celeborn: Lord of the Galadhrim grants units +33% armour\\nIdrial: Cleanse Shadow replenishes fallen units in a great area\\nHaldir: Captain of the Galadhrim grants resistance to knockback and trample\\nRumil: Cúthalion slows down target enemy hero for 10 seconds\\n Orophin: Megilherdir deals knockback and splash in a greater radius\\n Treebeard: Roar causes nearby enemies to flee in terror\\n Left click icon then left click on target",
+    "ru": "Герои Лотлориэна получают усиление одной из своих способностей:\\nГаладриэль: Свет Валинора наносит периодический урон врагам\\nКелеборн: Владыка галадрим дает отрядам +33% брони\\nИдриаль: Очищение тени восполняет потери в отрядах\\nХалдир: Капитан галадрим дает сопротивление отбрасыванию\\nРумиль: Cûthalion замедляет вражеского героя на 10 секунд\\nОрофин: Megilherdir наносит урон по площади и отбрасывает врагов\\nДревобород: Рев заставляет ближайших врагов разбегаться в ужасе\\nЩелкните левой кнопкой мыши на значок, затем на целевого героя",
+    "uk_ai": "Вказані герої Лотлоріену посилюють одну зі своїх здібностей:\\nҐаладріель: Світло Валінору завдає пошкоджень ворогам\\nКелеборн: Володар ґаладримів дає загонам +33% броні\\nІдріаль: Очищення від Тіні поповнює загони на великій ділянці\\nГалдір: Капітан ґаладримів дає стійкість до відкидання й топтання\\nРуміл: Cúthalion на 10 сек. сповільнює вказаного ворожого героя\\nОрофін: Megilherdir відкидає й завдає пошкоджень у більшому радіусі\\nДревлен: Рев змушує ворогів поблизу тікати в жаху\\nКлікніть на іконку, потім оберіть ціль",
+    "status": "вичитано",
+    "джерело": "xlsx:Усі рядки",
+    "uk": "",
+    "btn": "Command_PurchaseSpellGitsofLorien",
+    "btn_en": "Gifts of Lórien",
+    "btn_ua": "Дари Лоріену",
+    "icon": "SBLorienAmroth",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:SilvanAllies",
+    "type": "Кнопка",
+    "en": "Summon Silvan Allies",
+    "ru": "Союзники из Зеленолесья",
+    "uk_ai": "Сильванські союзники",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellSilvanAllies",
+    "btn_en": "Summon Silvan Allies",
+    "btn_ua": "Сильванські союзники",
+    "icon": "SBLorienMirkwoodSummon",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:TooltipSilvanAllies",
+    "type": "Підказка",
+    "en": "Summons 1 battalion of Silvan Rangers, Daggers and Spearmen, and a single dismounted Gilded Guard from the Greenwood\\n Allies near the Guard earn resources per kill\\n Left click icon then left click on pathable location",
+    "ru": "На поле боя призываются по одному отряду следопытов-сильван, кинжальщиков-сильван и копейщиков-сильван и один Золотой страж из Зеленолесья\\nСоюзники рядом с Золотым стражем зарабатыват ресурсы за убийство врагов\\nЩелкните левой кнопкой мыши на значок, затем на доступное местоположение",
+    "uk_ai": "Прикликати із Зеленолісся по 1 загону сильванських слідопитів, кинджальників і списоносців, а також одного пішого Золотого вартового\\nСоюзники біля вартового отримують ресурси за кожне вбивство\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellSilvanAllies",
+    "btn_en": "Summon Silvan Allies",
+    "btn_ua": "Сильванські союзники",
+    "icon": "SBLorienMirkwoodSummon",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:SummonRadagast",
+    "type": "Кнопка",
+    "en": "Waters of Nimrodel",
+    "ru": "Воды Нимродэль",
+    "uk_ai": "Води Німродель",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellRadagast",
+    "btn_en": "Waters of Nimrodel",
+    "btn_ua": "Води Німродель",
+    "icon": "SBLorienRadagastSummon",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:TooltipSummonRadagastLorien",
+    "type": "Підказка",
+    "en": "Summons a statue of Nimrodel in the centre of a great pool of water\\n Friendly units within the pool are immune to debuffs\\n Increases resource production of Mallorn Trees within a wide radius by 10% \\n Posseses ability to repair selected structure \\n Limited to 1 \\n Left click icon then left click on pathable location",
+    "ru": "В выбранном месте появляется фонтан со статуей Нимродэли\\nСоюзные отряды рядом с фонтаном невосприимчивы к ослаблениям\\nУвеличивает производство ресурсов маллорнами в широком радиусе на 10%\\nОбладает способностью восстанавливать выбранную постройку\\nОграничение - 1\\nЩелкните левой кнопкой мыши на значок, затем на доступное местоположение",
+    "uk_ai": "На обраній ділянці з'являється фонтан зі статуєю Німродель\\nСоюзні загони поряд з фонтаном мають імунітет до ослаблень\\nЗбільшує видобуток маллорнів у широкому радіусі на 10%\\nСтатуя здатна лагодити одну обрану споруду\\nМаксимум 1 одночасно\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellRadagast",
+    "btn_en": "Waters of Nimrodel",
+    "btn_ua": "Води Німродель",
+    "icon": "SBLorienRadagastSummon",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:ElvenWoodLorien",
+    "type": "Кнопка",
+    "en": "Twisted Malice",
+    "ru": "Искаженное зло",
+    "uk_ai": "Викривлена злоба",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienElvenWood",
+    "btn_en": "Twisted Malice",
+    "btn_ua": "Викривлена злоба",
+    "icon": "SBLorienMellyrnWood",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipElvenWoodLorien",
+    "type": "Підказка",
+    "en": "Permanently summons a Huorn to the battlefield\\n Left click icon then left click on pathable location",
+    "ru": "На поле боя появляется гворн\\nЩелкните левой кнопкой мыши на значок, затем на доступное местоположение",
+    "uk_ai": "Назавжди прикликати на поле бою гуорна\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienElvenWood",
+    "btn_en": "Twisted Malice",
+    "btn_ua": "Викривлена злоба",
+    "icon": "SBLorienMellyrnWood",
+    "cost": {
+     "points": 10
+    }
+   },
+   {
+    "var": "CONTROLBAR:SummonEagleAlliesLorien",
+    "type": "Кнопка",
+    "en": "Eagles of the Mountains",
+    "ru": "Горные орлы",
+    "uk_ai": "Гірські орли",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellEagleAlliesLorien",
+    "btn_en": "Eagles of the Mountains",
+    "btn_ua": "Гірські орли",
+    "icon": "SBLorienEagleSummon",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipSummonEagleAlliesLorien",
+    "type": "Підказка",
+    "en": "Summons 2 Giant Eagles \\n Left click icon then left click on target area",
+    "ru": "Призываются два гигантских орла\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Прикликати 2 велетенських орли\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellEagleAlliesLorien",
+    "btn_en": "Eagles of the Mountains",
+    "btn_ua": "Гірські орли",
+    "icon": "SBLorienEagleSummon",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:CloudBreakLorien",
+    "type": "Кнопка",
+    "en": "Aiya Eärendil!",
+    "ru": "Aiya Eärendil!",
+    "uk_ai": "Слава Еаренділу!",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienCloudBreak",
+    "btn_en": "Aiya Eärendil!",
+    "btn_ua": "Слава Еаренділу!",
+    "icon": "SBLorienCloudbreak",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipCloudBreakLorien",
+    "type": "Підказка",
+    "en": "Cancels Freezing Rain, Blessing of Ulmo, Lights Go Out, White Winter and Darkness\\nStuns enemy units for 15 seconds\\n Allied heroes and units temporarily gain +50% resistance to magic and elemental damage for 30 seconds \\n Enemy heroes lose -20% speed and -15% armour for 30 seconds \\n Left click to activate",
+    "ru": "Отменяет Ледяной дождь, Благословение Ульмо, Погасший свет, Белую зиму и Тьму\\nОглушает врагов на 15 секунд\\nСоюзные отряды и герои получают +50% сопротивления магическому и элементальному урону на 30 секунд\\nВражеские герои теряют -20% скорости и -15% брони на 30 секунд\\nЩелкните левой кнопкой мыши, чтобы активировать",
+    "uk_ai": "Скасовує ефекти погоди: «Крижаний дощ», «Благословення Улмо», «Згасання світла», «Білу зиму» й «Пітьму»\\nПриголомшує ворожі загони на 15 сек.\\nСоюзні герої й загони отримують бонус +50% стійкості до магічних і стихійних пошкоджень на 30 сек.\\nВорожі герої отримують штраф -20% швидкості й -15% броні на 30 сек.\\nКлікніть, щоб активувати",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellLorienCloudBreak",
+    "btn_en": "Aiya Eärendil!",
+    "btn_ua": "Слава Еаренділу!",
+    "icon": "SBLorienCloudbreak",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:ElvenWoodAdamant",
+    "type": "Кнопка",
+    "en": "The Ring of Adamant",
+    "ru": "Кольцо Адаманта",
+    "uk_ai": "Адамантовий Перстень",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellElvenWoodAdamant",
+    "btn_en": "The Ring of Adamant",
+    "btn_ua": "Адамантовий Перстень",
+    "icon": "SBLorienAdamant",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipElvenWoodAdamant",
+    "type": "Підказка",
+    "en": "Creates an area of magical terrain through the power of Nenya for 60 seconds \\n Modifier Type: Spell \\n All allied units are slowly healed, replenished, gain +100% armour, and become immune to fear and terror \\n All structures gain +50% armour and are repaired over time \\nLeft click icon then left click on target area",
+    "ru": "Выбранная местность зачаровывается силой кольца Нэнья на 60 секунд\\nТип модификатора: Заклинание\\nСоюзные отряды в радиусе действия постепенно исцеляются и пополняются, получают +150% брони, а также становятся невосприимчивыми к страху и ужасу\\nВсе постройки получают +50% брони и медленно восстанавливаются\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Силою Неньї зачаровує обрану ділянку на 60 сек.\\nТип ефекту: Заклинання\\nУсі союзні загони поступово зцілюються та поновлюють свою чисельність, також отримують бонус +100% броні й імунітет до страху та жаху\\nУсі споруди отримують бонус +50% броні й поступово ремонтуються\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellElvenWoodAdamant",
+    "btn_en": "The Ring of Adamant",
+    "btn_ua": "Адамантовий Перстень",
+    "icon": "SBLorienAdamant",
+    "cost": {
+     "points": 15
+    }
+   },
+   {
+    "var": "CONTROLBAR:EnshroudingMistLorien",
+    "type": "Кнопка",
+    "en": "Mists of Lothlorien",
+    "ru": "Туманы Лотлориэна",
+    "uk_ai": "Тумани Лотлоріену",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellEnshroudingMistLorien",
+    "btn_en": "Mists of Lothlorien",
+    "btn_ua": "Тумани Лотлоріену",
+    "icon": "SBLorienMists",
+    "cost": {
+     "points": 25
+    }
+   },
+   {
+    "var": "CONTROLBAR:TooltipEnshroudingMistLorien",
+    "type": "Підказка",
+    "en": "Conjures Enshrouding Mist for 60 seconds \\nFriendly units within the mist become stealthed, enemy units caught within the mist take damage over time \\n Modifier Type: Spell \\n Nearby enemy units suffer -33% damage, -33% armour, and -60% speed\\n Nullifies enemy leadership \\n Debuff persists for 15 seconds \\n Left click icon then left click on target area",
+    "ru": "Выбранный участок местности окутывается туманом на 60 секунд\\nДружественные войска в радиусе действия становятся невидимыми, а враги получают периодический урон\\nТип модификатора: Заклинание\\nБлижайшие вражеские войска теряют -33% урона, -33% брони и -60% скорости передвижения\\nОтменяет вражеское лидерство\\nЭффект ослабления действует 15 секунд\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Обрана ділянка огортається туманом на 60 сек.\\nСоюзні загони в тумані стають невидимими, а вороги в ньому отримують періодичні пошкодження\\nТип ефекту: Заклинання\\nВорожі загони поблизу отримують штраф -33% пошкоджень та броні і -60% швидкості\\nСкасовує вороже лідерство\\nОслаблення триває ще 15 сек.\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellEnshroudingMistLorien",
+    "btn_en": "Mists of Lothlorien",
+    "btn_ua": "Тумани Лотлоріену",
+    "icon": "SBLorienMists",
+    "cost": {
+     "points": 25
+    }
+   },
+   {
+    "var": "CONTROLBAR:CastDown",
+    "type": "Кнопка",
+    "en": "Cast Down Its Walls",
+    "ru": "Разрушить стены",
+    "uk_ai": "Зруйнувати стіни",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellCastDown",
+    "btn_en": "Cast Down Its Walls",
+    "btn_ua": "Зруйнувати стіни",
+    "icon": "SBLorienCastDown",
+    "cost": {
+     "points": 25
+    }
+   },
+   {
+    "var": "CONTROLBAR:ToolTipCastDown",
+    "type": "Підказка",
+    "en": "Conjures a roaring gale, causing heavy damage to structures and moderate damage to units \\n Left click icon then left click on target area",
+    "ru": "Вызывается ревущий шторм, наносящий большой ущерб строениям и умеренный урон войскам\\nЩелкните левой кнопкой мыши на значок, затем на целевую область",
+    "uk_ai": "Здіймає ревучий буревій, що завдає значних пошкоджень спорудам і помірних — загонам\\nКлікніть на іконку, потім оберіть ділянку",
+    "status": "вичитано",
+    "джерело": "Factions/Elves_reviewed.json",
+    "uk": "",
+    "btn": "Command_PurchaseSpellCastDown",
+    "btn_en": "Cast Down Its Walls",
+    "btn_ua": "Зруйнувати стіни",
+    "icon": "SBLorienCastDown",
+    "cost": {
+     "points": 25
+    }
+   }
+  ],
+  "spells": [
+   {
+    "btn": "Command_PurchaseSpellRallyingCallElves",
+    "slot": 1,
+    "cost": 5,
+    "icon": "SBLorienHorn",
+    "parents": []
+   },
+   {
+    "btn": "Command_PurchaseSpellLorienTrap",
+    "slot": 2,
+    "cost": 5,
+    "icon": "SBLorienGoNoFurther",
+    "parents": []
+   },
+   {
+    "btn": "Command_PurchaseSpellArrowVolleyLorien",
+    "slot": 3,
+    "cost": 5,
+    "icon": "SBLorienVolley",
+    "parents": []
+   },
+   {
+    "btn": "Command_PurchaseSpellGitsofLorien",
+    "slot": 4,
+    "cost": 10,
+    "icon": "SBLorienAmroth",
+    "parents": [
+     "Command_PurchaseSpellRallyingCallElves"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellSilvanAllies",
+    "slot": 5,
+    "cost": 10,
+    "icon": "SBLorienMirkwoodSummon",
+    "parents": [
+     "Command_PurchaseSpellRallyingCallElves",
+     "Command_PurchaseSpellLorienTrap"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellRadagast",
+    "slot": 6,
+    "cost": 10,
+    "icon": "SBLorienRadagastSummon",
+    "parents": [
+     "Command_PurchaseSpellArrowVolleyLorien",
+     "Command_PurchaseSpellLorienTrap"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellLorienElvenWood",
+    "slot": 7,
+    "cost": 10,
+    "icon": "SBLorienMellyrnWood",
+    "parents": [
+     "Command_PurchaseSpellArrowVolleyLorien"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellEagleAlliesLorien",
+    "slot": 8,
+    "cost": 15,
+    "icon": "SBLorienEagleSummon",
+    "parents": [
+     "Command_PurchaseSpellGitsofLorien",
+     "Command_PurchaseSpellSilvanAllies"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellLorienCloudBreak",
+    "slot": 9,
+    "cost": 15,
+    "icon": "SBLorienCloudbreak",
+    "parents": [
+     "Command_PurchaseSpellSilvanAllies",
+     "Command_PurchaseSpellRadagast",
+     "Command_PurchaseSpellLorienElvenWood"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellElvenWoodAdamant",
+    "slot": 10,
+    "cost": 15,
+    "icon": "SBLorienAdamant",
+    "parents": [
+     "Command_PurchaseSpellLorienElvenWood",
+     "Command_PurchaseSpellRadagast"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellEnshroudingMistLorien",
+    "slot": 11,
+    "cost": 25,
+    "icon": "SBLorienMists",
+    "parents": [
+     "Command_PurchaseSpellLorienCloudBreak",
+     "Command_PurchaseSpellEagleAlliesLorien"
+    ]
+   },
+   {
+    "btn": "Command_PurchaseSpellCastDown",
+    "slot": 12,
+    "cost": 25,
+    "icon": "SBLorienCastDown",
+    "parents": [
+     "Command_PurchaseSpellLorienCloudBreak",
+     "Command_PurchaseSpellElvenWoodAdamant"
+    ]
+   }
+  ]
+ },
+ "Загальні кнопки": []
+}

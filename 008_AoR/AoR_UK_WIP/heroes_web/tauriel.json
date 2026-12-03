@@ -39,7 +39,7 @@
      "v": "CONTROLBAR:ToolTipTaurielSummon",
      "t": "Tooltip",
      "en": "Requires Level 3 \\n Tauriel calls a group of stationary Silvan Rangers to defend targeted location\\nThey are immobile, but remain stealthed when not attacking\\n Left click icon then left click on pathable location",
-     "uk": "Необхідно: Рівень 3\\nТауріель прикликає загін сильванських слідопитів захищати обране місце\\nВони не рухаються, але лишаються невидимими, поки не атакують\\nКлікніть на іконку, потім оберіть ділянку",
+     "uk": "Необхідно: Рівень 3\\nТауріель прикликає загін сильванських слідопитів захищати обране місце\\nВони НЕ рухаються, але лишаються невидимими, поки не атакують\\nКлікніть на іконку, потім оберіть ділянку",
      "st": "ok"
     },
     {
@@ -67,7 +67,7 @@
      "v": "CONTROLBAR:ToolTipTaurielDecisiveStrike",
      "t": "Tooltip",
      "en": "Requires Level 5\\nTauriel uses her twin daggers for 30 seconds\\nIncreases attack damage by +33% and deals splash damage\\nLeft click to activate",
-     "uk": "Необхідно: Рівень 5\\nТауріель на 30 сек. бере парні кинджали\\nПошкодження від атак зростають на 33%, а удари б'ють по площі\\nКлікніть, щоб активувати",
+     "uk": "Необхідно: Рівень 5\\nТауріель на 30 сек. бере свої 2 кинджали\\nПошкодження від атак зростають на 33%, а удари б'ють по площі\\nКлікніть, щоб активувати",
      "st": "ok"
     },
     {

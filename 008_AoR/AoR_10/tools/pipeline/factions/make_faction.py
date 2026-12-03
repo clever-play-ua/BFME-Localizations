@@ -287,7 +287,7 @@ def node(o, path, made_by=None, sink=None):
     for s in obj_sets(o):
         for b in set_buttons(s):
             made = [x for x in btn_objects(b) if x != fortress_obj and has_name(x)
-                    and (SIDE.get(x) in ('', FACTION) or 'STRUCTURE' not in kinds(x))]
+                    and (SIDE.get(x) in ('', FACTION, MY_SIDE, PORTER_SIDE) or 'STRUCTURE' not in kinds(x))]
             if btn_objects(b) and not made and any(not has_name(x) for x in btn_objects(b)):
                 made = None  # dummy object (e.g. a Focus toggle): the button itself is the content
             elif btn_objects(b) and not made:
@@ -321,7 +321,12 @@ def node(o, path, made_by=None, sink=None):
 pt = re.search(r'^PlayerTemplate Faction' + FACTION + r'\b(.*?)^End', open(AOR + '/data/ini/playertemplate.ini',
                encoding='cp1252').read(), re.M | re.S).group(1)
 fortress_obj = field(pt, 'StartingBuilding')
-citadel = next((o for o in (fortress_obj + 'Citadel', fortress_obj) if o in O and obj_sets(o)), fortress_obj)
+citadel = next((o for o in (fortress_obj + 'Citadel', fortress_obj.replace('Fortress', 'Citadel'), fortress_obj) if o in O and obj_sets(o)), fortress_obj)
+# INI side of the faction's own objects (Arnor = 'Rivendell'); Lothlorien's citadel is ElvenCitadel
+MY_SIDE = SIDE.get(citadel) or FACTION
+# Haradwaith (FactionAngmar): fortress side 'Angmar', its starting builder and buildings side 'Harad'
+_su = re.search(r'StartingUnit0\s*=\s*(\S+)', pt)
+PORTER_SIDE = SIDE.get(_su.group(1)) if _su else None
 hero_list = [h for h in (field(pt, 'BuildableHeroesMP') and re.search(r'BuildableHeroesMP\s*=\s*(.*)', pt).group(1).split() or [])
              if h in O and h != 'CreateAHero']
 for h in hero_list:

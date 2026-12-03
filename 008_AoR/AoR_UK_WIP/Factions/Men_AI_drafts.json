@@ -173,6 +173,16 @@
    "var": "CONTROLBAR:GandalfTheWhiteRevive",
    "en": "Revive the fallen Hero, Gandalf",
    "uk_ai": "Відродити полеглого в бою Ґендальфа"
+  },
+  {
+   "var": "CONTROLBAR:IdleWorker",
+   "en": "Вільний будівельник",
+   "uk_ai": "Вільний будівельник"
+  },
+  {
+   "var": "CONTROLBAR:IdleWorkerDescription",
+   "en": "Клікніть, щоб вибрати наступного вільного будівельника.",
+   "uk_ai": "Клікніть, щоб вибрати наступного вільного будівельника."
   }
  ]
 }

@@ -263,7 +263,7 @@
   {
    "var": "CONTROLBAR:TooltipConstructGuldurSlaveMill",
    "en": "Provides misery as a resource based on available terrain\nCan spawn hordes of Broken Rabble\nReduces cost of basic orcs\nIncreases command point limit by 50",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nМоже прикликати загони Зломленої наволочі\nЗнижує вартість звичайних орків\nЗбільшує ліміт очок командування на 50 од.",
+   "uk": "• Видобуває ресурси •\nМоже прикликати загони Зломленої наволочі\nЗнижує вартість звичайних орків\nЗбільшує ліміт очок командування на 50 од.",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
@@ -839,10 +839,11 @@
   {
    "var": "CONTROLBAR:ToolTipBuildTrollDestroyer",
    "en": "Requires Level 2 Troll Lair\nStrong vs. Swordsmen, Cavalry, and Structures\n\nReared for brutal tunnel warfare, these Cave-trolls are the largest and meanest of their kind. Before battle, their orcish keepers pester and bully them into a blind rage.",
-   "uk": "Необхідно: Лігво тролів 2 рівня\nЕфективні проти мечників, кавалерії та споруд\n\nЦих печерних тролів вирощують для жорстоких боїв у тунелях: вони найбільші й найлютіші зі свого роду. Перед битвою наглядачі-орки дражнять і цькують їх, доки ті не впадуть у сліпу лють.",
+   "uk": "Необхідно: Лігво тролів 2 рівня\nЕфективний проти мечників, кавалерії та споруд\n\nЦих печерних тролів вирощують для жорстоких боїв у тунелях: вони найбільші й найлютіші зі свого роду. Перед битвою наглядачі-орки дражнять і цькують їх, доки ті не впадуть у сліпу лють.",
    "by": "FoLD",
    "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "file": "AoR_UA_FoLD_2026-11-14-19-58.json",
+   "synced_from": "Wild_reviewed.json"
   },
   {
    "var": "CONTROLBAR:ConstructGoblinFighterHorde_They",
@@ -2071,7 +2072,7 @@
   {
    "var": "OBJECT:GuldurSlaveMillDescription",
    "en": "Provides misery as a resource based on available terrain\nCan spawn hordes of Broken Rabble\nMisery Bonus - Reduced cost of basic orcs\n2 Slave Mills: 5%\n3 Slave Mills: 10%\n4 Slave Mills: 15%\n5+ Slave Mills: 20%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nМоже прикликати загони Зломленої наволочі\nБонус злиднів — знижена вартість звичайних орків\n2 млини: 5%\n3 млини: 10%\n4 млини: 15%\n5+ млинів: 20%",
+   "uk": "• Видобуває ресурси •\nМоже прикликати загони Зломленої наволочі\nБонус злиднів — знижена вартість звичайних орків\n2 млини: 5%\n3 млини: 10%\n4 млини: 15%\n5+ млинів: 20%",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
@@ -2263,7 +2264,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructGuldurFountOfCorruption",
    "en": "Provides corruption as a resource based on available terrain\nTrains Blighted Trappers and Corrupted Entwives\nReduces cost of spiders\nIncreases command point limit by 50",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nТренує заражених звіроловів і осквернених ентиць\nЗнижує вартість павуків\nЗбільшує ліміт очок командування на 50 од.",
+   "uk": "• Видобуває ресурси •\nТренує заражених звіроловів і осквернених ентиць\nЗнижує вартість павуків\nЗбільшує ліміт очок командування на 50 од.",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
@@ -2279,7 +2280,7 @@
   {
    "var": "OBJECT:GuldurFountOfCorruptionDescription",
    "en": "Provides corruption as a resource based on available terrain\nTrains Blighted Trappers and Corrupted Entwives\nCorruption Bonus - Reduced cost of spiders\n2 Founts: 5%\n3 Founts: 10%\n4 Founts: 15%\n5 Founts: 20%\n6+ Founts: 25%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nТренує заражених звіроловів і осквернених ентиць\nБонус скверни — знижена вартість павуків\n2 джерела: 5%\n3 джерела: 10%\n4 джерела: 15%\n5 джерел: 20%\n6+ джерел: 25%",
+   "uk": "• Видобуває ресурси •\nТренує заражених звіроловів і осквернених ентиць\nБонус скверни — знижена вартість павуків\n2 джерела: 5%\n3 джерела: 10%\n4 джерела: 15%\n5 джерел: 20%\n6+ джерел: 25%",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
@@ -2375,10 +2376,10 @@
   {
    "var": "CONTROLBAR:TooltipPurchaseTechnologyAngmarDarkIronBlades",
    "en": "Allows hordes to purchase the Dark Iron Blades upgrade\nWhen equipped, significantly increases the damage done by melee weapons",
-   "uk": "Дає змогу кожному загону придбати покращення «Клинки з темного заліза»\nПісля оснащення значно збільшує пошкодження зброї ближнього бою",
+   "uk": "Дає змогу купувати для кожного загону покращення «Клинки з темного заліза»\nПісля оснащення значно збільшує пошкодження зброї ближнього бою",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyAngmarDarkIronMail",
@@ -2399,10 +2400,10 @@
   {
    "var": "CONTROLBAR:TooltipPurchaseTechnologyAngmarDarkIronMail",
    "en": "Allows hordes to purchase the Dark Iron Mail upgrade\nWhen equipped, significantly reduces the amount of damage taken",
-   "uk": "Дає змогу кожному загону придбати покращення «Кольчуги з темного заліза»\nПісля оснащення значно зменшує отримувані пошкодження",
+   "uk": "Дає змогу купувати для кожного загону покращення «Кольчуги з темного заліза»\nПісля оснащення значно зменшує отримувані пошкодження",
    "by": "FoLD",
-   "date": "2026-11-14",
-   "file": "AoR_UA_FoLD_2026-11-14-19-58.json"
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyAngmarIceArrows",
@@ -2415,7 +2416,7 @@
   {
    "var": "CONTROLBAR:TooltipPurchaseTechnologyAngmarIceArrows",
    "en": "Allows hordes to purchase the Ice Arrows upgrade\nWhen equipped, significantly increases the damage done by arrows",
-   "uk": "Дає змогу кожному загону придбати покращення «Крижані стріли»\nПісля оснащення значно збільшує пошкодження стріл",
+   "uk": "Дає змогу купувати для кожного загону покращення «Крижані стріли»\nПісля оснащення значно збільшує пошкодження стріл",
    "by": "FoLD",
    "date": "2026-11-14",
    "file": "AoR_UA_FoLD_2026-11-14-19-58.json"

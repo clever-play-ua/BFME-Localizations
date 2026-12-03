@@ -173,6 +173,9 @@ for _s in _json.load(open(_B008 + 'AoR_10/strings.json', encoding='utf-8'))['str
         _EN2LAB.setdefault(_s['en'].strip().lower(), _s['var'].lower())
 
 
+from rotk_reviewed import REVIEWED_MISSIONS as _ROTK_DONE
+
+
 def _missions(name):
     out = []
     imgs = MISSION_IMG.get(name, [])
@@ -185,6 +188,9 @@ def _missions(name):
         pic = f'<img class="th" src="{th}" alt="">' if th else '<span class="th"></span>'
         title = (f'<b>{num}. {_h.escape(ua)}</b><small>{_h.escape(en)}</small>' if ua else f'<b>{num}. {_h.escape(en)}</b>')
         hum = c['rev'] + c['ok']
+        if name == 'RotK' and m[:3] in _ROTK_DONE:  # fully proofread mission: every row counts as proofread
+            hum, c = c['total'], dict(c, rev=c['total'], ok=0, draft=0, missing=0)
+            title = title.replace('</b>', ' <em class="rv">· Вичитано</em></b>', 1)
         out.append(f'<div class="mi ms">{pic}<span class="mt">{title}</span><span class="nums"><b>{hum}</b> / {c["total"]}</span>{_bar(c)}</div>')
     return '\n'.join(out)
 
@@ -218,6 +224,20 @@ _sub_c = {'rev': SUB_VIDEOS, 'ok': 0, 'draft': 0, 'missing': 0, 'total': SUB_VID
 # layout: menus for subtitles (Українська / English / off), audio tracks (appears with a 2nd voice-over), speed,
 # fullscreen, keyboard. HLS through our own /assets/hls.min.js (Vidstack would fetch hls.js from a CDN otherwise).
 VIDEO_JS = """<script>
+(function () {
+  function pl(n, one, few, many) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? one : (a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many); }
+  document.querySelectorAll('.ago[data-date]').forEach(function (el) {
+    var d = new Date(el.dataset.date + 'T00:00:00'), now = new Date(); now.setHours(0, 0, 0, 0);
+    var days = Math.round((now - d) / 864e5), s;
+    if (isNaN(days)) return;
+    if (days <= 0) s = 'Сьогодні';
+    else if (days === 1) s = 'вчора';
+    else if (days < 30) s = days + ' ' + pl(days, 'день', 'дні', 'днів') + ' тому';
+    else { var m = Math.floor(days / 30); s = m === 1 ? 'місяць тому' : m + ' ' + pl(m, 'місяць', 'місяці', 'місяців') + ' тому'; }
+    el.textContent = '(' + s + ')';
+  });
+})();
+
 (function () {
   var VS = '/assets/vidstack/';
   var ready = null;
@@ -323,7 +343,11 @@ VIDEO_JS = """<script>
 
 
 MAIN_CAMPAIGNS = ('FotR', 'TTT', 'RotK')  # their own section, first, in story order
-_camp_rows = [_row(k, t, S['camp:' + k], _missions(k))[1] for k, t in CAMPAIGNS if k in MAIN_CAMPAIGNS]
+_ROTK_N = len(S['missions:RotK'])
+_camp_rows = [_row(k, t, S['camp:' + k], _missions(k),
+                   state=(((f'Вичитано · усі {_ROTK_N} завдань' if len(_ROTK_DONE) >= _ROTK_N else
+                             f'Перекладено · вичитано {len(_ROTK_DONE)} з {_ROTK_N} завдань'), 'done') if k == 'RotK' else None))[1]
+              for k, t in CAMPAIGNS if k in MAIN_CAMPAIGNS]
 _camp_rows += [
     _row('heroes', 'Герої кампанії', _hero_c, unit='героїв', state=(('Вичитано, ' + f'{H_TOT} рядків', 'done') if _hero_done == n_all else ('Вичитка триває', 'part')))[1],
     _row('subs', 'Субтитри сюжетних відео', _sub_c, state=('Вичитано · ' + f'{SUB_LINES} рядків', 'done'), unit='відео')[1],
@@ -375,8 +399,14 @@ if _os.path.exists(_zip):
     shutil.copy(_zip, _os.path.join(SITE, 'releases', _os.path.basename(_zip)))
     _direct = (f'<a class="btn alt" href="/releases/{_os.path.basename(_zip)}" download>'
                f'Завантажити з сайту<small>{_size}</small></a>')
+_first = next((_re.sub(r'^\s*[-*] ', '', l).strip() for l in CL[0][2] if l.strip() and not l.strip().startswith('**')), '')  # main point of the latest update
+_MONTHS = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня']
+_md = _re.match(r'(\d+) (\S+) (\d{4})', _date or '')
+_iso = f'{_md[3]}-{_MONTHS.index(_md[2]) + 1:02}-{int(_md[1]):02}' if _md and _md[2] in _MONTHS else ''
 _rel = f'''<section class="rel">
-  <div class="rv"><span class="lbl">Актуальна версія</span><b>{_ver}</b><span class="dt">від {_date}{f" · для Age of the Ring {_AOTR}" if _AOTR else ""}</span></div>
+  <div class="rv"><span class="lbl">Актуальна версія</span><b>{_ver}</b>
+    <ul class="dt"><li>від {_date} <span class="ago" data-date="{_iso}"></span></li></ul></div>
+  <div class="news"><span class="nl">Changelog оновлення v.{_ver}</span><ul><li>{_inline(_first)}</li></ul></div>
   <div class="btns"><a class="btn" href="{NEXUS_URL}" target="_blank" rel="noopener">Завантажити з Nexus Mods<small>{_size}</small></a><a class="btn alt" href="{GITHUB_URL}" target="_blank" rel="noopener">Завантажити з GitHub Releases<small>{_size}</small></a>{_direct}</div>
 </section>'''
 
@@ -395,7 +425,14 @@ _extra = '''
 .rel .rv { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .rel .lbl { color: var(--muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
 .rel b { font: 500 30px/1 var(--caps); color: var(--text); }
-.rel .dt { color: var(--accent); }
+.rel .dt { color: var(--accent); margin: 0; padding-left: 18px; flex-basis: 100%; list-style: disc; }
+.rel .dt li::marker { color: var(--ok); }
+.rel .news { flex-basis: 100%; order: 1; padding: 12px 16px; border: 1px solid var(--line-2); border-radius: 6px; background: rgba(11,19,27,.45); }
+.rel .news .nl { color: var(--muted); font-size: 14px; }
+.rel .news ul { margin: 6px 0 0; padding-left: 18px; }
+.rel .news li { color: var(--text); font-size: 15px; }
+.rel .news li::marker { color: var(--accent); }
+.rel .btns { order: 2; }
 .btns { display: flex; flex-wrap: wrap; gap: 10px; }
 .btn { display: inline-block; padding: 10px 16px; border-radius: 4px; background: var(--ok); color: #08130e; font: 700 14px var(--sans); text-decoration: none; }
 .btn small { font-weight: 500; opacity: .8; }
@@ -493,6 +530,7 @@ media-player .vds-pip-button, media-player .vds-google-cast-button, media-player
 .th { display: block; width: 96px; height: 56px; border-radius: 3px; border: 1px solid var(--line-2); background: var(--panel-3); object-fit: cover; grid-row: span 2; }
 .mt b { display: block; font-weight: 600; }
 .mt small { color: var(--muted); font-size: 12px; }
+.mt em.rv { color: var(--ok); font-style: normal; font-weight: 500; font-size: 12px; }
 @media (max-width: 520px) { .mi.ms { grid-template-columns: 72px minmax(0, 1fr); } .th { width: 72px; height: 42px; } .mi.ms .nums { grid-column: 2 / -1; } }
 .mi.off { opacity: .55; }
 .ver { padding: 14px 18px; background: rgba(18,32,48,.94); border: 1px solid var(--line); border-radius: 4px; margin: 0 0 10px; }

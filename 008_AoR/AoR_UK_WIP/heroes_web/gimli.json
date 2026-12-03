@@ -88,7 +88,7 @@
      "v": "CONTROLBAR:ElfFriendCampaign",
      "t": "Button",
      "en": "Elf-friend",
-     "uk": "Друг ельфів",
+     "uk": "Друг ельф",
      "st": "ok"
     },
     {
@@ -123,7 +123,7 @@
      "v": "CONTROLBAR:GimliElfFriend",
      "t": "Button",
      "en": "Elf-friend (&V)",
-     "uk": "Друг ельфів (&V)",
+     "uk": "Друг ельф (&V)",
      "st": "ok",
      "dup": "CONTROLBAR:ElfFriendCampaign"
     },

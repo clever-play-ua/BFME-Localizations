@@ -3,7 +3,7 @@
 import base64 as _b64, json as _json, os as _os, re as _re, unicodedata as _ud
 
 _W = 'C:/Users/UserM/Documents/GitHub/BFME-Localizations/008_AoR/AoR_UK_WIP/Factions/'
-_TREE_FACTIONS = [('Isengard', 'Isengard', 'Ізенґард'), ('Men', 'Gondor', 'Ґондор'), ('Rohan', 'Rohan', 'Роган'), ('Mordor', 'Mordor', 'Мордор'), ('Guldur', 'Dol Guldur', 'Дол-Ґулдур'), ('Dwarves', 'Erebor', 'Еребор'), ('Wild', 'Misty Mountains', 'Імлисті гори')]
+_TREE_FACTIONS = [('Isengard', 'Isengard', 'Ізенґард'), ('Men', 'Gondor', 'Ґондор'), ('Rohan', 'Rohan', 'Роган'), ('Mordor', 'Mordor', 'Мордор'), ('Guldur', 'Dol Guldur', 'Дол-Ґулдур'), ('Dwarves', 'Erebor', 'Еребор'), ('Wild', 'Misty Mountains', 'Імлисті гори'), ('Elves', 'Lothlorien', 'Лотлоріен'), ('Arnor', 'Rivendell', 'Рівендел'), ('Mirkwood', 'Woodland Realm', 'Лісове королівство'), ('Angmar', 'Haradwaith', 'Харадвайт')]
 
 
 def _norm(s):

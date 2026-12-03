@@ -3,6 +3,7 @@ split the 81-character line). Edits the files in 008_AoR/.temp/movies_review in 
 import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from import_movie_srt import read, SRC
+import review_pack
 from build_movie_review import ts
 
 FIX = {  # file prefix -> [(old, new)] on the cue text (whole file, exact substrings)
@@ -28,13 +29,13 @@ FIX = {  # file prefix -> [(old, new)] on the cue text (whole file, exact substr
 SPLIT = {'027_': ('Люди ще не настільки слабкі, щоб зовсім', 13.85, 13.90,
                   'Люди ще не настільки слабкі,', 'щоб зовсім не могти опиратися волі Темного Володаря.')}
 
-for name in sorted(os.listdir(SRC)):
+for path in review_pack.files('*.uk.srt'):
+    name = os.path.basename(path)
     if not name.endswith('.uk.srt'):
         continue
     pre = name[:4]
     if pre not in FIX and pre not in SPLIT:
         continue
-    path = os.path.join(SRC, name)
     cues = read(path)
     text = '\n\n'.join(t for _, _, t in cues) + '\n'
     for a, b in FIX.get(pre, []):

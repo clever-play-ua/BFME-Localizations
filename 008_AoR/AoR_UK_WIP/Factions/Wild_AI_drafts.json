@@ -82,7 +82,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructWildMineShaft",
    "en": "Generates resources based on available terrain\\nProvides access to the tunnel network \\n Increases command point limit by 50",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДає доступ до мережі тунелів\\nЗбільшує ліміт очок командування на 50 од."
+   "uk_ai": "• Видобуває ресурси •\\nДає доступ до мережі тунелів\\nЗбільшує ліміт очок командування на 50 од."
   },
   {
    "var": "OBJECT:WildMineShaft",
@@ -132,7 +132,7 @@
   {
    "var": "OBJECT:WildTreasureTroveDescription",
    "en": "Generates resources based on available terrain\\n Treasure Bonus - Reduced cost of upgrades \\n 2 Troves: 5% \\n 3 Troves: 10% \\n 4 Troves: 15% \\n 5+ Troves: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус скарбів — знижена вартість покращень\\n2 скарби: 5%\\n3 скарби: 10%\\n4 скарби: 15%\\n5+ скарбів: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nБонус скарбів — знижена вартість покращень\\n2 скарби: 5%\\n3 скарби: 10%\\n4 скарби: 15%\\n5+ скарбів: 20%"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyWildBasicTraining",
@@ -1048,6 +1048,21 @@
    "var": "CONTROLBAR:BolgReviveNew",
    "en": "Revive the fallen Hero, Bolg",
    "uk_ai": "Відродити полеглого в бою Болґа"
+  },
+  {
+   "var": "CONTROLBAR:ConstructWildPorter",
+   "en": "Ґоблін-будівельник (&W)",
+   "uk_ai": "Ґоблін-будівельник (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructWildPorter",
+   "en": "Будує споруди",
+   "uk_ai": "Будує споруди"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructWildPorterWotR",
+   "en": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно",
+   "uk_ai": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно"
   }
  ]
 }

@@ -9,6 +9,8 @@ import json, os, re, subprocess, sys
 B008 = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(B008, '.temp', 'movies_review')
 OUT_ROOT = os.path.join(B008, '.temp', 'site_video')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import review_pack  # noqa: E402
 LIMIT = 24 * 1000 * 1000
 
 
@@ -90,21 +92,24 @@ def main():
     out = os.path.join(OUT_ROOT, camp)
     os.makedirs(out, exist_ok=True)
     index = []
-    for name in sorted(os.listdir(SRC)):
+    for src_mp4 in review_pack.files('*.mp4'):
+        name = os.path.basename(src_mp4)
         m = re.match(r'(\d{3})_(.+)\.mp4$', name)
         if not m or not lo <= int(m[1]) <= hi:
             continue
         base = name[:-4]
         dst = os.path.join(out, name)
         if not os.path.exists(dst):
-            crf = encode(os.path.join(SRC, name), dst)
+            crf = encode(src_mp4, dst)
             print(name, 'crf', crf, os.path.getsize(dst) // 1000, 'KB', flush=True)
         dub = ua_voice(base)
         stamp = os.path.join(out, base, 'audio.json')  # which audio tracks this HLS folder was built with
-        want = {'dub': os.path.basename(dub) if dub else None, 'dub_size': os.path.getsize(dub) if dub else 0}
+        import hashlib  # a re-recorded dub can have the very same size (2026-11-28), so compare a hash too
+        want = {'dub': os.path.basename(dub) if dub else None, 'dub_size': os.path.getsize(dub) if dub else 0,
+                'dub_md5': hashlib.md5(open(dub, 'rb').read()).hexdigest() if dub else None}
         have = json.load(open(stamp, encoding='utf-8')) if os.path.exists(stamp) else None
         if not os.path.exists(os.path.join(out, base, 'index.m3u8')) or (have or {}).get('dub') != want['dub'] \
-                or (have or {}).get('dub_size', 0) != want['dub_size']:
+                or (have or {}).get('dub_size', 0) != want['dub_size'] or (have or {}).get('dub_md5') != want['dub_md5']:
             want['audio'] = hls(dst, os.path.join(out, base), dub)
             json.dump(want, open(stamp, 'w', encoding='utf-8'))
             print(base, 'HLS audio:', want['audio'], flush=True)
@@ -117,7 +122,7 @@ def main():
                             '-vf', 'scale=320:-2', '-q:v', '4', poster], check=True)
         uk_lines, first = 0, ''
         for lang in ('uk', 'en'):
-            srt = os.path.join(SRC, f'{base}.{lang}.srt')
+            srt = os.path.join(os.path.dirname(src_mp4), f'{base}.{lang}.srt')
             if os.path.exists(srt):
                 vtt = srt_to_vtt(srt)
                 open(os.path.join(out, f'{base}.{lang}.vtt'), 'w', encoding='utf-8', newline='\n').write(vtt)

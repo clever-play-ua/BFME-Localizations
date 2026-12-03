@@ -137,7 +137,7 @@
     "type": "Підказка",
     "en": "Modifier Type: Leadership \\n Allies near the Fortress gain +33% damage, +33% armour, and earn experience 50% faster\\n\\nReduces Hero cost by 10% \\n Reduces Hero recruit time by 10% \\n Reduced cost of builders by 20%",
     "ru": "Тип модификатора: Лидерство\\nСоюзники рядом с крепостью наносят +33% урона, получают +33% брони и набирают опыт на +50% быстрее\\n\\nСнижение стоимости призыва героев на 10%\\nУменьшение времени воскрешения героев на 10%\\nСнижение стоимости подготовки строителей на 20%",
-    "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\\n\\nСкорочує час та вартість вербування героїв на 10%\\nЗнижує вартість будівельників на 20%",
+    "uk_ai": "Тип ефекту: Лідерство\\nСоюзники поблизу фортеці отримують бонус +33% до пошкоджень та броні й на 50% швидше набирають досвід\\n\\nЗнижує вартість та скорочує час вербування героїв на 10%\\nЗнижує вартість будівельників на 20%",
     "status": "вичитано",
     "джерело": "Factions/Dwarves_reviewed.json",
     "uk": "",
@@ -696,7 +696,7 @@
      "type": "Підказка",
      "en": "Generates resources based on available terrain\\nProvides access to the tunnel network \\n Provides leadership to nearby Vault-wardens \\n Increases command point limit by 50",
      "ru": "Производит ресурсы на доступной местности\\nДоступ в к системе туннелей\\nПредоставляет лидерство для ближайших Стражей чертогов\\nУвеличивает очки командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДає доступ до мережі тунелів\\nДає лідерство вартовим сховищ поблизу\\nЗбільшує ліміт очок командування на 50 од.",
+     "uk_ai": "• Видобуває ресурси •\\nДає доступ до мережі тунелів\\nДає лідерство вартовим сховищ поблизу\\nЗбільшує ліміт очок командування на 50 од.",
      "status": "вичитано",
      "джерело": "Factions/Dwarves_reviewed.json",
      "uk": "",
@@ -723,7 +723,7 @@
      "type": "Опис",
      "en": "Generates resources based on available terrain\\nProvides access to the tunnel network",
      "ru": "Производит ресурсы на доступной местности\\nДоступ к системе туннелей",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДає доступ до мережі тунелів",
+     "uk_ai": "• Видобуває ресурси •\\nДає доступ до мережі тунелів",
      "status": "вичитано",
      "джерело": "Factions/Wild_reviewed.json",
      "uk": ""
@@ -842,7 +842,7 @@
      "type": "Підказка",
      "en": "Provides worked metals as a resource based on available terrain\\nResearches weapons and armour upgrades\\n Reduces cost of upgrades \\n Increases command point limit by 50",
      "ru": "Производит обработку металлов в качестве ресурса на доступной местности\\nИсследование улучшений оружия и брони\\nУменьшает стоимость улучшений\\nУвеличение очков командования на 50",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДосліджує покращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.",
+     "uk_ai": "• Видобуває ресурси •\\nДосліджує покращення зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.",
      "status": "вичитано",
      "джерело": "Factions/Dwarves_reviewed.json",
      "uk": "",
@@ -869,7 +869,7 @@
      "type": "Опис",
      "en": "Provides worked metals as a resource based on available terrain\\nResearches weapons and armour upgrades\\n Steel Bonus - Reduces cost of upgrades \\n 2 Forges: 5% \\n 3 Forges: 10% \\n 4 Forges: 15% \\n 5 Forges: 20% \\n 6+ Forges: 25% ",
      "ru": "Производит обработанные металлы на доступной местности\\nПозволяет исследовать улучшения оружия и брони для войск\\nЖар доменных печей - снижает стоимость улучшений\\n2 кузницы: 5%\\n3 кузницы: 10%\\n4 кузницы: 15%\\n5 кузниц: 20%\\n6 и более: 25%",
-     "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДосліджує покращення зброї та обладунків\\nБонус сталі — знижена вартість покращень\\n2 кузні: 5%\\n3 кузні: 10%\\n4 кузні: 15%\\n5 кузень: 20%\\n6+ кузень: 25%",
+     "uk_ai": "• Видобуває ресурси •\\nДосліджує покращення зброї та обладунків\\nБонус сталі — знижена вартість покращень\\n2 кузні: 5%\\n3 кузні: 10%\\n4 кузні: 15%\\n5 кузень: 20%\\n6+ кузень: 25%",
      "status": "вичитано",
      "джерело": "Factions/Dwarves_reviewed.json",
      "uk": ""
@@ -1343,6 +1343,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeDwarvenMithrilMail",
        "btn_en": "Purchase Dwarven Plate (&T)",
+       "btn_ua": "Придбати для загону «Дворфійські лати» (&T)",
        "icon": "BDForgeWorks_MithrilMailAotR",
        "cost": {
         "gold": 300
@@ -1359,6 +1360,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeDwarvenForgedBlades",
        "btn_en": "Purchase Khûzdul Runes (&C)",
+       "btn_ua": "Придбати для загону «Кхуздульські руни» (&C)",
        "icon": "BDForgeWorks_ForgedBladesAotR",
        "cost": {
         "gold": 300
@@ -1375,6 +1377,7 @@
        "uk": "",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -1477,6 +1480,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenMithrilMail",
        "btn_en": "Purchase Dwarven Plate (&T)",
+       "btn_ua": "Придбати для загону «Дворфійські лати» (&T)",
        "icon": "BDForgeWorks_MithrilMailAotR",
        "cost": {
         "gold": 300
@@ -1489,6 +1493,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenForgedBlades",
        "btn_en": "Purchase Khûzdul Runes (&C)",
+       "btn_ua": "Придбати для загону «Кхуздульські руни» (&C)",
        "icon": "BDForgeWorks_ForgedBladesAotR",
        "cost": {
         "gold": 300
@@ -1501,6 +1506,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -1603,6 +1609,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenMithrilMail",
        "btn_en": "Purchase Dwarven Plate (&T)",
+       "btn_ua": "Придбати для загону «Дворфійські лати» (&T)",
        "icon": "BDForgeWorks_MithrilMailAotR",
        "cost": {
         "gold": 300
@@ -1666,6 +1673,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -1768,6 +1776,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenForgedBlades",
        "btn_en": "Purchase Khûzdul Runes (&C)",
+       "btn_ua": "Придбати для загону «Кхуздульські руни» (&C)",
        "icon": "BDForgeWorks_ForgedBladesAotR",
        "cost": {
         "gold": 300
@@ -1780,6 +1789,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -2951,6 +2961,7 @@
        "uk": "",
        "btn": "Command_ToggleFormationIronHillNigs",
        "btn_en": "Shield Wall Formation (&W)",
+       "btn_ua": "Стрій «Стіна щитів» (&W)",
        "icon": "UIIronhillsFormation"
       },
       {
@@ -2988,6 +2999,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenForgedBladesIH",
        "btn_en": "Purchase Khûzdul Runes (&C)",
+       "btn_ua": "Придбати для загону «Кхуздульські руни» (&C)",
        "icon": "uiihforgedblades",
        "cost": {
         "gold": 300
@@ -4032,6 +4044,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -4190,6 +4203,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenBasicTraining",
        "btn_en": "Purchase Thrór's Banners (&V)",
+       "btn_ua": "Придбати для загону «Стяги Трора» (&V)",
        "icon": "BDHallofWarriors_BannerCarrierAotR",
        "cost": {
         "gold": 100
@@ -4268,6 +4282,7 @@
        "uk": "",
        "btn": "Command_KhazadUzbadulToggleStance",
        "btn_en": "Schiltron Formation (&W)",
+       "btn_ua": "Стрій «Шилтрон» (&W)",
        "icon": "UCFormation_Schiltron"
       },
       {
@@ -4333,6 +4348,7 @@
        "див": "Будівлі › Erebor Hall of Warriors › Âzagh-baruk",
        "btn": "Command_PurchaseUpgradeDwarvenForgedBlades",
        "btn_en": "Purchase Khûzdul Runes (&C)",
+       "btn_ua": "Придбати для загону «Кхуздульські руни» (&C)",
        "icon": "BDForgeWorks_ForgedBladesAotR",
        "cost": {
         "gold": 300
@@ -5008,7 +5024,7 @@
      "type": "Опис",
      "en": "Defensive tower that fires arrows at nearby enemies \\n Can be garrisoned with archers to increase damage output",
      "ru": "Оборонительное сооружение, атакующее ближайших врагов стрелами\\nДля увеличения наносимого урона в башне может быть размещен отряд лучников",
-     "uk_ai": "Оборонна вежа, що стріляє по ворогах, які наближаються\\n Можна розмістити лучників для збільшення пошкоджень",
+     "uk_ai": "Оборонна вежа, що атакує ворогів поблизу\\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
      "status": "вичитано",
      "джерело": "Factions/Isengard_reviewed.json",
      "uk": ""

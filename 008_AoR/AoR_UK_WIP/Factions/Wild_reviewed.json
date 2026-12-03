@@ -847,7 +847,7 @@
   {
    "var": "CONTROLBAR:ToolTipPurchaseUpgradeWildFortressWildAllegiance",
    "en": "Unlocks Wild Allegiance\nCan be cast on any Creep Lair to take control of the lair and start producing units\nCaptured lairs produce resources\nReduces Hero cost by 10%\nReduces Hero recruit time by 10%\nReduces cost of builders by 20%",
-   "uk": "Відкриває «Дику вірність»\nМожна застосувати до будь-якого лігва диких звірів, щоб захопити його й почати тренувати там загони\nЗахоплені лігва видобувають ресурси\nСкорочує час та вартість вербування героїв на 10%\nЗнижує вартість будівельників на 20%",
+   "uk": "Відкриває «Дику вірність»\nМожна застосувати до будь-якого лігва диких звірів, щоб захопити його й почати тренувати там загони\nЗахоплені лігва видобувають ресурси\nЗнижує вартість та скорочує час вербування героїв на 10%\nЗнижує вартість будівельників на 20%",
    "by": "FoLD_MacOS",
    "date": "2026-11-16",
    "file": "AoR_UA_FoLD_MacOS_2026-11-16-21-08.json"
@@ -1175,10 +1175,10 @@
   {
    "var": "OBJECT:GenericSentryTowerDescription",
    "en": "Defensive tower that fires arrows at nearby enemies\nCan be garrisoned with archers to increase damage output",
-   "uk": "Оборонна вежа, що стріляє по ворогах\nМожна розмістити лучників для збільшення пошкоджень",
-   "by": "FoLD_MacOS",
-   "date": "2026-11-19",
-   "file": "AoR_UA_FoLD_MacOS_2026-11-19-20-07.json"
+   "uk": "Оборонна вежа, що атакує ворогів поблизу\nМожна додатково розмістити лучників, щоб збільшити пошкодження",
+   "by": "FoLD",
+   "date": "2026-11-28",
+   "file": "AoR_UA_FoLD_2026-11-28-10-52.json"
   },
   {
    "var": "CONTROLBAR:PurchaseUpgradeSentryTowerFireArrows",
@@ -1199,7 +1199,7 @@
   {
    "var": "CONTROLBAR:ToolTipConstructWildMineShaft",
    "en": "Generates resources based on available terrain\nProvides access to the tunnel network\nIncreases command point limit by 50",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nДає доступ до мережі тунелів\nЗбільшує ліміт очок командування на 50 од.",
+   "uk": "• Видобуває ресурси •\nДає доступ до мережі тунелів\nЗбільшує ліміт очок командування на 50 од.",
    "by": "FoLD_MacOS",
    "date": "2026-11-16",
    "file": "AoR_UA_FoLD_MacOS_2026-11-16-21-08.json"
@@ -1215,7 +1215,7 @@
   {
    "var": "OBJECT:WildMineShaftDescription",
    "en": "Generates resources based on available terrain\nProvides access to the tunnel network",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nДає доступ до мережі тунелів",
+   "uk": "• Видобуває ресурси •\nДає доступ до мережі тунелів",
    "by": "FoLD_MacOS",
    "date": "2026-11-16",
    "file": "AoR_UA_FoLD_MacOS_2026-11-16-21-08.json"
@@ -1247,7 +1247,7 @@
   {
    "var": "OBJECT:WildTreasureTroveDescription",
    "en": "Generates resources based on available terrain\nTreasure Bonus - Reduced cost of upgrades\n2 Troves: 5%\n3 Troves: 10%\n4 Troves: 15%\n5+ Troves: 20%",
-   "uk": "Видобуває ресурси, що ближче стоять інші\nресурсні споруди, то менше ресурсів видобувається.\nБонус скарбів — знижена вартість покращень\n2 скарбниці: 5%\n3 скарбниці: 10%\n4 скарбниці: 15%\n5+ скарбниць: 20%",
+   "uk": "• Видобуває ресурси •\nБонус скарбів — знижена вартість покращень\n2 скарбниці: 5%\n3 скарбниці: 10%\n4 скарбниці: 15%\n5+ скарбниць: 20%",
    "by": "FoLD_MacOS",
    "date": "2026-11-16",
    "file": "AoR_UA_FoLD_MacOS_2026-11-16-21-08.json"

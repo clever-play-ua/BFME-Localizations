@@ -227,7 +227,7 @@
   {
    "var": "CONTROLBAR:ToolTipFurnace",
    "en": "Provides worked metals as a resource based on available terrain \\n Reduces the cost of Uruks \\n Increases command point limit by 50 \\n Build time: 15s",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nЗнижує вартість уруків\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек."
+   "uk_ai": "• Видобуває ресурси •\\nЗнижує вартість уруків\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек."
   },
   {
    "var": "OBJECT:Furnace",
@@ -237,7 +237,7 @@
   {
    "var": "OBJECT:FurnaceDescription",
    "en": "Generates resources based on available terrain\\n Steel Bonus - Reduced cost of Uruk-hai \\n 2 Furnaces: 5% \\n 3 Furnaces: 10% \\n 4 Furnaces: 15% \\n 5+ Furnaces: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус сталі — знижує вартість урук-хаїв\\n2 Горнила: 5%\\n3 Горнила: 10%\\n4 Горнила: 15%\\n5 і більше Горнил: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nБонус сталі — знижує вартість урук-хаїв\\n2 Горнила: 5%\\n3 Горнила: 10%\\n4 Горнила: 15%\\n5 і більше Горнил: 20%"
   },
   {
    "var": "CONTROLBAR:HeatBlast",
@@ -292,7 +292,7 @@
   {
    "var": "CONTROLBAR:ToolTipIsengardArmory",
    "en": "Manufactures thick armour and broad shields as a resource based on available terrain\\nResearches weapon and armour upgrades\\n Reduces cost of upgrades \\n Increases command point limit by 50 \\n Build time: 15s",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nДослідження покращень зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек."
+   "uk_ai": "• Видобуває ресурси •\\nДослідження покращень зброї та обладунків\\nЗнижує вартість покращень\\nЗбільшує ліміт очок командування на 50 од.\\nЧас будівництва: 15 сек."
   },
   {
    "var": "OBJECT:IsengardArmory",
@@ -302,7 +302,7 @@
   {
    "var": "OBJECT:IsengardArmoryDescription",
    "en": "Generates resources based on available terrain\\n Surplus Bonus - Reduced cost of upgrades \\n 2 Armouries: 5% \\n 3 Armouries: 10% \\n 4 Armouries: 15% \\n 5+ Armouries: 20%",
-   "uk_ai": "Видобуває ресурси, що ближче стоять інші\\nресурсні споруди, то менше ресурсів видобувається.\\nБонус запасів — знижує вартість покращень\\n2 Зброярні: 5%\\n3 Зброярні: 10%\\n4 Зброярні: 15%\\n5 і більше Зброярень: 20%"
+   "uk_ai": "• Видобуває ресурси •\\nБонус запасів — знижує вартість покращень\\n2 Зброярні: 5%\\n3 Зброярні: 10%\\n4 Зброярні: 15%\\n5 і більше Зброярень: 20%"
   },
   {
    "var": "CONTROLBAR:PurchaseTechnologyIsengardBasicTraining",
@@ -1248,6 +1248,36 @@
    "var": "CONTROLBAR:IsengardSarumanRevive",
    "en": "Revive the fallen Hero, Saruman",
    "uk_ai": "Відродити полеглого в бою Сарумана"
+  },
+  {
+   "var": "CONTROLBAR:ConstructIsengardPorter",
+   "en": "Будівельник (&W)",
+   "uk_ai": "Будівельник (&W)"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructIsengardPorter",
+   "en": "Будує споруди",
+   "uk_ai": "Будує споруди"
+  },
+  {
+   "var": "CONTROLBAR:ToolTipConstructIsengardPorterWotR",
+   "en": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно",
+   "uk_ai": "Навчання будівельника\nБудує споруди\nМаксимум 1 одночасно"
+  },
+  {
+   "var": "CONTROLBAR:ConstructSharkeyPorter",
+   "en": "Робітник-напіврослик (&W)",
+   "uk_ai": "Робітник-напіврослик (&W)"
+  },
+  {
+   "var": "OBJECT:SharkeyPorter",
+   "en": "Робітник-напіврослик",
+   "uk_ai": "Робітник-напіврослик"
+  },
+  {
+   "var": "CONTROLBAR:BuildRuffianHobbitWorker",
+   "en": "Робітник-напіврослик (&W)",
+   "uk_ai": "Робітник-напіврослик (&W)"
   }
  ]
 }
