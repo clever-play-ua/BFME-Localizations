@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Easy CSF Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="top">
+  <span class="menutitle" data-menu="file" data-t="file"></span>
+  <span class="menutitle" data-menu="edit" data-t="edit"></span>
+  <span class="menutitle" data-menu="view" data-t="view"></span>
+  <span class="menutitle" id="about_btn" data-t="about"></span>
+  <label id="entrybox"><span data-t="big_title"></span><select id="entry" class="mono"></select></label>
+  <span class="grow"></span>
+  <span id="langlabel" data-t="language"></span>
+  <select id="lang"></select>
+  <button id="theme"></button>
+</div>
+<main>
+  <div class="col">
+    <div class="head"><label for="search" data-t="search_label"></label><span id="found"></span></div>
+    <input type="text" id="search" spellcheck="false" autocomplete="off">
+    <label class="check"><input type="checkbox" id="in_text"><span data-t="also_text"></span></label>
+    <div id="list" tabindex="0"><div id="spacer"></div><div id="hint"></div></div>
+    <div class="buttons"><button id="add" data-t="add_btn"></button><button id="del" data-t="del_btn"></button></div>
+  </div>
+  <div id="split"></div>
+  <div class="col">
+    <div class="head"><label for="name" data-t="label"></label><span class="grow"></span><button id="copy_name" data-t="copy"></button></div>
+    <input type="text" id="name" class="mono" spellcheck="false" autocomplete="off">
+    <div class="head"><label for="text" data-t="text"></label><span class="grow"></span><button id="copy_text" data-t="copy"></button></div>
+    <div id="extra"></div>
+    <textarea id="text" dir="auto" spellcheck="false"></textarea>
+  </div>
+</main>
+<footer><span id="total"></span><span class="dot" id="dot"></span><span id="state"></span><span id="flash"></span>
+  <label id="encbox"><span data-t="encoding"></span>
+    <select id="enc"><option value="utf-8">UTF-8</option><option value="utf-8-bom">UTF-8 BOM</option>
+      <option value="windows-1251">Windows-1251</option><option value="windows-1252">Windows-1252</option></select></label></footer>
+<div id="shade"></div>
+<script src="app.js"></script>
+</body>
+</html>
