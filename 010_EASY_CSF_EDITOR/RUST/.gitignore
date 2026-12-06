@@ -1,0 +1,2 @@
+# cargo build output (large); the release exe is copied next to this file by make_exe.py
+/target/

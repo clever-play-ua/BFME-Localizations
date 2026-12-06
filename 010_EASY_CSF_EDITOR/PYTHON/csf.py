@@ -9,7 +9,9 @@ Text is real UTF-16, so any language (Cyrillic, Arabic, Chinese...) is stored as
 «@8=F…» read the bytes in a one-byte code page instead.
 Everything is kept: label order, labels with 0 or several strings, WRTS extras, header fields -> an unchanged file
 is written back byte for byte."""
-import struct
+import os, struct
+
+_INV = bytes(range(255, -1, -1))  # byte -> ~byte, used with bytes.translate (fast on big files)
 
 
 class CsfError(Exception):
@@ -61,7 +63,7 @@ class CsfFile:
                     if tag not in (b' RTS', b'WRTS'):
                         raise CsfError(f'expected " RTS"/"WRTS" at byte {pos} (label {name}), found {tag!r}')
                     n = struct.unpack('<I', b[pos + 4:pos + 8])[0]; pos += 8
-                    text = bytes(~c & 0xFF for c in b[pos:pos + n * 2]).decode('utf-16-le', 'surrogatepass'); pos += n * 2
+                    text = b[pos:pos + n * 2].translate(_INV).decode('utf-16-le', 'surrogatepass'); pos += n * 2
                     extra = None
                     if tag == b'WRTS':
                         en = struct.unpack('<I', b[pos:pos + 4])[0]; pos += 4
@@ -82,18 +84,19 @@ class CsfFile:
             for text, extra in l.strings:
                 raw = text.encode('utf-16-le', 'surrogatepass')
                 out += (b'WRTS' if extra is not None else b' RTS') + struct.pack('<I', len(raw) // 2)
-                out += bytes(~c & 0xFF for c in raw)
+                out += raw.translate(_INV)
                 if extra is not None:
                     e = extra.encode('latin-1')
                     out += struct.pack('<I', len(e)) + e
         return bytes(out)
 
-    def save(self, path):
+    def save(self, path, sync=False):
         data = self.to_bytes()
         tmp = path + '.tmp'
         with open(tmp, 'wb') as f:
             f.write(data)
-        import os
+            if sync:  # force it onto the disk now (survives a power cut)
+                f.flush(); os.fsync(f.fileno())
         os.replace(tmp, path)  # never leaves a half-written file behind
 
 
